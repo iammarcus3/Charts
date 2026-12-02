@@ -8,6 +8,8 @@ on:
       - '.github/workflows/build-grammy-genre-tags.yml'
       - 'vault/listening_history.jsonl'
       - 'vault/tracks.json'
+      - 'grammy.html'
+      - 'genres.html'
 
 permissions:
   contents: write
