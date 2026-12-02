@@ -75,7 +75,8 @@ for (const event of history) {
 }
 
 let existing = { version: 1, tracks: {} };
-try { existing = JSON.parse(await fs.readFile('vault/genre_tags.json', 'utf8')); } catch {}
+let hadExistingFile = true;
+try { existing = JSON.parse(await fs.readFile('vault/genre_tags.json', 'utf8')); } catch { hadExistingFile = false; }
 existing.tracks ||= {};
 const artistTagCache = new Map();
 let added = 0, failed = 0;
@@ -118,14 +119,16 @@ for (let index = 0; index < ids.length; index++) {
   }
   if ((index + 1) % 50 === 0 || index + 1 === ids.length) {
     existing.version = 1;
-    existing.generatedAt = new Date().toISOString();
+    if (added > 0 || !hadExistingFile) existing.generatedAt = new Date().toISOString();
     existing.stats = { candidateTracks: wanted.size, taggedTracks: Object.keys(existing.tracks).length, failedLookups: failed };
     await fs.writeFile('vault/genre_tags.json', JSON.stringify(existing));
     console.log('Progress:', index + 1, '/', ids.length, '| saved:', added, '| failed:', failed);
   }
 }
 existing.version = 1;
-existing.generatedAt = new Date().toISOString();
+if (added > 0 || !hadExistingFile) {
+  existing.generatedAt = new Date().toISOString();
+  await fs.writeFile('vault/genre_tags.json', JSON.stringify(existing));
+}
 existing.stats = { candidateTracks: wanted.size, taggedTracks: Object.keys(existing.tracks).length, failedLookups: failed };
-await fs.writeFile('vault/genre_tags.json', JSON.stringify(existing));
 console.log('Genre tag data saved. New tags:', added, '| failed lookups:', failed);
