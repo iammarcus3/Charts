@@ -3,7 +3,7 @@ const API = 'https://musicbrainz.org/ws/2/artist/';
 const USER_AGENT = 'YourHot100GenreTagBuilder/1.0 (https://github.com/iammarcus3/Charts)';
 const WAIT_MS = 1100;
 const sleep = ms => new Promise(resolve => setTimeout(resolve, ms));
-const norm = value => String(value || '').toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
+const norm = value => String(value || '').toLowerCase().normalize('NFKD').replace(/[\\u0300-\\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
 function toSeconds(value) {
   if (value && typeof value === 'object') value = value.uts ?? value.timestamp ?? value.played_at ?? value.date ?? value['#text'];
   if (value == null) return null;
@@ -25,8 +25,7 @@ function artistTagsFromResult(result, artistName) {
   const matches = (result.artists || []).filter(item => norm(item.name) === norm(artistName));
   if (!matches.length) return [];
   matches.sort((a, b) => Number(b.score || 0) - Number(a.score || 0));
-  const best = matches[0];
-  const entries = [...(best.genres || []), ...(best.tags || [])];
+  const entries = [...(matches[0].genres || []), ...(matches[0].tags || [])];
   const counts = new Map();
   for (const entry of entries) {
     const name = String(entry?.name ?? '').trim();
@@ -63,7 +62,7 @@ async function lookupArtist(name) {
 }
 const tracks = asMap(JSON.parse(await fs.readFile('vault/tracks.json', 'utf8')));
 const artists = asMap(JSON.parse(await fs.readFile('vault/artists.json', 'utf8')));
-const history = (await fs.readFile('vault/listening_history.jsonl', 'utf8')).split(/\r?\n/).filter(Boolean).map(line => {
+const history = (await fs.readFile('vault/listening_history.jsonl', 'utf8')).split(/\\r?\\n/).filter(Boolean).map(line => {
   try { return JSON.parse(line); } catch { return null; }
 }).filter(Boolean);
 const wanted = new Set();
@@ -86,11 +85,20 @@ existing.artistTags ||= {};
 const artistNames = [...allNames.entries()];
 console.log('Timestamped tracks:', wanted.size, '| unique credited artists:', artistNames.length);
 let lookedUp = 0;
+let failedLookups = 0;
 for (const [key, name] of artistNames) {
   if (Object.prototype.hasOwnProperty.call(existing.artistTags, key)) continue;
-  existing.artistTags[key] = await lookupArtist(name);
+  try {
+    existing.artistTags[key] = await lookupArtist(name);
+  } catch (error) {
+    // One missing MusicBrainz artist must never abort the entire genre build.
+    failedLookups++;
+    existing.artistTags[key] = [];
+    console.warn('Skipping unavailable MusicBrainz artist:', name, '-', error?.message || error);
+    await sleep(WAIT_MS);
+  }
   lookedUp++;
-  if (lookedUp % 25 === 0 || lookedUp === artistNames.length) console.log('MusicBrainz artist tags:', lookedUp, 'new lookups /', artistNames.length, 'unique artists');
+  if (lookedUp % 25 === 0 || lookedUp === artistNames.length) console.log('MusicBrainz artist tags:', lookedUp, 'new lookups /', artistNames.length, 'unique artists; failed:', failedLookups);
 }
 const output = {};
 let tracksWithTags = 0;
@@ -108,6 +116,6 @@ existing.source = 'MusicBrainz artist tags and genres';
 existing.status = 'complete';
 existing.generatedAt = new Date().toISOString();
 existing.tracks = output;
-existing.stats = { candidateTracks: wanted.size, taggedTracks: Object.keys(output).length, tracksWithTags, uniqueArtists: artistNames.length, artistsLookedUpThisRun: lookedUp };
+existing.stats = { candidateTracks: wanted.size, taggedTracks: Object.keys(output).length, tracksWithTags, uniqueArtists: artistNames.length, artistsLookedUpThisRun: lookedUp, failedArtistLookups: failedLookups };
 await fs.writeFile('vault/genre_tags.json', JSON.stringify(existing));
 console.log('Saved static MusicBrainz genre tags:', JSON.stringify(existing.stats));
