@@ -126,9 +126,9 @@ for (let index = 0; index < ids.length; index++) {
   }
 }
 existing.version = 1;
+existing.stats = { candidateTracks: wanted.size, taggedTracks: Object.keys(existing.tracks).length, failedLookups: failed };
 if (added > 0 || !hadExistingFile) {
   existing.generatedAt = new Date().toISOString();
   await fs.writeFile('vault/genre_tags.json', JSON.stringify(existing));
 }
-existing.stats = { candidateTracks: wanted.size, taggedTracks: Object.keys(existing.tracks).length, failedLookups: failed };
 console.log('Genre tag data saved. New tags:', added, '| failed lookups:', failed);
