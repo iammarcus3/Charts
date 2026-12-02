@@ -95,7 +95,7 @@ const historicalTrackItems=[...historicalItems.values()];
 let historyDone=0;
 for(let i=0;i<historicalTrackItems.length;i+=4){
  const batch=historicalTrackItems.slice(i,i+4);
- const results=await Promise.all(batch.map(item=>lastfmTrackGenres(item)));
+ const results=await Promise.all(batch.map(item=>savedTrackGenres(item)));
  batch.forEach((item,j)=>historyTags.set(item.id,results[j]));
  historyDone+=batch.length;
  $('status').textContent='Checking previous chart history · '+historyDone+'/'+historicalTrackItems.length+' unique tracks';
