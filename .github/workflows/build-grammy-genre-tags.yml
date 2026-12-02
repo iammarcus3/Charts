@@ -31,8 +31,6 @@ jobs:
         with:
           node-version: 20
       - name: Build static genre tag file
-        env:
-          LASTFM_API_KEY: ${{ secrets.LASTFM_API_KEY }}
         run: node scripts/build-grammy-genre-tags.mjs
       - name: Commit updated genre tags
         run: |
@@ -42,7 +40,7 @@ jobs:
           if git diff --cached --quiet; then
             echo "Genre tag data is already up to date."
           else
-            git commit -m "Build static Grammy genre tags"
+            git commit -m "Build static MusicBrainz genre tags"
             git pull --rebase origin "${GITHUB_REF_NAME}"
             git push origin "HEAD:${GITHUB_REF_NAME}"
           fi
