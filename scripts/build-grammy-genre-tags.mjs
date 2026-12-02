@@ -2,7 +2,6 @@ import fs from 'node:fs/promises';
 
 const API_KEY = 'ed9c6dcac73ea1adcd3750efeea9b822';
 const BASE = new URL('https://ws.audioscrobbler.com/2.0/');
-const TRACK_LIMIT_PER_YEAR = 400;
 const WAIT_MS = 180;
 const sleep = ms => new Promise(resolve => setTimeout(resolve, ms));
 
@@ -68,19 +67,11 @@ const history = (await fs.readFile('vault/listening_history.jsonl', 'utf8'))
     try { return JSON.parse(line); } catch { return null; }
   }).filter(Boolean);
 
-const yearly = new Map();
+const wanted = new Set();
 for (const event of history) {
   const timestamp = toSeconds(event.timestamp);
   const id = String(event.track_id ?? '');
-  if (timestamp == null || !tracks.has(id)) continue;
-  const year = new Date(timestamp * 1000).getUTCFullYear();
-  if (!yearly.has(year)) yearly.set(year, new Map());
-  const counts = yearly.get(year);
-  counts.set(id, (counts.get(id) || 0) + 1);
-}
-const wanted = new Set();
-for (const counts of yearly.values()) {
-  [...counts.entries()].sort((a, b) => b[1] - a[1]).slice(0, TRACK_LIMIT_PER_YEAR).forEach(([id]) => wanted.add(id));
+  if (timestamp != null && tracks.has(id)) wanted.add(id);
 }
 
 let existing = { version: 1, tracks: {} };
