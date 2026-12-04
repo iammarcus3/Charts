@@ -7,11 +7,9 @@ on:
     paths:
       - '.github/workflows/fetch-scrobbles.yml'
   schedule:
-    # Primary run: 00:01 Friday in South Africa (SAST, UTC+2).
-    - cron: '1 22 * * 4'
-    # Retry window if GitHub misses or delays the primary scheduled event.
-    - cron: '45 23 * * 4'
-    - cron: '10 0 * * 5'
+    # Single weekly run: 01:05 Friday in South Africa (SAST, UTC+2).
+    # Five minutes past the hour helps avoid GitHub's busiest schedule minute.
+    - cron: '5 23 * * 4'
   workflow_dispatch: # Allows you to manually trigger the update anytime
 
 # Serialize overlapping scheduled/manual fetches to avoid racing GitHub file updates.
@@ -55,6 +53,6 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          gh api --method POST \
-            repos/${{ github.repository }}/actions/workflows/build-music-vault.yml/dispatches \
+          gh api --method POST \\
+            repos/${{ github.repository }}/actions/workflows/build-music-vault.yml/dispatches \\
             -f ref=main
