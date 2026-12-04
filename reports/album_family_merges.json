@@ -453,6 +453,19 @@
     "action": "merged_bracketed_or_edition_variant_into_parent_album_family"
   },
   {
+    "canonical_album_id": "7e2e05c8c0bc4a8eeff3420e",
+    "canonical_title": "50 Bands - Single",
+    "primary_artist_id": "3b89c1f0aa323761dae6bdcd",
+    "source_titles_merged": [
+      "50 Bands (feat. Flo Milli) [from GTAVI: The Album] - Single"
+    ],
+    "edition_labels_merged": [
+      "50 Bands (feat. Flo Milli) [from GTAVI: The Album] - Single"
+    ],
+    "distinct_canonical_track_count": 1,
+    "action": "merged_bracketed_or_edition_variant_into_parent_album_family"
+  },
+  {
     "canonical_album_id": "e699bfd59122d634063e4e0f",
     "canonical_title": "50 Tubes Fête #Party #Hits #Années 80-90 #Disco #Funk #Rock #Fiesta #Slows",
     "primary_artist_id": "b372c8742ec57bc03f4c4368",
@@ -579,6 +592,20 @@
       "A Low Down Dirty Shame (Original Motion Picture Soundtrack)"
     ],
     "distinct_canonical_track_count": 1,
+    "action": "merged_bracketed_or_edition_variant_into_parent_album_family"
+  },
+  {
+    "canonical_album_id": "54e0045b24e6bfa97d5bc7de",
+    "canonical_title": "A Muse in Her Feelings",
+    "primary_artist_id": "eaa07178e6f370a21208acac",
+    "source_titles_merged": [
+      "A Muse in Her Feelings",
+      "A Muse In Her Feelings (Instrumentals)"
+    ],
+    "edition_labels_merged": [
+      "A Muse In Her Feelings (Instrumentals)"
+    ],
+    "distinct_canonical_track_count": 3,
     "action": "merged_bracketed_or_edition_variant_into_parent_album_family"
   },
   {
@@ -1312,8 +1339,8 @@
     "canonical_title": "AmaPiano Volume 4",
     "primary_artist_id": "4db0f575b0e8853c40823d65",
     "source_titles_merged": [
-      "Amapiano Volume 4",
-      "AmaPiano Volume 4"
+      "AmaPiano Volume 4",
+      "Amapiano Volume 4"
     ],
     "edition_labels_merged": [],
     "distinct_canonical_track_count": 2,
@@ -2881,8 +2908,8 @@
     "canonical_title": "Blue Lights In The Basement",
     "primary_artist_id": "d7ef2790e9f724b1325b983f",
     "source_titles_merged": [
-      "Blue Lights In The Basement",
-      "Blue Lights in the Basement"
+      "Blue Lights in the Basement",
+      "Blue Lights In The Basement"
     ],
     "edition_labels_merged": [],
     "distinct_canonical_track_count": 1,
@@ -3052,9 +3079,11 @@
     "primary_artist_id": "31810042fec68f6640669116",
     "source_titles_merged": [
       "Born to Do It",
+      "Born to Do It (25th Anniversary Edition)",
       "Born to Do It (25th Anniversary)"
     ],
     "edition_labels_merged": [
+      "Born to Do It (25th Anniversary Edition)",
       "Born to Do It (25th Anniversary)"
     ],
     "distinct_canonical_track_count": 11,
@@ -3280,6 +3309,19 @@
     ],
     "edition_labels_merged": [
       "Buga (Lo Lo Lo) - Single"
+    ],
+    "distinct_canonical_track_count": 1,
+    "action": "merged_bracketed_or_edition_variant_into_parent_album_family"
+  },
+  {
+    "canonical_album_id": "1e10f8dade902f41d5680b4c",
+    "canonical_title": "Burn This Shit Down",
+    "primary_artist_id": "724d910ff4373745e6d875d4",
+    "source_titles_merged": [
+      "Burn This Shit Down (from GTAVI: The Album)"
+    ],
+    "edition_labels_merged": [
+      "Burn This Shit Down (from GTAVI: The Album)"
     ],
     "distinct_canonical_track_count": 1,
     "action": "merged_bracketed_or_edition_variant_into_parent_album_family"
@@ -4056,8 +4098,8 @@
     "canonical_title": "Confessions II",
     "primary_artist_id": "8a28af176378f7b9dc69e715",
     "source_titles_merged": [
-      "CONFESSIONS II",
-      "Confessions II"
+      "Confessions II",
+      "CONFESSIONS II"
     ],
     "edition_labels_merged": [],
     "distinct_canonical_track_count": 1,
@@ -5787,8 +5829,8 @@
     "canonical_title": "EVERYTHING IS LOVE",
     "primary_artist_id": "d4b4d6c3df118803e75af84b",
     "source_titles_merged": [
-      "Everything is Love",
-      "EVERYTHING IS LOVE"
+      "EVERYTHING IS LOVE",
+      "Everything is Love"
     ],
     "edition_labels_merged": [],
     "distinct_canonical_track_count": 5,
@@ -6018,8 +6060,8 @@
     "canonical_title": "Fear Of Flying",
     "primary_artist_id": "7bce3bfee0283bf64306adcb",
     "source_titles_merged": [
-      "Fear Of Flying",
       "Fear of Flying",
+      "Fear Of Flying",
       "Fear Of Flying (Expanded Edition)"
     ],
     "edition_labels_merged": [
@@ -6443,8 +6485,8 @@
     "canonical_title": "For All the Dogs",
     "primary_artist_id": "d0bf8ece7f634cb21932e8f1",
     "source_titles_merged": [
-      "For All The Dogs",
-      "For All the Dogs"
+      "For All the Dogs",
+      "For All The Dogs"
     ],
     "edition_labels_merged": [],
     "distinct_canonical_track_count": 1,
@@ -7471,7 +7513,7 @@
     "edition_labels_merged": [
       "Greatest Hits [Imbizo]"
     ],
-    "distinct_canonical_track_count": 2,
+    "distinct_canonical_track_count": 3,
     "action": "merged_bracketed_or_edition_variant_into_parent_album_family"
   },
   {
@@ -8385,8 +8427,8 @@
     "canonical_title": "HURRY UP TOMORROW",
     "primary_artist_id": "03b159383844f399c130860b",
     "source_titles_merged": [
-      "Hurry Up Tomorrow",
-      "HURRY UP TOMORROW"
+      "HURRY UP TOMORROW",
+      "Hurry Up Tomorrow"
     ],
     "edition_labels_merged": [],
     "distinct_canonical_track_count": 1,
@@ -8425,8 +8467,8 @@
     "canonical_title": "HURRY UP TOMORROW",
     "primary_artist_id": "18408e4b94f5e92f93f8f86b",
     "source_titles_merged": [
-      "Hurry Up Tomorrow",
       "HURRY UP TOMORROW",
+      "Hurry Up Tomorrow",
       "Hurry Up Tomorrow (Video Album)"
     ],
     "edition_labels_merged": [
@@ -11925,8 +11967,8 @@
     "canonical_title": "MUSIC",
     "primary_artist_id": "4ea5a76f09ac137cd2c3dfff",
     "source_titles_merged": [
-      "Music",
-      "MUSIC"
+      "MUSIC",
+      "Music"
     ],
     "edition_labels_merged": [],
     "distinct_canonical_track_count": 1,
@@ -12100,6 +12142,19 @@
       "My Way (25th Anniversary Edition)"
     ],
     "distinct_canonical_track_count": 5,
+    "action": "merged_bracketed_or_edition_variant_into_parent_album_family"
+  },
+  {
+    "canonical_album_id": "5ddf807a383539b57969cc1b",
+    "canonical_title": "Narcissist",
+    "primary_artist_id": "5cb8be86077b76a25dcceb74",
+    "source_titles_merged": [
+      "Narcissist (feat. Viuta)"
+    ],
+    "edition_labels_merged": [
+      "Narcissist (feat. Viuta)"
+    ],
+    "distinct_canonical_track_count": 1,
     "action": "merged_bracketed_or_edition_variant_into_parent_album_family"
   },
   {
@@ -14057,7 +14112,7 @@
     "edition_labels_merged": [
       "Popstar [Explicit]"
     ],
-    "distinct_canonical_track_count": 14,
+    "distinct_canonical_track_count": 15,
     "action": "merged_bracketed_or_edition_variant_into_parent_album_family"
   },
   {
@@ -15671,8 +15726,8 @@
     "canonical_title": "Set It Off",
     "primary_artist_id": "0c9205b178526ab06d6f41f0",
     "source_titles_merged": [
-      "Set It Off",
-      "SET IT OFF"
+      "SET IT OFF",
+      "Set It Off"
     ],
     "edition_labels_merged": [],
     "distinct_canonical_track_count": 1,
@@ -16317,8 +16372,8 @@
     "canonical_title": "Smooth Jazz for Lovers",
     "primary_artist_id": "1a450a4e6b6c93c52afe120b",
     "source_titles_merged": [
-      "Smooth Jazz For Lovers",
-      "Smooth Jazz for Lovers"
+      "Smooth Jazz for Lovers",
+      "Smooth Jazz For Lovers"
     ],
     "edition_labels_merged": [],
     "distinct_canonical_track_count": 1,
@@ -16396,8 +16451,8 @@
     "canonical_title": "Solace",
     "primary_artist_id": "3c0cdf63735b97ba26e7fc40",
     "source_titles_merged": [
-      "SOLACE",
-      "Solace"
+      "Solace",
+      "SOLACE"
     ],
     "edition_labels_merged": [],
     "distinct_canonical_track_count": 1,
@@ -16743,8 +16798,8 @@
     "canonical_title": "Stereo Driver",
     "primary_artist_id": "1b18aaa2bd8eb15f5956e523",
     "source_titles_merged": [
-      "STEREO DRIVER",
-      "Stereo Driver"
+      "Stereo Driver",
+      "STEREO DRIVER"
     ],
     "edition_labels_merged": [],
     "distinct_canonical_track_count": 1,
@@ -16755,8 +16810,8 @@
     "canonical_title": "Stereo Driver - Single",
     "primary_artist_id": "1b18aaa2bd8eb15f5956e523",
     "source_titles_merged": [
-      "Stereo Driver - Single",
-      "STEREO DRIVER - Single"
+      "STEREO DRIVER - Single",
+      "Stereo Driver - Single"
     ],
     "edition_labels_merged": [],
     "distinct_canonical_track_count": 1,
@@ -17669,8 +17724,8 @@
     "canonical_title": "The Best Of Anita Baker",
     "primary_artist_id": "1fbdda766b54a1bf97ee4cf7",
     "source_titles_merged": [
-      "The Best Of Anita Baker",
-      "The Best of Anita Baker"
+      "The Best of Anita Baker",
+      "The Best Of Anita Baker"
     ],
     "edition_labels_merged": [],
     "distinct_canonical_track_count": 1,
@@ -17681,8 +17736,8 @@
     "canonical_title": "The Best of Brandy",
     "primary_artist_id": "a40410fb3a4705c23a02b3fb",
     "source_titles_merged": [
-      "The Best Of Brandy",
-      "The Best of Brandy"
+      "The Best of Brandy",
+      "The Best Of Brandy"
     ],
     "edition_labels_merged": [],
     "distinct_canonical_track_count": 7,
@@ -17748,8 +17803,8 @@
     "canonical_title": "The Best Of Me",
     "primary_artist_id": "0bb09d501196085da8de130a",
     "source_titles_merged": [
-      "The Best of Me",
-      "The Best Of Me"
+      "The Best Of Me",
+      "The Best of Me"
     ],
     "edition_labels_merged": [],
     "distinct_canonical_track_count": 1,
@@ -18186,9 +18241,9 @@
     "canonical_title": "the idol",
     "primary_artist_id": "7d09e007f4cb7bd27b2b618b",
     "source_titles_merged": [
+      "the idol",
       "THE IDOL",
-      "The Idol",
-      "the idol"
+      "The Idol"
     ],
     "edition_labels_merged": [],
     "distinct_canonical_track_count": 1,
@@ -18374,6 +18429,18 @@
     "edition_labels_merged": [
       "The Joshua Tree (30th Anniversary Super Deluxe Edition)"
     ],
+    "distinct_canonical_track_count": 2,
+    "action": "merged_bracketed_or_edition_variant_into_parent_album_family"
+  },
+  {
+    "canonical_album_id": "2e9cb58841e9041f6e7bdc18",
+    "canonical_title": "The Juice, Vol. III",
+    "primary_artist_id": "fc52c3b3033243da013ff936",
+    "source_titles_merged": [
+      "The Juice, Vol. III",
+      "The Juice: Vol. III"
+    ],
+    "edition_labels_merged": [],
     "distinct_canonical_track_count": 2,
     "action": "merged_bracketed_or_edition_variant_into_parent_album_family"
   },
@@ -20110,8 +20177,8 @@
     "canonical_title": "Waiting to Exhale",
     "primary_artist_id": "e869d7cdcc903a167b3ff93e",
     "source_titles_merged": [
-      "Waiting To Exhale",
       "Waiting to Exhale",
+      "Waiting To Exhale",
       "Waiting to Exhale (Original Soundtrack Album)"
     ],
     "edition_labels_merged": [
@@ -20166,8 +20233,8 @@
     "canonical_title": "Waiting to Exhale",
     "primary_artist_id": "52a2c160a0104e1b0a9a53d1",
     "source_titles_merged": [
-      "Waiting To Exhale",
       "Waiting to Exhale",
+      "Waiting To Exhale",
       "Waiting to Exhale (Original Soundtrack Album)"
     ],
     "edition_labels_merged": [

@@ -4046,6 +4046,7 @@
       "4b6ea5b92b46440b667cbe29",
       "53ba33e89453d904f54bbf06",
       "5ea2d7f8cdf19f825823c71c",
+      "7a0e91c509c4e741cf54f29e",
       "c214d0ee0fb95ea6cf5238dc",
       "c7f2db8506ae385b6bd7138f",
       "c801c0d8ed3c7a651cbfe387",
@@ -5329,6 +5330,7 @@
     "primary_artist_id": "1356ee388d0a9de3ccf35363",
     "track_ids": [
       "36a6d598f95e5e290a5e4308",
+      "b4728ee16d59d85477819149",
       "c16d3703c5190abf7403de2a",
       "fb76c47abdd3d0e8e30ef991"
     ],
@@ -5994,6 +5996,7 @@
     "normalized_title": "when i hear your name",
     "primary_artist_id": "d8eb128cd05b628cd9324996",
     "track_ids": [
+      "3f4f93e03b64ed2ec2057992",
       "490682b73db673c711f5eb4f",
       "d7616282dbfd1277fe53d860",
       "db0cb224f1093c02f9349066"
@@ -6743,9 +6746,12 @@
       "f60d869615400d8b553f5e40"
     ],
     "source_titles": [
-      "A Muse in Her Feelings"
+      "A Muse in Her Feelings",
+      "A Muse In Her Feelings (Instrumentals)"
     ],
-    "edition_labels": [],
+    "edition_labels": [
+      "A Muse In Her Feelings (Instrumentals)"
+    ],
     "canonicalization_rule": "bracketed_album_family"
   },
   {
@@ -6829,10 +6835,12 @@
     ],
     "source_titles": [
       "Born to Do It",
-      "Born to Do It (25th Anniversary)"
+      "Born to Do It (25th Anniversary)",
+      "Born to Do It (25th Anniversary Edition)"
     ],
     "edition_labels": [
-      "Born to Do It (25th Anniversary)"
+      "Born to Do It (25th Anniversary)",
+      "Born to Do It (25th Anniversary Edition)"
     ],
     "canonicalization_rule": "bracketed_album_family"
   },
@@ -8278,10 +8286,20 @@
     "normalized_title": "frequency of love",
     "primary_artist_id": "6b0cc863f3ebe86de1d33905",
     "track_ids": [
+      "06ec7d9613671b4ccb92b78d",
+      "08dea0e5fddf46e20db11a90",
       "0af3af4f8c88324018905906",
+      "23331283a88e5bffde8a8b2e",
+      "31debde13efe51b558fe6436",
       "421961147e37a2b9ae247702",
       "471be17b784dca22af78c60d",
       "66ddfe439207a706945da395",
+      "680ed34c9635a5185fd51afa",
+      "82fd067bcdfaaaa7059f99c1",
+      "83b96d0244a16d29269b4f14",
+      "ad6a1c1744faa2f60d0c8927",
+      "babe815615fa842b807a5ab9",
+      "eea5917445903a67123e540f",
       "f5859f0682fc9f9f71395100"
     ],
     "source_titles": [
@@ -10687,6 +10705,7 @@
       "c66c10d5736236da6a6f5a6e",
       "d00574b7fc99802a1a790fdd",
       "e115510c45bc6d559d24e6ed",
+      "f3d89e3b07b3b5c3e3a529cb",
       "f5495f7e65345e9098b7c4f5",
       "fa165bb9aeea3b4d3b0df325"
     ],
@@ -12028,6 +12047,7 @@
     "track_ids": [
       "05fbecc5be0717fc456b0b0c",
       "911826e6e8abc5e4b6a62602",
+      "99010f7a85ed1097f4e1d7a1",
       "c8bad36dd33002f1d7939d92",
       "dd9926bc4b33c6281a63cfc9",
       "fbb4fc82c2d32e391dc533d5"
@@ -12941,9 +12961,17 @@
     "normalized_title": "unleash the dragon",
     "primary_artist_id": "d34e666a98591cc1ea5f65d4",
     "track_ids": [
+      "17273d840a015aa3cc4b5c1b",
       "4da2bc76ec203176d1c4d441",
       "4e58cc2dd00b6319a3b771b1",
-      "b5afe74637b7a106ff9aec23"
+      "74e566d387f81a5ae129a1e4",
+      "b5afe74637b7a106ff9aec23",
+      "b65ad73aa343d3992ba374c6",
+      "c4edeb1450634db266509449",
+      "d2ad759654b7ec12f33f985c",
+      "e786ee70ca08705020f2d8dc",
+      "ec095598f11ecbf6a2bcee1b",
+      "ed80ec664572cc5e63d94f87"
     ],
     "source_titles": [
       "Unleash The Dragon"
@@ -14213,6 +14241,25 @@
       "3:01AM"
     ],
     "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "bf567effc55d9bbe2e0ae1a0",
+    "title": "Greatest Hits",
+    "normalized_title": "greatest hits",
+    "primary_artist_id": "cbea42a0b5f6a4e98734c393",
+    "track_ids": [
+      "4e3349778804fedd121e5d14",
+      "93597bc9a0558b39e52ee10a",
+      "ddee565ff99789f84e440319"
+    ],
+    "source_titles": [
+      "Greatest Hits [Imbizo]",
+      "Greatest Hits"
+    ],
+    "edition_labels": [
+      "Greatest Hits [Imbizo]"
+    ],
     "canonicalization_rule": "bracketed_album_family"
   },
   {
@@ -16242,6 +16289,7 @@
     "track_ids": [
       "25c3768247c2bdda6b0f594a",
       "4991cbc3fdb7f693d47575e7",
+      "6bee9d5214f4de54d8280756",
       "a949da254c8252913987a7aa",
       "bdcec7f58be109ace3f1700c"
     ],
@@ -16597,6 +16645,23 @@
     ],
     "source_titles": [
       "All That I Am"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "e2211db6b745e2b29ad536ea",
+    "title": "Groove Therapy",
+    "normalized_title": "groove therapy",
+    "primary_artist_id": "b0cafc58baf72d5a2d7312a7",
+    "track_ids": [
+      "204bf29adbbdea07d9fa2164",
+      "31d438a0804379728703c15f",
+      "4da201037207b7fb385706b0",
+      "540bcce60515d8c2a257b9e2"
+    ],
+    "source_titles": [
+      "Groove Therapy"
     ],
     "edition_labels": [],
     "canonicalization_rule": "bracketed_album_family"
