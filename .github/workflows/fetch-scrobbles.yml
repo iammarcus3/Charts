@@ -53,6 +53,6 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          gh api --method POST \\
-            repos/${{ github.repository }}/actions/workflows/build-music-vault.yml/dispatches \\
+          gh api --method POST \
+            repos/${{ github.repository }}/actions/workflows/build-music-vault.yml/dispatches \
             -f ref=main
