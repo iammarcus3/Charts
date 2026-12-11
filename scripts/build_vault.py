@@ -102,7 +102,7 @@ def _track_similarity_key(track: dict[str, Any]) -> str:
     The original spelling is retained in aliases/source_titles.
     """
     title = str(track.get("normalized_title") or normalize_text(track.get("title", "")))
-    title = re.sub(r"\\s+\\d{2,3}\\s+version\\s*$", "", title, flags=re.IGNORECASE)
+    title = re.sub(r"\s+\d{2,3}\s+version\s*$", "", title, flags=re.IGNORECASE)
     return normalize_text(title)
 
 
