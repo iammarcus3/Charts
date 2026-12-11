@@ -4,10 +4,10 @@
   "raw_files_failed": 0,
   "integrity_issue_count": 0,
   "invalid_event_count": 0,
-  "duplicate_events_removed": 928,
-  "fuzzy_candidates_for_review": 224,
-  "cross_artist_exact_title_candidates_for_review": 3798,
-  "song_families_merged": 1,
+  "duplicate_events_removed": 1143,
+  "fuzzy_candidates_for_review": 412,
+  "cross_artist_exact_title_candidates_for_review": 3766,
+  "song_families_merged": 229,
   "album_families_consolidated": 1628,
   "notes": [
     "All parenthesized (...) and bracketed [...] album-title annotations are removed for album-family matching; source titles are preserved.",
@@ -15,6 +15,8 @@
     "Distinct canonical track IDs are unioned across editions, preserving unique deluxe bonus tracks without double-counting repeated tracks.",
     "Track identity uses canonical lead-artist/title keys; explicit feat./ft./featuring/with credits and redundant matching artist prefixes are normalized into credits/aliases, while recording-version labels are preserved.",
     "The Leon Thomas / Chris Brown MUTT family is consolidated to one jointly credited MUTT track; unrelated remixes remain separate.",
-    "Similarity candidates from 80% up to but below 90% are reported for review and are not auto-merged."
+    "Same-primary-artist track families with at least 80% normalized title similarity are automatically merged before event deduplication and album eligibility; source spellings remain aliases.",
+    "Same-artist title matches from 70% up to but below 80% remain review candidates.",
+    "Numeric physical-format suffixes such as (45 Version) are ignored for song-family matching but preserved in source_titles and aliases."
   ]
 }
