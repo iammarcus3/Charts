@@ -366,7 +366,7 @@ def _merge_approved_mutt_family(
 
 
 def _fuzzy_track_candidates(tracks: dict[str, dict[str, Any]]) -> list[dict[str, Any]]:
-    """Report near-matches below the automatic 90% merge threshold for auditing."""
+    """Report same-artist near-matches from the review floor up to 80%."""
     by_artist: dict[str, list[dict[str, Any]]] = defaultdict(list)
     for track in tracks.values():
         by_artist[str(track.get("primary_artist_id", ""))].append(track)
