@@ -369,17 +369,19 @@ class TestAlbumEligibility(unittest.TestCase):
         manifest, _, _, tracks = self.build_from_scrobbles([
             self.play("Michael Jackson", "Off the Wall", "Rock with You", "2026-01-01T10:00:00"),
             self.play("Michael Jackson", "The Essential Michael Jackson", "Rock With You (single version)", "2026-01-02T10:00:00"),
+            self.play("Michael Jackson", "The Essential Michael Jackson", "Rock With You - Single Version", "2026-01-03T10:00:00"),
         ])
 
         self.assertEqual(len(tracks), 1)
         self.assertEqual(tracks[0]["title"], "Rock with You")
         self.assertIn("Rock With You (single version)", tracks[0]["aliases"])
+        self.assertIn("Rock With You - Single Version", tracks[0]["aliases"])
         history = [
             json.loads(line)
             for line in (self.vault_dir / "listening_history.jsonl").read_text(encoding="utf-8").splitlines()
             if line.strip()
         ]
-        self.assertEqual(len(history), 2)
+        self.assertEqual(len(history), 3)
         self.assertEqual(len({event["track_id"] for event in history}), 1)
         self.assertEqual(len(tracks[0]["album_ids"]), 2)
         self.assertEqual(manifest["deduplication"]["fuzzy_metadata_matches_auto_merged"], 0)
