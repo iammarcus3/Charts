@@ -6374,6 +6374,22 @@
     "canonicalization_rule": "bracketed_album_family"
   },
   {
+    "id": "4fc38ed978dcf8b1134e99e6",
+    "title": "Hotter Than July",
+    "normalized_title": "hotter than july",
+    "primary_artist_id": "98c7244e8c540ddd4b88bac0",
+    "track_ids": [
+      "051a31df7f1f6283b303ec6c",
+      "4880ee5cbb12d3934f7a4de7",
+      "f2b230ad8b5e84e688d510e9"
+    ],
+    "source_titles": [
+      "Hotter Than July"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
     "id": "50384aafb106750e52bc8f16",
     "title": "True",
     "normalized_title": "true",
@@ -7826,6 +7842,7 @@
     "track_ids": [
       "2f5fe033b856b4ebe48fd172",
       "5e492fc9667725cae324fa4c",
+      "9d17f08e94256d226d8315f7",
       "c1e28f085d9dac397190d8be",
       "d1807ef4128689ba92e4c528",
       "fe22ab353746f4a7f6083fee"
@@ -8247,6 +8264,7 @@
     "track_ids": [
       "11b91f8279ca564dc51e1169",
       "33a874baca4e462968e453a9",
+      "3696752b89d2f9a51ccb402b",
       "414d1d8f2cd63995f8dde080",
       "48c8d3b30e87a06702e26031",
       "522ee75b50832c2ed78f1499",
@@ -15407,6 +15425,35 @@
     ],
     "source_titles": [
       "Obsidian"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "d213c15efd59160db695e17a",
+    "title": "NITROUS",
+    "normalized_title": "nitrous",
+    "primary_artist_id": "bca054b69807dd069ebb1aa0",
+    "track_ids": [
+      "0bc857749987e805f8c5c4bb",
+      "15163fcd5fee5c85cea7fb73",
+      "1f822b057e22e15865e346bd",
+      "3a3db26254873af3c0c99237",
+      "45b80bdc186052eb4e6c4ea2",
+      "5df4b065eab5f79e29e9e736",
+      "5f58273d3ccaaa5f593433f7",
+      "9439c45d30dc3661cbadd306",
+      "a1f6785c7214dc8f507192f7",
+      "a51c6fa13f0ce2cb18fdc9ed",
+      "c791ccdb66eac7a1bcc0a1c4",
+      "d6b9578cec71aa8826be7ff2",
+      "df71f627b8ebca857241762e",
+      "eadc10b62605afe38effbe2f",
+      "f0af6cdbeac1e8ea0b680d0b",
+      "fc076eef9b8485bd7b032be2"
+    ],
+    "source_titles": [
+      "NITROUS"
     ],
     "edition_labels": [],
     "canonicalization_rule": "bracketed_album_family"

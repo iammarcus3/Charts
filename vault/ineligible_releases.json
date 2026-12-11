@@ -2194,6 +2194,16 @@
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
   {
+    "id": "0003fbd9c3c4386305694342",
+    "title": "90's Fine",
+    "primary_artist_id": "2eb1d88bdd86babb56ca7dd8",
+    "track_count": 1,
+    "track_ids": [
+      "a66b62c0a91b77bf6b8186f1"
+    ],
+    "exclusion_reason": "Fewer than 3 distinct canonical tracks"
+  },
+  {
     "id": "d0ceaa1c0096028b599c6e2f",
     "title": "90's Party Mix",
     "primary_artist_id": "ab380c973ff4d97cccb52281",
@@ -4230,6 +4240,16 @@
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
   {
+    "id": "4584a301348077aea051a0cb",
+    "title": "ALOUD!",
+    "primary_artist_id": "a725eab55c00f220043860ba",
+    "track_count": 1,
+    "track_ids": [
+      "59ae9748a948ad6e998ab45d"
+    ],
+    "exclusion_reason": "Fewer than 3 distinct canonical tracks"
+  },
+  {
     "id": "059429ee48fad34703dfe910",
     "title": "ALPHA",
     "primary_artist_id": "8591069286339a43c036930f",
@@ -4540,6 +4560,16 @@
     "track_count": 1,
     "track_ids": [
       "0362b2fb437905cea4c10210"
+    ],
+    "exclusion_reason": "Fewer than 3 distinct canonical tracks"
+  },
+  {
+    "id": "5b58e182adb513a07187dc4b",
+    "title": "Amazwi",
+    "primary_artist_id": "124db8a52ec5dedbc0dcc48d",
+    "track_count": 1,
+    "track_ids": [
+      "36d9426c0efdca8b3a414d9d"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -5250,8 +5280,9 @@
     "id": "d5e7607fe68bd8f95abf0d6e",
     "title": "Apollo XXI",
     "primary_artist_id": "23f8929022ee3ccb5bd08df8",
-    "track_count": 1,
+    "track_count": 2,
     "track_ids": [
+      "1127ba4748f151256a2fe772",
       "2fc1742aa2039df7178d3499"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
@@ -7316,6 +7347,16 @@
     "track_count": 1,
     "track_ids": [
       "f9b4329a1bd26ff8561858b2"
+    ],
+    "exclusion_reason": "Fewer than 3 distinct canonical tracks"
+  },
+  {
+    "id": "2bdda819d67b2ff5595fc991",
+    "title": "Battlefield",
+    "primary_artist_id": "aecfa038b47e884263a2360f",
+    "track_count": 1,
+    "track_ids": [
+      "350dd0ae924c597d00141009"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -18445,6 +18486,16 @@
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
   {
+    "id": "2830540fcff443db573b86b8",
+    "title": "Everything's Kool & the Gang",
+    "primary_artist_id": "ccc95626314e38f9dc53caa8",
+    "track_count": 1,
+    "track_ids": [
+      "357cbc7886c0370f9050739c"
+    ],
+    "exclusion_reason": "Fewer than 3 distinct canonical tracks"
+  },
+  {
     "id": "c69550f0d514e9a2e2405c12",
     "title": "everything's worth it",
     "primary_artist_id": "a2d5a4b92552192c1e6f517f",
@@ -19165,6 +19216,16 @@
     "track_count": 1,
     "track_ids": [
       "33f1753604f461718d19d551"
+    ],
+    "exclusion_reason": "Fewer than 3 distinct canonical tracks"
+  },
+  {
+    "id": "300735d0d97ee6af07eae6ff",
+    "title": "Fast Fast - Single",
+    "primary_artist_id": "b41b9c72345e1e40e33c6b31",
+    "track_count": 1,
+    "track_ids": [
+      "4caab0fe68441611c425de3d"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -23532,6 +23593,16 @@
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
   {
+    "id": "b5d82a1ea8dfc7d15c36537e",
+    "title": "Greatest Hits: My Prerogative",
+    "primary_artist_id": "c7eaed22c7defb6ba877b3d9",
+    "track_count": 1,
+    "track_ids": [
+      "f1e0c8cf54b94371724991ab"
+    ],
+    "exclusion_reason": "Fewer than 3 distinct canonical tracks"
+  },
+  {
     "id": "ccec6a3b2685510f9f44ee99",
     "title": "Greatest Hits: Pebbles",
     "primary_artist_id": "7dee8e24b3522cb8865a2b19",
@@ -26294,17 +26365,6 @@
     "track_count": 1,
     "track_ids": [
       "77da1d11aee84a5b6a449d59"
-    ],
-    "exclusion_reason": "Fewer than 3 distinct canonical tracks"
-  },
-  {
-    "id": "4fc38ed978dcf8b1134e99e6",
-    "title": "Hotter Than July",
-    "primary_artist_id": "98c7244e8c540ddd4b88bac0",
-    "track_count": 2,
-    "track_ids": [
-      "051a31df7f1f6283b303ec6c",
-      "f2b230ad8b5e84e688d510e9"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -30115,6 +30175,16 @@
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
   {
+    "id": "3ad6b3b178fa2406a4df6215",
+    "title": "Izinja Zam: Vol. I - EP",
+    "primary_artist_id": "bb46ebf4b478b52a04f34eb6",
+    "track_count": 1,
+    "track_ids": [
+      "5273e85a8d86f8ffec1af975"
+    ],
+    "exclusion_reason": "Fewer than 3 distinct canonical tracks"
+  },
+  {
     "id": "11e244ef020e81b4e916048c",
     "title": "Izinto Zimane Zijike - Single",
     "primary_artist_id": "98aca0305bbce18f90f5eb58",
@@ -32996,6 +33066,16 @@
     "track_count": 1,
     "track_ids": [
       "a9f66d78bb7cb8e4b83431bc"
+    ],
+    "exclusion_reason": "Fewer than 3 distinct canonical tracks"
+  },
+  {
+    "id": "50d4246f592ca705bdb83e0b",
+    "title": "Leave This Moment",
+    "primary_artist_id": "bca054b69807dd069ebb1aa0",
+    "track_count": 1,
+    "track_ids": [
+      "c791ccdb66eac7a1bcc0a1c4"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -39520,6 +39600,16 @@
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
   {
+    "id": "1b1baf43aadc17489255bf2e",
+    "title": "Nayvee's Prayer - Single",
+    "primary_artist_id": "c39ecca82666fe288d3391f5",
+    "track_count": 1,
+    "track_ids": [
+      "24a2226f284e45cbd303d31b"
+    ],
+    "exclusion_reason": "Fewer than 3 distinct canonical tracks"
+  },
+  {
     "id": "5a26fc40ff7b29d8e2826e41",
     "title": "Ncebeleka",
     "primary_artist_id": "92598c1d98ffea2ac51a049f",
@@ -41509,6 +41599,16 @@
     "track_count": 1,
     "track_ids": [
       "2c2cdde50e4eebdd34dd97e3"
+    ],
+    "exclusion_reason": "Fewer than 3 distinct canonical tracks"
+  },
+  {
+    "id": "cfdce360b950dc3b007b38ed",
+    "title": "Ntoni - Single",
+    "primary_artist_id": "f9b9fc5800b0e2c08ed38548",
+    "track_count": 1,
+    "track_ids": [
+      "99b7e1546d0f911428379653"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -44177,6 +44277,16 @@
     "track_count": 1,
     "track_ids": [
       "7d95351d6a09c458d5834e44"
+    ],
+    "exclusion_reason": "Fewer than 3 distinct canonical tracks"
+  },
+  {
+    "id": "a8a3482bfac9067e83f84f2e",
+    "title": "Phumelela",
+    "primary_artist_id": "8e9f9872ad7872de25c0c8a0",
+    "track_count": 1,
+    "track_ids": [
+      "36dacf03b8ae076223ca8f11"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -54039,6 +54149,16 @@
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
   {
+    "id": "ebecbde4c0ee0930798795f3",
+    "title": "Superstar",
+    "primary_artist_id": "d8eb128cd05b628cd9324996",
+    "track_count": 1,
+    "track_ids": [
+      "7c6fd8fa15139143bd90d118"
+    ],
+    "exclusion_reason": "Fewer than 3 distinct canonical tracks"
+  },
+  {
     "id": "c8db9601e386de30f332cdf6",
     "title": "Sure - Single",
     "primary_artist_id": "6471a0bfbf389133ba852735",
@@ -56459,6 +56579,16 @@
     "track_count": 1,
     "track_ids": [
       "ca6efa620418e214c851c77b"
+    ],
+    "exclusion_reason": "Fewer than 3 distinct canonical tracks"
+  },
+  {
+    "id": "756bf0b484bc19b7ba694f28",
+    "title": "The Complete Stevie Wonder",
+    "primary_artist_id": "98c7244e8c540ddd4b88bac0",
+    "track_count": 1,
+    "track_ids": [
+      "88ccc5e53b56aad57276aa61"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -61451,6 +61581,16 @@
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
   {
+    "id": "bdf00b7d7e4dc79f9be0ad60",
+    "title": "Trend after Trend - EP",
+    "primary_artist_id": "14919ef8d02ea5258370382c",
+    "track_count": 1,
+    "track_ids": [
+      "fda9c99a5a584f439683218c"
+    ],
+    "exclusion_reason": "Fewer than 3 distinct canonical tracks"
+  },
+  {
     "id": "6069b1d5f20cbc9a53bd50f1",
     "title": "Trending Topics R&B",
     "primary_artist_id": "07134cf0dbd6b0224efdfe0b",
@@ -64431,8 +64571,9 @@
     "id": "91d9e1dea0b6525e7f99644d",
     "title": "Walk On By",
     "primary_artist_id": "7b85be013f5e26288fd96433",
-    "track_count": 1,
+    "track_count": 2,
     "track_ids": [
+      "6281f3b3eff4e891ad630557",
       "f630d40262e0b204cfde6b2f"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
@@ -67357,6 +67498,16 @@
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
   {
+    "id": "3b4c7ae289b4b8cedbc9241c",
+    "title": "WY@",
+    "primary_artist_id": "89613799ee91fa342879986e",
+    "track_count": 1,
+    "track_ids": [
+      "efa4e7ac4a0dfe5c976c9142"
+    ],
+    "exclusion_reason": "Fewer than 3 distinct canonical tracks"
+  },
+  {
     "id": "97a198e3c917dce823b56093",
     "title": "WY@ - Single",
     "primary_artist_id": "89613799ee91fa342879986e",
@@ -68096,6 +68247,16 @@
     "track_count": 1,
     "track_ids": [
       "0faa1c7ec329600b41ad8426"
+    ],
+    "exclusion_reason": "Fewer than 3 distinct canonical tracks"
+  },
+  {
+    "id": "bf921b44fde04ada8858e716",
+    "title": "YouAndMe",
+    "primary_artist_id": "1187f18c9b913701151f200d",
+    "track_count": 1,
+    "track_ids": [
+      "e51f53932f2fecbe0c7a1375"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
