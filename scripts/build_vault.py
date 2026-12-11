@@ -1,13 +1,15 @@
 """Build a normalized Music Vault from raw ZeroCharts listening-history JSON files.
 
-Bracketed album variants are consolidated into parent album families. Track identities
-are based on exact normalized artist/title keys only; fuzzy title similarity is never
-automatically used to merge distinct songs or versions.
+Bracketed album variants are consolidated into parent album families. Same-artist
+track records with at least 80% title similarity are merged before event deduplication,
+chart generation, and album eligibility checks. Recording-specific labels remain in
+the source-title aliases for auditability.
 """
 from __future__ import annotations
 
 import json
 import os
+import re
 import tempfile
 from collections import defaultdict
 from difflib import SequenceMatcher
@@ -22,6 +24,7 @@ VAULT_DIR = Path("vault")
 REPORTS_DIR = Path("reports")
 MIN_ALBUM_TRACKS = 3
 FUZZY_REVIEW_THRESHOLD = 0.80
+FUZZY_AUTO_MERGE_THRESHOLD = 0.80
 
 
 def _json_dump(path: Path, data: Any) -> None:
@@ -91,8 +94,21 @@ def _deduplicate_events(events: list[dict[str, Any]]) -> tuple[list[dict[str, An
     return output, removed
 
 
+def _track_similarity_key(track: dict[str, Any]) -> str:
+    """Return the title key used for same-artist recording-family comparison.
+
+    Numeric physical-format annotations such as "(45 Version)" describe the
+    release format, not a different song title, so remove that suffix for matching.
+    The original spelling is retained in aliases/source_titles.
+    """
+    title = str(track.get("normalized_title") or normalize_text(track.get("title", "")))
+    title = re.sub(r"\\s+\\d{2,3}\\s+version\\s*$", "", title, flags=re.IGNORECASE)
+    return normalize_text(title)
+
+
 def _merge_similar_tracks(
-    tracks: dict[str, dict[str, Any]], events: list[dict[str, Any]], threshold: float = 0.90
+    tracks: dict[str, dict[str, Any]], events: list[dict[str, Any]],
+    threshold: float = FUZZY_AUTO_MERGE_THRESHOLD
 ) -> tuple[dict[str, dict[str, Any]], list[dict[str, Any]], dict[str, str]]:
     """Merge same-artist track records whose normalized titles are >= threshold similar.
 
@@ -121,11 +137,11 @@ def _merge_similar_tracks(
 
     pair_scores: dict[tuple[str, str], float] = {}
     for artist_tracks in by_artist.values():
-        artist_tracks.sort(key=lambda t: (str(t.get("normalized_title", "")), str(t["id"])))
+        artist_tracks.sort(key=lambda t: (_track_similarity_key(t), str(t["id"])))
         for i, left in enumerate(artist_tracks):
-            left_title = str(left.get("normalized_title") or normalize_text(left.get("title", "")))
+            left_title = _track_similarity_key(left)
             for right in artist_tracks[i + 1:]:
-                right_title = str(right.get("normalized_title") or normalize_text(right.get("title", "")))
+                right_title = _track_similarity_key(right)
                 if not left_title or not right_title or left_title == right_title:
                     continue
                 score = SequenceMatcher(None, left_title, right_title).ratio()
@@ -162,9 +178,17 @@ def _merge_similar_tracks(
         canonical["album_ids"] = list(canonical.get("album_ids", []))
         canonical["aliases"] = list(canonical.get("aliases", []))
         source_titles: list[str] = []
+        credited_artist_ids = list(canonical.get("credited_artist_ids", []))
+        if canonical.get("primary_artist_id") and canonical["primary_artist_id"] not in credited_artist_ids:
+            credited_artist_ids.insert(0, canonical["primary_artist_id"])
         for member_id in members:
             remap[member_id] = canonical_id
             member = tracks[member_id]
+            for credited_id in member.get("credited_artist_ids", []):
+                if credited_id and credited_id not in credited_artist_ids:
+                    credited_artist_ids.append(credited_id)
+            if member.get("primary_artist_id") and member["primary_artist_id"] not in credited_artist_ids:
+                credited_artist_ids.append(member["primary_artist_id"])
             for album_id in member.get("album_ids", []):
                 if album_id not in canonical["album_ids"]:
                     canonical["album_ids"].append(album_id)
@@ -173,6 +197,7 @@ def _merge_similar_tracks(
                     source_titles.append(title)
                 if title and title != canonical.get("title") and title not in canonical["aliases"]:
                     canonical["aliases"].append(title)
+        canonical["credited_artist_ids"] = credited_artist_ids
         canonical["album_ids"] = sorted(canonical["album_ids"])
         if canonical["album_ids"]:
             canonical["album_id"] = canonical["album_ids"][0]
@@ -546,13 +571,18 @@ def build() -> dict[str, Any]:
         if event.get("album_id") in banned_album_ids:
             event.pop("album_id", None)
 
-    # Do not fuzzy-merge similar song titles: versions, remixes, edits and bonus tracks
-    # can have very similar names but must remain separate chart entries. Exact normalized
-    # artist/title duplicates already share a deterministic ID in import_data.py.
-    song_merge_report: list[dict[str, Any]] = approved_track_merges
-    track_id_remap = {track_id: track_id for track_id in all_tracks}
+    # Canonicalize same-artist song families before deduplicating plays or counting
+    # distinct album tracks. This applies the established 80% similarity rule to the
+    # complete imported catalogue, not merely to a report or display layer.
+    all_tracks, fuzzy_song_merges, track_id_remap = _merge_similar_tracks(
+        all_tracks, all_events, threshold=FUZZY_AUTO_MERGE_THRESHOLD
+    )
+    song_merge_report: list[dict[str, Any]] = [*approved_track_merges, *fuzzy_song_merges]
     for album in all_albums.values():
-        album["track_ids"] = sorted({track_id_remap.get(tid, tid) for tid in album.get("track_ids", [])})
+        album["track_ids"] = sorted({
+            track_id_remap.get(str(track_id), str(track_id))
+            for track_id in album.get("track_ids", [])
+        })
 
     # Ensure bidirectional album/track relationships are complete.
     for album in all_albums.values():
@@ -647,7 +677,8 @@ def build() -> dict[str, Any]:
             "Distinct canonical track IDs are unioned across editions, preserving unique deluxe bonus tracks without double-counting repeated tracks.",
             "Track identity uses canonical lead-artist/title keys; explicit feat./ft./featuring/with credits and redundant matching artist prefixes are normalized into credits/aliases, while recording-version labels are preserved.",
             "The Leon Thomas / Chris Brown MUTT family is consolidated to one jointly credited MUTT track; unrelated remixes remain separate.",
-            "Similarity candidates from 80% up to but below 90% are reported for review and are not auto-merged.",
+            "Same-primary-artist track families with at least 80% normalized title similarity are automatically merged before event deduplication and album eligibility; source spellings remain aliases.",
+            "Numeric physical-format suffixes such as (45 Version) are ignored for song-family matching but preserved in source_titles and aliases.",
         ],
     }
 
@@ -672,7 +703,11 @@ def build() -> dict[str, Any]:
     albums_out = [eligible_albums[key] for key in sorted(eligible_albums)]
     tracks_out = [all_tracks[key] for key in sorted(all_tracks)]
     manifest = {
-        "settings": {"MIN_ALBUM_TRACKS": MIN_ALBUM_TRACKS, "FUZZY_REVIEW_THRESHOLD": FUZZY_REVIEW_THRESHOLD},
+        "settings": {
+            "MIN_ALBUM_TRACKS": MIN_ALBUM_TRACKS,
+            "FUZZY_REVIEW_THRESHOLD": FUZZY_REVIEW_THRESHOLD,
+            "FUZZY_AUTO_MERGE_THRESHOLD": FUZZY_AUTO_MERGE_THRESHOLD,
+        },
         "record_counts": {
             "artists": len(artists_out),
             "eligible_albums": len(albums_out),
@@ -686,8 +721,11 @@ def build() -> dict[str, Any]:
         "deduplication": {
             "duplicate_events_removed": duplicate_event_count,
             "method": "exact canonical track_id + exact non-empty timestamp",
-            "fuzzy_metadata_matches_auto_merged": 0,
-            "track_similarity_auto_merge_threshold": None,
+            "fuzzy_metadata_matches_auto_merged": sum(
+                max(0, len(row.get("source_track_ids_merged", [])) - 1)
+                for row in song_merge_report
+            ),
+            "track_similarity_auto_merge_threshold": FUZZY_AUTO_MERGE_THRESHOLD,
             "album_family_consolidation": "all bracketed and parenthesized album-title annotations stripped for family matching; canonical track IDs unioned across family",
             "album_families_consolidated": len(album_family_report),
         },
