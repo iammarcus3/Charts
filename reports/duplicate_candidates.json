@@ -1311,16 +1311,6 @@
   },
   {
     "entity_type": "track",
-    "artist_id": "ccc95626314e38f9dc53caa8",
-    "track_a_id": "51ae4810d4ed865e26f17f51",
-    "track_a_title": "Let's Go Dancin' (Ooh La, La, La) [Extended Version]",
-    "track_b_id": "eb8ca5a68ffb9872fd92d1f9",
-    "track_b_title": "Let's Go Dancin' (Ooh La, La, La) - Single Version",
-    "similarity": 0.8636,
-    "action": "review_candidate_below_80_percent_auto_merge_threshold"
-  },
-  {
-    "entity_type": "track",
     "artist_id": "54c8c42fed300c893d719a14",
     "track_a_id": "69d15a1d37b4805ff40c4d0e",
     "track_a_title": "Squid Game (AMAPIANO)",
@@ -1386,16 +1376,6 @@
     "track_a_title": "Can You Hear Me",
     "track_b_id": "0095595cd3375ddf57ec07f8",
     "track_b_title": "Can You Hear Me - 1991",
-    "similarity": 0.8571,
-    "action": "review_candidate_below_80_percent_auto_merge_threshold"
-  },
-  {
-    "entity_type": "track",
-    "artist_id": "ccc95626314e38f9dc53caa8",
-    "track_a_id": "986154cb85517b6bfec4f65d",
-    "track_a_title": "Cherish - Single Version",
-    "track_b_id": "5aa448a51cc2e259c63f5afa",
-    "track_b_title": "Fresh - Single Version",
     "similarity": 0.8571,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
@@ -1517,16 +1497,6 @@
     "track_b_id": "e6a7512b5f028d303c92f3a2",
     "track_b_title": "We Still Don't Trust You",
     "similarity": 0.8571,
-    "action": "review_candidate_below_80_percent_auto_merge_threshold"
-  },
-  {
-    "entity_type": "track",
-    "artist_id": "1204742a45473e9c01eb60de",
-    "track_a_id": "250fa0740ea1001c73fc40c9",
-    "track_a_title": "Love Come Down (12\" Version)",
-    "track_b_id": "f9347741dabd723ff38f3ac4",
-    "track_b_title": "Love Come Down - Single Version",
-    "similarity": 0.8519,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
   {
@@ -1767,16 +1737,6 @@
     "track_b_id": "d39bbde0c78e35010578df3f",
     "track_b_title": "Woman has meltdown over ‘not real’ passenger on American Airlines flight #shorts",
     "similarity": 0.8421,
-    "action": "review_candidate_below_80_percent_auto_merge_threshold"
-  },
-  {
-    "entity_type": "track",
-    "artist_id": "1a450a4e6b6c93c52afe120b",
-    "track_a_id": "ddeffa5c4cf009fa5a94464a",
-    "track_a_title": "Same Ole Love (365 Days a Year)",
-    "track_b_id": "0dfa71775316572665c5fcad",
-    "track_b_title": "Same Ole Love (365 Days a Year) - 45 Version",
-    "similarity": 0.8406,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
   {
@@ -2841,16 +2801,6 @@
   },
   {
     "entity_type": "track",
-    "artist_id": "1a450a4e6b6c93c52afe120b",
-    "track_a_id": "0062b13777b0d4d413154a0a",
-    "track_a_title": "Giving You The Best That I Got",
-    "track_b_id": "dae3628a65b1b1a269e13f25",
-    "track_b_title": "Giving You The Best That I Got - Single Version",
-    "similarity": 0.8,
-    "action": "review_candidate_below_80_percent_auto_merge_threshold"
-  },
-  {
-    "entity_type": "track",
     "artist_id": "2fc8ae64f34795cde74ada7e",
     "track_a_id": "5d14b5ac41ffe85a7cc23fb9",
     "track_a_title": "Heartbreaker",
@@ -3541,16 +3491,6 @@
   },
   {
     "entity_type": "track",
-    "artist_id": "2fc8ae64f34795cde74ada7e",
-    "track_a_id": "7bf08748a5c6d6cd2aeb6472",
-    "track_a_title": "I Want to Know What Love Is",
-    "track_b_id": "6ed71d11d8a4f660579dadef",
-    "track_b_title": "I Want To Know What Love Is - Single Version",
-    "similarity": 0.7826,
-    "action": "review_candidate_below_80_percent_auto_merge_threshold"
-  },
-  {
-    "entity_type": "track",
     "artist_id": "d4b4d6c3df118803e75af84b",
     "track_a_id": "ab756984b50e9eccb633efc6",
     "track_a_title": "Kitty Kat (Homecoming Live)",
@@ -3586,16 +3526,6 @@
     "track_a_title": "Sacrifice",
     "track_b_id": "5a460a0a69a6571fd4fd1433",
     "track_b_title": "Sacrifice - Live",
-    "similarity": 0.7826,
-    "action": "review_candidate_below_80_percent_auto_merge_threshold"
-  },
-  {
-    "entity_type": "track",
-    "artist_id": "1a450a4e6b6c93c52afe120b",
-    "track_a_id": "5fa3cbbbe89b0839f2360793",
-    "track_a_title": "Same Ole Love (365 Days A Week)",
-    "track_b_id": "0dfa71775316572665c5fcad",
-    "track_b_title": "Same Ole Love (365 Days a Year) - 45 Version",
     "similarity": 0.7826,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
@@ -4491,6 +4421,16 @@
   },
   {
     "entity_type": "track",
+    "artist_id": "ccc95626314e38f9dc53caa8",
+    "track_a_id": "e5a77167bb83e095a3572137",
+    "track_a_title": "Let's Go Dancin' (Ooh La, La, La)",
+    "track_b_id": "51ae4810d4ed865e26f17f51",
+    "track_b_title": "Let's Go Dancin' (Ooh La, La, La) [Extended Version]",
+    "similarity": 0.7671,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
     "artist_id": "3b89c1f0aa323761dae6bdcd",
     "track_a_id": "cdcd9fc44adfa7f40a2ead88",
     "track_a_title": "Business & Personal (Intro)",
@@ -4631,16 +4571,6 @@
   },
   {
     "entity_type": "track",
-    "artist_id": "ccc95626314e38f9dc53caa8",
-    "track_a_id": "5aa448a51cc2e259c63f5afa",
-    "track_a_title": "Fresh - Single Version",
-    "track_b_id": "7519189ec5cf8a559abfa1e7",
-    "track_b_title": "Too Hot - Single Version",
-    "similarity": 0.7619,
-    "action": "review_candidate_below_80_percent_auto_merge_threshold"
-  },
-  {
-    "entity_type": "track",
     "artist_id": "34147d08d7570080df3ae0fa",
     "track_a_id": "32ec89cd60dabd4bde198ad2",
     "track_a_title": "Frontin' - Club Mix",
@@ -4696,16 +4626,6 @@
     "track_a_title": "No Ordinary Love",
     "track_b_id": "327e9dd9a26dc819454bc6e5",
     "track_b_title": "No Ordinary Love - Live 2011",
-    "similarity": 0.7619,
-    "action": "review_candidate_below_80_percent_auto_merge_threshold"
-  },
-  {
-    "entity_type": "track",
-    "artist_id": "0f82792eefe3cbf090481849",
-    "track_a_id": "44c777c637bf811479b6da60",
-    "track_a_title": "The Way You Make Me Feel",
-    "track_b_id": "02f77bf44da942e56e6a1b90",
-    "track_b_title": "The Way You Make Me Feel - Single Version",
     "similarity": 0.7619,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
@@ -5116,16 +5036,6 @@
     "track_a_title": "A New Day Has Come",
     "track_b_id": "e4066a210828409d0ed2d9da",
     "track_b_title": "A New Day Has Come (Radio Remix)",
-    "similarity": 0.75,
-    "action": "review_candidate_below_80_percent_auto_merge_threshold"
-  },
-  {
-    "entity_type": "track",
-    "artist_id": "1a450a4e6b6c93c52afe120b",
-    "track_a_id": "5a945db561967fa3505ed368",
-    "track_a_title": "Angel (Single Version #2)",
-    "track_b_id": "5ab3ab8dc877484013087a59",
-    "track_b_title": "I Apologize - Single Version",
     "similarity": 0.75,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
@@ -5551,16 +5461,6 @@
   },
   {
     "entity_type": "track",
-    "artist_id": "1fbdda766b54a1bf97ee4cf7",
-    "track_a_id": "7ed1bdb14d37dde0ab6ba46d",
-    "track_a_title": "Ain't No Need to Worry",
-    "track_b_id": "70d0e49d273ce7634e267dc2",
-    "track_b_title": "Ain't No Need to Worry - Single Version",
-    "similarity": 0.7458,
-    "action": "review_candidate_below_80_percent_auto_merge_threshold"
-  },
-  {
-    "entity_type": "track",
     "artist_id": "d4b4d6c3df118803e75af84b",
     "track_a_id": "d68f5a56507106e2921259d6",
     "track_a_title": "Get Me Bodied (Homecoming Live)",
@@ -5576,16 +5476,6 @@
     "track_a_title": "Independent Women, Pt. 1",
     "track_b_id": "dbde979f9ac24c3bfeea512d",
     "track_b_title": "Independent Women, Pt. 1 - Pasadena Remix",
-    "similarity": 0.7458,
-    "action": "review_candidate_below_80_percent_auto_merge_threshold"
-  },
-  {
-    "entity_type": "track",
-    "artist_id": "e2180c7e972c9e507a29a964",
-    "track_a_id": "8e4776d69e48e6fb15867993",
-    "track_a_title": "Somebody's Watching Me",
-    "track_b_id": "fc41689b3423be9e2c6e7fe9",
-    "track_b_title": "Somebody's Watching Me - Single Version",
     "similarity": 0.7458,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
@@ -5656,16 +5546,6 @@
     "track_a_title": "Fine By Me - www.SongsLover.cc",
     "track_b_id": "ff78b0d1f252e180339b5e14",
     "track_b_title": "Wrist - www.SongsLover.cc",
-    "similarity": 0.7451,
-    "action": "review_candidate_below_80_percent_auto_merge_threshold"
-  },
-  {
-    "entity_type": "track",
-    "artist_id": "ccc95626314e38f9dc53caa8",
-    "track_a_id": "115fd9dca03a22c8ed8ff77e",
-    "track_a_title": "Get Down On It - Single Version",
-    "track_b_id": "7519189ec5cf8a559abfa1e7",
-    "track_b_title": "Too Hot - Single Version",
     "similarity": 0.7451,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
@@ -5776,16 +5656,6 @@
     "track_a_title": "Get Used To It (Bonus Track)",
     "track_b_id": "1974e6f3efa659588e6b902a",
     "track_b_title": "Trust (Bonus Track)",
-    "similarity": 0.7442,
-    "action": "review_candidate_below_80_percent_auto_merge_threshold"
-  },
-  {
-    "entity_type": "track",
-    "artist_id": "ccc95626314e38f9dc53caa8",
-    "track_a_id": "2b178cd09fa918ac8007aa5d",
-    "track_a_title": "Joanna - Single Version",
-    "track_b_id": "7519189ec5cf8a559abfa1e7",
-    "track_b_title": "Too Hot - Single Version",
     "similarity": 0.7442,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
@@ -6291,16 +6161,6 @@
   },
   {
     "entity_type": "track",
-    "artist_id": "1b03a94db4551b719d92b8e1",
-    "track_a_id": "84961a52fb416572ac8bd844",
-    "track_a_title": "All I Want Is Forever",
-    "track_b_id": "3e507915828bcf352212f9bc",
-    "track_b_title": "All I Want Is Forever - Single Version",
-    "similarity": 0.7368,
-    "action": "review_candidate_below_80_percent_auto_merge_threshold"
-  },
-  {
-    "entity_type": "track",
     "artist_id": "4e2f259cc216856d65e57210",
     "track_a_id": "4d5b32d822f80c87f4a18454",
     "track_a_title": "Be Without You",
@@ -6681,16 +6541,6 @@
   },
   {
     "entity_type": "track",
-    "artist_id": "ccc95626314e38f9dc53caa8",
-    "track_a_id": "5aa448a51cc2e259c63f5afa",
-    "track_a_title": "Fresh - Single Version",
-    "track_b_id": "2b178cd09fa918ac8007aa5d",
-    "track_b_title": "Joanna - Single Version",
-    "similarity": 0.7317,
-    "action": "review_candidate_below_80_percent_auto_merge_threshold"
-  },
-  {
-    "entity_type": "track",
     "artist_id": "5463282d4610dc4b4ce7696d",
     "track_a_id": "31b711bc8007bbb88c2ffa7d",
     "track_a_title": "I'm Kissing You",
@@ -6951,16 +6801,6 @@
   },
   {
     "entity_type": "track",
-    "artist_id": "ccc95626314e38f9dc53caa8",
-    "track_a_id": "986154cb85517b6bfec4f65d",
-    "track_a_title": "Cherish - Single Version",
-    "track_b_id": "7519189ec5cf8a559abfa1e7",
-    "track_b_title": "Too Hot - Single Version",
-    "similarity": 0.7273,
-    "action": "review_candidate_below_80_percent_auto_merge_threshold"
-  },
-  {
-    "entity_type": "track",
     "artist_id": "61d4861e9764f699ba10fdbe",
     "track_a_id": "d60e18e85a351bb5e0e0de99",
     "track_a_title": "Closer",
@@ -7056,16 +6896,6 @@
     "track_a_title": "Intro",
     "track_b_id": "4ef880b74187b31acc8a1c0b",
     "track_b_title": "Winter",
-    "similarity": 0.7273,
-    "action": "review_candidate_below_80_percent_auto_merge_threshold"
-  },
-  {
-    "entity_type": "track",
-    "artist_id": "9347ff34accb19c649779333",
-    "track_a_id": "d61dde8dc1e69c25c54b479b",
-    "track_a_title": "Just the Way You Are",
-    "track_b_id": "1f22bfe618a1f01a633e0216",
-    "track_b_title": "Just The Way You Are - Single Version",
     "similarity": 0.7273,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
@@ -7171,16 +7001,6 @@
   },
   {
     "entity_type": "track",
-    "artist_id": "0f82792eefe3cbf090481849",
-    "track_a_id": "ab961eb202b788057ea927e8",
-    "track_a_title": "She's Out of My Life",
-    "track_b_id": "fd51fde159fb7c20f31484f2",
-    "track_b_title": "She's Out Of My Life - Single Version",
-    "similarity": 0.7273,
-    "action": "review_candidate_below_80_percent_auto_merge_threshold"
-  },
-  {
-    "entity_type": "track",
     "artist_id": "61d4861e9764f699ba10fdbe",
     "track_a_id": "46a9cbacfc1f2100eab396bf",
     "track_a_title": "Thank You",
@@ -7196,16 +7016,6 @@
     "track_a_title": "The Knowing",
     "track_b_id": "38d6948ad7e81faeb9eefcc5",
     "track_b_title": "The Morning",
-    "similarity": 0.7273,
-    "action": "review_candidate_below_80_percent_auto_merge_threshold"
-  },
-  {
-    "entity_type": "track",
-    "artist_id": "0f82792eefe3cbf090481849",
-    "track_a_id": "72539b431fdffb8ddbe23906",
-    "track_a_title": "The Way You Make Me Feel - 2012 Remaster",
-    "track_b_id": "02f77bf44da942e56e6a1b90",
-    "track_b_title": "The Way You Make Me Feel - Single Version",
     "similarity": 0.7273,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
@@ -7776,16 +7586,6 @@
     "track_a_title": "Freedom (Homecoming Live)",
     "track_b_id": "1d2eb4536790449f476693ac",
     "track_b_title": "Love On Top (Homecoming Live)",
-    "similarity": 0.72,
-    "action": "review_candidate_below_80_percent_auto_merge_threshold"
-  },
-  {
-    "entity_type": "track",
-    "artist_id": "ccc95626314e38f9dc53caa8",
-    "track_a_id": "115fd9dca03a22c8ed8ff77e",
-    "track_a_title": "Get Down On It - Single Version",
-    "track_b_id": "2b178cd09fa918ac8007aa5d",
-    "track_b_title": "Joanna - Single Version",
     "similarity": 0.72,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
@@ -8841,16 +8641,6 @@
   },
   {
     "entity_type": "track",
-    "artist_id": "f1f0d5fff34ef52f4740f137",
-    "track_a_id": "6e6e5d3b9c6f5d0566144bf5",
-    "track_a_title": "Bring It All to Me",
-    "track_b_id": "ae41b69723c71a2bb27fcf8f",
-    "track_b_title": "Bring It All To Me - Single Version",
-    "similarity": 0.7059,
-    "action": "review_candidate_below_80_percent_auto_merge_threshold"
-  },
-  {
-    "entity_type": "track",
     "artist_id": "f6e0a45440a790e7ff61ad04",
     "track_a_id": "fba6f961dd8773a22e003e0f",
     "track_a_title": "Burning Up",
@@ -9016,16 +8806,6 @@
     "track_a_title": "Kiss Of Life",
     "track_b_id": "982ee65b3ecc98bb7fc8904f",
     "track_b_title": "Kiss Of Life - Live 2011",
-    "similarity": 0.7059,
-    "action": "review_candidate_below_80_percent_auto_merge_threshold"
-  },
-  {
-    "entity_type": "track",
-    "artist_id": "9347ff34accb19c649779333",
-    "track_a_id": "eee909859bae4bc91050d86a",
-    "track_a_title": "Let the Music Play",
-    "track_b_id": "4a009164b216f4caf6970557",
-    "track_b_title": "Let The Music Play - Single Version",
     "similarity": 0.7059,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
@@ -9336,16 +9116,6 @@
     "track_a_title": "It Won't Stop",
     "track_b_id": "400e3f4d9bbb7c066544d977",
     "track_b_title": "It Won't Stop [EP Version]",
-    "similarity": 0.7027,
-    "action": "review_candidate_below_80_percent_auto_merge_threshold"
-  },
-  {
-    "entity_type": "track",
-    "artist_id": "0f82792eefe3cbf090481849",
-    "track_a_id": "fd51fde159fb7c20f31484f2",
-    "track_a_title": "She's Out Of My Life - Single Version",
-    "track_b_id": "02f77bf44da942e56e6a1b90",
-    "track_b_title": "The Way You Make Me Feel - Single Version",
     "similarity": 0.7027,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },

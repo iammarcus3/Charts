@@ -319,7 +319,8 @@
     ],
     "aliases": [
       "Giving You the Best That I Got",
-      "Giving You The Best That I Got (Single Version)"
+      "Giving You The Best That I Got (Single Version)",
+      "Giving You The Best That I Got - Single Version"
     ]
   },
   {
@@ -2123,19 +2124,6 @@
     ],
     "aliases": [
       "Sound of Love (feat. Ronni-Lee)"
-    ]
-  },
-  {
-    "id": "02f77bf44da942e56e6a1b90",
-    "title": "The Way You Make Me Feel - Single Version",
-    "normalized_title": "the way you make me feel single version",
-    "primary_artist_id": "0f82792eefe3cbf090481849",
-    "credited_artist_ids": [
-      "0f82792eefe3cbf090481849"
-    ],
-    "album_id": "2d8126d237c40e0177efddfa",
-    "album_ids": [
-      "2d8126d237c40e0177efddfa"
     ]
   },
   {
@@ -10347,19 +10335,6 @@
     ]
   },
   {
-    "id": "0dfa71775316572665c5fcad",
-    "title": "Same Ole Love (365 Days a Year) - 45 Version",
-    "normalized_title": "same ole love 365 days a year 45 version",
-    "primary_artist_id": "1a450a4e6b6c93c52afe120b",
-    "credited_artist_ids": [
-      "1a450a4e6b6c93c52afe120b"
-    ],
-    "album_id": "754e5b14ad65443cee7d0f14",
-    "album_ids": [
-      "754e5b14ad65443cee7d0f14"
-    ]
-  },
-  {
     "id": "0dfaf33ed3c8875d27332c5d",
     "title": "My Girl",
     "normalized_title": "my girl",
@@ -13023,19 +12998,6 @@
     ]
   },
   {
-    "id": "115fd9dca03a22c8ed8ff77e",
-    "title": "Get Down On It - Single Version",
-    "normalized_title": "get down on it single version",
-    "primary_artist_id": "ccc95626314e38f9dc53caa8",
-    "credited_artist_ids": [
-      "ccc95626314e38f9dc53caa8"
-    ],
-    "album_id": "572abf2b485c935c2a7641ce",
-    "album_ids": [
-      "572abf2b485c935c2a7641ce"
-    ]
-  },
-  {
     "id": "1160a6fc8d174744deba5f6f",
     "title": "Howa You",
     "normalized_title": "howa you",
@@ -15610,19 +15572,6 @@
     ]
   },
   {
-    "id": "149adaa7f434e6cf84cc5a80",
-    "title": "Encore - Single Version",
-    "normalized_title": "encore single version",
-    "primary_artist_id": "b0dfde21c9451d10d95a3994",
-    "credited_artist_ids": [
-      "b0dfde21c9451d10d95a3994"
-    ],
-    "album_id": "1bc667acb713fe158d1faab6",
-    "album_ids": [
-      "1bc667acb713fe158d1faab6"
-    ]
-  },
-  {
     "id": "149b712947d3977eacf6c757",
     "title": "Skin",
     "normalized_title": "skin",
@@ -17543,9 +17492,13 @@
     "credited_artist_ids": [
       "ccc95626314e38f9dc53caa8"
     ],
-    "album_id": "7ce2d172bfb28673c9870038",
+    "album_id": "572abf2b485c935c2a7641ce",
     "album_ids": [
+      "572abf2b485c935c2a7641ce",
       "7ce2d172bfb28673c9870038"
+    ],
+    "aliases": [
+      "Too Hot - Single Version"
     ]
   },
   {
@@ -22829,6 +22782,19 @@
     ]
   },
   {
+    "id": "1e146cd36a86efd88c3e00f7",
+    "title": "Sometimes Love Just Ain't Enough",
+    "normalized_title": "sometimes love just ain t enough",
+    "primary_artist_id": "b52bf203fc418eca0aab55b3",
+    "credited_artist_ids": [
+      "b52bf203fc418eca0aab55b3"
+    ],
+    "album_id": "d9f9bec433f45f6f4d8e1771",
+    "album_ids": [
+      "d9f9bec433f45f6f4d8e1771"
+    ]
+  },
+  {
     "id": "1e1dd38cb8ebe149a78f8f39",
     "title": "All To Me",
     "normalized_title": "all to me",
@@ -23585,19 +23551,6 @@
     ]
   },
   {
-    "id": "1f22bfe618a1f01a633e0216",
-    "title": "Just The Way You Are - Single Version",
-    "normalized_title": "just the way you are single version",
-    "primary_artist_id": "9347ff34accb19c649779333",
-    "credited_artist_ids": [
-      "9347ff34accb19c649779333"
-    ],
-    "album_id": "2e019ebaca5482e142474c24",
-    "album_ids": [
-      "2e019ebaca5482e142474c24"
-    ]
-  },
-  {
     "id": "1f26c35501299bdd2e3e6d63",
     "title": "Un-thinkable (I'm Ready) - Remix",
     "normalized_title": "un thinkable i m ready remix",
@@ -23916,10 +23869,14 @@
     "credited_artist_ids": [
       "ccc95626314e38f9dc53caa8"
     ],
-    "album_id": "956c8cffdc1dee1f7c5dfebb",
+    "album_id": "572abf2b485c935c2a7641ce",
     "album_ids": [
+      "572abf2b485c935c2a7641ce",
       "956c8cffdc1dee1f7c5dfebb",
       "a21666abf6fa566625caa47f"
+    ],
+    "aliases": [
+      "Get Down On It - Single Version"
     ]
   },
   {
@@ -27431,19 +27388,6 @@
     ]
   },
   {
-    "id": "24e47a257db42d65508ddd33",
-    "title": "Papa Was A Rollin' Stone - Single Version",
-    "normalized_title": "papa was a rollin stone single version",
-    "primary_artist_id": "c9c97c88e2fcc3e3171e5060",
-    "credited_artist_ids": [
-      "c9c97c88e2fcc3e3171e5060"
-    ],
-    "album_id": "eec153cb69bcf265faecb115",
-    "album_ids": [
-      "eec153cb69bcf265faecb115"
-    ]
-  },
-  {
     "id": "24ea6abbd33ee9747a4d7ba9",
     "title": "Where Does My Heart Beat Now",
     "normalized_title": "where does my heart beat now",
@@ -28465,6 +28409,9 @@
     "album_id": "572abf2b485c935c2a7641ce",
     "album_ids": [
       "572abf2b485c935c2a7641ce"
+    ],
+    "aliases": [
+      "Joanna - Single Version"
     ]
   },
   {
@@ -29442,7 +29389,11 @@
     "album_id": "0191fb4db1c008171bd7aba0",
     "album_ids": [
       "0191fb4db1c008171bd7aba0",
+      "1a525c33063cd4c111404e8b",
       "ab734817e9f924c95d48933f"
+    ],
+    "aliases": [
+      "Love Come Down - Single Version"
     ]
   },
   {
@@ -32108,19 +32059,6 @@
     "album_id": "a6306ee990a163dd171f610a",
     "album_ids": [
       "a6306ee990a163dd171f610a"
-    ]
-  },
-  {
-    "id": "2b178cd09fa918ac8007aa5d",
-    "title": "Joanna - Single Version",
-    "normalized_title": "joanna single version",
-    "primary_artist_id": "ccc95626314e38f9dc53caa8",
-    "credited_artist_ids": [
-      "ccc95626314e38f9dc53caa8"
-    ],
-    "album_id": "572abf2b485c935c2a7641ce",
-    "album_ids": [
-      "572abf2b485c935c2a7641ce"
     ]
   },
   {
@@ -39795,7 +39733,8 @@
       "956c8cffdc1dee1f7c5dfebb"
     ],
     "aliases": [
-      "Cherish (Single Version)"
+      "Cherish (Single Version)",
+      "Cherish - Single Version"
     ]
   },
   {
@@ -46608,23 +46547,6 @@
     ]
   },
   {
-    "id": "3e507915828bcf352212f9bc",
-    "title": "All I Want Is Forever - Single Version",
-    "normalized_title": "all i want is forever single version",
-    "primary_artist_id": "1b03a94db4551b719d92b8e1",
-    "credited_artist_ids": [
-      "1b03a94db4551b719d92b8e1",
-      "fef235704ed38b0b8801c611"
-    ],
-    "album_id": "3199ef59d1df4c95aec5ae67",
-    "album_ids": [
-      "3199ef59d1df4c95aec5ae67"
-    ],
-    "aliases": [
-      "All I Want Is Forever (with James JT Taylor) - Single Version"
-    ]
-  },
-  {
     "id": "3e50b971140803a481634136",
     "title": "The Impossible (The Reprise)",
     "normalized_title": "the impossible the reprise",
@@ -51516,10 +51438,14 @@
     "credited_artist_ids": [
       "0f82792eefe3cbf090481849"
     ],
-    "album_id": "5dc09c67d33ea241502863bd",
+    "album_id": "2d8126d237c40e0177efddfa",
     "album_ids": [
+      "2d8126d237c40e0177efddfa",
       "5dc09c67d33ea241502863bd",
       "de24d4a9ee07b2411f2a15a0"
+    ],
+    "aliases": [
+      "The Way You Make Me Feel - Single Version"
     ]
   },
   {
@@ -55756,19 +55682,6 @@
     ]
   },
   {
-    "id": "4a009164b216f4caf6970557",
-    "title": "Let The Music Play - Single Version",
-    "normalized_title": "let the music play single version",
-    "primary_artist_id": "9347ff34accb19c649779333",
-    "credited_artist_ids": [
-      "9347ff34accb19c649779333"
-    ],
-    "album_id": "6a3a019ab659bf04f8335280",
-    "album_ids": [
-      "6a3a019ab659bf04f8335280"
-    ]
-  },
-  {
     "id": "4a02bf3f065ca1344a4a99c8",
     "title": "Sound of Rain",
     "normalized_title": "sound of rain",
@@ -55815,7 +55728,11 @@
     "album_id": "a041ee24c59daeb44339feb0",
     "album_ids": [
       "a041ee24c59daeb44339feb0",
+      "cd2aa6da77bd4c9dc0c6f91a",
       "f5bc54b7c73b1b00723182b7"
+    ],
+    "aliases": [
+      "Float On - Single Version"
     ]
   },
   {
@@ -58326,19 +58243,6 @@
     "album_ids": [],
     "aliases": [
       "Mary J. Blige - Be Without You"
-    ]
-  },
-  {
-    "id": "4d5c5806f1de9233924e7ae9",
-    "title": "All This Love - Single Version",
-    "normalized_title": "all this love single version",
-    "primary_artist_id": "bba5737fb1204103b6a76f8a",
-    "credited_artist_ids": [
-      "bba5737fb1204103b6a76f8a"
-    ],
-    "album_id": "d83243b23c33cc106a332097",
-    "album_ids": [
-      "d83243b23c33cc106a332097"
     ]
   },
   {
@@ -61867,6 +61771,22 @@
     ]
   },
   {
+    "id": "520a4cb36252ea495f29187e",
+    "title": "Papa Was A Rollin' Stone",
+    "normalized_title": "papa was a rollin stone",
+    "primary_artist_id": "c9c97c88e2fcc3e3171e5060",
+    "credited_artist_ids": [
+      "c9c97c88e2fcc3e3171e5060"
+    ],
+    "album_id": "eec153cb69bcf265faecb115",
+    "album_ids": [
+      "eec153cb69bcf265faecb115"
+    ],
+    "aliases": [
+      "Papa Was A Rollin' Stone - Single Version"
+    ]
+  },
+  {
     "id": "520ac49ab5769f5e4b67f4bf",
     "title": "Undertaker",
     "normalized_title": "undertaker",
@@ -62565,10 +62485,12 @@
     ],
     "album_id": "c9b09497ad74db2cb191948f",
     "album_ids": [
-      "c9b09497ad74db2cb191948f"
+      "c9b09497ad74db2cb191948f",
+      "d46f339c04a0ffc49fc34a06"
     ],
     "aliases": [
-      "Sexy Eyes (Single Version)"
+      "Sexy Eyes (Single Version)",
+      "Sexy Eyes - Single Version"
     ]
   },
   {
@@ -64391,19 +64313,6 @@
     "album_id": "bf59120f49e3e84a3fe5a830",
     "album_ids": [
       "bf59120f49e3e84a3fe5a830"
-    ]
-  },
-  {
-    "id": "55269f733dd41bbda133d02b",
-    "title": "Use ta Be My Girl - Single Version",
-    "normalized_title": "use ta be my girl single version",
-    "primary_artist_id": "7a2e8a95d8c60348757d4138",
-    "credited_artist_ids": [
-      "7a2e8a95d8c60348757d4138"
-    ],
-    "album_id": "afc63d094ddded4c34323a21",
-    "album_ids": [
-      "afc63d094ddded4c34323a21"
     ]
   },
   {
@@ -68054,7 +67963,8 @@
       "d60ba47fa0ab34b0026f7768"
     ],
     "aliases": [
-      "Smooth Operator (Single Version)"
+      "Smooth Operator (Single Version)",
+      "Smooth Operator - Single Version"
     ]
   },
   {
@@ -68606,19 +68516,6 @@
     ]
   },
   {
-    "id": "5aa448a51cc2e259c63f5afa",
-    "title": "Fresh - Single Version",
-    "normalized_title": "fresh single version",
-    "primary_artist_id": "ccc95626314e38f9dc53caa8",
-    "credited_artist_ids": [
-      "ccc95626314e38f9dc53caa8"
-    ],
-    "album_id": "572abf2b485c935c2a7641ce",
-    "album_ids": [
-      "572abf2b485c935c2a7641ce"
-    ]
-  },
-  {
     "id": "5aa68f6d37db50adc1689429",
     "title": "Ngiyaz'fela Ngawe",
     "normalized_title": "ngiyaz fela ngawe",
@@ -68708,20 +68605,6 @@
     "album_id": "ab09d30368d75a7d222373f5",
     "album_ids": [
       "ab09d30368d75a7d222373f5"
-    ]
-  },
-  {
-    "id": "5ab3ab8dc877484013087a59",
-    "title": "I Apologize - Single Version",
-    "normalized_title": "i apologize single version",
-    "primary_artist_id": "1a450a4e6b6c93c52afe120b",
-    "credited_artist_ids": [
-      "1a450a4e6b6c93c52afe120b"
-    ],
-    "album_id": "c0ffe9b66d69336c0128989a",
-    "album_ids": [
-      "c0ffe9b66d69336c0128989a",
-      "ced67526a837b007348a61eb"
     ]
   },
   {
@@ -83018,6 +82901,7 @@
     "album_id": "08c8167ac414481c7d67c98b",
     "album_ids": [
       "08c8167ac414481c7d67c98b",
+      "6dcfffede9fabd537605e324",
       "9b15f35a8da5e9704f89a57b",
       "c3762f4fd79e372ea8cb0dad",
       "c7b0115b8486842a7a06c78d",
@@ -83026,6 +82910,7 @@
     "aliases": [
       "Bring It All to Me (feat. *NSync)",
       "Bring It All To Me (Single Version)",
+      "Bring It All To Me - Single Version",
       "Bring It All to Me (feat. *NSYNC)"
     ]
   },
@@ -83345,19 +83230,6 @@
     "album_id": "cb3d29ec2e0e5c00d4f848f0",
     "album_ids": [
       "cb3d29ec2e0e5c00d4f848f0"
-    ]
-  },
-  {
-    "id": "6ed71d11d8a4f660579dadef",
-    "title": "I Want To Know What Love Is - Single Version",
-    "normalized_title": "i want to know what love is single version",
-    "primary_artist_id": "2fc8ae64f34795cde74ada7e",
-    "credited_artist_ids": [
-      "2fc8ae64f34795cde74ada7e"
-    ],
-    "album_id": "38ce9f15c63cd56ec6cce114",
-    "album_ids": [
-      "38ce9f15c63cd56ec6cce114"
     ]
   },
   {
@@ -85114,23 +84986,6 @@
     "album_id": "1640a39d38fafce43869f29d",
     "album_ids": [
       "1640a39d38fafce43869f29d"
-    ]
-  },
-  {
-    "id": "70d0e49d273ce7634e267dc2",
-    "title": "Ain't No Need to Worry - Single Version",
-    "normalized_title": "ain t no need to worry single version",
-    "primary_artist_id": "1fbdda766b54a1bf97ee4cf7",
-    "credited_artist_ids": [
-      "1fbdda766b54a1bf97ee4cf7",
-      "1a450a4e6b6c93c52afe120b"
-    ],
-    "album_id": "3a1fadbe5289cb82e4b2409a",
-    "album_ids": [
-      "3a1fadbe5289cb82e4b2409a"
-    ],
-    "aliases": [
-      "Ain't No Need to Worry (feat. Anita Baker) - Single Version"
     ]
   },
   {
@@ -87884,19 +87739,6 @@
     "album_id": "0f75cc491c2a2614ce6d4f98",
     "album_ids": [
       "0f75cc491c2a2614ce6d4f98"
-    ]
-  },
-  {
-    "id": "7519189ec5cf8a559abfa1e7",
-    "title": "Too Hot - Single Version",
-    "normalized_title": "too hot single version",
-    "primary_artist_id": "ccc95626314e38f9dc53caa8",
-    "credited_artist_ids": [
-      "ccc95626314e38f9dc53caa8"
-    ],
-    "album_id": "572abf2b485c935c2a7641ce",
-    "album_ids": [
-      "572abf2b485c935c2a7641ce"
     ]
   },
   {
@@ -92573,11 +92415,13 @@
     "credited_artist_ids": [
       "2fc8ae64f34795cde74ada7e"
     ],
-    "album_id": "a60b94e131b4366adef03ce8",
+    "album_id": "38ce9f15c63cd56ec6cce114",
     "album_ids": [
+      "38ce9f15c63cd56ec6cce114",
       "a60b94e131b4366adef03ce8"
     ],
     "aliases": [
+      "I Want To Know What Love Is - Single Version",
       "I Want to Know What Love Is (Single Version)"
     ]
   },
@@ -94802,7 +94646,8 @@
       "3a1fadbe5289cb82e4b2409a"
     ],
     "aliases": [
-      "Ain't No Need to Worry (Single Version) [feat. Anita Baker]"
+      "Ain't No Need to Worry (Single Version) [feat. Anita Baker]",
+      "Ain't No Need to Worry (feat. Anita Baker) - Single Version"
     ]
   },
   {
@@ -97452,24 +97297,6 @@
     ]
   },
   {
-    "id": "82bf8336f427a7dbac3f2e1a",
-    "title": "Who's That Chick ? - Single Version",
-    "normalized_title": "who s that chick single version",
-    "primary_artist_id": "2c6ca32aadc8f78693cc3788",
-    "credited_artist_ids": [
-      "2c6ca32aadc8f78693cc3788",
-      "2aad910689433872264901c8"
-    ],
-    "album_id": "2e39d5e5f2c3772210f63dcf",
-    "album_ids": [
-      "2e39d5e5f2c3772210f63dcf",
-      "87b8dea4835d13bb16c9708f"
-    ],
-    "aliases": [
-      "Who's That Chick ? (feat. Rihanna) - Single Version"
-    ]
-  },
-  {
     "id": "82c6cc689620fe793dc36d33",
     "title": "Bounce Bacc (Radio Edit)",
     "normalized_title": "bounce bacc radio edit",
@@ -98894,11 +98721,16 @@
     "normalized_title": "all i want is forever",
     "primary_artist_id": "1b03a94db4551b719d92b8e1",
     "credited_artist_ids": [
-      "1b03a94db4551b719d92b8e1"
+      "1b03a94db4551b719d92b8e1",
+      "fef235704ed38b0b8801c611"
     ],
-    "album_id": "43f6ffc565b90a8d368f0dc6",
+    "album_id": "3199ef59d1df4c95aec5ae67",
     "album_ids": [
+      "3199ef59d1df4c95aec5ae67",
       "43f6ffc565b90a8d368f0dc6"
+    ],
+    "aliases": [
+      "All I Want Is Forever (with James JT Taylor) - Single Version"
     ]
   },
   {
@@ -105931,6 +105763,9 @@
     "album_ids": [
       "45c503d1a3570a1ca26dbf8b",
       "c5f5db34e9bf6ec3bfdcd316"
+    ],
+    "aliases": [
+      "Somebody's Watching Me - Single Version"
     ]
   },
   {
@@ -107952,19 +107787,6 @@
     "album_ids": []
   },
   {
-    "id": "90c94d80799dc50a2c9f0a7f",
-    "title": "Hot Stuff - Single Version",
-    "normalized_title": "hot stuff single version",
-    "primary_artist_id": "47fbafb2e52e328e45bf1ea0",
-    "credited_artist_ids": [
-      "47fbafb2e52e328e45bf1ea0"
-    ],
-    "album_id": "d8d3de2d4c8f99dee7c803f6",
-    "album_ids": [
-      "d8d3de2d4c8f99dee7c803f6"
-    ]
-  },
-  {
     "id": "90cdd1141f2748ff19c4b9cc",
     "title": "No Rush",
     "normalized_title": "no rush",
@@ -109292,6 +109114,9 @@
     "album_id": "afc63d094ddded4c34323a21",
     "album_ids": [
       "afc63d094ddded4c34323a21"
+    ],
+    "aliases": [
+      "Use ta Be My Girl - Single Version"
     ]
   },
   {
@@ -113750,19 +113575,6 @@
     ]
   },
   {
-    "id": "986154cb85517b6bfec4f65d",
-    "title": "Cherish - Single Version",
-    "normalized_title": "cherish single version",
-    "primary_artist_id": "ccc95626314e38f9dc53caa8",
-    "credited_artist_ids": [
-      "ccc95626314e38f9dc53caa8"
-    ],
-    "album_id": "572abf2b485c935c2a7641ce",
-    "album_ids": [
-      "572abf2b485c935c2a7641ce"
-    ]
-  },
-  {
     "id": "98644e03515b5e97f124b45a",
     "title": "If You Don't Know Me by Now - 2008 Remaster",
     "normalized_title": "if you don t know me by now 2008 remaster",
@@ -114567,19 +114379,6 @@
     ]
   },
   {
-    "id": "992acd276deb2d86618f6015",
-    "title": "Smooth Operator - Single Version",
-    "normalized_title": "smooth operator single version",
-    "primary_artist_id": "5ea0670481ca27b68f1804e0",
-    "credited_artist_ids": [
-      "5ea0670481ca27b68f1804e0"
-    ],
-    "album_id": "8f54c2a77f579103f64b2b23",
-    "album_ids": [
-      "8f54c2a77f579103f64b2b23"
-    ]
-  },
-  {
     "id": "992de8ed0cb49ade97c5ed1d",
     "title": "HIT EM WHERE IT HURTS",
     "normalized_title": "hit em where it hurts",
@@ -115035,12 +114834,14 @@
     "album_id": "11f0c03b89d6f65df6b04308",
     "album_ids": [
       "11f0c03b89d6f65df6b04308",
+      "2d8126d237c40e0177efddfa",
       "5dc09c67d33ea241502863bd",
       "c6a5261dd3d5673ed1baeba0"
     ],
     "aliases": [
       "Rock with You",
       "Rock With You (single version)",
+      "Rock With You - Single Version",
       "Michael Jackson - Rock With You"
     ]
   },
@@ -120433,6 +120234,19 @@
     ]
   },
   {
+    "id": "a1338a44c17370ae16a98378",
+    "title": "Encore",
+    "normalized_title": "encore",
+    "primary_artist_id": "b0dfde21c9451d10d95a3994",
+    "credited_artist_ids": [
+      "b0dfde21c9451d10d95a3994"
+    ],
+    "album_id": "1bc667acb713fe158d1faab6",
+    "album_ids": [
+      "1bc667acb713fe158d1faab6"
+    ]
+  },
+  {
     "id": "a13b048c44c62300c8056a18",
     "title": "Violin",
     "normalized_title": "violin",
@@ -122836,7 +122650,11 @@
     ],
     "album_id": "12845d35cfbd1b1112a8f2e1",
     "album_ids": [
-      "12845d35cfbd1b1112a8f2e1"
+      "12845d35cfbd1b1112a8f2e1",
+      "572abf2b485c935c2a7641ce"
+    ],
+    "aliases": [
+      "Fresh - Single Version"
     ]
   },
   {
@@ -125912,10 +125730,12 @@
     "album_id": "321dae782854b4e69aa07930",
     "album_ids": [
       "321dae782854b4e69aa07930",
-      "c0ffe9b66d69336c0128989a"
+      "c0ffe9b66d69336c0128989a",
+      "ced67526a837b007348a61eb"
     ],
     "aliases": [
       "I Apologize (Single Version)",
+      "I Apologize - Single Version",
       "Anita Baker - I Apologize"
     ]
   },
@@ -126458,12 +126278,14 @@
       "2c6ca32aadc8f78693cc3788",
       "2aad910689433872264901c8"
     ],
-    "album_id": "87b8dea4835d13bb16c9708f",
+    "album_id": "2e39d5e5f2c3772210f63dcf",
     "album_ids": [
+      "2e39d5e5f2c3772210f63dcf",
       "87b8dea4835d13bb16c9708f"
     ],
     "aliases": [
-      "Who's That Chick? (feat. Rihanna)"
+      "Who's That Chick? (feat. Rihanna)",
+      "Who's That Chick ? (feat. Rihanna) - Single Version"
     ]
   },
   {
@@ -127984,9 +127806,13 @@
     "credited_artist_ids": [
       "0f82792eefe3cbf090481849"
     ],
-    "album_id": "5dc09c67d33ea241502863bd",
+    "album_id": "2d8126d237c40e0177efddfa",
     "album_ids": [
+      "2d8126d237c40e0177efddfa",
       "5dc09c67d33ea241502863bd"
+    ],
+    "aliases": [
+      "She's Out Of My Life - Single Version"
     ]
   },
   {
@@ -129808,20 +129634,6 @@
     "album_id": "f4bdddad8d18ede13ffa50a5",
     "album_ids": [
       "f4bdddad8d18ede13ffa50a5"
-    ]
-  },
-  {
-    "id": "ae41b69723c71a2bb27fcf8f",
-    "title": "Bring It All To Me - Single Version",
-    "normalized_title": "bring it all to me single version",
-    "primary_artist_id": "f1f0d5fff34ef52f4740f137",
-    "credited_artist_ids": [
-      "f1f0d5fff34ef52f4740f137"
-    ],
-    "album_id": "6dcfffede9fabd537605e324",
-    "album_ids": [
-      "6dcfffede9fabd537605e324",
-      "c7b0115b8486842a7a06c78d"
     ]
   },
   {
@@ -134152,7 +133964,8 @@
     ],
     "album_id": "13100188930835c6dff7925f",
     "album_ids": [
-      "13100188930835c6dff7925f"
+      "13100188930835c6dff7925f",
+      "ccec6a3b2685510f9f44ee99"
     ]
   },
   {
@@ -137851,19 +137664,6 @@
     ]
   },
   {
-    "id": "b8e3aea0f6dc3ef6be474589",
-    "title": "Float On - Single Version",
-    "normalized_title": "float on single version",
-    "primary_artist_id": "cc991455905f39f339e6b7ab",
-    "credited_artist_ids": [
-      "cc991455905f39f339e6b7ab"
-    ],
-    "album_id": "cd2aa6da77bd4c9dc0c6f91a",
-    "album_ids": [
-      "cd2aa6da77bd4c9dc0c6f91a"
-    ]
-  },
-  {
     "id": "b8e50821fc785920904ed1af",
     "title": "Elysian",
     "normalized_title": "elysian",
@@ -139424,19 +139224,6 @@
     "album_id": "cbdc7ff7c9ee50e2222001dc",
     "album_ids": [
       "cbdc7ff7c9ee50e2222001dc"
-    ]
-  },
-  {
-    "id": "bb1771ddc57da12fa4ca4610",
-    "title": "Sexy Eyes - Single Version",
-    "normalized_title": "sexy eyes single version",
-    "primary_artist_id": "c5876dc468e12a989aa091e1",
-    "credited_artist_ids": [
-      "c5876dc468e12a989aa091e1"
-    ],
-    "album_id": "d46f339c04a0ffc49fc34a06",
-    "album_ids": [
-      "d46f339c04a0ffc49fc34a06"
     ]
   },
   {
@@ -148523,19 +148310,6 @@
     ]
   },
   {
-    "id": "c7954d03985526612ba817bd",
-    "title": "Sometimes Love Just Ain't Enough - Single Version",
-    "normalized_title": "sometimes love just ain t enough single version",
-    "primary_artist_id": "b52bf203fc418eca0aab55b3",
-    "credited_artist_ids": [
-      "b52bf203fc418eca0aab55b3"
-    ],
-    "album_id": "d9f9bec433f45f6f4d8e1771",
-    "album_ids": [
-      "d9f9bec433f45f6f4d8e1771"
-    ]
-  },
-  {
     "id": "c797237ce4074efc6a1269b1",
     "title": "100",
     "normalized_title": "100",
@@ -155899,7 +155673,11 @@
     ],
     "album_id": "80f185239b2adf0f722cadad",
     "album_ids": [
-      "80f185239b2adf0f722cadad"
+      "80f185239b2adf0f722cadad",
+      "d8d3de2d4c8f99dee7c803f6"
+    ],
+    "aliases": [
+      "Hot Stuff - Single Version"
     ]
   },
   {
@@ -159774,7 +159552,8 @@
       "2e019ebaca5482e142474c24"
     ],
     "aliases": [
-      "Just the Way You Are (Single Version)"
+      "Just the Way You Are (Single Version)",
+      "Just The Way You Are - Single Version"
     ]
   },
   {
@@ -163107,19 +162886,6 @@
     ]
   },
   {
-    "id": "dae3628a65b1b1a269e13f25",
-    "title": "Giving You The Best That I Got - Single Version",
-    "normalized_title": "giving you the best that i got single version",
-    "primary_artist_id": "1a450a4e6b6c93c52afe120b",
-    "credited_artist_ids": [
-      "1a450a4e6b6c93c52afe120b"
-    ],
-    "album_id": "c0ffe9b66d69336c0128989a",
-    "album_ids": [
-      "c0ffe9b66d69336c0128989a"
-    ]
-  },
-  {
     "id": "dae5dbda2f1a30bf9f57875a",
     "title": "SKIPP",
     "normalized_title": "skipp",
@@ -165302,7 +165068,11 @@
     "album_id": "500f93d18c1ff6d4292b2473",
     "album_ids": [
       "500f93d18c1ff6d4292b2473",
+      "754e5b14ad65443cee7d0f14",
       "a1897c49dac2db739ecec3e1"
+    ],
+    "aliases": [
+      "Same Ole Love (365 Days a Year) - 45 Version"
     ]
   },
   {
@@ -170483,6 +170253,22 @@
     ]
   },
   {
+    "id": "e5a77167bb83e095a3572137",
+    "title": "Let's Go Dancin' (Ooh La, La, La)",
+    "normalized_title": "let s go dancin ooh la la la",
+    "primary_artist_id": "ccc95626314e38f9dc53caa8",
+    "credited_artist_ids": [
+      "ccc95626314e38f9dc53caa8"
+    ],
+    "album_id": "572abf2b485c935c2a7641ce",
+    "album_ids": [
+      "572abf2b485c935c2a7641ce"
+    ],
+    "aliases": [
+      "Let's Go Dancin' (Ooh La, La, La) - Single Version"
+    ]
+  },
+  {
     "id": "e5c60baba60e5f92f4ba5643",
     "title": "All This Love",
     "normalized_title": "all this love",
@@ -170492,7 +170278,11 @@
     ],
     "album_id": "010a04ed8478971adba0cec3",
     "album_ids": [
-      "010a04ed8478971adba0cec3"
+      "010a04ed8478971adba0cec3",
+      "d83243b23c33cc106a332097"
+    ],
+    "aliases": [
+      "All This Love - Single Version"
     ]
   },
   {
@@ -174148,20 +173938,6 @@
     ]
   },
   {
-    "id": "ea2d3f7bf7c580ee39b5ab23",
-    "title": "Rock With You - Single Version",
-    "normalized_title": "rock with you single version",
-    "primary_artist_id": "0f82792eefe3cbf090481849",
-    "credited_artist_ids": [
-      "0f82792eefe3cbf090481849"
-    ],
-    "album_id": "2d8126d237c40e0177efddfa",
-    "album_ids": [
-      "2d8126d237c40e0177efddfa",
-      "c6a5261dd3d5673ed1baeba0"
-    ]
-  },
-  {
     "id": "ea302c5a2ba098fba586c7a3",
     "title": "Don't Make Me Do It/Tempted",
     "normalized_title": "don t make me do it tempted",
@@ -175266,19 +175042,6 @@
     "album_id": "1e0e9fd033c26a7716f18ef2",
     "album_ids": [
       "1e0e9fd033c26a7716f18ef2"
-    ]
-  },
-  {
-    "id": "eb8ca5a68ffb9872fd92d1f9",
-    "title": "Let's Go Dancin' (Ooh La, La, La) - Single Version",
-    "normalized_title": "let s go dancin ooh la la la single version",
-    "primary_artist_id": "ccc95626314e38f9dc53caa8",
-    "credited_artist_ids": [
-      "ccc95626314e38f9dc53caa8"
-    ],
-    "album_id": "572abf2b485c935c2a7641ce",
-    "album_ids": [
-      "572abf2b485c935c2a7641ce"
     ]
   },
   {
@@ -177764,6 +177527,9 @@
     "album_id": "6a3a019ab659bf04f8335280",
     "album_ids": [
       "6a3a019ab659bf04f8335280"
+    ],
+    "aliases": [
+      "Let The Music Play - Single Version"
     ]
   },
   {
@@ -185966,19 +185732,6 @@
     ]
   },
   {
-    "id": "f9347741dabd723ff38f3ac4",
-    "title": "Love Come Down - Single Version",
-    "normalized_title": "love come down single version",
-    "primary_artist_id": "1204742a45473e9c01eb60de",
-    "credited_artist_ids": [
-      "1204742a45473e9c01eb60de"
-    ],
-    "album_id": "1a525c33063cd4c111404e8b",
-    "album_ids": [
-      "1a525c33063cd4c111404e8b"
-    ]
-  },
-  {
     "id": "f93e5813bc5f4dd57bd46737",
     "title": "I Can See the Future",
     "normalized_title": "i can see the future",
@@ -186094,19 +185847,6 @@
     "album_id": "a60b94e131b4366adef03ce8",
     "album_ids": [
       "a60b94e131b4366adef03ce8"
-    ]
-  },
-  {
-    "id": "f95474d81b4d68e6cfa07cd8",
-    "title": "Always - Single Version",
-    "normalized_title": "always single version",
-    "primary_artist_id": "7dee8e24b3522cb8865a2b19",
-    "credited_artist_ids": [
-      "7dee8e24b3522cb8865a2b19"
-    ],
-    "album_id": "ccec6a3b2685510f9f44ee99",
-    "album_ids": [
-      "ccec6a3b2685510f9f44ee99"
     ]
   },
   {
@@ -188216,19 +187956,6 @@
     ]
   },
   {
-    "id": "fc41689b3423be9e2c6e7fe9",
-    "title": "Somebody's Watching Me - Single Version",
-    "normalized_title": "somebody s watching me single version",
-    "primary_artist_id": "e2180c7e972c9e507a29a964",
-    "credited_artist_ids": [
-      "e2180c7e972c9e507a29a964"
-    ],
-    "album_id": "c5f5db34e9bf6ec3bfdcd316",
-    "album_ids": [
-      "c5f5db34e9bf6ec3bfdcd316"
-    ]
-  },
-  {
     "id": "fc4733409c64002a7a429f5c",
     "title": "you should see me in a crown",
     "normalized_title": "you should see me in a crown",
@@ -189009,19 +188736,6 @@
     ],
     "aliases": [
       "Always n Forever (feat. Lil Baby)"
-    ]
-  },
-  {
-    "id": "fd51fde159fb7c20f31484f2",
-    "title": "She's Out Of My Life - Single Version",
-    "normalized_title": "she s out of my life single version",
-    "primary_artist_id": "0f82792eefe3cbf090481849",
-    "credited_artist_ids": [
-      "0f82792eefe3cbf090481849"
-    ],
-    "album_id": "2d8126d237c40e0177efddfa",
-    "album_ids": [
-      "2d8126d237c40e0177efddfa"
     ]
   },
   {
