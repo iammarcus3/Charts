@@ -134,6 +134,12 @@ def canonical_track_title(title: Any, lead_artist: Any = None) -> str:
     original = display_text(title, "Unknown Track")
     value = _FEATURE_TITLE_ANNOTATION_RE.sub("", original)
     value = _FEATURE_SUFFIX_RE.sub("", value).strip()
+
+    # Release-format labels do not identify a different recording. Normalize
+    # these explicit labels into the canonical song identity; preserve each
+    # original source spelling as an alias in the importer. Do NOT strip 12-inch,
+    # radio-edit, live, remix, remaster, instrumental, or other recording labels.
+    value = re.sub(r"\s*[\(\[]\s*(?:single\s+version|45\s+version)\s*[\)\]]\s*$", "", value, flags=re.IGNORECASE)
     value = _SPACE_RE.sub(" ", value).strip(" -–—")
 
     # Some exports prefix the title with its artist (e.g. 'Banks - Warm Water').
