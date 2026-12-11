@@ -23,7 +23,7 @@ RAW_DIR = Path("raw/listening_history")
 VAULT_DIR = Path("vault")
 REPORTS_DIR = Path("reports")
 MIN_ALBUM_TRACKS = 3
-FUZZY_REVIEW_THRESHOLD = 0.80
+FUZZY_REVIEW_THRESHOLD = 0.70
 FUZZY_AUTO_MERGE_THRESHOLD = 0.80
 
 
@@ -380,7 +380,7 @@ def _fuzzy_track_candidates(tracks: dict[str, dict[str, Any]]) -> list[dict[str,
                 if not left_title or not right_title or left_title == right_title:
                     continue
                 score = SequenceMatcher(None, left_title, right_title).ratio()
-                if FUZZY_REVIEW_THRESHOLD <= score < 0.90:
+                if FUZZY_REVIEW_THRESHOLD <= score < FUZZY_AUTO_MERGE_THRESHOLD:
                     candidates.append({
                         "entity_type": "track",
                         "artist_id": artist_id,
@@ -389,7 +389,7 @@ def _fuzzy_track_candidates(tracks: dict[str, dict[str, Any]]) -> list[dict[str,
                         "track_b_id": right["id"],
                         "track_b_title": right["title"],
                         "similarity": round(score, 4),
-                        "action": "review_only_below_auto_merge_threshold",
+                        "action": "review_candidate_below_80_percent_auto_merge_threshold",
                     })
     candidates.sort(key=lambda c: (-c["similarity"], c["track_a_title"].casefold(), c["track_b_title"].casefold()))
     return candidates
@@ -678,6 +678,7 @@ def build() -> dict[str, Any]:
             "Track identity uses canonical lead-artist/title keys; explicit feat./ft./featuring/with credits and redundant matching artist prefixes are normalized into credits/aliases, while recording-version labels are preserved.",
             "The Leon Thomas / Chris Brown MUTT family is consolidated to one jointly credited MUTT track; unrelated remixes remain separate.",
             "Same-primary-artist track families with at least 80% normalized title similarity are automatically merged before event deduplication and album eligibility; source spellings remain aliases.",
+            "Same-artist title matches from 70% up to but below 80% remain review candidates.",
             "Numeric physical-format suffixes such as (45 Version) are ignored for song-family matching but preserved in source_titles and aliases.",
         ],
     }
