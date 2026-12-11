@@ -5,6 +5,8 @@ on:
       - "audit/**"
       - "stats-paradise.js"
       - "stats-paradise.html"
+      - "artist.html"
+      - "vault/**"
       - ".github/workflows/stats-paradise-audit.yml"
   workflow_dispatch:
 permissions:
