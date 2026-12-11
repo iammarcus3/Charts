@@ -149,9 +149,9 @@ def ingest_zerocharts_file(filepath: str | Path):
         if raw_album != canonical_album and raw_album not in album["edition_labels"]:
             album["edition_labels"].append(raw_album)
 
-        # Canonical recording identity separates lead artist/title from featured credits.
-        # Only explicit feat./ft. annotations are moved into credits; version labels
-        # (Remix, Live, Radio Edit, Instrumental, Remaster, etc.) remain in the title.
+        # Canonical song identity separates lead artist/title from featured credits.
+        # Bracketed recording/release labels are normalized into one song identity;
+        # source spellings are retained for audit and alias display.
         track_artist_name, track_title = _canonical_track_identity(raw_artist, raw_track)
         lead_artist_name, artist_featured_names = split_featured_artist(track_artist_name)
         canonical_title = canonical_track_title(track_title, lead_artist_name)
@@ -191,6 +191,8 @@ def ingest_zerocharts_file(filepath: str | Path):
                 "normalized_title": normalize_text(canonical_title),
                 "primary_artist_id": track_artist_id,
                 "credited_artist_ids": credited_artist_ids,
+                "aliases": [raw_track] if raw_track != canonical_title else [],
+                "source_titles": [raw_track],
                 "album_id": album_id,  # backward compatibility
                 "album_ids": [],
             }
@@ -198,6 +200,8 @@ def ingest_zerocharts_file(filepath: str | Path):
             track = tracks[track_id]
             if raw_track != track["title"] and raw_track not in track.setdefault("aliases", []):
                 track["aliases"].append(raw_track)
+            if raw_track not in track.setdefault("source_titles", []):
+                track["source_titles"].append(raw_track)
             existing_credits = track.setdefault("credited_artist_ids", [track_artist_id])
             for credited_id in credited_artist_ids:
                 if credited_id not in existing_credits:
