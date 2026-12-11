@@ -139,8 +139,10 @@ def canonical_track_title(title: Any, lead_artist: Any = None) -> str:
     # identities. Strip known annotation classes so the base song gets one ID and
     # one chart career. Meaningful parenthetical title text (e.g. "(Jammin')")
     # remains part of the title and is flagged for review by the Vault audit.
-    bracket_suffix = re.search(r"\s*[\(\[]\s*([^\)\]]+)\s*[\)\]]\s*$", value)
-    if bracket_suffix:
+    while True:
+        bracket_suffix = re.search(r"\s*[\(\[]\s*([^\)\]]+)\s*[\)\]]\s*$", value)
+        if not bracket_suffix:
+            break
         annotation = bracket_suffix.group(1).casefold()
         annotation_pattern = (
             r"\b(?:version|edit|live|remix|remaster(?:ed)?|instrumental|acoustic|demo|"
@@ -149,8 +151,9 @@ def canonical_track_title(title: Any, lead_artist: Any = None) -> str:
             r"karaoke|a\s*cappella|acapella|unplugged|session|re-?recorded|"
             r"club\s*mix|dance\s*mix|bonus|anniversary|take\s*\d+)\b"
         )
-        if re.search(annotation_pattern, annotation, flags=re.IGNORECASE):
-            value = value[:bracket_suffix.start()].rstrip(" -–—:")
+        if not re.search(annotation_pattern, annotation, flags=re.IGNORECASE):
+            break
+        value = value[:bracket_suffix.start()].rstrip(" -–—:")
     # Hyphenated source exports sometimes omit brackets around common labels.
     value = re.sub(
         r"\s*[-–—:]\s*(?:single\s+version|45\s+version|12(?:\s*inch)?\s+version|"
