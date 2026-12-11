@@ -328,5 +328,41 @@ class TestAlbumEligibility(unittest.TestCase):
 
         self.assertEqual(len(tracks), 2)
 
+    def test_45_version_suffix_merges_into_canonical_song_before_album_eligibility(self):
+        manifest, albums, ineligible, tracks = self.build_from_scrobbles([
+            self.play("Candi Staton", "Young Hearts", "Young Hearts Run Free", "2026-01-01T10:00:00"),
+            self.play("Candi Staton", "Young Hearts", "Young Hearts Run Free (45 Version)", "2026-01-02T10:00:00"),
+            self.play("Candi Staton", "Young Hearts", "Song Two", "2026-01-03T10:00:00"),
+            self.play("Candi Staton", "Young Hearts", "Song Three", "2026-01-04T10:00:00"),
+        ])
+
+        self.assertEqual(len(tracks), 3)
+        canonical = next(track for track in tracks if track["title"] == "Young Hearts Run Free")
+        self.assertIn("Young Hearts Run Free (45 Version)", canonical["aliases"])
+        self.assertEqual(len(albums), 1)
+        self.assertEqual(ineligible, [])
+        self.assertEqual(len(albums[0]["track_ids"]), 3)
+        self.assertIn(canonical["id"], albums[0]["track_ids"])
+
+        history = [
+            json.loads(line)
+            for line in (self.vault_dir / "listening_history.jsonl").read_text(encoding="utf-8").splitlines()
+            if line.strip()
+        ]
+        merged_events = [event for event in history if event["track_id"] == canonical["id"]]
+        self.assertEqual(len(merged_events), 2)
+        self.assertEqual(manifest["settings"]["FUZZY_AUTO_MERGE_THRESHOLD"], 0.8)
+        self.assertEqual(manifest["deduplication"]["track_similarity_auto_merge_threshold"], 0.8)
+        self.assertEqual(manifest["deduplication"]["fuzzy_metadata_matches_auto_merged"], 1)
+
+    def test_same_artist_titles_at_or_above_80_percent_similarity_are_merged(self):
+        manifest, _, _, tracks = self.build_from_scrobbles([
+            self.play("Artist", "Release", "A Long Familiar Song Title", "2026-01-01T10:00:00"),
+            self.play("Artist", "Release", "A Long Familiar Song Titles", "2026-01-02T10:00:00"),
+        ])
+
+        self.assertEqual(len(tracks), 1)
+        self.assertEqual(manifest["deduplication"]["fuzzy_metadata_matches_auto_merged"], 1)
+
 if __name__ == "__main__":
     unittest.main()
