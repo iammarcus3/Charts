@@ -262,7 +262,8 @@ class TestAlbumEligibility(unittest.TestCase):
         ])
 
         self.assertEqual(len(tracks), 1)
-        self.assertEqual(tracks[0]["title"], "Same Song [Radio Edit]")
+        self.assertEqual(tracks[0]["title"], "Same Song")
+        self.assertIn("Same Song [Radio Edit]", tracks[0]["aliases"])
         self.assertEqual(len(tracks[0]["credited_artist_ids"]), 2)
 
     def test_redundant_artist_prefix_in_title_is_normalized(self):
@@ -272,8 +273,9 @@ class TestAlbumEligibility(unittest.TestCase):
         ])
 
         self.assertEqual(len(tracks), 1)
-        self.assertEqual(tracks[0]["title"], "Warm Water (Snakehips Remix)")
-        self.assertEqual(len(tracks[0]["aliases"]), 1)
+        self.assertEqual(tracks[0]["title"], "Warm Water")
+        self.assertIn("Warm Water (Snakehips Remix)", tracks[0]["aliases"])
+        self.assertIn("Banks - Warm Water (Snakehips Remix)", tracks[0]["aliases"])
 
     def test_co_billed_and_featured_artist_variants_share_canonical_track(self):
         manifest, albums, ineligible, tracks = self.build_from_scrobbles([
@@ -306,20 +308,44 @@ class TestAlbumEligibility(unittest.TestCase):
         ])
         self.assertEqual(len([track for track in tracks if track["title"] == "Shared Title"]), 2)
 
-    def test_meaningful_recording_versions_remain_separate(self):
-        _, _, _, tracks = self.build_from_scrobbles([
+    def test_all_bracketed_recording_versions_merge_into_one_canonical_song(self):
+        manifest, _, _, tracks = self.build_from_scrobbles([
             self.play("Lead Artist", "Release", "Same Song", "2026-01-01T10:00:00"),
             self.play("Lead Artist", "Release", "Same Song (Radio Edit)", "2026-01-02T10:00:00"),
             self.play("Lead Artist", "Release", "Same Song (Live)", "2026-01-03T10:00:00"),
             self.play("Lead Artist", "Release", "Same Song (Remix)", "2026-01-04T10:00:00"),
             self.play("Lead Artist", "Release", 'Same Song (12" Version)', "2026-01-05T10:00:00"),
+            self.play("Lead Artist", "Release", "Same Song [Remastered]", "2026-01-06T10:00:00"),
+            self.play("Lead Artist", "Release", "Same Song (Instrumental)", "2026-01-07T10:00:00"),
         ])
 
-        self.assertEqual(len(tracks), 5)
-        self.assertEqual(
-            {track["title"] for track in tracks},
-            {"Same Song", "Same Song (Radio Edit)", "Same Song (Live)", "Same Song (Remix)", 'Same Song (12" Version)'},
-        )
+        self.assertEqual(len(tracks), 1)
+        self.assertEqual(tracks[0]["title"], "Same Song")
+        self.assertEqual(len(tracks[0]["source_titles"]), 7)
+        history = [
+            json.loads(line)
+            for line in (self.vault_dir / "listening_history.jsonl").read_text(encoding="utf-8").splitlines()
+            if line.strip()
+        ]
+        self.assertEqual(len(history), 7)
+        self.assertEqual(len({event["track_id"] for event in history}), 1)
+        audit = json.loads((self.reports_dir / "bracketed_track_title_audit.json").read_text(encoding="utf-8"))
+        self.assertEqual(len(audit), 6)
+        self.assertTrue(all(row["flagged"] for row in audit))
+        self.assertTrue(all(row["resolution"] == "version_or_credit_annotation_normalized_to_canonical_song" for row in audit))
+        self.assertEqual(manifest["record_counts"]["bracketed_track_titles_flagged"], 6)
+
+    def test_meaningful_parenthetical_song_title_is_preserved_and_flagged(self):
+        manifest, _, _, tracks = self.build_from_scrobbles([
+            self.play("Stevie Wonder", "Hotter Than July", "Master Blaster (Jammin')", "2026-01-01T10:00:00"),
+        ])
+
+        self.assertEqual(len(tracks), 1)
+        self.assertEqual(tracks[0]["title"], "Master Blaster (Jammin')")
+        audit = json.loads((self.reports_dir / "bracketed_track_title_audit.json").read_text(encoding="utf-8"))
+        self.assertEqual(len(audit), 1)
+        self.assertEqual(audit[0]["resolution"], "meaningful_parenthetical_title_retained_for_review")
+        self.assertEqual(manifest["record_counts"]["bracketed_track_titles_requiring_manual_review"], 1)
 
     def test_jointly_billed_artist_names_are_not_guessed_as_featured_credits(self):
         _, _, _, tracks = self.build_from_scrobbles([
