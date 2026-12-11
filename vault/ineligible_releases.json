@@ -298,7 +298,7 @@
     "primary_artist_id": "dc1381331fff8e9d6e358464",
     "track_count": 1,
     "track_ids": [
-      "be9210a8743c68301e0e28d4"
+      "690dc79c3521260917427930"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -378,7 +378,7 @@
     "primary_artist_id": "5ea0670481ca27b68f1804e0",
     "track_count": 1,
     "track_ids": [
-      "992acd276deb2d86618f6015"
+      "59afa848942431a977b4aafc"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -448,7 +448,7 @@
     "primary_artist_id": "5ca1609345cf8d02a4c1831d",
     "track_count": 1,
     "track_ids": [
-      "c438768807ba175c93b3abb0"
+      "9703dbe5c7cff8393de80792"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -498,7 +498,7 @@
     "primary_artist_id": "37a1841442883b841cfafa37",
     "track_count": 1,
     "track_ids": [
-      "200fd641aa6fec5d87195d7e"
+      "dbfe3865b0a39cae9cbbbf88"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -648,7 +648,7 @@
     "primary_artist_id": "3c4bd8720bfc2712d698f173",
     "track_count": 1,
     "track_ids": [
-      "2ebfd85439bc6061685e03f5"
+      "f86480c62b6219a3754298b6"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -738,7 +738,7 @@
     "primary_artist_id": "673cc1b7c5686d6fc923b855",
     "track_count": 1,
     "track_ids": [
-      "ddfc498860fd8727c1949fc9"
+      "1c728875043e28beddab85bc"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -901,7 +901,7 @@
     "primary_artist_id": "f6e0a45440a790e7ff61ad04",
     "track_count": 1,
     "track_ids": [
-      "2b1821f9b4bcb7f906b436d4"
+      "d0e112f0309f8dd342b9403f"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -1626,7 +1626,7 @@
     "primary_artist_id": "bbb22d1e1776392cf36fda4e",
     "track_count": 1,
     "track_ids": [
-      "18999ccbe4189f26740c9a94"
+      "4569d0340f224513065e432c"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -1727,7 +1727,7 @@
     "primary_artist_id": "015dcbdd9434cdd4fadea827",
     "track_count": 1,
     "track_ids": [
-      "a7d829e40c02c598de33c8f1"
+      "8389c5f17f2e61a73a545e41"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -2098,7 +2098,7 @@
     "primary_artist_id": "cdb36842be4a57cd383ca419",
     "track_count": 1,
     "track_ids": [
-      "5c493b32b890b2641b1ff3ac"
+      "2e98330278f7c5d64808a2b4"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -2219,7 +2219,7 @@
     "primary_artist_id": "4baeb86959485872c2e4933f",
     "track_count": 1,
     "track_ids": [
-      "959473c8a99b375addac6299"
+      "cc35f5b4b4873c82797f72c5"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -2341,7 +2341,7 @@
     "primary_artist_id": "b67e5327d82522f749db2ecb",
     "track_count": 2,
     "track_ids": [
-      "85c2a9a4bd3cdd20a6234bfb",
+      "1f79564cbc6e00726bf8468e",
       "a46d1b31ecd085be507995d7"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
@@ -3563,7 +3563,7 @@
     "primary_artist_id": "afe524316fe08dcb3c8ca18f",
     "track_count": 1,
     "track_ids": [
-      "5f9f351b68efb95db7e7bb76"
+      "871141c1f95417409467d6bd"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -3614,17 +3614,6 @@
     "track_count": 1,
     "track_ids": [
       "bc016aa99d0ca90cbd0b7664"
-    ],
-    "exclusion_reason": "Fewer than 3 distinct canonical tracks"
-  },
-  {
-    "id": "0b07245c3c45c834b0ddd6b9",
-    "title": "All for You",
-    "primary_artist_id": "1dc0e0e02e338d3c1298fafc",
-    "track_count": 2,
-    "track_ids": [
-      "8c0f9d4d2472d4b7f430aa2d",
-      "b9caeafd829e59756c582d1a"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -4214,20 +4203,10 @@
     "id": "2e019ebaca5482e142474c24",
     "title": "All-Time Greatest Hits",
     "primary_artist_id": "9347ff34accb19c649779333",
-    "track_count": 1,
-    "track_ids": [
-      "1f22bfe618a1f01a633e0216"
-    ],
-    "exclusion_reason": "Fewer than 3 distinct canonical tracks"
-  },
-  {
-    "id": "e5fe9516d3d903c807a7ec4b",
-    "title": "Almost Famous",
-    "primary_artist_id": "a4d3840dbd04c502297000c3",
     "track_count": 2,
     "track_ids": [
-      "62278be90fdc80af66552fff",
-      "dc8df1e167e4166b8f896012"
+      "1f22bfe618a1f01a633e0216",
+      "d61dde8dc1e69c25c54b479b"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -4703,7 +4682,7 @@
     "track_count": 2,
     "track_ids": [
       "369c23b25e7bce1d1d0b60fd",
-      "6aae9ced2af0f335d0229482"
+      "b06b347fa6f34ebcffcc4dd5"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -5059,7 +5038,7 @@
     "primary_artist_id": "2fc8ae64f34795cde74ada7e",
     "track_count": 1,
     "track_ids": [
-      "828017cc8c9fc055912d06f8"
+      "81bb53e664811cff5c604adc"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -5556,17 +5535,6 @@
     "track_count": 1,
     "track_ids": [
       "3787ed0e046d226662c71d7e"
-    ],
-    "exclusion_reason": "Fewer than 3 distinct canonical tracks"
-  },
-  {
-    "id": "6bdfe54cdc0b384eb7ef536c",
-    "title": "Aquarius Today",
-    "primary_artist_id": "0b327a58199e3058e622a9ee",
-    "track_count": 2,
-    "track_ids": [
-      "4998467bd1950263a4ab413c",
-      "faefb6f0fe2c8f38bac9bba5"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -6417,7 +6385,7 @@
     "primary_artist_id": "184b601981035cb26e094117",
     "track_count": 1,
     "track_ids": [
-      "ae294d0f5a47517e79b783ce"
+      "bd5bc1104cd9bbf3696df7ff"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -6659,7 +6627,7 @@
     "primary_artist_id": "61d4861e9764f699ba10fdbe",
     "track_count": 1,
     "track_ids": [
-      "d984b927ba89b7b8932534d7"
+      "b00a22d6aa49b5cdda6b0b21"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -6669,7 +6637,7 @@
     "primary_artist_id": "61d4861e9764f699ba10fdbe",
     "track_count": 1,
     "track_ids": [
-      "d984b927ba89b7b8932534d7"
+      "d4c1e932c43d4b5a4cf01772"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -6832,7 +6800,7 @@
     "primary_artist_id": "55dff6000cac58d014a134c8",
     "track_count": 1,
     "track_ids": [
-      "0e381fcd6e8b582a53287d80"
+      "21ec4e876d95b8543a0061a2"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -6852,8 +6820,8 @@
     "primary_artist_id": "90e75e3455d96bfa804d208b",
     "track_count": 2,
     "track_ids": [
-      "7fb63d411d91492751075c8d",
-      "91f12e7075aaf5fc9943ff54"
+      "91f12e7075aaf5fc9943ff54",
+      "a0dcb9012058f82197c8f80c"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -6915,7 +6883,7 @@
     "primary_artist_id": "dfe5088f11daffb54ad56ae9",
     "track_count": 1,
     "track_ids": [
-      "f8b711f9e9bc8c855a561f96"
+      "2bc884635e848689c7d35eaf"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -7950,17 +7918,6 @@
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
   {
-    "id": "60680b1fea38a1082cbca2c3",
-    "title": "Believe For It",
-    "primary_artist_id": "615057f02e97717631d5b6c2",
-    "track_count": 2,
-    "track_ids": [
-      "f7ad562c68389e533c966910",
-      "fa8cf151fb934dc325579da1"
-    ],
-    "exclusion_reason": "Fewer than 3 distinct canonical tracks"
-  },
-  {
     "id": "432edec40d2a1331bf47c9c4",
     "title": "Bells",
     "primary_artist_id": "e2253e49a6b23a9ebf7e5cdc",
@@ -8047,7 +8004,7 @@
     "primary_artist_id": "f2ecd660a31b873f0547540a",
     "track_count": 1,
     "track_ids": [
-      "379ebe9a0e31af556208dc8f"
+      "30188101a33fc7036fbd4fa5"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -8158,7 +8115,7 @@
     "primary_artist_id": "920cbab43b29b716702b3746",
     "track_count": 1,
     "track_ids": [
-      "29697ba15a0552f2db055580"
+      "7d123ca58d622e264360942b"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -8379,9 +8336,10 @@
     "id": "1fc8f5ef6a0dd269a8bc01fc",
     "title": "Better Days",
     "primary_artist_id": "29db76a3ecfb9635d3fbddb4",
-    "track_count": 1,
+    "track_count": 2,
     "track_ids": [
-      "50515e68634482e114349092"
+      "50515e68634482e114349092",
+      "7c2f7541d828ef51067bba79"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -9225,7 +9183,7 @@
     "primary_artist_id": "26b00fded312796eae1b5e9e",
     "track_count": 1,
     "track_ids": [
-      "d472efe70d899913105c5e1b"
+      "4f2a183514a9105025fb8639"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -9235,7 +9193,7 @@
     "primary_artist_id": "f2ecd660a31b873f0547540a",
     "track_count": 1,
     "track_ids": [
-      "d472efe70d899913105c5e1b"
+      "4f2a183514a9105025fb8639"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -9408,8 +9366,9 @@
     "id": "c7b0115b8486842a7a06c78d",
     "title": "Blaque By Popular Demand",
     "primary_artist_id": "f1f0d5fff34ef52f4740f137",
-    "track_count": 1,
+    "track_count": 2,
     "track_ids": [
+      "6e6e5d3b9c6f5d0566144bf5",
       "ae41b69723c71a2bb27fcf8f"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
@@ -10614,7 +10573,7 @@
     "primary_artist_id": "f1f0d5fff34ef52f4740f137",
     "track_count": 1,
     "track_ids": [
-      "ae41b69723c71a2bb27fcf8f"
+      "6e6e5d3b9c6f5d0566144bf5"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -10942,9 +10901,10 @@
     "id": "caf58c4b96384fc9cc89c674",
     "title": "Business & Personal",
     "primary_artist_id": "3b89c1f0aa323761dae6bdcd",
-    "track_count": 1,
+    "track_count": 2,
     "track_ids": [
-      "cdcd9fc44adfa7f40a2ead88"
+      "07e84eea6634d141eda136f1",
+      "f49e1061cab9e64e55ad625e"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -11920,10 +11880,9 @@
     "id": "0e5088088e7fb53d81d4fedd",
     "title": "Celebrate!",
     "primary_artist_id": "ccc95626314e38f9dc53caa8",
-    "track_count": 2,
+    "track_count": 1,
     "track_ids": [
-      "3a46287d83d3633eaa84fffd",
-      "447a783b661a068155d7a57f"
+      "3a46287d83d3633eaa84fffd"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -12063,7 +12022,7 @@
     "primary_artist_id": "5c3981ebb21cd3eb1f53fbae",
     "track_count": 1,
     "track_ids": [
-      "b5bd0511fc19bceaa6108839"
+      "1e019c5725019252117a309a"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -12073,7 +12032,7 @@
     "primary_artist_id": "5c3981ebb21cd3eb1f53fbae",
     "track_count": 1,
     "track_ids": [
-      "b5bd0511fc19bceaa6108839"
+      "1e019c5725019252117a309a"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -12728,7 +12687,7 @@
     "primary_artist_id": "5ea0670481ca27b68f1804e0",
     "track_count": 2,
     "track_ids": [
-      "358932c052e1936c8c0186b9",
+      "246e1bc5f5919df017aae994",
       "74aac3a3f21d5628a3086597"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
@@ -15653,8 +15612,9 @@
     "id": "c7fee76e2c37c243559d99ed",
     "title": "Destiny's Child",
     "primary_artist_id": "e4d707f05fbda2e7adb5011a",
-    "track_count": 1,
+    "track_count": 2,
     "track_ids": [
+      "aead21930e7a8f2331446c91",
       "fb82f44d2286037818519116"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
@@ -15939,7 +15899,7 @@
     "primary_artist_id": "1a450a4e6b6c93c52afe120b",
     "track_count": 1,
     "track_ids": [
-      "5fa3cbbbe89b0839f2360793"
+      "ddeffa5c4cf009fa5a94464a"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -18672,7 +18632,7 @@
     "primary_artist_id": "e1e14c6c1c6d4046817c1c10",
     "track_count": 1,
     "track_ids": [
-      "56b93017b37d22f3d0ed26ec"
+      "88f472c64899dd67f6014206"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -18682,7 +18642,7 @@
     "primary_artist_id": "e1e14c6c1c6d4046817c1c10",
     "track_count": 1,
     "track_ids": [
-      "56b93017b37d22f3d0ed26ec"
+      "88f472c64899dd67f6014206"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -19429,7 +19389,7 @@
     "primary_artist_id": "231b55a52f11bd52bb830931",
     "track_count": 1,
     "track_ids": [
-      "1f39d16ed4b59bc55f8bd52a"
+      "d9deaa0513fee1593d53ff0b"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -19559,8 +19519,9 @@
     "id": "637e3f423388fb7fc8029439",
     "title": "Feels So Good",
     "primary_artist_id": "d3448c4678d049dd8689d3cd",
-    "track_count": 1,
+    "track_count": 2,
     "track_ids": [
+      "7c748bd77e9a591df5b07660",
       "f47912d1871368ef75aa9a53"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
@@ -19571,7 +19532,7 @@
     "primary_artist_id": "8844f343cf83d63dab44708d",
     "track_count": 1,
     "track_ids": [
-      "ecd6018da146bab5928b4211"
+      "1a6172e07553f92aa7551663"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -20123,7 +20084,7 @@
     "primary_artist_id": "150bd356fdd48f75b9fa93e9",
     "track_count": 1,
     "track_ids": [
-      "3b7da6a08f9e6fdddcc65878"
+      "87daa6335ecd49756e380e40"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -20578,7 +20539,7 @@
     "primary_artist_id": "61d4861e9764f699ba10fdbe",
     "track_count": 1,
     "track_ids": [
-      "88b0fa1b45aec4aade2b3ccd"
+      "e940949ccda8a2e892693c93"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -20750,16 +20711,6 @@
     "track_count": 1,
     "track_ids": [
       "83b6d628c15649463412625c"
-    ],
-    "exclusion_reason": "Fewer than 3 distinct canonical tracks"
-  },
-  {
-    "id": "a0fbc081a68ec7e0517f3a8a",
-    "title": "Foundation",
-    "primary_artist_id": "a2f25fe6e99bb2228b2f241f",
-    "track_count": 1,
-    "track_ids": [
-      "79efc27de2feb8ab082fc2f9"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -21296,7 +21247,7 @@
     "primary_artist_id": "a074ecf39351fa8eb788210d",
     "track_count": 1,
     "track_ids": [
-      "3e0e45e3fafa5bd9f85051ad"
+      "758f88c3dc905aef48a207d8"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -21645,9 +21596,10 @@
     "id": "3de41d23dca21669dfe22c2d",
     "title": "Gems",
     "primary_artist_id": "783d995b85d8ed0747477a4b",
-    "track_count": 1,
+    "track_count": 2,
     "track_ids": [
-      "622c59102399865442137083"
+      "622c59102399865442137083",
+      "9cab10d3b08fc6179a617378"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -22213,7 +22165,7 @@
     "primary_artist_id": "b1d37ab641c4d521a43a9d3b",
     "track_count": 1,
     "track_ids": [
-      "20214e380ef1f5fa8f5fe0c2"
+      "f62f0fe145ed97ec6f2976c4"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -22918,7 +22870,7 @@
     "primary_artist_id": "58f3c7a4a87cb679c7d2e6d3",
     "track_count": 1,
     "track_ids": [
-      "e74dc1934ea0e28403fb8608"
+      "59fdfc8b2b2548251dbf6170"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -24686,9 +24638,10 @@
     "id": "f381080cf85deb6c0f323148",
     "title": "Headlines",
     "primary_artist_id": "c2d7a44356a3df00c0a33a6b",
-    "track_count": 1,
+    "track_count": 2,
     "track_ids": [
-      "a6db863264d98208fc7d49ce"
+      "a6db863264d98208fc7d49ce",
+      "c650a5e083b468563eaa5b66"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -25245,7 +25198,7 @@
     "primary_artist_id": "a156c9b47bbd5a6ddadc9c6e",
     "track_count": 1,
     "track_ids": [
-      "4e2be40a97f902e1b9bce6a7"
+      "72a2dce5948750e6d820d69e"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -25586,7 +25539,7 @@
     "primary_artist_id": "2ebc98157ce0648bf623334b",
     "track_count": 1,
     "track_ids": [
-      "ed18ce0e34755b04efeca8f0"
+      "66f7383e81284f8e0348920e"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -25767,7 +25720,7 @@
     "primary_artist_id": "e2180c7e972c9e507a29a964",
     "track_count": 1,
     "track_ids": [
-      "fc41689b3423be9e2c6e7fe9"
+      "8e4776d69e48e6fb15867993"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -26171,7 +26124,7 @@
     "primary_artist_id": "b766bf2a41702c9497909c95",
     "track_count": 1,
     "track_ids": [
-      "795adafc55fa845de8ea5bc7"
+      "b0bfe955f767357fe14c672f"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -27891,7 +27844,7 @@
     "primary_artist_id": "455f6c701d4a90b241277089",
     "track_count": 1,
     "track_ids": [
-      "d1807ef4128689ba92e4c528"
+      "3567b46d6e0dae357df3cb8f"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -28311,8 +28264,9 @@
     "id": "63f64dd28b6840c2626a6ad2",
     "title": "Ideal",
     "primary_artist_id": "1865c22de11c4e19b45e3266",
-    "track_count": 1,
+    "track_count": 2,
     "track_ids": [
+      "47f7a37344aef9301566690f",
       "87e3a794e4bf93b9edf55e6f"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
@@ -28524,7 +28478,7 @@
     "primary_artist_id": "eec125b80002a94dba39ed09",
     "track_count": 1,
     "track_ids": [
-      "4c5b5477a684511bf0d21874"
+      "f123f91dd08af143d3c5a5f5"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -28544,7 +28498,7 @@
     "primary_artist_id": "b51de513b0fd317db33e1d48",
     "track_count": 1,
     "track_ids": [
-      "dbae24efc999a27b6945118c"
+      "cc67e66f1860854e1914d567"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -29121,7 +29075,7 @@
     "primary_artist_id": "f2ecd660a31b873f0547540a",
     "track_count": 1,
     "track_ids": [
-      "cb03e263c289bc1d15329843"
+      "70d844fda9b9912e0d0dc62c"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -29131,7 +29085,7 @@
     "primary_artist_id": "f2ecd660a31b873f0547540a",
     "track_count": 1,
     "track_ids": [
-      "cb03e263c289bc1d15329843"
+      "70d844fda9b9912e0d0dc62c"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -31042,9 +30996,10 @@
     "id": "9aa67722cba3921e050ab9c9",
     "title": "JoJo",
     "primary_artist_id": "b2dc02549b9f4d2b4f776c14",
-    "track_count": 1,
+    "track_count": 2,
     "track_ids": [
-      "334c503f2c9ecfd0d7e07662"
+      "334c503f2c9ecfd0d7e07662",
+      "eb090692b8dd5d966f5edad7"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -31085,7 +31040,7 @@
     "primary_artist_id": "eec125b80002a94dba39ed09",
     "track_count": 1,
     "track_ids": [
-      "4c5b5477a684511bf0d21874"
+      "f123f91dd08af143d3c5a5f5"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -31104,9 +31059,10 @@
     "id": "d81bf64794891e608256c926",
     "title": "Joy Enriquez",
     "primary_artist_id": "37a1841442883b841cfafa37",
-    "track_count": 1,
+    "track_count": 2,
     "track_ids": [
-      "200fd641aa6fec5d87195d7e"
+      "200fd641aa6fec5d87195d7e",
+      "dbfe3865b0a39cae9cbbbf88"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -31954,8 +31910,9 @@
     "id": "1991f597fd9d503b2dd01c0d",
     "title": "Khokhovula",
     "primary_artist_id": "d6de0bdbd4184c054e0b8f61",
-    "track_count": 1,
+    "track_count": 2,
     "track_ids": [
+      "9a5574411d3e6e6c3e5ea16c",
       "db6d941bb44669ffb13f92e9"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
@@ -32563,7 +32520,7 @@
     "primary_artist_id": "8da6d1013d70f3d947a4fa2b",
     "track_count": 1,
     "track_ids": [
-      "c5b6366843033b8c06b1ec8e"
+      "adebf7b299bc0eed497ed203"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -32704,7 +32661,7 @@
     "primary_artist_id": "e116c47ca942a591cf3a2498",
     "track_count": 1,
     "track_ids": [
-      "aa9e16c4ca7c390b89a6b91f"
+      "19a9b6cdc34eba24e95ea26f"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -32822,9 +32779,10 @@
     "id": "52ecace224932490ee24d9e4",
     "title": "Last Time I Saw You - Single",
     "primary_artist_id": "c9754d01cd182b725ddf9667",
-    "track_count": 1,
+    "track_count": 2,
     "track_ids": [
-      "0fcfb4222a5f2eeef365c396"
+      "0fcfb4222a5f2eeef365c396",
+      "e5d22d1e074242e0e89d7dac"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -33095,9 +33053,10 @@
     "id": "08e18311818ef81fdfdfd594",
     "title": "Leave the Door Open",
     "primary_artist_id": "cf3e92f42e66850d79a81298",
-    "track_count": 1,
+    "track_count": 2,
     "track_ids": [
-      "1e9e6ed8c39dbcda104bf87d"
+      "1e9e6ed8c39dbcda104bf87d",
+      "c8cdfc8a60919e9313248053"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -33504,6 +33463,17 @@
     "track_ids": [
       "9a44833dbed01ac7cfdf35e8",
       "cddcd3c4143abf49fbf4407f"
+    ],
+    "exclusion_reason": "Fewer than 3 distinct canonical tracks"
+  },
+  {
+    "id": "cc21ca38a7792470bba8e850",
+    "title": "Let's Get It On",
+    "primary_artist_id": "3d9c76a29977519674245f05",
+    "track_count": 2,
+    "track_ids": [
+      "336c0c1d9a8602eddfccfadc",
+      "807acb17196e010a034063f6"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -35429,9 +35399,10 @@
     "id": "53b27750332c31f38b4dc032",
     "title": "Love Vs Money",
     "primary_artist_id": "4088839021fe3b5642f6d0ab",
-    "track_count": 1,
+    "track_count": 2,
     "track_ids": [
-      "7fc8a39902b0eb72f4071d06"
+      "7fc8a39902b0eb72f4071d06",
+      "924a35aae9278b9c2c90dd59"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -37267,7 +37238,7 @@
     "primary_artist_id": "cbea42a0b5f6a4e98734c393",
     "track_count": 1,
     "track_ids": [
-      "b2afe4289a86a262ec6a480b"
+      "d8b5ae51ff5adf755f4af7f6"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -37460,7 +37431,7 @@
     "primary_artist_id": "d338b01e1ba04c32e08a7ad7",
     "track_count": 1,
     "track_ids": [
-      "eceb4d7c5f3ce1a2d3f5b2ca"
+      "ee79622b412dbf961a965be3"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -38115,7 +38086,7 @@
     "primary_artist_id": "5a6c3f92b1c195637e0b2e1a",
     "track_count": 1,
     "track_ids": [
-      "9ec38502cf1476b61454a91d"
+      "97245025c4ff194b5fe77782"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -38477,7 +38448,7 @@
     "primary_artist_id": "d4b4d6c3df118803e75af84b",
     "track_count": 2,
     "track_ids": [
-      "40d983270cf4b798498a8585",
+      "195bdcac1eb1242c7b95e07d",
       "ca6bcdd60d88a4ef28f1a1fb"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
@@ -38971,7 +38942,7 @@
     "primary_artist_id": "55dff6000cac58d014a134c8",
     "track_count": 1,
     "track_ids": [
-      "0e381fcd6e8b582a53287d80"
+      "c37d1594d3084007a369180c"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -39141,7 +39112,7 @@
     "primary_artist_id": "d4b4d6c3df118803e75af84b",
     "track_count": 1,
     "track_ids": [
-      "0c8d5c809198f2d4e43a8056"
+      "7bfe9e960b7d03441a8d6bc9"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -39151,7 +39122,7 @@
     "primary_artist_id": "d4b4d6c3df118803e75af84b",
     "track_count": 1,
     "track_ids": [
-      "0c8d5c809198f2d4e43a8056"
+      "7bfe9e960b7d03441a8d6bc9"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -39253,7 +39224,7 @@
     "primary_artist_id": "2fc8ae64f34795cde74ada7e",
     "track_count": 1,
     "track_ids": [
-      "9f2a478025418c9886510173"
+      "056a715a9cc543eefac9e0b3"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -39396,7 +39367,7 @@
     "primary_artist_id": "337ac77528a88535ff29513a",
     "track_count": 1,
     "track_ids": [
-      "2f83876e383576a3abb597d4"
+      "58aba681ca0dc6a4f467aa2b"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -39878,7 +39849,7 @@
     "primary_artist_id": "a4d3840dbd04c502297000c3",
     "track_count": 1,
     "track_ids": [
-      "62278be90fdc80af66552fff"
+      "98a31a50983b42ae55872b92"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -40420,9 +40391,10 @@
     "id": "71695c72fc2fee0a70d127ea",
     "title": "Night of Eden",
     "primary_artist_id": "271ce9bd451f3c5aa56801c3",
-    "track_count": 1,
+    "track_count": 2,
     "track_ids": [
-      "004241f96fe6010502590567"
+      "004241f96fe6010502590567",
+      "4db27e4c32c09424f73843d5"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -41768,8 +41740,9 @@
     "id": "640242ce20e948f79a9aec4d",
     "title": "NYE 2023",
     "primary_artist_id": "30951750303aa2e513d99f16",
-    "track_count": 1,
+    "track_count": 2,
     "track_ids": [
+      "0d75667ec5ed8dd55ce9c93d",
       "f2250f2bd2475804309b2e64"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
@@ -42568,7 +42541,7 @@
     "primary_artist_id": "55dff6000cac58d014a134c8",
     "track_count": 1,
     "track_ids": [
-      "0e381fcd6e8b582a53287d80"
+      "1aa03a8abec9eb3c6e81c76c"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -43235,7 +43208,7 @@
     "primary_artist_id": "6573882dc3718a1f1630361e",
     "track_count": 1,
     "track_ids": [
-      "20214e380ef1f5fa8f5fe0c2"
+      "ac6ed0a7cbd9e53e3be6035f"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -45330,7 +45303,7 @@
     "primary_artist_id": "af65fc6feb960a85474ab185",
     "track_count": 1,
     "track_ids": [
-      "d472efe70d899913105c5e1b"
+      "4f2a183514a9105025fb8639"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -45981,9 +45954,10 @@
     "id": "a24499377c4e37c596da5824",
     "title": "PUSH 2 START",
     "primary_artist_id": "494d8602729a7b9ee96c0ae6",
-    "track_count": 1,
+    "track_count": 2,
     "track_ids": [
-      "48e50fcffb0a9b0d77cd8048"
+      "48e50fcffb0a9b0d77cd8048",
+      "c2a08649ece89d704d81a9a0"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -46053,7 +46027,7 @@
     "primary_artist_id": "3b89c1f0aa323761dae6bdcd",
     "track_count": 1,
     "track_ids": [
-      "c3b7accc9fd27af412f39305"
+      "890ee3d625418b8d57ad532f"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -46063,7 +46037,7 @@
     "primary_artist_id": "3b89c1f0aa323761dae6bdcd",
     "track_count": 1,
     "track_ids": [
-      "c3b7accc9fd27af412f39305"
+      "890ee3d625418b8d57ad532f"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -46265,7 +46239,7 @@
     "primary_artist_id": "dfe5088f11daffb54ad56ae9",
     "track_count": 1,
     "track_ids": [
-      "f8b711f9e9bc8c855a561f96"
+      "2bc884635e848689c7d35eaf"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -46335,7 +46309,7 @@
     "primary_artist_id": "bbb22d1e1776392cf36fda4e",
     "track_count": 1,
     "track_ids": [
-      "18999ccbe4189f26740c9a94"
+      "4569d0340f224513065e432c"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -46386,7 +46360,7 @@
     "primary_artist_id": "cdb36842be4a57cd383ca419",
     "track_count": 1,
     "track_ids": [
-      "5c493b32b890b2641b1ff3ac"
+      "2e98330278f7c5d64808a2b4"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -47157,7 +47131,7 @@
     "primary_artist_id": "e104b5bcd743dee3aa26f67e",
     "track_count": 1,
     "track_ids": [
-      "33f3ad3bb05112dc3c2882f6"
+      "d1706b7f508a2dcff01b6aa4"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -47339,7 +47313,7 @@
     "primary_artist_id": "61d4861e9764f699ba10fdbe",
     "track_count": 1,
     "track_ids": [
-      "50104ca7f73242f3ea1ad76e"
+      "25e13cb702ca089d51fe628f"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -47888,7 +47862,7 @@
     "primary_artist_id": "e104b5bcd743dee3aa26f67e",
     "track_count": 1,
     "track_ids": [
-      "33f3ad3bb05112dc3c2882f6"
+      "d1706b7f508a2dcff01b6aa4"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -48626,7 +48600,7 @@
     "primary_artist_id": "1a450a4e6b6c93c52afe120b",
     "track_count": 1,
     "track_ids": [
-      "5fa3cbbbe89b0839f2360793"
+      "ddeffa5c4cf009fa5a94464a"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -48636,7 +48610,7 @@
     "primary_artist_id": "1a450a4e6b6c93c52afe120b",
     "track_count": 1,
     "track_ids": [
-      "5fa3cbbbe89b0839f2360793"
+      "0dfa71775316572665c5fcad"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -48887,7 +48861,7 @@
     "primary_artist_id": "f2ecd660a31b873f0547540a",
     "track_count": 1,
     "track_ids": [
-      "e9dc50a1552b4388eb7c6c71"
+      "37c17f0da29e1b64d62c99de"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -48897,7 +48871,7 @@
     "primary_artist_id": "b60a21db929f6f88f320b9b9",
     "track_count": 1,
     "track_ids": [
-      "e9dc50a1552b4388eb7c6c71"
+      "37c17f0da29e1b64d62c99de"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -49844,8 +49818,8 @@
     "primary_artist_id": "cdb36842be4a57cd383ca419",
     "track_count": 2,
     "track_ids": [
-      "45e49196a9901c62b50729f9",
-      "5c493b32b890b2641b1ff3ac"
+      "2e98330278f7c5d64808a2b4",
+      "45e49196a9901c62b50729f9"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -51615,7 +51589,7 @@
     "primary_artist_id": "a8efe9e39da7f29babb2682a",
     "track_count": 2,
     "track_ids": [
-      "c9d5da7bcf01afce547daac5",
+      "0df3f8c4763f6d49b5b67839",
       "f088746f9e28e07df2dc5fd4"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
@@ -52180,7 +52154,7 @@
     "primary_artist_id": "1a450a4e6b6c93c52afe120b",
     "track_count": 1,
     "track_ids": [
-      "26f6d4e333e6160cb1514ad0"
+      "8b13773a7bb30b0c03053f03"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -52231,7 +52205,7 @@
     "primary_artist_id": "d338b01e1ba04c32e08a7ad7",
     "track_count": 1,
     "track_ids": [
-      "89d75263a9d0b372e5019c08"
+      "ee79622b412dbf961a965be3"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -52282,7 +52256,7 @@
     "primary_artist_id": "3b680d31f65f0dce7f65ed21",
     "track_count": 1,
     "track_ids": [
-      "a6bc1d946e51e99646d8d344"
+      "429173688e389532c6313f0c"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -52302,7 +52276,7 @@
     "primary_artist_id": "1a450a4e6b6c93c52afe120b",
     "track_count": 1,
     "track_ids": [
-      "89a6b9463865767bfe50a27e"
+      "748e73b1df7d2817656c68bd"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -52413,7 +52387,7 @@
     "primary_artist_id": "cbea42a0b5f6a4e98734c393",
     "track_count": 1,
     "track_ids": [
-      "b2afe4289a86a262ec6a480b"
+      "d8b5ae51ff5adf755f4af7f6"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -52817,17 +52791,6 @@
     "track_count": 1,
     "track_ids": [
       "16f6764ccee823f70f773e9b"
-    ],
-    "exclusion_reason": "Fewer than 3 distinct canonical tracks"
-  },
-  {
-    "id": "a516c24266a4afceec50e1c8",
-    "title": "Squid Game - Single",
-    "primary_artist_id": "54c8c42fed300c893d719a14",
-    "track_count": 2,
-    "track_ids": [
-      "16f6764ccee823f70f773e9b",
-      "69d15a1d37b4805ff40c4d0e"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -54515,7 +54478,7 @@
     "primary_artist_id": "1a450a4e6b6c93c52afe120b",
     "track_count": 1,
     "track_ids": [
-      "89a6b9463865767bfe50a27e"
+      "748e73b1df7d2817656c68bd"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -54747,7 +54710,7 @@
     "primary_artist_id": "2aad910689433872264901c8",
     "track_count": 1,
     "track_ids": [
-      "a96b00b6216f28847261537c"
+      "afb708ac007fdef9feee5f4b"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -54795,8 +54758,9 @@
     "id": "4caecc8dc757f681d67b73bd",
     "title": "Take Me To My Love",
     "primary_artist_id": "8dfe8bda583550db95dafe85",
-    "track_count": 1,
+    "track_count": 2,
     "track_ids": [
+      "21d859d6101c04a40fb7e890",
       "27e9c0aa691ae9d180f08cc2"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
@@ -54817,7 +54781,7 @@
     "primary_artist_id": "f2ecd660a31b873f0547540a",
     "track_count": 1,
     "track_ids": [
-      "ffccf44e423dba99fdada4b8"
+      "150ea4421b4d32b4afb7d172"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -55461,7 +55425,7 @@
     "primary_artist_id": "2fc8ae64f34795cde74ada7e",
     "track_count": 1,
     "track_ids": [
-      "9f2a478025418c9886510173"
+      "056a715a9cc543eefac9e0b3"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -55793,7 +55757,7 @@
     "primary_artist_id": "6e39264763fdaf56ee280496",
     "track_count": 1,
     "track_ids": [
-      "43c76a9a06b68538317a4e01"
+      "37afcfeff24fe9d8ca636a83"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -55931,9 +55895,10 @@
     "id": "3a1fadbe5289cb82e4b2409a",
     "title": "The Best Of Anita Baker",
     "primary_artist_id": "1fbdda766b54a1bf97ee4cf7",
-    "track_count": 1,
+    "track_count": 2,
     "track_ids": [
-      "70d0e49d273ce7634e267dc2"
+      "70d0e49d273ce7634e267dc2",
+      "7ed1bdb14d37dde0ab6ba46d"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -56288,7 +56253,7 @@
     "primary_artist_id": "2457d15a7791014bac4dec8e",
     "track_count": 1,
     "track_ids": [
-      "7b268c3ed0c664e3ae3a6715"
+      "4ba9a13550381bd3ed9b57ac"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -58872,7 +58837,7 @@
     "track_count": 2,
     "track_ids": [
       "29a4f7e2401578e284a10d19",
-      "888641ef27a15abdef4e8b55"
+      "c90a40a3af7c1515a4e96360"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -58922,7 +58887,7 @@
     "primary_artist_id": "130ac7ed557c1d0a6c7d163b",
     "track_count": 1,
     "track_ids": [
-      "367d3c6879b032e3058ee760"
+      "a02246632bc3769254f0808a"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -60353,7 +60318,7 @@
     "primary_artist_id": "c5876dc468e12a989aa091e1",
     "track_count": 1,
     "track_ids": [
-      "bb1771ddc57da12fa4ca4610"
+      "52f3a6981e620280c4b8bb6e"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -60685,7 +60650,7 @@
     "primary_artist_id": "db504665508648a8ebcced67",
     "track_count": 1,
     "track_ids": [
-      "140357ad30167963b9d4fc69"
+      "33cd90e896be0e7d4a2a07cc"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -60725,7 +60690,7 @@
     "primary_artist_id": "e104b5bcd743dee3aa26f67e",
     "track_count": 1,
     "track_ids": [
-      "33f3ad3bb05112dc3c2882f6"
+      "c2ca5d96bb58016d8ac82cdf"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -60906,7 +60871,7 @@
     "primary_artist_id": "1f796635a7afb9aebfc259ea",
     "track_count": 1,
     "track_ids": [
-      "cd8fe53cccde264f47d425d2"
+      "9129d8eb3deb5cc1f1969be3"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -61694,7 +61659,7 @@
     "primary_artist_id": "fbb2851e48813e922b9330d5",
     "track_count": 1,
     "track_ids": [
-      "0ffde1561cbc102ac25aaa6c"
+      "c30d99e15eda024c958ed234"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -62660,7 +62625,7 @@
     "primary_artist_id": "cdb36842be4a57cd383ca419",
     "track_count": 1,
     "track_ids": [
-      "5c493b32b890b2641b1ff3ac"
+      "2e98330278f7c5d64808a2b4"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -62710,7 +62675,7 @@
     "primary_artist_id": "52a2c160a0104e1b0a9a53d1",
     "track_count": 1,
     "track_ids": [
-      "3d1fade5f47a16aedbd6970b"
+      "9461bb7976f4682dac126a17"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -62864,7 +62829,7 @@
     "primary_artist_id": "5036be87b2566e368e97013a",
     "track_count": 1,
     "track_ids": [
-      "fd6ece83ede330a639973862"
+      "1f26c35501299bdd2e3e6d63"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -63419,7 +63384,7 @@
     "primary_artist_id": "6567d02c9370fa3628bf81da",
     "track_count": 1,
     "track_ids": [
-      "3ecdd8d93c6ef94d77a504db"
+      "72ef6b6845440fa62726bbe8"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -65232,9 +65197,10 @@
     "id": "bbf04e89e65db47c7dad99d9",
     "title": "we can't be friends",
     "primary_artist_id": "231b55a52f11bd52bb830931",
-    "track_count": 1,
+    "track_count": 2,
     "track_ids": [
-      "08dd4bfa1944f8b5589232ae"
+      "08dd4bfa1944f8b5589232ae",
+      "70ccd895e87c83b1b1cb3fe5"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -66420,7 +66386,7 @@
     "primary_artist_id": "7bc68edd31a9707d5e188176",
     "track_count": 1,
     "track_ids": [
-      "2bfbd796843a54c38c80cad6"
+      "b666621c9a3f1de062a2b524"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -66430,7 +66396,7 @@
     "primary_artist_id": "5aea4736df71a4929721e1df",
     "track_count": 1,
     "track_ids": [
-      "2bfbd796843a54c38c80cad6"
+      "b666621c9a3f1de062a2b524"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -67335,8 +67301,9 @@
     "id": "04c615e85d724a4ca97cb421",
     "title": "World of Our Own",
     "primary_artist_id": "3c009c5c04eb5faf676a8212",
-    "track_count": 1,
+    "track_count": 2,
     "track_ids": [
+      "4fafa47ae239577b15bfd0ba",
       "b38258ed340c54ea18c0e072"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
@@ -68098,9 +68065,10 @@
     "id": "daf656d9923bb3078c69341f",
     "title": "You Are Love EP",
     "primary_artist_id": "dfbaefff5f2d1d5168d4148d",
-    "track_count": 1,
+    "track_count": 2,
     "track_ids": [
-      "4cf4c040b38b295f93fdbf86"
+      "4cf4c040b38b295f93fdbf86",
+      "9b66a79372eadcd7c523121a"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -68130,7 +68098,7 @@
     "primary_artist_id": "c6725208e77b113f2f16e9a4",
     "track_count": 1,
     "track_ids": [
-      "b178de17243ba840dab92d4a"
+      "8f1ad75fa334550f0a0c0272"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -68340,7 +68308,7 @@
     "primary_artist_id": "3b4eda08a210653b577aeb1f",
     "track_count": 1,
     "track_ids": [
-      "d0d07b1bd1b871d917c34cf4"
+      "89964a02387dbd986420b1cb"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
