@@ -4,19 +4,21 @@
   "raw_files_failed": 0,
   "integrity_issue_count": 0,
   "invalid_event_count": 0,
-  "duplicate_events_removed": 929,
-  "fuzzy_candidates_for_review": 945,
-  "cross_artist_exact_title_candidates_for_review": 3799,
+  "duplicate_events_removed": 978,
+  "fuzzy_candidates_for_review": 442,
+  "cross_artist_exact_title_candidates_for_review": 4064,
+  "bracketed_track_titles_flagged": 4290,
+  "bracketed_track_titles_requiring_manual_review": 666,
   "song_families_merged": 1,
   "album_families_consolidated": 1628,
   "notes": [
     "All parenthesized (...) and bracketed [...] album-title annotations are removed for album-family matching; source titles are preserved.",
     "Original release titles and edition labels are preserved in album source_titles and edition_labels and reports/album_family_merges.json.",
     "Distinct canonical track IDs are unioned across editions, preserving unique deluxe bonus tracks without double-counting repeated tracks.",
-    "Track identity uses canonical lead-artist/title keys; explicit feat./ft./featuring/with credits and redundant matching artist prefixes are normalized into credits/aliases, while recording-version labels are preserved.",
-    "The Leon Thomas / Chris Brown MUTT family is consolidated to one jointly credited MUTT track; unrelated remixes remain separate.",
-    "Fuzzy title-similarity candidates are review-only; no broad fuzzy merge is applied because similar titles can identify different recordings.",
-    "Exact canonical lead-artist/title identities, explicit featured-credit normalization, the Single Version and 45 Version release-label rules, and explicitly approved recording-family mappings are merged before chart generation.",
-    "Recording-specific labels such as 12-inch Version, Radio Edit, Live, Remix, Remaster and Instrumental remain distinct track identities."
+    "Track identity uses canonical lead-artist/title keys; explicit feat./ft./featuring/with credits are normalized into credits.",
+    "Bracketed recording/release annotations including 12-inch, Live, Radio Edit, Remix, Remaster, Instrumental, Single Version and 45 Version are removed from song identity and merged into the canonical song before chart generation.",
+    "Every source track title containing parentheses or square brackets is listed in reports/bracketed_track_title_audit.json with its canonical title and resolution; meaningful parenthetical title text is retained and flagged rather than silently deleted.",
+    "Fuzzy title-similarity candidates remain review-only; bracket-label normalization is exact metadata canonicalization, not fuzzy matching.",
+    "The Leon Thomas / Chris Brown MUTT family is consolidated to one jointly credited MUTT track."
   ]
 }
