@@ -1,9 +1,9 @@
 """Build a normalized Music Vault from raw ZeroCharts listening-history JSON files.
 
-Bracketed album variants are consolidated into parent album families. Same-artist
-track records with at least 80% title similarity are merged before event deduplication,
-chart generation, and album eligibility checks. Recording-specific labels remain in
-the source-title aliases for auditability.
+Bracketed album editions and bracketed song-version annotations are normalized into
+canonical identities before chart generation. Every bracketed source song title is
+also recorded in an audit report; meaningful parenthetical title text is preserved.
+Fuzzy title similarity remains review-only.
 """
 from __future__ import annotations
 
@@ -525,14 +525,14 @@ def build() -> dict[str, Any]:
             if not source_title or source_title in seen_source_titles:
                 continue
             seen_source_titles.add(source_title)
-            annotations = re.findall(r"\\([^()]*\\)|\\[[^\\[\\]]*\\]", source_title)
+            annotations = re.findall(r"\([^()]*\)|\[[^\[\]]*\]", source_title)
             if not annotations:
                 continue
             normalized_source = normalize_text(source_title)
             normalized_canonical = normalize_text(track.get("title", ""))
             if normalized_source != normalized_canonical:
                 resolution = "version_or_credit_annotation_normalized_to_canonical_song"
-            elif re.search(r"\\b(?:feat(?:uring)?|ft)\\.?\\b", source_title, flags=re.IGNORECASE):
+            elif re.search(r"\b(?:feat(?:uring)?|ft)\.?\b", source_title, flags=re.IGNORECASE):
                 resolution = "featured_credit_normalized"
             else:
                 resolution = "meaningful_parenthetical_title_retained_for_review"
