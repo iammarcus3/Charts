@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import tempfile
 from collections import defaultdict
 from difflib import SequenceMatcher
@@ -384,6 +385,9 @@ def build() -> dict[str, Any]:
                 for alias in [track.get("title"), *track.get("aliases", [])]:
                     if alias and alias != existing["title"] and alias not in existing.setdefault("aliases", []):
                         existing["aliases"].append(alias)
+                for source_title in track.get("source_titles", [track.get("title"), *track.get("aliases", [])]):
+                    if source_title and source_title not in existing.setdefault("source_titles", []):
+                        existing["source_titles"].append(source_title)
                 for credited_id in track.get("credited_artist_ids", []):
                     if credited_id not in existing.setdefault("credited_artist_ids", [existing.get("primary_artist_id")]):
                         existing["credited_artist_ids"].append(credited_id)
@@ -507,6 +511,46 @@ def build() -> dict[str, Any]:
 
     fuzzy_candidates = _fuzzy_track_candidates(all_tracks)
     cross_artist_candidates = _cross_artist_exact_title_candidates(all_tracks, all_artists)
+
+    # Every source song title containing (...) or [...] is explicitly audited.
+    # Recognized version/edition labels have already been removed from the canonical
+    # identity by canonical_track_title(); meaningful title text remains intact and
+    # is surfaced for review rather than silently destroyed.
+    bracketed_track_title_report: list[dict[str, Any]] = []
+    for track in all_tracks.values():
+        source_titles = track.get("source_titles") or [track.get("title"), *track.get("aliases", [])]
+        seen_source_titles: set[str] = set()
+        for source_title in source_titles:
+            source_title = str(source_title or "").strip()
+            if not source_title or source_title in seen_source_titles:
+                continue
+            seen_source_titles.add(source_title)
+            annotations = re.findall(r"\\([^()]*\\)|\\[[^\\[\\]]*\\]", source_title)
+            if not annotations:
+                continue
+            normalized_source = normalize_text(source_title)
+            normalized_canonical = normalize_text(track.get("title", ""))
+            if normalized_source != normalized_canonical:
+                resolution = "version_or_credit_annotation_normalized_to_canonical_song"
+            elif re.search(r"\\b(?:feat(?:uring)?|ft)\\.?\\b", source_title, flags=re.IGNORECASE):
+                resolution = "featured_credit_normalized"
+            else:
+                resolution = "meaningful_parenthetical_title_retained_for_review"
+            bracketed_track_title_report.append({
+                "track_id": track["id"],
+                "artist_id": track.get("primary_artist_id"),
+                "source_title": source_title,
+                "bracketed_annotations": annotations,
+                "canonical_title": track.get("title", ""),
+                "flagged": True,
+                "resolution": resolution,
+            })
+    bracketed_track_title_report.sort(key=lambda row: (
+        str(row["canonical_title"]).casefold(),
+        str(row["source_title"]).casefold(),
+        str(row["track_id"]),
+    ))
+
     album_family_report = []
     for album in all_albums.values():
         source_titles = sorted(set(album.get("source_titles", [])), key=str.casefold)
@@ -532,17 +576,22 @@ def build() -> dict[str, Any]:
         "duplicate_events_removed": duplicate_event_count,
         "fuzzy_candidates_for_review": len(fuzzy_candidates),
         "cross_artist_exact_title_candidates_for_review": len(cross_artist_candidates),
+        "bracketed_track_titles_flagged": len(bracketed_track_title_report),
+        "bracketed_track_titles_requiring_manual_review": sum(
+            1 for row in bracketed_track_title_report
+            if row["resolution"] == "meaningful_parenthetical_title_retained_for_review"
+        ),
         "song_families_merged": len(song_merge_report),
         "album_families_consolidated": len(album_family_report),
         "notes": [
             "All parenthesized (...) and bracketed [...] album-title annotations are removed for album-family matching; source titles are preserved.",
             "Original release titles and edition labels are preserved in album source_titles and edition_labels and reports/album_family_merges.json.",
             "Distinct canonical track IDs are unioned across editions, preserving unique deluxe bonus tracks without double-counting repeated tracks.",
-            "Track identity uses canonical lead-artist/title keys; explicit feat./ft./featuring/with credits and redundant matching artist prefixes are normalized into credits/aliases, while recording-version labels are preserved.",
-            "The Leon Thomas / Chris Brown MUTT family is consolidated to one jointly credited MUTT track; unrelated remixes remain separate.",
-            "Fuzzy title-similarity candidates are review-only; no broad fuzzy merge is applied because similar titles can identify different recordings.",
-            "Exact canonical lead-artist/title identities, explicit featured-credit normalization, the Single Version and 45 Version release-label rules, and explicitly approved recording-family mappings are merged before chart generation.",
-            "Recording-specific labels such as 12-inch Version, Radio Edit, Live, Remix, Remaster and Instrumental remain distinct track identities.",
+            "Track identity uses canonical lead-artist/title keys; explicit feat./ft./featuring/with credits are normalized into credits.",
+            "Bracketed recording/release annotations including 12-inch, Live, Radio Edit, Remix, Remaster, Instrumental, Single Version and 45 Version are removed from song identity and merged into the canonical song before chart generation.",
+            "Every source track title containing parentheses or square brackets is listed in reports/bracketed_track_title_audit.json with its canonical title and resolution; meaningful parenthetical title text is retained and flagged rather than silently deleted.",
+            "Fuzzy title-similarity candidates remain review-only; bracket-label normalization is exact metadata canonicalization, not fuzzy matching.",
+            "The Leon Thomas / Chris Brown MUTT family is consolidated to one jointly credited MUTT track.",
         ],
     }
 
@@ -552,6 +601,7 @@ def build() -> dict[str, Any]:
     _atomic_write_json(REPORTS_DIR / "invalid_events.json", invalid_events)
     _atomic_write_json(REPORTS_DIR / "duplicate_candidates.json", fuzzy_candidates)
     _atomic_write_json(REPORTS_DIR / "cross_artist_duplicate_candidates.json", cross_artist_candidates)
+    _atomic_write_json(REPORTS_DIR / "bracketed_track_title_audit.json", bracketed_track_title_report)
     _atomic_write_json(REPORTS_DIR / "song_merges.json", song_merge_report)
     _atomic_write_json(REPORTS_DIR / "album_family_merges.json", album_family_report)
     _atomic_write_json(REPORTS_DIR / "validation_report.json", validation)
@@ -579,6 +629,11 @@ def build() -> dict[str, Any]:
             "tracks": len(tracks_out),
             "listening_events": len(all_events),
             "fuzzy_candidates_for_review": len(fuzzy_candidates),
+            "bracketed_track_titles_flagged": len(bracketed_track_title_report),
+            "bracketed_track_titles_requiring_manual_review": sum(
+                1 for row in bracketed_track_title_report
+                if row["resolution"] == "meaningful_parenthetical_title_retained_for_review"
+            ),
             "song_families_merged": len(song_merge_report),
         },
         "deduplication": {
