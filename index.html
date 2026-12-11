@@ -282,6 +282,33 @@
                 return track?.album_id ? [String(track.album_id)] : [];
             },
 
+            getTrackArtworkAlbumTitle(track) {
+                const findAlbumTitle = candidate => this.getTrackAlbumIds(candidate)
+                    .map(id => this.state.raw.albums.get(String(id)))
+                    .find(Boolean)?.title || null;
+
+                const ownAlbum = findAlbumTitle(track);
+                if (ownAlbum) return ownAlbum;
+
+                // A 12-inch single can have no album relationship in the source
+                // export. Reuse artwork from the same song's parent release while
+                // keeping the 12-inch recording as a separate chart identity.
+                const title = String(track?.title || '');
+                const baseTitle = title.replace(/\s*\(\s*12["”]?\s+version\s*\)\s*$/i, '').trim();
+                if (baseTitle === title) return null;
+                const key = value => String(value || '').toLowerCase()
+                    .replace(/[’']/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
+                const baseKey = key(baseTitle);
+                const sibling = [...this.state.raw.tracks.values()].find(candidate =>
+                    candidate.id !== track.id &&
+                    String(candidate.primary_artist_id || candidate.artist_id || '') ===
+                        String(track.primary_artist_id || track.artist_id || '') &&
+                    key(candidate.title) === baseKey &&
+                    this.getTrackAlbumIds(candidate).some(id => this.state.raw.albums.has(String(id)))
+                );
+                return sibling ? findAlbumTitle(sibling) : null;
+            },
+
             normalizeAlbumFamilyTitle(value) {
                 let title = String(value || '').toLowerCase().replace(/[’']/g, '');
                 title = title.replace(/\([^)]*\)|\[[^\]]*\]/g, ' ');
@@ -491,6 +518,7 @@
                         title = titleCandidates.map(readTrackTitle).find(Boolean) || 'Unknown Track';
                         artistId = this.canonicalArtistId(track.primary_artist_id || track.artist_id);
                         artist = this.getArtistName(artistId);
+                        albumTitle = this.getTrackArtworkAlbumTitle(track);
                     } else {
                         const albumId = String(id);
                         if (!this.state.eligibleAlbumIds?.has(albumId)) return;
@@ -878,7 +906,7 @@
                     `;
 
                     data.forEach(item => {
-                        const albumAttr = type === 'albums' ? `data-album="${app.escapeHTML(item.album || '')}"` : `data-album="null"`;
+                        const albumAttr = `data-album="${app.escapeHTML(item.album || '')}"`;
                         html += `
                             <div class="group grid grid-cols-1 lg:grid-cols-12 gap-4 items-center px-4 py-4 border-b border-zinc-900 hover:bg-zinc-900/40">
                                 <div class="col-span-1 flex flex-row lg:flex-col items-center justify-between lg:justify-center gap-1 sm:gap-2">
@@ -889,7 +917,7 @@
                                 <div class="col-span-4 flex items-center gap-4">
                                     <img src="https://placehold.co/200x200/18181b/ffffff?text=${item.rank}" data-artist="${app.escapeHTML(item.artist || '')}" data-track="${type === 'songs' ? app.escapeHTML(item.title || '') : ''}" ${albumAttr} class="dynamic-artwork loading-pulse w-16 h-16 object-cover rounded-sm bg-zinc-800 shrink-0">
                                     <div class="min-w-0">
-                                        <h4 class="text-lg font-bold text-white truncate">${app.pageLink(type === 'songs' ? 'track' : 'album', item.id, (item.title || '').toUpperCase())}</h4>
+                                        <h4 class="text-lg font-bold text-white whitespace-normal break-words leading-tight" title="${app.escapeHTML(item.title || '')}">${app.pageLink(type === 'songs' ? 'track' : 'album', item.id, (item.title || '').toUpperCase())}</h4>
                                         <p class="text-sm text-zinc-400 font-medium truncate">${app.pageLink('artist', item.artist_id, (item.artist || '').toUpperCase())}</p>
                                     </div>
                                 </div>
