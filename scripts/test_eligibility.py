@@ -312,12 +312,13 @@ class TestAlbumEligibility(unittest.TestCase):
             self.play("Lead Artist", "Release", "Same Song (Radio Edit)", "2026-01-02T10:00:00"),
             self.play("Lead Artist", "Release", "Same Song (Live)", "2026-01-03T10:00:00"),
             self.play("Lead Artist", "Release", "Same Song (Remix)", "2026-01-04T10:00:00"),
+            self.play("Lead Artist", "Release", 'Same Song (12" Version)', "2026-01-05T10:00:00"),
         ])
 
-        self.assertEqual(len(tracks), 4)
+        self.assertEqual(len(tracks), 5)
         self.assertEqual(
             {track["title"] for track in tracks},
-            {"Same Song", "Same Song (Radio Edit)", "Same Song (Live)", "Same Song (Remix)"},
+            {"Same Song", "Same Song (Radio Edit)", "Same Song (Live)", "Same Song (Remix)", 'Same Song (12" Version)'},
         )
 
     def test_jointly_billed_artist_names_are_not_guessed_as_featured_credits(self):
