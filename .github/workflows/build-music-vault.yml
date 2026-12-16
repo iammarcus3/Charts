@@ -63,6 +63,9 @@ jobs:
       - name: Run Music Vault Pipeline
         run: python scripts/build_vault.py
 
+      - name: Build compact Label Review data
+        run: python scripts/build_label_review_data.py
+
       - name: Verify recovered track titles
         run: |
           python - <<'PY'
@@ -99,6 +102,7 @@ jobs:
             git reset --hard origin/main
             python scripts/repair_raw_history.py
             python scripts/build_vault.py
+            python scripts/build_label_review_data.py
             python scripts/validate_vault.py
             git add vault/ reports/ raw/listening_history/
             if git diff --cached --quiet; then
