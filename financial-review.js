@@ -1,48 +1,42 @@
-(()=>{"use strict";
-const LABELS=["Columbia","Republic","Sony","Parkwood","Epic","Atlantic"],$=s=>document.querySelector(s),money=n=>new Intl.NumberFormat("en-US",{style:"currency",currency:"USD",maximumFractionDigits:0}).format(n||0),num=n=>new Intl.NumberFormat("en-US",{maximumFractionDigits:0}).format(n||0),pct=n=>(n*100).toFixed(1)+"%";
-const cfg={
-Columbia:{song:350,songGrowth:.10,artist:5000,artistStep:1000,artistEvery:2,net:.06,netStep:.02,rev:18,revGrowth:.03,artistShare:.30},
-Republic:{song:267,songGrowth:.05,artist:3500,artistGrowth:.02,weeklySong:2,rev:9,revGrowth:.10,artistShare:.30},
-Sony:{song:500,songGrowth:.10,artist:0,net:.05,rev:21,revGrowth:.02,artistShare:.50},
-Parkwood:{song:200,songGrowth:.15,weeklySong:5,weeklyGrowth:.10,rev:25,artistShare:null},
-Epic:{song:100,songGrowth:.05,artist:0,net:.20,rev:null,artistShare:null},
-Atlantic:{play:1.5,playGrowth:.04,rev:null,artistShare:null}
-};
-let artists=[],tracks=[],events=[],labels=new Map(),artistYearPlays=new Map(),years=[...Array(9)].map((_,i)=>2018+i),annual=[],activeTab="annual";
-const yearRate=(base,growth,y)=>base*Math.pow(1+(growth||0),y-2018);
-const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-function yearOf(ts){return new Date(ts*1000).getUTCFullYear()}
-function calc(){
- const amap=new Map(artists.map(a=>[a.id,a])),tmap=new Map(tracks.map(t=>[t.id,t])),counts=new Map(),perArtist=new Map(),perLabel=new Map();
- for(const e of events){const y=yearOf(e.timestamp);if(y<2018||y>2026)continue;const t=tmap.get(e.track_id);if(!t)continue;const a=t.primary_artist_id,lab=labels.get(a)||"Unassigned",k=y+"|"+lab;counts.set(k,(counts.get(k)||0)+1);let ak=y+"|"+a;perArtist.set(ak,(perArtist.get(ak)||0)+1);let x=perLabel.get(k)||{plays:0,songs:new Set(),artists:new Set()};x.plays++;x.songs.add(t.id);x.artists.add(a);perLabel.set(k,x)}
- annual=[];
- for(const y of years)for(const lab of LABELS){const d=perLabel.get(y+"|"+lab)||{plays:0,songs:new Set(),artists:new Set()},c=cfg[lab];const songCount=d.songs.size,artistCount=d.artists.size;
- let songCost=0,artistCost=0,weeklyCost=0,playCost=0,netFee=0;
- if(c.song)songCost=songCount*yearRate(c.song,c.songGrowth,y);
- if(c.artist){const rate=c.artistStep?c.artist+Math.floor((y-2018)/c.artistEvery)*c.artistStep:yearRate(c.artist,c.artistGrowth,y);artistCost=artistCount*rate}
- if(c.weeklySong)weeklyCost=songCount*c.weeklySong*(lab==="Parkwood"?yearRate(1,c.weeklyGrowth,y):1)*52;
- if(c.play)playCost=d.plays*yearRate(c.play,c.playGrowth,y);
- // Net-revenue percentage is applied after gross revenue is calculated.
- const recordEquiv=d.plays/10000; // working assumption requested as 10,000 plays per record-equivalent
- const revenue=c.rev===null?null:recordEquiv*yearRate(c.rev,c.revGrowth||0,y);
- if(revenue!==null&&c.net)netFee=revenue*(c.netStep?c.net+(y-2018)*c.netStep:c.net);
- const shared=songCost+artistCost+weeklyCost+playCost+netFee, labelExpense=shared*.70,artistExpense=shared*.30;
- const artistRevenue=revenue===null||c.artistShare===null?null:revenue*c.artistShare,labelRevenue=artistRevenue===null?null:revenue-artistRevenue;
- annual.push({y,lab,plays:d.plays,songs:songCount,artists:artistCount,songCost,artistCost,weeklyCost,playCost,netFee,shared,labelExpense,artistExpense,revenue,labelRevenue,artistRevenue,profit:labelRevenue===null?null:labelRevenue-labelExpense});
+(()=>{'use strict';
+const $=s=>document.querySelector(s),LABELS=['Columbia','Republic','Sony','Parkwood','Epic','Atlantic'],YEARS=Array.from({length:9},(_,i)=>2018+i),PLAY_VALUE=10000;
+const money=n=>new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0}).format(Number(n)||0),num=n=>Math.round(Number(n)||0).toLocaleString('en-US'),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const rules={Columbia:{song:350,songGrowth:.10,artist:5000,artistStep:1000,artistEvery:2,netPct:.06,netStep:.02}};
+let data=null,annual=[],artistAnnual=[],activeTab='annual';
+const labelKey=s=>LABELS.find(x=>x.toLowerCase()===String(s||'').trim().toLowerCase())||null;
+function rankPoints(rank){if(rank===1)return 100;if(rank===2)return 98;return Math.max(1,Math.round(98-(rank-2)*97/98))}
+function yearRate(base,growth,y){return base*Math.pow(1+growth,y-2018)}
+function build(){
+ const tracks=data.track_meta||{},artistMeta=data.artist_meta||{},annualPlays=new Map(),weekly=new Map(),artistAgg=new Map(),labelAgg=new Map(),releaseCount=new Map();
+ for(const r of data.annual_track_plays||[])annualPlays.set(r.year+'|'+r.track_id,Number(r.plays)||0);
+ for(const r of data.weekly_track_plays||[]){const k=r.year+'|'+r.week;if(!weekly.has(k))weekly.set(k,[]);weekly.get(k).push(r)}
+ const yearsByTrack=new Map();
+ for(const [tid,t] of Object.entries(tracks)){const y=Number(t.release_year),lab=labelKey(t.label);if(lab&&y>=2018&&y<=2026){const k=y+'|'+lab;releaseCount.set(k,(releaseCount.get(k)||0)+1)}}
+ for(const y of YEARS){
+  for(const lab of LABELS)labelAgg.set(y+'|'+lab,{year:y,label:lab,plays:0,units:0,points:0,tracks:new Set(),artists:new Set(),releases:releaseCount.get(y+'|'+lab)||0,chartWeeks:0});
  }
+ for(const [key,plays] of annualPlays){const [ys,tid]=key.split('|'),y=Number(ys),t=tracks[tid];if(!t)continue;const lab=labelKey(t.label);if(!lab)continue;const L=labelAgg.get(y+'|'+lab);L.plays+=plays;L.tracks.add(tid);const ids=(t.artist_ids||[]).map(String);ids.forEach(id=>L.artists.add(id));}
+ for(const [weekKey,rows] of weekly){const y=Number(weekKey.slice(0,4));if(y<2018||y>2026)continue;rows.sort((a,b)=>(b.plays-a.plays)||String(a.track_id).localeCompare(String(b.track_id)));rows.slice(0,100).forEach((r,i)=>{const t=tracks[String(r.track_id)];if(!t)return;const lab=labelKey(t.label);if(!lab)return;const pts=rankPoints(i+1),units=(Number(r.plays)||0)*50000+pts*500,L=labelAgg.get(y+'|'+lab);L.units+=units;L.points+=pts;L.chartWeeks++;const ids=(t.artist_ids||[]).map(String);for(const id of ids){const k=y+'|'+id;if(!artistAgg.has(k))artistAgg.set(k,{year:y,id,plays:0,units:0,points:0,tracks:new Set(),weeks:0,label:lab});const a=artistAgg.get(k);a.units+=units;a.points+=pts;a.tracks.add(String(r.track_id));a.weeks++}})}
+ for(const [key,plays] of annualPlays){const [ys,tid]=key.split('|'),y=Number(ys),t=tracks[tid];if(!t)continue;const ids=(t.artist_ids||[]).map(String);ids.forEach(id=>{const k=y+'|'+id;if(!artistAgg.has(k))artistAgg.set(k,{year:y,id,plays:0,units:0,points:0,tracks:new Set(),weeks:0,label:labelKey(t.label)});artistAgg.get(k).plays+=plays})}
+ annual=[];
+ for(const L of labelAgg.values()){const y=L.year,lab=L.label,rule=rules[lab];let songExpense=0,artistExpense=0,netFee=0,flags=[];
+  const grossRevenue=L.plays*PLAY_VALUE;
+  if(rule){songExpense=L.releases*yearRate(rule.song,rule.songGrowth,y);const artistRate=rule.artist+Math.floor((y-2018)/rule.artistEvery)*rule.artistStep;artistExpense=L.artists.size*artistRate;const netBase=Math.max(0,grossRevenue-songExpense-artistExpense);netFee=netBase*(rule.netPct+(y-2018)*rule.netStep)}
+  else flags.push('Expense rules not yet supplied for this label');
+  const totalExpense=songExpense+artistExpense+netFee;
+  annual.push({...L,trackCount:L.tracks.size,artistCount:L.artists.size,grossRevenue,songExpense,artistFixedExpense:artistExpense,netFee,totalExpense,labelCost:totalExpense*.70,artistCost:totalExpense*.30,labelProfit:grossRevenue-totalExpense*.70,flags});
+ }
+ artistAnnual=[...artistAgg.values()].map(a=>{const meta=artistMeta[a.id]||{},lab=labelKey(meta.label)||a.label,rule=rules[lab],plays=a.plays,gross=plays*PLAY_VALUE;let costs=0;if(rule){const activeTracks=a.tracks.size,artistRate=rule.artist+Math.floor((a.year-2018)/rule.artistEvery)*rule.artistStep;costs=(activeTracks*yearRate(rule.song,rule.songGrowth,a.year)+artistRate+(Math.max(0,gross-activeTracks*yearRate(rule.song,rule.songGrowth,a.year)-artistRate)*(rule.netPct+(a.year-2018)*rule.netStep)))*.30}return {...a,name:meta.name||'Unknown artist',label:lab||'Unassigned',grossRevenue:gross,artistExpense:costs,artistNet:gross-costs}}).sort((a,b)=>b.grossRevenue-a.grossRevenue);
 }
-function selected(){const y=+$("year").value,lab=$("label").value;return annual.filter(x=>x.y===y&&(lab==="all"||x.lab===lab))}
-function draw(){
- const rows=selected(),all=rows.length===6?rows:annual.filter(x=>x.y===+$("year").value),plays=rows.reduce((s,x)=>s+x.plays,0),rev=rows.every(x=>x.revenue!==null)?rows.reduce((s,x)=>s+x.revenue,0):null,exp=rows.reduce((s,x)=>s+x.shared,0),profit=rows.every(x=>x.profit!==null)?rows.reduce((s,x)=>s+x.profit,0):null;
- $("summary").innerHTML=[["Plays",num(plays),"Listening events in selected scope"],["Gross revenue",rev===null?"Incomplete":money(rev),"Revenue model where rates are defined"],["Total expenses",money(exp),"100% shared costs before split"],["Label profit",profit===null?"Incomplete":money(profit),"After artist revenue share and label 70% costs"]].map(x=>'<div class="stat"><small>'+x[0]+'</small><div class="value">'+x[1]+'</div><div class="status">'+x[2]+'</div></div>').join("");
- const view=$("view").value;
- if(view==="rules"){drawRules();return}
- if(view==="artists"||activeTab==="artists"){drawArtists();return}
- if(activeTab==="expenses"){drawExpenses(rows);return}
- if(activeTab==="method"){drawMethod();return}
- drawAnnual(rows);
-}
-function table(headers,body){$("table").innerHTML="<thead><tr>"+headers.map(h=>"<th>"+h+"</th>").join("")+"</tr></thead><tbody>"+body+"</tbody>"}
-function drawAnnual(rows){table(["Label","Plays","Artists","Songs","Gross revenue","Label expenses","Artist expenses","Label profit"],rows.map(x=>"<tr><td>"+x.lab+"</td><td>"+num(x.plays)+"</td><td>"+num(x.artists)+"</td><td>"+num(x.songs)+"</td><td>"+(x.revenue===null?'<span class="warn">Rate needed</span>':money(x.revenue))+"</td><td>"+money(x.labelExpense)+"</td><td>"+money(x.artistExpense)+"</td><td class='"+(x.profit===null?"warn":x.profit>=0?"good":"bad")+"'>"+(x.profit===null?"—":money(x.profit))+"</td></tr>").join(""));$("main").querySelector("h2").textContent="Annual performance · "+$("year").value}
-function drawExpenses(rows){table(["Label","Song costs","Artist fees","Weekly song fees","Per-play costs","Net revenue fee","Total costs"],rows.map(x=>"<tr><td>"+x.lab+"</td><td>"+money(x.songCost)+"</td><td>"+money(x.artistCost)+"</td><td>"+money(x.weeklyCost)+"</td><td>"+money(x.playCost)+"</td><td>"+money(x.netFee)+"</td><td><b>"+money(x.shared)+"</b></td></tr>").join(""))}
-function drawArtists(){const y=+$("year").value,lab=$("label").value,rows=[];for(const a of artists){const l=labels.get(a.id)||"Unassigned";if(lab!=="all"&&l!==lab)continue;const plays=artistYearPlays.get(y+"|"+a.id)||0;if(plays)rows.push({name:a.name,lab:l,plays})}rows.sort((a,b)=>b.plays-a.plays);table(["Artist","Label","Plays","Record equivalents (10k plays)","Gross revenue share"],rows.slice(0,250).map(a=>{const c=cfg[a.lab],r=c.rev===null?null:a.plays/10000*yearRate(c.rev,c.revGrowth||0,y),share=r===null||c.artistShare===null?null:r*c.artistShare;return "<tr><td>"+esc(a.name)+"</td><td>"+a.lab+"</td><td>"+num(a.plays)+"</td><td>"+(a.plays/10000).toFixed(2)+"</td><td>"+(share===null?"Rate needed":money(share))+"</td></tr>"}).join(""));$("main").querySelector("h2").textContent="Artist performance · top 250"};
+function selectedRows(){const y=$('#year').value,lab=$('#label').value;return annual.filter(x=>(y==='all'||x.year===Number(y))&&(lab==='all'||x.label===lab))}
+function table(headers,rows){return '<div class="table-wrap"><table><thead><tr>'+headers.map(x=>'<th>'+x+'</th>').join('')+'</tr></thead><tbody>'+rows+'</tbody></table></div>'}
+function summary(rows){const plays=rows.reduce((s,x)=>s+x.plays,0),units=rows.reduce((s,x)=>s+x.units,0),revenue=rows.reduce((s,x)=>s+x.grossRevenue,0),expense=rows.reduce((s,x)=>s+x.totalExpense,0);$('#summary').innerHTML=[['Listening plays',num(plays)],['Sales units',num(units)],['Gross revenue',money(revenue)],['Total expenses',money(expense)]].map(([k,v])=>'<article class="stat"><small>'+k+'</small><div class="value">'+v+'</div></article>').join('')}
+function drawAnnual(rows){$('#main h2').textContent='Annual label performance';const body=rows.sort((a,b)=>a.year-b.year||a.label.localeCompare(b.label)).map(x=>'<tr><td>'+x.year+'</td><td><b>'+x.label+'</b></td><td>'+num(x.plays)+'</td><td>'+num(x.units)+'</td><td>'+money(x.grossRevenue)+'</td><td>'+money(x.totalExpense)+'</td><td>'+money(x.labelCost)+'</td><td>'+money(x.artistCost)+'</td><td class="'+(x.labelProfit>=0?'good':'bad')+'">'+money(x.labelProfit)+'</td></tr>').join('');$('#table').innerHTML=table(['Year','Label','Plays','Sales units','Gross revenue','Total expenses','Label pays (70%)','Artist pays (30%)','Label net'],body)}
+function drawExpenses(rows){$('#main h2').textContent='Expense breakdown';const body=rows.sort((a,b)=>a.year-b.year||a.label.localeCompare(b.label)).map(x=>'<tr><td>'+x.year+'</td><td>'+x.label+'</td><td>'+money(x.songExpense)+'</td><td>'+money(x.artistFixedExpense)+'</td><td>'+money(x.netFee)+'</td><td><b>'+money(x.totalExpense)+'</b></td><td>'+money(x.labelCost)+'</td><td>'+money(x.artistCost)+'</td><td class="warn">'+(x.flags.join('; ')||'Configured')+'</td></tr>').join('');$('#table').innerHTML=table(['Year','Label','Song releases','Artist annual fees','Net revenue fee','Total expense','Label 70%','Artist 30%','Model status'],body)}
+function drawArtists(){const y=$('#year').value,lab=$('#label').value;const rows=artistAnnual.filter(a=>(y==='all'||a.year===Number(y))&&(lab==='all'||a.label===lab)).slice().sort((a,b)=>b.grossRevenue-a.grossRevenue);$('#main h2').textContent='Artist earnings';$('#table').innerHTML=table(['Year','Artist','Label','Plays','Sales units credited','Tracks','Gross play revenue','Artist expense (30%)','Artist balance'],rows.slice(0,500).map(a=>'<tr><td>'+a.year+'</td><td><b>'+esc(a.name)+'</b></td><td>'+esc(a.label)+'</td><td>'+num(a.plays)+'</td><td>'+num(a.units)+'</td><td>'+num(a.tracks.size)+'</td><td>'+money(a.grossRevenue)+'</td><td>'+money(a.artistExpense)+'</td><td>'+money(a.artistNet)+'</td></tr>').join(''))}
+function drawMethod(){ $('#main h2').textContent='Method & assumptions';$('#table').innerHTML='<div class="note"><b>Confirmed financial rules</b><ul><li>Play revenue: $10,000 per play. Plays are not sales units.</li><li>Song sales units: weekly chart plays × 50,000 + rank points × 500.</li><li>Rank points: #1 = 100, #2 = 98, #100 = 1.</li><li>Shared expenses: 70% paid by the label and 30% by the artist.</li><li>Columbia: $350 per song released in the year, increasing 10% annually from 2018.</li><li>Columbia: $5,000 per artist per year, increasing by $1,000 every two years.</li><li>Columbia: 6% of net revenue in 2018, increasing by 2 percentage points annually.</li></ul><b>Important:</b> Other labels are shown for listening and revenue, but their expense rules are not invented. Artist sales units are credited to each listed credited artist; label totals count each track once.</div>'}
+function render(){const rows=selectedRows();summary(rows);const view=$('#view').value;if(view==='artists'||activeTab==='artists')drawArtists();else if(view==='rules'||activeTab==='method')drawMethod();else if(activeTab==='expenses')drawExpenses(rows);else drawAnnual(rows);const notes=$('#notes');if(notes)notes.innerHTML='Source: dedicated vault/label-review-data.json. '+num(data.source_events||0)+' indexed listening events. Generated '+esc(data.generated_at||'')+'. Data loads independently of the full Music Vault.'}
+async function init(){const status=$('#status');try{status.textContent='Loading financial data…';const response=await fetch('vault/label-review-data.json?v='+encodeURIComponent(document.lastModified||'1'),{cache:'no-store'});if(!response.ok)throw new Error('Financial data file returned HTTP '+response.status);data=await response.json();if(!data.track_meta||!Array.isArray(data.annual_track_plays)||!Array.isArray(data.weekly_track_plays))throw new Error('The dedicated financial data file is incomplete.');build();$('#year').innerHTML='<option value="all">All years</option>'+YEARS.map(y=>'<option value="'+y+'">'+y+'</option>').join('');$('#year').value='all';status.textContent=num(data.source_events||0)+' listening events · dedicated financial data';render()}catch(e){status.textContent='Financial data unavailable';$('#table').innerHTML='<tr><td class="bad">'+esc(e.message)+'</td></tr>';$('#notes').textContent='Check that vault/label-review-data.json was generated successfully.';console.error(e)}}
+document.querySelectorAll('[data-tab]').forEach(b=>b.addEventListener('click',()=>{activeTab=b.dataset.tab;document.querySelectorAll('[data-tab]').forEach(x=>x.classList.toggle('active',x===b));render()}));
+$('#year').addEventListener('change',render);$('#label').addEventListener('change',render);$('#view').addEventListener('change',()=>{activeTab='annual';document.querySelectorAll('[data-tab]').forEach(x=>x.classList.toggle('active',x.dataset.tab==='annual'));render()});init();
+})();
