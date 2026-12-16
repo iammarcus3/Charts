@@ -25,7 +25,7 @@ function calc(){
  // Net-revenue percentage is applied after gross revenue is calculated.
  const recordEquiv=d.plays/10000; // working assumption requested as 10,000 plays per record-equivalent
  const revenue=c.rev===null?null:recordEquiv*yearRate(c.rev,c.revGrowth||0,y);
- if(revenue!==null&&c.net)netFee=revenue*yearRate(c.net,c.netStep||0,y);
+ if(revenue!==null&&c.net)netFee=revenue*(c.netStep?c.net+(y-2018)*c.netStep:c.net);
  const shared=songCost+artistCost+weeklyCost+playCost+netFee, labelExpense=shared*.70,artistExpense=shared*.30;
  const artistRevenue=revenue===null?null:revenue*(c.artistShare??0),labelRevenue=revenue===null?null:revenue-artistRevenue;
  annual.push({y,lab,plays:d.plays,songs:songCount,artists:artistCount,songCost,artistCost,weeklyCost,playCost,netFee,shared,labelExpense,artistExpense,revenue,labelRevenue,artistRevenue,profit:revenue===null?null:labelRevenue-labelExpense});
