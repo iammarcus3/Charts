@@ -40,6 +40,7 @@ def main():
         ids = track.get("credited_artist_ids") or track.get("artist_ids") or []
         if not isinstance(ids, list):
             ids = [ids]
+        ids = [x.get("id") or x.get("artist_id") or x.get("artistId") if isinstance(x, dict) else x for x in ids]
         primary = track.get("primary_artist_id")
         if primary and primary not in ids:
             ids.insert(0, primary)
