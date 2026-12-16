@@ -35,6 +35,14 @@ def timestamp(value):
 def main():
     tracks = load_map(VAULT / "tracks.json")
     artists = load_map(VAULT / "artists.json")
+    # Artist labels live in the central assignment file, not artists.json.
+    # Keep that source of truth intact and apply it to every track's lead artist.
+    label_source = json.loads((VAULT / "artist_labels.json").read_text(encoding="utf-8"))
+    artist_labels = {
+        str(row["id"]): str(row["record_label"])
+        for row in label_source.get("artists", [])
+        if row.get("id") and row.get("record_label") in {"Columbia", "Republic", "Sony", "Parkwood", "Epic", "Atlantic"}
+    }
     meta = {}
     for tid, track in tracks.items():
         ids = track.get("credited_artist_ids") or track.get("artist_ids") or []
@@ -46,8 +54,10 @@ def main():
             ids.insert(0, primary)
         ids = list(dict.fromkeys(str(x) for x in ids if x))
         lead = artists.get(ids[0], {}) if ids else {}
-        label = str(lead.get("label") or lead.get("record_label") or lead.get("label_name") or lead.get("recordLabel") or "").strip()
-        label = next((name for name in ("Columbia","Republic","Sony","Parkwood","Epic","Atlantic") if name.casefold() == label.casefold()), None)
+        label = artist_labels.get(ids[0]) if ids else None
+        if not label:
+            raw_label = str(lead.get("label") or lead.get("record_label") or lead.get("label_name") or lead.get("recordLabel") or "").strip()
+            label = next((name for name in ("Columbia","Republic","Sony","Parkwood","Epic","Atlantic") if name.casefold() == raw_label.casefold()), None)
         release = timestamp(track.get("release_date") or track.get("releaseDate") or track.get("first_release_date"))
         meta[tid] = {"artist_ids": ids, "label": label, "release_year": release.year if release else None}
     annual = defaultdict(int)
@@ -79,7 +89,7 @@ def main():
         "generated_at": datetime.now(timezone.utc).isoformat(),
         "source_events": valid,
         "track_meta": meta,
-        "artist_meta": {aid: {"name": a.get("name") or "Unknown artist", "label": next((n for n in ("Columbia","Republic","Sony","Parkwood","Epic","Atlantic") if n.casefold() == str(a.get("label") or a.get("record_label") or a.get("label_name") or a.get("recordLabel") or "").strip().casefold()), None)} for aid, a in artists.items()},
+        "artist_meta": {aid: {"name": a.get("name") or "Unknown artist", "label": artist_labels.get(aid) or next((n for n in ("Columbia","Republic","Sony","Parkwood","Epic","Atlantic") if n.casefold() == str(a.get("label") or a.get("record_label") or a.get("label_name") or a.get("recordLabel") or "").strip().casefold()), None)} for aid, a in artists.items()},
         "annual_track_plays": [{"year": y, "track_id": tid, "plays": count} for (y, tid), count in annual.items()],
         "weekly_track_plays": [{"year": y, "week": w, "track_id": tid, "plays": count} for (y, w, tid), count in weekly.items()]
     }, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
