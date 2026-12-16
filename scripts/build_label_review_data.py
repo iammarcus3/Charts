@@ -87,3 +87,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+# Refresh trigger: compact Label Review data builder is wired into its own workflow.
