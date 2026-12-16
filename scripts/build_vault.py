@@ -367,6 +367,8 @@ def build() -> dict[str, Any]:
                 all_albums[album_id] = album
             else:
                 existing = all_albums[album_id]
+                if album.get("release_date") and not existing.get("release_date"):
+                    existing["release_date"] = album["release_date"]
                 for track_id in album.get("track_ids", []):
                     if track_id not in existing.setdefault("track_ids", []):
                         existing["track_ids"].append(track_id)
@@ -380,6 +382,8 @@ def build() -> dict[str, Any]:
                 all_tracks[track_id] = track
             else:
                 existing = all_tracks[track_id]
+                if track.get("release_date") and not existing.get("release_date"):
+                    existing["release_date"] = track["release_date"]
                 for album_id in track.get("album_ids", []):
                     if album_id not in existing.setdefault("album_ids", []):
                         existing["album_ids"].append(album_id)
