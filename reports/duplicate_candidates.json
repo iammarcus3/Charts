@@ -61,6 +61,16 @@
   },
   {
     "entity_type": "track",
+    "artist_id": "4755fa612c1df590ea00f394",
+    "track_a_id": "d218f9cc183d4ace9414b866",
+    "track_a_title": "I Am the Stripclub",
+    "track_b_id": "95a74ad7054cd4e27ba6cd8a",
+    "track_b_title": "Iam The Stripclub",
+    "similarity": 0.9714,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
     "artist_id": "cbea42a0b5f6a4e98734c393",
     "track_a_id": "4afe82df5468976ac585d158",
     "track_a_title": "Istraight Le Ndaba",
@@ -161,6 +171,16 @@
   },
   {
     "entity_type": "track",
+    "artist_id": "441eecdd2bd60095fa5272ce",
+    "track_a_id": "23c4b917893507325e008718",
+    "track_a_title": "Simple Things",
+    "track_b_id": "b07346e141d5b8391e10b5f9",
+    "track_b_title": "Simplethings",
+    "similarity": 0.96,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
     "artist_id": "d338b01e1ba04c32e08a7ad7",
     "track_a_id": "89d75263a9d0b372e5019c08",
     "track_a_title": "Soul Provide",
@@ -177,6 +197,16 @@
     "track_b_id": "e67a06ea82302c5ecb841601",
     "track_b_title": "Soweto Groove",
     "similarity": 0.96,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "90d00738875f0f905bf5e4a3",
+    "track_a_id": "b294c9116f1569289c85722c",
+    "track_a_title": "Child's Play",
+    "track_b_id": "8b115ebf6016823f3309f6a6",
+    "track_b_title": "Childs Play",
+    "similarity": 0.9565,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
   {
@@ -231,11 +261,21 @@
   },
   {
     "entity_type": "track",
-    "artist_id": "dfe5088f11daffb54ad56ae9",
-    "track_a_id": "2bc884635e848689c7d35eaf",
-    "track_a_title": "I Need a Girl (Pt. 1)",
-    "track_b_id": "f8b711f9e9bc8c855a561f96",
-    "track_b_title": "I Need a Girl (Pt. 2)",
+    "artist_id": "3b680d31f65f0dce7f65ed21",
+    "track_a_id": "e8bd4173c5c6fb518863f91e",
+    "track_a_title": "I Have Learned To Respect The Power Of Love",
+    "track_b_id": "129ef3aad1f64c0d7464accc",
+    "track_b_title": "I Have Learned To Respect The Power Of Love - Edit",
+    "similarity": 0.9451,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "bf2e51e0ef29f405495dd012",
+    "track_a_id": "233b6c1b051ccf681394d839",
+    "track_a_title": "Confessions Part II",
+    "track_b_id": "5f978f1b0944617c19f7ce58",
+    "track_b_title": "Confessions, Pt. II",
     "similarity": 0.9444,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
@@ -245,6 +285,16 @@
     "track_a_id": "7fb63d411d91492751075c8d",
     "track_a_title": "I Need a Girl (Pt. 1)",
     "track_b_id": "a0dcb9012058f82197c8f80c",
+    "track_b_title": "I Need a Girl (Pt. 2)",
+    "similarity": 0.9444,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "dfe5088f11daffb54ad56ae9",
+    "track_a_id": "2bc884635e848689c7d35eaf",
+    "track_a_title": "I Need a Girl (Pt. 1)",
+    "track_b_id": "f8b711f9e9bc8c855a561f96",
     "track_b_title": "I Need a Girl (Pt. 2)",
     "similarity": 0.9444,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
@@ -341,6 +391,16 @@
   },
   {
     "entity_type": "track",
+    "artist_id": "2fc8ae64f34795cde74ada7e",
+    "track_a_id": "9f2a478025418c9886510173",
+    "track_a_title": "Thank God I Found You - Make It Last Remix",
+    "track_b_id": "056a715a9cc543eefac9e0b3",
+    "track_b_title": "Thank God I Found You - Make It Last Remix Edit",
+    "similarity": 0.9412,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
     "artist_id": "625e64bb0ef497b3435a7ebd",
     "track_a_id": "a7a58a76b4bb0fadf7126902",
     "track_a_title": "Where Are You Noe",
@@ -355,7 +415,7 @@
     "track_a_id": "d7c5b3e626b20d81c6f1e7da",
     "track_a_title": "That's the Way Love Is (Underground Mix)",
     "track_b_id": "79efc27de2feb8ab082fc2f9",
-    "track_b_title": "That's The Way Love Is - Underground Mix; Edit",
+    "track_b_title": "That's the Way Love Is - Underground Mix; Edit",
     "similarity": 0.9383,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
@@ -365,7 +425,7 @@
     "track_a_id": "84d941c97ab999960366b753",
     "track_a_title": "Pills and Potions",
     "track_b_id": "485c04da01cd856131f542bc",
-    "track_b_title": "Pills n Potions",
+    "track_b_title": "Pills N Potions",
     "similarity": 0.9375,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
@@ -395,7 +455,7 @@
     "track_a_id": "8cc84cc708575938b8608bea",
     "track_a_title": "Whatchulookinat (A.K.A. Backing Vox Up)",
     "track_b_id": "f6a88b543c9e687604a21e17",
-    "track_b_title": "Whatchulookinat (Main (A.K.A. Backing Vox Up))",
+    "track_b_title": "Whatchulookinat - Main (A.K.A. Backing Vox Up)",
     "similarity": 0.9351,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
@@ -431,6 +491,16 @@
   },
   {
     "entity_type": "track",
+    "artist_id": "2c30c975ab864593a18cbe65",
+    "track_a_id": "6eb696e70fd270898fd98be4",
+    "track_a_title": "Siponono",
+    "track_b_id": "b2f68f33a96c8e85672f584f",
+    "track_b_title": "Sponono",
+    "similarity": 0.9333,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
     "artist_id": "625e64bb0ef497b3435a7ebd",
     "track_a_id": "7eb15aa5c9e17d13b6170f9a",
     "track_a_title": "Slo Love",
@@ -445,7 +515,7 @@
     "track_a_id": "e3a706656d8cce9b205cd42c",
     "track_a_title": "The Birds Part 1",
     "track_b_id": "d60131e0f87c8037cfb85b17",
-    "track_b_title": "The Birds, Pt. 1",
+    "track_b_title": "The Birds Pt. 1",
     "similarity": 0.9333,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
@@ -455,7 +525,7 @@
     "track_a_id": "b4aedd292fa3665d9fe9e612",
     "track_a_title": "The Birds Part 2",
     "track_b_id": "5adeb1d27005fa58fe45283f",
-    "track_b_title": "The Birds, Pt. 2",
+    "track_b_title": "The Birds Pt. 2",
     "similarity": 0.9333,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
@@ -471,11 +541,21 @@
   },
   {
     "entity_type": "track",
+    "artist_id": "55dff6000cac58d014a134c8",
+    "track_a_id": "fbeba909ed9549ef779452bb",
+    "track_a_title": "Notorious Thugs - 2007 Remaster",
+    "track_b_id": "799464e8e83ec1cdd0239537",
+    "track_b_title": "Notorious Thugs - 2014 Remaster",
+    "similarity": 0.931,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
     "artist_id": "f2ecd660a31b873f0547540a",
     "track_a_id": "d60131e0f87c8037cfb85b17",
-    "track_a_title": "The Birds, Pt. 1",
+    "track_a_title": "The Birds Pt. 1",
     "track_b_id": "5adeb1d27005fa58fe45283f",
-    "track_b_title": "The Birds, Pt. 2",
+    "track_b_title": "The Birds Pt. 2",
     "similarity": 0.9286,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
@@ -496,6 +576,16 @@
     "track_a_title": "Funk 55",
     "track_b_id": "3e0e45e3fafa5bd9f85051ad",
     "track_b_title": "Funk55",
+    "similarity": 0.9231,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "0f82792eefe3cbf090481849",
+    "track_a_id": "ddad6f2ff0805412a4d3b273",
+    "track_a_title": "Human Nature",
+    "track_b_id": "feb84aaac967c66cf61bce2d",
+    "track_b_title": "Human Nature 7\"",
     "similarity": 0.9231,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
@@ -575,7 +665,7 @@
     "track_a_id": "ef6d0c9af0e8b6d55e580593",
     "track_a_title": "If It's Lovin' That You Want",
     "track_b_id": "150cbe52e08d17c943e5419e",
-    "track_b_title": "If It's Lovin That You Want, Pt. 2",
+    "track_b_title": "If It's Lovin' That You Want - Pt. 2",
     "similarity": 0.9153,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
@@ -651,6 +741,16 @@
   },
   {
     "entity_type": "track",
+    "artist_id": "9c505eb8455ad5c81e6f0a15",
+    "track_a_id": "e3a187885f10c29bf6d579e1",
+    "track_a_title": "I Didn't Know I Was Looking for Love - 2013 Remaster",
+    "track_b_id": "ec4eaccb86bf470ed2071d40",
+    "track_b_title": "I Didn't Know I Was Looking for Love - Home Demo / 2013 Remaster",
+    "similarity": 0.9091,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
     "artist_id": "b67e5327d82522f749db2ecb",
     "track_a_id": "1f79564cbc6e00726bf8468e",
     "track_a_title": "Mngani Wami",
@@ -691,9 +791,39 @@
   },
   {
     "entity_type": "track",
+    "artist_id": "625e64bb0ef497b3435a7ebd",
+    "track_a_id": "69f0223b911fc7c76652abf2",
+    "track_a_title": "Love Part 2",
+    "track_b_id": "344b512b8b07abfb16a35a23",
+    "track_b_title": "Love, Pt. 2",
+    "similarity": 0.9,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "a81a5972cae14f371939064b",
+    "track_a_id": "9d489d2b4e7b16ddd1ca301b",
+    "track_a_title": "4 Seasons Of Loneliness",
+    "track_b_id": "eec34add38d95ce3e5aca2fe",
+    "track_b_title": "Four Seasons Of Loneliness",
+    "similarity": 0.898,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "2aad910689433872264901c8",
+    "track_a_id": "65def7416d1c06aa613d3cc9",
+    "track_a_title": "Only Girl (In The World) - The Bimbo Jones Club",
+    "track_b_id": "1377606d28c34c2f8b40ab35",
+    "track_b_title": "Only Girl (In The World) - The Bimbo Jones Radio",
+    "similarity": 0.8966,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
     "artist_id": "1a450a4e6b6c93c52afe120b",
     "track_a_id": "5fa3cbbbe89b0839f2360793",
-    "track_a_title": "Same Ole Love (365 Days A Week)",
+    "track_a_title": "Same Ole Love (365 Days a Week)",
     "track_b_id": "ddeffa5c4cf009fa5a94464a",
     "track_b_title": "Same Ole Love (365 Days a Year)",
     "similarity": 0.8966,
@@ -707,6 +837,26 @@
     "track_b_id": "f47912d1871368ef75aa9a53",
     "track_b_title": "It Feels So Good (Sonique vs. Ramiro) [Damon Hess Deep House Mix]",
     "similarity": 0.8947,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "2a003a22ab84c2061e0783ab",
+    "track_a_id": "20490da5a94b6d00264fe618",
+    "track_a_title": "Rest of the Night",
+    "track_b_id": "f9659c8367b0057dda5ebab0",
+    "track_b_title": "The Rest of the Night",
+    "similarity": 0.8947,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "2fc8ae64f34795cde74ada7e",
+    "track_a_id": "b74f728a136f5ef72e605206",
+    "track_a_title": "Everything Fades Away",
+    "track_b_id": "e7c1734db6c96b118ff4c7e7",
+    "track_b_title": "Everything Fades Away - 1993",
+    "similarity": 0.8936,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
   {
@@ -765,7 +915,7 @@
     "track_a_id": "4f0f321ee1e7b6b7d66bc909",
     "track_a_title": "We Might Even Be Falling In Love (Duet)",
     "track_b_id": "e6421d205d6f8d48d56399b5",
-    "track_b_title": "We Might Even Be Falling in Love (Interlude)",
+    "track_b_title": "We Might Even Be Falling In Love (Interlude)",
     "similarity": 0.8861,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
@@ -795,7 +945,7 @@
     "track_a_id": "44d92fc8f8b1eb04994edbeb",
     "track_a_title": "Too Little Too Late",
     "track_b_id": "5b2da363d6fec0b09eff4f32",
-    "track_b_title": "Too Little Too Late (2018)",
+    "track_b_title": "Too Little Too Late - 2018",
     "similarity": 0.8837,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
@@ -931,12 +1081,32 @@
   },
   {
     "entity_type": "track",
+    "artist_id": "9ea84a1a4e163cdc15c716e7",
+    "track_a_id": "88f96a187fb05dd21c77de90",
+    "track_a_title": "Bring Me Your Cup",
+    "track_b_id": "43770d9f8cdcefc7015af41d",
+    "track_b_title": "Bring Me Your Cup - Edit",
+    "similarity": 0.8718,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
     "artist_id": "e104b5bcd743dee3aa26f67e",
     "track_a_id": "33f3ad3bb05112dc3c2882f6",
     "track_a_title": "Don't Mess With M",
     "track_b_id": "c2ca5d96bb58016d8ac82cdf",
     "track_b_title": "Don't Mess With My Man",
     "similarity": 0.8718,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "61d4861e9764f699ba10fdbe",
+    "track_a_id": "cf2d3fabb825806dd0c96f65",
+    "track_a_title": "Girlfriend",
+    "track_b_id": "97eae7a510dc6710399aa9a3",
+    "track_b_title": "Go Girlfriend",
+    "similarity": 0.8696,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
   {
@@ -955,7 +1125,7 @@
     "track_a_id": "e3a706656d8cce9b205cd42c",
     "track_a_title": "The Birds Part 1",
     "track_b_id": "5adeb1d27005fa58fe45283f",
-    "track_b_title": "The Birds, Pt. 2",
+    "track_b_title": "The Birds Pt. 2",
     "similarity": 0.8667,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
@@ -965,7 +1135,7 @@
     "track_a_id": "b4aedd292fa3665d9fe9e612",
     "track_a_title": "The Birds Part 2",
     "track_b_id": "d60131e0f87c8037cfb85b17",
-    "track_b_title": "The Birds, Pt. 1",
+    "track_b_title": "The Birds Pt. 1",
     "similarity": 0.8667,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
@@ -983,7 +1153,7 @@
     "entity_type": "track",
     "artist_id": "2fc8ae64f34795cde74ada7e",
     "track_a_id": "554d316864fa104b1fc4c87a",
-    "track_a_title": "Against All Odds (Take a Look at Me Now)",
+    "track_a_title": "Against All Odds (Take A Look At Me Now)",
     "track_b_id": "260017b6892af49ed4d7989f",
     "track_b_title": "Against All Odds (Take A Look at Me Now) - Mariah Only",
     "similarity": 0.8636,
@@ -1007,6 +1177,16 @@
     "track_b_id": "63b2a1d509b54cbe9d18f8b6",
     "track_b_title": "Love the Way You Lie, Pt. 2",
     "similarity": 0.8621,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "e4d707f05fbda2e7adb5011a",
+    "track_a_id": "c2230097e988c3661a07ac02",
+    "track_a_title": "Bug a Boo (H-Town Screwed Mix)",
+    "track_b_id": "75f75621b7a3eabd97e99ec7",
+    "track_b_title": "Bug A Boo (H-town Screwed Mix) - #1's Edit",
+    "similarity": 0.8615,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
   {
@@ -1051,6 +1231,16 @@
   },
   {
     "entity_type": "track",
+    "artist_id": "f6e0a45440a790e7ff61ad04",
+    "track_a_id": "eb5b86792fdcd061d95d48f4",
+    "track_a_title": "Into the Groove",
+    "track_b_id": "fa3608d3913cd0bc96016dce",
+    "track_b_title": "Into the Groove - Edit",
+    "similarity": 0.8571,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
     "artist_id": "b33b1f497a357cc869bb6598",
     "track_a_id": "1526e57eaa7805fd4a8f3b00",
     "track_a_title": "My Sh*t",
@@ -1073,9 +1263,9 @@
     "entity_type": "track",
     "artist_id": "a2f25fe6e99bb2228b2f241f",
     "track_a_id": "79efc27de2feb8ab082fc2f9",
-    "track_a_title": "That's The Way Love Is - Underground Mix; Edit",
+    "track_a_title": "That's the Way Love Is - Underground Mix; Edit",
     "track_b_id": "e8b477159ea78179cda6d689",
-    "track_b_title": "That's The Way Love Is [Underground Mix-Extended Version",
+    "track_b_title": "That's The Way Love Is - Underground Mix-Extended Version",
     "similarity": 0.8571,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
@@ -1111,12 +1301,42 @@
   },
   {
     "entity_type": "track",
+    "artist_id": "da87aaeffa775bcf3a66b3f2",
+    "track_a_id": "f236887903f1e4628d120414",
+    "track_a_title": "Bye Bye Baby (Taylor’s Version) (From The Vault)",
+    "track_b_id": "342735e6c6a1c6019f9653be",
+    "track_b_title": "We Were Happy (Taylor’s Version) (From The Vault)",
+    "similarity": 0.8539,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "6b76df05a3162eef469bbf5a",
+    "track_a_id": "f7a902567fe73e2df45c93f7",
+    "track_a_title": "Can You Feel The Love Tonight",
+    "track_b_id": "4ca5f773556160ef87416b99",
+    "track_b_title": "Can You Feel the Love Tonight - End Title",
+    "similarity": 0.8529,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
     "artist_id": "dc1381331fff8e9d6e358464",
     "track_a_id": "e43b0399276673c241d1cb95",
     "track_a_title": "What Goes Around...Comes Around",
     "track_b_id": "be9210a8743c68301e0e28d4",
     "track_b_title": "What Goes Around.../...Comes Around (Interlude)",
     "similarity": 0.8529,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "f76f7e2e4806d23798acd6ec",
+    "track_a_id": "29bb8435e35d678e070fb1c6",
+    "track_a_title": "I'm Ready - MTV Unplugged",
+    "track_b_id": "498764ff52e1acb09e986736",
+    "track_b_title": "I'm Ready - MTV Unplugged Version",
+    "similarity": 0.8519,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
   {
@@ -1135,7 +1355,7 @@
     "track_a_id": "4e2be40a97f902e1b9bce6a7",
     "track_a_title": "Love In This Club",
     "track_b_id": "72a2dce5948750e6d820d69e",
-    "track_b_title": "Love In This Club, Pt. II",
+    "track_b_title": "Love in This Club, Pt. II",
     "similarity": 0.85,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
@@ -1165,8 +1385,28 @@
     "track_a_id": "7c2f7541d828ef51067bba79",
     "track_a_title": "03. what if a women",
     "track_b_id": "50515e68634482e114349092",
-    "track_b_title": "What If a Woman",
+    "track_b_title": "What If A Woman",
     "similarity": 0.8485,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "d62d8461364625e462df0305",
+    "track_a_id": "d83123b6dd005ce45a924c37",
+    "track_a_title": "I'll Give All My Love to You",
+    "track_b_id": "5611b638923b72cf1005d3a9",
+    "track_b_title": "Interlude (I'll Give All My Love to You)",
+    "similarity": 0.8485,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "1befe23ef65a75268ff359b4",
+    "track_a_id": "779662cf8a8240830b85aa2c",
+    "track_a_title": "Return of the Mack - C&J Extended Mix",
+    "track_b_id": "c9f4918c006572eeaa141882",
+    "track_b_title": "Return Of The Mack - C&j X-Tended Radio Edit",
+    "similarity": 0.8471,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
   {
@@ -1185,7 +1425,7 @@
     "track_a_id": "13a69456e9cb65816b8d4403",
     "track_a_title": "The Air That I Breathe",
     "track_b_id": "d08e4b879a452c6d4f876044",
-    "track_b_title": "The Air That I Breathe (Reprise)",
+    "track_b_title": "The Air That I Breathe - Reprise",
     "similarity": 0.8462,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
@@ -1315,7 +1555,7 @@
     "track_a_id": "24ca4b359f33b1e05cc80dff",
     "track_a_title": "Slipping Away",
     "track_b_id": "6c16ad2bcd48fd1146d0830a",
-    "track_b_title": "Slipping Away (1996)",
+    "track_b_title": "Slipping Away - 1996",
     "similarity": 0.8387,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
@@ -1365,7 +1605,7 @@
     "track_a_id": "cc610a88de60708aa530a6ea",
     "track_a_title": "Best I Ever Had",
     "track_b_id": "fb825709b7c8ae78d3d5f0bb",
-    "track_b_title": "Best I Ever Had remix",
+    "track_b_title": "Best I Ever Had Remix",
     "similarity": 0.8333,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
@@ -1451,6 +1691,16 @@
   },
   {
     "entity_type": "track",
+    "artist_id": "eaffd105e0b74129eef29ff7",
+    "track_a_id": "cb849195d33692383d7fdbf8",
+    "track_a_title": "Cold Hearted",
+    "track_b_id": "7e7a244a8bd98382f0297b66",
+    "track_b_title": "Cold Hearted - Edit",
+    "similarity": 0.8276,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
     "artist_id": "55dff6000cac58d014a134c8",
     "track_a_id": "6ab3dcfa5ee2d6418bb9e41f",
     "track_a_title": "Notorious B.I.G. - 2005 Remaster",
@@ -1461,11 +1711,31 @@
   },
   {
     "entity_type": "track",
+    "artist_id": "8e45d8070bade46acc77adad",
+    "track_a_id": "713c0d2f6edeaf63eb0d9b02",
+    "track_a_title": "Trade It All",
+    "track_b_id": "1783e727bd34843a46faf855",
+    "track_b_title": "Trade It All, Pt. 2",
+    "similarity": 0.8276,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
     "artist_id": "b3c69b4f09f08ba9697e868a",
     "track_a_id": "0d25636fb2ceb75e4a298072",
     "track_a_title": "Anything at All - Original Mix",
     "track_b_id": "aa0774e35647b048cc9745b6",
     "track_b_title": "Anything at All - Original Radio Edit",
+    "similarity": 0.8254,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "2fc8ae64f34795cde74ada7e",
+    "track_a_id": "9b443ef804d42132ffaedabb",
+    "track_a_title": "Emotions - Live at the Tokyo Dome",
+    "track_b_id": "76414e25fb974568b04c8bec",
+    "track_b_title": "Open Arms - Live at the Tokyo Dome",
     "similarity": 0.8254,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
@@ -1501,6 +1771,16 @@
   },
   {
     "entity_type": "track",
+    "artist_id": "2fc8ae64f34795cde74ada7e",
+    "track_a_id": "6ec1d1dc9183a590738482a4",
+    "track_a_title": "Vulnerability (Interlude)",
+    "track_b_id": "4f875f30dedf49e629bc84ef",
+    "track_b_title": "Vulnerability (Interlude) [Interlude]",
+    "similarity": 0.8214,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
     "artist_id": "55dff6000cac58d014a134c8",
     "track_a_id": "c08c66648fd3297bce62e275",
     "track_a_title": "Another - 2014 Remaster",
@@ -1515,8 +1795,18 @@
     "track_a_id": "d7c5b3e626b20d81c6f1e7da",
     "track_a_title": "That's the Way Love Is (Underground Mix)",
     "track_b_id": "e8b477159ea78179cda6d689",
-    "track_b_title": "That's The Way Love Is [Underground Mix-Extended Version",
+    "track_b_title": "That's The Way Love Is - Underground Mix-Extended Version",
     "similarity": 0.8172,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "55dff6000cac58d014a134c8",
+    "track_a_id": "b04f4bb252d3e8138c479db5",
+    "track_a_title": "One More Chance - 2005 Remaster",
+    "track_b_id": "21ec4e876d95b8543a0061a2",
+    "track_b_title": "One More Chance / Stay with Me - 2005 Remaster",
+    "similarity": 0.8169,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
   {
@@ -1551,6 +1841,16 @@
   },
   {
     "entity_type": "track",
+    "artist_id": "da87aaeffa775bcf3a66b3f2",
+    "track_a_id": "a731927ad2faad53d5405ab5",
+    "track_a_title": "Don’t You (Taylor’s Version) (From The Vault)",
+    "track_b_id": "342735e6c6a1c6019f9653be",
+    "track_b_title": "We Were Happy (Taylor’s Version) (From The Vault)",
+    "similarity": 0.814,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
     "artist_id": "3b89c1f0aa323761dae6bdcd",
     "track_a_id": "07e84eea6634d141eda136f1",
     "track_a_title": "Business & Personal (first half)",
@@ -1561,11 +1861,21 @@
   },
   {
     "entity_type": "track",
+    "artist_id": "3b680d31f65f0dce7f65ed21",
+    "track_a_id": "077be9cf41f394c98374c35e",
+    "track_a_title": "Something In The Way (You Make Me Feel)",
+    "track_b_id": "3b5c9c123790be5a0ae2db9f",
+    "track_b_title": "Something In The Way (You Make Me Feel) - Extended Version",
+    "similarity": 0.8132,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
     "artist_id": "61d4861e9764f699ba10fdbe",
     "track_a_id": "b00a22d6aa49b5cdda6b0b21",
-    "track_a_title": "Back to Sleep",
+    "track_a_title": "Back To Sleep",
     "track_b_id": "d4c1e932c43d4b5a4cf01772",
-    "track_b_title": "Back To Sleep Remix",
+    "track_b_title": "Back To Sleep REMIX",
     "similarity": 0.8125,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
@@ -1586,6 +1896,16 @@
     "track_a_title": "Come Together",
     "track_b_id": "25e13cb702ca089d51fe628f",
     "track_b_title": "Come Together (Audio)",
+    "similarity": 0.8125,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "d4b4d6c3df118803e75af84b",
+    "track_a_id": "5c1a183bd2619f99f06f07f6",
+    "track_a_title": "Drunk in Love",
+    "track_b_id": "938ae0077bad36a6d1deb79f",
+    "track_b_title": "Drunk in Love Remix",
     "similarity": 0.8125,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
@@ -1641,9 +1961,19 @@
   },
   {
     "entity_type": "track",
+    "artist_id": "da87aaeffa775bcf3a66b3f2",
+    "track_a_id": "a731927ad2faad53d5405ab5",
+    "track_a_title": "Don’t You (Taylor’s Version) (From The Vault)",
+    "track_b_id": "89f291bf2a6f8c62d36c3a1c",
+    "track_b_title": "That’s When (Taylor’s Version) (From The Vault)",
+    "similarity": 0.8095,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
     "artist_id": "2fc8ae64f34795cde74ada7e",
     "track_a_id": "554d316864fa104b1fc4c87a",
-    "track_a_title": "Against All Odds (Take a Look at Me Now)",
+    "track_a_title": "Against All Odds (Take A Look At Me Now)",
     "track_b_id": "83fa903752bed68a97382345",
     "track_b_title": "Against All Odds (Take a Look at Me Now) (Official HD Video)",
     "similarity": 0.8085,
@@ -1657,6 +1987,56 @@
     "track_b_id": "ff78b0d1f252e180339b5e14",
     "track_b_title": "Wrist - www.SongsLover.cc",
     "similarity": 0.8085,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "1d4a0c1668a44fca6549d5b5",
+    "track_a_id": "cdb1e759e2448267f96ef3a1",
+    "track_a_title": "Short Dick Man - Club Mix",
+    "track_b_id": "f7580e297ca025cfb38f06ce",
+    "track_b_title": "Short Dick Man - Radio Mix",
+    "similarity": 0.8085,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "a974b18d41e023f9b56d57a5",
+    "track_a_id": "eab8943ec83d32e99528ee5b",
+    "track_a_title": "Stares And Whispers",
+    "track_b_id": "4900abbd33259e1b75062306",
+    "track_b_title": "Stares & Whispers - Acoustic",
+    "similarity": 0.8085,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "468ea3493336436c63e0a78e",
+    "track_a_id": "7d0a5b84c93c57536cb2a531",
+    "track_a_title": "Don't Disturb This Groove",
+    "track_b_id": "4320645ff5a5630f1219c908",
+    "track_b_title": "Don't Disturb This Groove - Vocal Remix",
+    "similarity": 0.8065,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "2fc8ae64f34795cde74ada7e",
+    "track_a_id": "fe51e51df6a3e135b11bc494",
+    "track_a_title": "Forever - Live at the Tokyo Dome",
+    "track_b_id": "76414e25fb974568b04c8bec",
+    "track_b_title": "Open Arms - Live at the Tokyo Dome",
+    "similarity": 0.8065,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "a0bbfa5623e690c7bba57ffe",
+    "track_a_id": "39b7531dc7935680bfb81b66",
+    "track_a_title": "What's Love Got to Do with It",
+    "track_b_id": "0bb0ab7ac2a556152823d73d",
+    "track_b_title": "What's Love Got to Do with It - 2015 Remaster",
+    "similarity": 0.8056,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
   {
@@ -1685,7 +2065,7 @@
     "track_a_id": "d984b927ba89b7b8932534d7",
     "track_a_title": "Back to Love",
     "track_b_id": "b00a22d6aa49b5cdda6b0b21",
-    "track_b_title": "Back to Sleep",
+    "track_b_title": "Back To Sleep",
     "similarity": 0.8,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
@@ -1715,7 +2095,7 @@
     "track_a_id": "56b93017b37d22f3d0ed26ec",
     "track_a_title": "Count On Me (from \"Waiting to Exhale\" - Original Soundtrack)",
     "track_b_id": "88f472c64899dd67f6014206",
-    "track_b_title": "Exhale (Shoop Shoop) [from \"Waiting to Exhale\" - Original Soundtrack]",
+    "track_b_title": "Exhale (Shoop Shoop) - from \"Waiting to Exhale\" - Original Soundtrack",
     "similarity": 0.8,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
@@ -1731,6 +2111,26 @@
   },
   {
     "entity_type": "track",
+    "artist_id": "d7985c836a35a37fcad71dce",
+    "track_a_id": "2ebc59dfee5f3aaab19ee603",
+    "track_a_title": "Dancewitme - Remastered 2021",
+    "track_b_id": "09f3196d7ac410a49b9802ba",
+    "track_b_title": "Lifetime - Remastered 2021",
+    "similarity": 0.8,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "2fc8ae64f34795cde74ada7e",
+    "track_a_id": "9b443ef804d42132ffaedabb",
+    "track_a_title": "Emotions - Live at the Tokyo Dome",
+    "track_b_id": "5e1c94a0466d720dfe88d0b6",
+    "track_b_title": "Without You - Live at the Tokyo Dome",
+    "similarity": 0.8,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
     "artist_id": "920cbab43b29b716702b3746",
     "track_a_id": "29697ba15a0552f2db055580",
     "track_a_title": "Fly By",
@@ -1741,11 +2141,21 @@
   },
   {
     "entity_type": "track",
+    "artist_id": "0f82792eefe3cbf090481849",
+    "track_a_id": "80055ae94aa90d543f3314db",
+    "track_a_title": "I Just Can't Stop Loving You",
+    "track_b_id": "314364477e916352c8781edb",
+    "track_b_title": "I Just Can't Stop Loving You - 2012 Remaster",
+    "similarity": 0.8,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
     "artist_id": "72b78b5f72c3ba1a0bba5521",
     "track_a_id": "2d823895f70e59d86094ca22",
     "track_a_title": "I Took A Pill In Ibiza",
     "track_b_id": "0441d0789fb0e6849f689e10",
-    "track_b_title": "I Took a Pill in Ibiza - Seeb Remix",
+    "track_b_title": "I Took A Pill In Ibiza - Seeb Remix",
     "similarity": 0.8,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
@@ -1756,6 +2166,16 @@
     "track_a_title": "I Wish You Knew",
     "track_b_id": "3d3610520804b179fc6dd761",
     "track_b_title": "I Wish You Well",
+    "similarity": 0.8,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "93e3b08f7476d15a783c9029",
+    "track_a_id": "3314d3a10e77660cf31e8565",
+    "track_a_title": "I'm N Luv (Wit a Stripper)",
+    "track_b_id": "f97225f6231c3439be7880c6",
+    "track_b_title": "I'm N Luv (Wit A Stripper) 2 - Tha Remix",
     "similarity": 0.8,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
@@ -1823,7 +2243,7 @@
     "entity_type": "track",
     "artist_id": "2aad910689433872264901c8",
     "track_a_id": "a96b00b6216f28847261537c",
-    "track_a_title": "Take a Bow",
+    "track_a_title": "Take A Bow",
     "track_b_id": "afb708ac007fdef9feee5f4b",
     "track_b_title": "Take A Bow (Main)",
     "similarity": 0.8,
@@ -1846,6 +2266,16 @@
     "track_a_title": "Take Me To My Love",
     "track_b_id": "27e9c0aa691ae9d180f08cc2",
     "track_b_title": "Take Me to My Love - Main Mix",
+    "similarity": 0.8,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "da87aaeffa775bcf3a66b3f2",
+    "track_a_id": "89f291bf2a6f8c62d36c3a1c",
+    "track_a_title": "That’s When (Taylor’s Version) (From The Vault)",
+    "track_b_id": "e11ae0ce9fb49a9b3e929a9e",
+    "track_b_title": "You All Over Me (Taylor’s Version) (From The Vault)",
     "similarity": 0.8,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
@@ -1891,12 +2321,32 @@
   },
   {
     "entity_type": "track",
+    "artist_id": "30cb1978632293e84e418369",
+    "track_a_id": "98fd58eb4319a313a39e3633",
+    "track_a_title": "What Is Love",
+    "track_b_id": "cc7deb3f739a8a6b3e1181b2",
+    "track_b_title": "What Is Love - 7\" Mix",
+    "similarity": 0.8,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
     "artist_id": "c6725208e77b113f2f16e9a4",
     "track_a_id": "bca30ebedaeec435a572a7f0",
     "track_a_title": "You Can't Hide (Your Love From Me)",
     "track_b_id": "8f1ad75fa334550f0a0c0272",
     "track_b_title": "You Can't Hide (Your Love From Me) - Original 12\" Mix",
     "similarity": 0.8,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "da87aaeffa775bcf3a66b3f2",
+    "track_a_id": "a731927ad2faad53d5405ab5",
+    "track_a_title": "Don’t You (Taylor’s Version) (From The Vault)",
+    "track_b_id": "e11ae0ce9fb49a9b3e929a9e",
+    "track_b_title": "You All Over Me (Taylor’s Version) (From The Vault)",
+    "similarity": 0.7955,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
   {
@@ -1921,12 +2371,32 @@
   },
   {
     "entity_type": "track",
+    "artist_id": "2fc8ae64f34795cde74ada7e",
+    "track_a_id": "777223e2bf52affbad4d97be",
+    "track_a_title": "One Sweet Day - Live at the Tokyo Dome",
+    "track_b_id": "76414e25fb974568b04c8bec",
+    "track_b_title": "Open Arms - Live at the Tokyo Dome",
+    "similarity": 0.7941,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
     "artist_id": "52a2c160a0104e1b0a9a53d1",
     "track_a_id": "538fbb97909d3bd5ebaf142d",
     "track_a_title": "There's No Me Without You",
     "track_b_id": "196711fd229f0205a3aa891b",
     "track_b_title": "There's No Me Without You - Musicfire.in",
     "similarity": 0.7937,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "55dff6000cac58d014a134c8",
+    "track_a_id": "6ab3dcfa5ee2d6418bb9e41f",
+    "track_a_title": "Notorious B.I.G. - 2005 Remaster",
+    "track_b_id": "799464e8e83ec1cdd0239537",
+    "track_b_title": "Notorious Thugs - 2014 Remaster",
+    "similarity": 0.7931,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
   {
@@ -1941,12 +2411,32 @@
   },
   {
     "entity_type": "track",
+    "artist_id": "625e64bb0ef497b3435a7ebd",
+    "track_a_id": "b3c51ddf6ecbea4dbf78be9e",
+    "track_a_title": "Interlude: Come Back",
+    "track_b_id": "b1df572ac1b4d0405a7b0615",
+    "track_b_title": "Interlude: Come Back Interlude",
+    "similarity": 0.7917,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
     "artist_id": "cf415de795b49e10e5f97436",
     "track_a_id": "46636914e01384a1b5a6450c",
     "track_a_title": "Up Next: Omar Apollo",
     "track_b_id": "3edc8f3dc96b136d214b14ec",
     "track_b_title": "Up Next: Omar Apollo (Exclusive)",
     "similarity": 0.7917,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "da87aaeffa775bcf3a66b3f2",
+    "track_a_id": "f236887903f1e4628d120414",
+    "track_a_title": "Bye Bye Baby (Taylor’s Version) (From The Vault)",
+    "track_b_id": "e11ae0ce9fb49a9b3e929a9e",
+    "track_b_title": "You All Over Me (Taylor’s Version) (From The Vault)",
+    "similarity": 0.7912,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
   {
@@ -1961,12 +2451,52 @@
   },
   {
     "entity_type": "track",
+    "artist_id": "d62d8461364625e462df0305",
+    "track_a_id": "89e021424fc7bda41e146b64",
+    "track_a_title": "Make You Sweat - Single Version; 2007 Remaster",
+    "track_b_id": "036d029d5a0d5a1477509cd0",
+    "track_b_title": "Merry Go Round - Single Version; 2007 Remaster",
+    "similarity": 0.7907,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
     "artist_id": "d601ddbbd05efa083c0ee092",
     "track_a_id": "b7646561f95912f189a19c17",
     "track_a_title": "Give Me One Good Reason",
     "track_b_id": "a8c23ba50b32560d73c448a3",
     "track_b_title": "One Good Reason",
     "similarity": 0.7895,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "2fc8ae64f34795cde74ada7e",
+    "track_a_id": "fe51e51df6a3e135b11bc494",
+    "track_a_title": "Forever - Live at the Tokyo Dome",
+    "track_b_id": "777223e2bf52affbad4d97be",
+    "track_b_title": "One Sweet Day - Live at the Tokyo Dome",
+    "similarity": 0.7879,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "da87aaeffa775bcf3a66b3f2",
+    "track_a_id": "9b739d09f906492f55fa6b54",
+    "track_a_title": "Mr. Perfectly Fine (Taylor’s Version) (From The Vault)",
+    "track_b_id": "342735e6c6a1c6019f9653be",
+    "track_b_title": "We Were Happy (Taylor’s Version) (From The Vault)",
+    "similarity": 0.7872,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "2fc8ae64f34795cde74ada7e",
+    "track_a_id": "9b443ef804d42132ffaedabb",
+    "track_a_title": "Emotions - Live at the Tokyo Dome",
+    "track_b_id": "fe51e51df6a3e135b11bc494",
+    "track_b_title": "Forever - Live at the Tokyo Dome",
+    "similarity": 0.7869,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
   {
@@ -2085,7 +2615,7 @@
     "track_a_id": "0c1097bdd3d60bebfde8bf8b",
     "track_a_title": "The Birds",
     "track_b_id": "d60131e0f87c8037cfb85b17",
-    "track_b_title": "The Birds, Pt. 1",
+    "track_b_title": "The Birds Pt. 1",
     "similarity": 0.7826,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
@@ -2095,7 +2625,17 @@
     "track_a_id": "0c1097bdd3d60bebfde8bf8b",
     "track_a_title": "The Birds",
     "track_b_id": "5adeb1d27005fa58fe45283f",
-    "track_b_title": "The Birds, Pt. 2",
+    "track_b_title": "The Birds Pt. 2",
+    "similarity": 0.7826,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "da87aaeffa775bcf3a66b3f2",
+    "track_a_id": "342735e6c6a1c6019f9653be",
+    "track_a_title": "We Were Happy (Taylor’s Version) (From The Vault)",
+    "track_b_id": "e11ae0ce9fb49a9b3e929a9e",
+    "track_b_title": "You All Over Me (Taylor’s Version) (From The Vault)",
     "similarity": 0.7826,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
@@ -2141,11 +2681,31 @@
   },
   {
     "entity_type": "track",
+    "artist_id": "8c8e3114bc417b8d8c590701",
+    "track_a_id": "4fed6d5d1d2429059c489755",
+    "track_a_title": "Don't Call Me Up",
+    "track_b_id": "ee9aa43bdebb64728d94d60f",
+    "track_b_title": "Don't Call Me Up (Stripped)",
+    "similarity": 0.7805,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
     "artist_id": "2aad910689433872264901c8",
     "track_a_id": "e25b72904c1836bf32dd45c9",
-    "track_a_title": "Music of the Sun",
+    "track_a_title": "Music Of The Sun",
     "track_b_id": "d83de11c93edbaed6509945e",
     "track_b_title": "Music Of The Sun - 11 - There",
+    "similarity": 0.7805,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "337ac77528a88535ff29513a",
+    "track_a_id": "b2073d0de3212ce2198d2517",
+    "track_a_title": "What Do You Mean?",
+    "track_b_id": "9ddf5645947a78255ccdcff1",
+    "track_b_title": "What Do You Mean? - Acoustic",
     "similarity": 0.7805,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
@@ -2181,6 +2741,26 @@
   },
   {
     "entity_type": "track",
+    "artist_id": "61d4861e9764f699ba10fdbe",
+    "track_a_id": "75f98bbb92c676ad9580402e",
+    "track_a_title": "I Love Her",
+    "track_b_id": "26ddcb55c063c6751a72f28d",
+    "track_b_title": "I Love U",
+    "similarity": 0.7778,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "625e64bb0ef497b3435a7ebd",
+    "track_a_id": "b3c51ddf6ecbea4dbf78be9e",
+    "track_a_title": "Interlude: Come Back",
+    "track_b_id": "1a26cdec2922c918efc23816",
+    "track_b_title": "Interlude: No Acid",
+    "similarity": 0.7778,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
     "artist_id": "2fc8ae64f34795cde74ada7e",
     "track_a_id": "09d833b17ecec968cb63699d",
     "track_a_title": "Obsessed",
@@ -2211,12 +2791,62 @@
   },
   {
     "entity_type": "track",
+    "artist_id": "2fc8ae64f34795cde74ada7e",
+    "track_a_id": "a0e1ba8d8dd81821f6332bd7",
+    "track_a_title": "Daydream Interlude - Fantasy Sweet Dub Mix",
+    "track_b_id": "9f3c097e84fc6704730d89f7",
+    "track_b_title": "Daydream Interlude (Fantasy Sweet Dub Mix) - Live at the Tokyo Dome",
+    "similarity": 0.7767,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "da87aaeffa775bcf3a66b3f2",
+    "track_a_id": "f236887903f1e4628d120414",
+    "track_a_title": "Bye Bye Baby (Taylor’s Version) (From The Vault)",
+    "track_b_id": "a731927ad2faad53d5405ab5",
+    "track_b_title": "Don’t You (Taylor’s Version) (From The Vault)",
+    "similarity": 0.7765,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
     "artist_id": "d62d8461364625e462df0305",
     "track_a_id": "7c80c7ae46c46f451b88ba9b",
     "track_a_title": "Make It Last Forever - Single Version; 2007 Remaster",
     "track_b_id": "79d24f3892c4e7015d8e906e",
     "track_b_title": "Twisted - Single Version; 2007 Remaster",
     "similarity": 0.7765,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "2fc8ae64f34795cde74ada7e",
+    "track_a_id": "9b443ef804d42132ffaedabb",
+    "track_a_title": "Emotions - Live at the Tokyo Dome",
+    "track_b_id": "777223e2bf52affbad4d97be",
+    "track_b_title": "One Sweet Day - Live at the Tokyo Dome",
+    "similarity": 0.7761,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "88af971d2c8b325fe4208dde",
+    "track_a_id": "9848f5c07ada16821816509a",
+    "track_a_title": "balance (mufasa interlude)",
+    "track_b_id": "3beaa9396da2894d355eb893",
+    "track_b_title": "remember (mufasa interlude)",
+    "similarity": 0.7755,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "625e64bb0ef497b3435a7ebd",
+    "track_a_id": "35b1b9e3234a87db75e00e2b",
+    "track_a_title": "Any Time, Any Place - CJ's 12'' Mix",
+    "track_b_id": "08d73cc31dfdee444125cc81",
+    "track_b_title": "Any Time, Any Place - R.Kelly Remix",
+    "similarity": 0.7742,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
   {
@@ -2271,9 +2901,19 @@
   },
   {
     "entity_type": "track",
+    "artist_id": "da87aaeffa775bcf3a66b3f2",
+    "track_a_id": "89f291bf2a6f8c62d36c3a1c",
+    "track_a_title": "That’s When (Taylor’s Version) (From The Vault)",
+    "track_b_id": "342735e6c6a1c6019f9653be",
+    "track_b_title": "We Were Happy (Taylor’s Version) (From The Vault)",
+    "similarity": 0.7727,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
     "artist_id": "e1e14c6c1c6d4046817c1c10",
     "track_a_id": "88f472c64899dd67f6014206",
-    "track_a_title": "Exhale (Shoop Shoop) [from \"Waiting to Exhale\" - Original Soundtrack]",
+    "track_a_title": "Exhale (Shoop Shoop) - from \"Waiting to Exhale\" - Original Soundtrack",
     "track_b_id": "aa8d3a1750bf50eb3dd81523",
     "track_b_title": "Why Does It Hurt So Bad (from \"Waiting to Exhale\" - Original Soundtrack)",
     "similarity": 0.7717,
@@ -2286,6 +2926,16 @@
     "track_a_title": "Ascension (Don't Ever Wonder)",
     "track_b_id": "70b5e7e1547c5c5d69ae6681",
     "track_b_title": "Ascension (Don't Ever Wonder) - Remastered 2021",
+    "similarity": 0.7714,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "2fc8ae64f34795cde74ada7e",
+    "track_a_id": "777223e2bf52affbad4d97be",
+    "track_a_title": "One Sweet Day - Live at the Tokyo Dome",
+    "track_b_id": "5e1c94a0466d720dfe88d0b6",
+    "track_b_title": "Without You - Live at the Tokyo Dome",
     "similarity": 0.7714,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
@@ -2391,9 +3041,19 @@
   },
   {
     "entity_type": "track",
+    "artist_id": "d62d8461364625e462df0305",
+    "track_a_id": "89e021424fc7bda41e146b64",
+    "track_a_title": "Make You Sweat - Single Version; 2007 Remaster",
+    "track_b_id": "6a0c8ac9bfcee06854771ed6",
+    "track_b_title": "Nobody - Single Version; 2007 Remaster",
+    "similarity": 0.7692,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
     "artist_id": "fbb2851e48813e922b9330d5",
     "track_a_id": "f059a033383890479a5d059e",
-    "track_a_title": "Me Against the World",
+    "track_a_title": "Me Against The World",
     "track_b_id": "97fd611d2b43105c9d6e50c1",
     "track_b_title": "Me Against the World (LP Original)",
     "similarity": 0.7692,
@@ -2445,7 +3105,17 @@
     "track_a_id": "8c9764e955e57a1a5b52e8b1",
     "track_a_title": "Shortly lay your eyes on me",
     "track_b_id": "9f0e590b2b4efa6df5beb05c",
-    "track_b_title": "Shorty (Got Her Eyes On Me)",
+    "track_b_title": "Shorty (Got Her Eyes on Me)",
+    "similarity": 0.7692,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "9a5b03934afa2742a4ff8cc1",
+    "track_a_id": "2c92c5e47a065c4900624304",
+    "track_a_title": "Too Much To Ask",
+    "track_b_id": "066ddaeddebfcec0b8945cda",
+    "track_b_title": "Too Much To Ask - Acoustic",
     "similarity": 0.7692,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
@@ -2477,6 +3147,16 @@
     "track_b_id": "959473c8a99b375addac6299",
     "track_b_title": "I Wanna Sex You Up - Single Mix",
     "similarity": 0.766,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "69f2cab4407c4f63ffc2cafb",
+    "track_a_id": "6b12355781f026c40d044a24",
+    "track_a_title": "Fine Lines",
+    "track_b_id": "f1e891adeed1ff4cff8d364d",
+    "track_b_title": "White Lines",
+    "similarity": 0.7619,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
   {
@@ -2531,6 +3211,56 @@
   },
   {
     "entity_type": "track",
+    "artist_id": "d62d8461364625e462df0305",
+    "track_a_id": "7c80c7ae46c46f451b88ba9b",
+    "track_a_title": "Make It Last Forever - Single Version; 2007 Remaster",
+    "track_b_id": "89e021424fc7bda41e146b64",
+    "track_b_title": "Make You Sweat - Single Version; 2007 Remaster",
+    "similarity": 0.7609,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "da87aaeffa775bcf3a66b3f2",
+    "track_a_id": "9b739d09f906492f55fa6b54",
+    "track_a_title": "Mr. Perfectly Fine (Taylor’s Version) (From The Vault)",
+    "track_b_id": "89f291bf2a6f8c62d36c3a1c",
+    "track_b_title": "That’s When (Taylor’s Version) (From The Vault)",
+    "similarity": 0.7609,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "d62d8461364625e462df0305",
+    "track_a_id": "89e021424fc7bda41e146b64",
+    "track_a_title": "Make You Sweat - Single Version; 2007 Remaster",
+    "track_b_id": "79d24f3892c4e7015d8e906e",
+    "track_b_title": "Twisted - Single Version; 2007 Remaster",
+    "similarity": 0.7595,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "da87aaeffa775bcf3a66b3f2",
+    "track_a_id": "f236887903f1e4628d120414",
+    "track_a_title": "Bye Bye Baby (Taylor’s Version) (From The Vault)",
+    "track_b_id": "89f291bf2a6f8c62d36c3a1c",
+    "track_b_title": "That’s When (Taylor’s Version) (From The Vault)",
+    "similarity": 0.7586,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "d00a007f6d04b030be975e87",
+    "track_a_id": "02c7f234486b4713a339950c",
+    "track_a_title": "Curtains Up",
+    "track_b_id": "3ec14ee565cf40c55e47fa8e",
+    "track_b_title": "Encore / Curtains Up",
+    "similarity": 0.7586,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
     "artist_id": "127ab85f55f07faad9b9b138",
     "track_a_id": "d2d6f7626ca35a04d2b30e75",
     "track_a_title": "Holding Back The Years",
@@ -2551,6 +3281,36 @@
   },
   {
     "entity_type": "track",
+    "artist_id": "2aad910689433872264901c8",
+    "track_a_id": "ab0531816a2dbb487cc98530",
+    "track_a_title": "Only Girl (In The World)",
+    "track_b_id": "ad47cbf830a30ddd1cdaf14a",
+    "track_b_title": "Only Girl (In The World) - CCW Radio Mix",
+    "similarity": 0.7586,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "d7985c836a35a37fcad71dce",
+    "track_a_id": "371cb1b848d08840f398ae87",
+    "track_a_title": "...Til the Cops Come Knockin'",
+    "track_b_id": "826400a83e64eb1b59b0ed43",
+    "track_b_title": "...Til the Cops Come Knockin' - Remastered 2021",
+    "similarity": 0.7576,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "2fc8ae64f34795cde74ada7e",
+    "track_a_id": "76414e25fb974568b04c8bec",
+    "track_a_title": "Open Arms - Live at the Tokyo Dome",
+    "track_b_id": "5e1c94a0466d720dfe88d0b6",
+    "track_b_title": "Without You - Live at the Tokyo Dome",
+    "similarity": 0.7576,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
     "artist_id": "071ac436bf1cb464ccd14269",
     "track_a_id": "3af2c2a319fb492e8307ad8a",
     "track_a_title": "Head & Heart",
@@ -2566,6 +3326,16 @@
     "track_a_title": "I Have Nothing",
     "track_b_id": "89d4f6d7d04e3400ac1b95f0",
     "track_b_title": "I Have Nothing (Official",
+    "similarity": 0.7568,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "625e64bb0ef497b3435a7ebd",
+    "track_a_id": "b3c51ddf6ecbea4dbf78be9e",
+    "track_a_title": "Interlude: Come Back",
+    "track_b_id": "61568a73453183b4cb2ab984",
+    "track_b_title": "Interlude: Hey Baby",
     "similarity": 0.7568,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
@@ -2601,6 +3371,16 @@
   },
   {
     "entity_type": "track",
+    "artist_id": "0f82792eefe3cbf090481849",
+    "track_a_id": "4db14991cacb2bfacb37855f",
+    "track_a_title": "Leave Me Alone - 2012 Remaster",
+    "track_b_id": "48838b11b88e9df89aaf565a",
+    "track_b_title": "Speed Demon - 2012 Remaster",
+    "similarity": 0.7547,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
     "artist_id": "2aad910689433872264901c8",
     "track_a_id": "a788d46f09146eb7fc039ef8",
     "track_a_title": "Love the Way You Lie",
@@ -2616,6 +3396,36 @@
     "track_a_title": "2 Bad",
     "track_b_id": "cb17eb817682b82c90062f79",
     "track_b_title": "Bad",
+    "similarity": 0.75,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "e3180e310b54bb07866b78f3",
+    "track_a_id": "4592cd9a281dde340fe3ee64",
+    "track_a_title": "A New Day Has Come",
+    "track_b_id": "e4066a210828409d0ed2d9da",
+    "track_b_title": "A New Day Has Come - Radio Remix",
+    "similarity": 0.75,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "625e64bb0ef497b3435a7ebd",
+    "track_a_id": "5c5f517afbe2645f8deda568",
+    "track_a_title": "Any Time, Any Place",
+    "track_b_id": "35b1b9e3234a87db75e00e2b",
+    "track_b_title": "Any Time, Any Place - CJ's 12'' Mix",
+    "similarity": 0.75,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "4e3c333efaabcf187a3a47b3",
+    "track_a_id": "984c79e1240fccc3f61a4719",
+    "track_a_title": "Big Fun - Original 12'' Mix",
+    "track_b_id": "87047ad273f36ec4964be5df",
+    "track_b_title": "Good Life - Original 12'' Mix",
     "similarity": 0.75,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
@@ -2646,6 +3456,26 @@
     "track_a_title": "Dali",
     "track_b_id": "3230a3b10db4dfbd6e8e5c6c",
     "track_b_title": "Mali",
+    "similarity": 0.75,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "da87aaeffa775bcf3a66b3f2",
+    "track_a_id": "d25269f6cfca9dd7e99b4f06",
+    "track_a_title": "Death By A Thousand Cuts",
+    "track_b_id": "194b8dad4b832094001634ee",
+    "track_b_title": "Death By A Thousand Cuts - Live From Paris",
+    "similarity": 0.75,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "2fc8ae64f34795cde74ada7e",
+    "track_a_id": "fe51e51df6a3e135b11bc494",
+    "track_a_title": "Forever - Live at the Tokyo Dome",
+    "track_b_id": "5e1c94a0466d720dfe88d0b6",
+    "track_b_title": "Without You - Live at the Tokyo Dome",
     "similarity": 0.75,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
@@ -2721,6 +3551,16 @@
   },
   {
     "entity_type": "track",
+    "artist_id": "d4b4d6c3df118803e75af84b",
+    "track_a_id": "8b4f550494d086b17dd8f499",
+    "track_a_title": "Nice",
+    "track_b_id": "edd308fcf979175f2f3f7ee0",
+    "track_b_title": "NILE",
+    "similarity": 0.75,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
     "artist_id": "337ac77528a88535ff29513a",
     "track_a_id": "be1826b2c26367d67a920f5f",
     "track_a_title": "One Life",
@@ -2746,6 +3586,26 @@
     "track_a_title": "Pressure",
     "track_b_id": "fecc4f306fa76aa4364e5958",
     "track_b_title": "Treasure",
+    "similarity": 0.75,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "4e2f259cc216856d65e57210",
+    "track_a_id": "9b9ca0ee5ac39c100c28e386",
+    "track_a_title": "Real Love",
+    "track_b_id": "3987dccea0c612995af04590",
+    "track_b_title": "Real Love Remix",
+    "similarity": 0.75,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "d62d8461364625e462df0305",
+    "track_a_id": "d9f5cf92ce63b277f3e32848",
+    "track_a_title": "Right and a Wrong Way",
+    "track_b_id": "788f9886525072ecbd33c04b",
+    "track_b_title": "Right and a Wrong Way - 2007 Remaster",
     "similarity": 0.75,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
@@ -2811,12 +3671,32 @@
   },
   {
     "entity_type": "track",
+    "artist_id": "5c86392c14eafa7c07488322",
+    "track_a_id": "37ec0b9a51dc20b4dde7155c",
+    "track_a_title": "Weekend Special",
+    "track_b_id": "a33ac042bea32e214f7f4cfc",
+    "track_b_title": "Weekend Special - USA Remix",
+    "similarity": 0.75,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
     "artist_id": "52dc3bb8ac0954937a3a6643",
     "track_a_id": "d599f7d86232b3fb4d7ad2dc",
     "track_a_title": "Watch Ginny & Georgia Online Free on fmovies.to",
     "track_b_id": "69c5ff6bbc7a3f1626baa272",
     "track_b_title": "Watch Sodium Day Online Free on fmovies.to",
     "similarity": 0.7473,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "c306da322690e8fb2561f6d1",
+    "track_a_id": "8cae98fccca61758ad4ad9a7",
+    "track_a_title": "Let's Hear It for the Boy",
+    "track_b_id": "94701ba3163253bbaf6e046b",
+    "track_b_title": "Let's Hear It for the Boy - Extended Version",
+    "similarity": 0.7463,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
   {
@@ -2836,6 +3716,26 @@
     "track_a_title": "Fine By Me - www.SongsLover.cc",
     "track_b_id": "ff78b0d1f252e180339b5e14",
     "track_b_title": "Wrist - www.SongsLover.cc",
+    "similarity": 0.7451,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "bba5737fb1204103b6a76f8a",
+    "track_a_id": "6045ea990088355a06cfc909",
+    "track_a_title": "Rhythm Of The Night",
+    "track_b_id": "7972aac67b036c9353d69008",
+    "track_b_title": "Rhythm Of The Night - Long Version",
+    "similarity": 0.7451,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "77481f4e8560ea6e4fae7ce0",
+    "track_a_id": "39f4ea11a36f9c1015ca3715",
+    "track_a_title": "Somebody Else's Guy",
+    "track_b_id": "1193a8b8ba25e33cbb8d90ce",
+    "track_b_title": "Somebody Else's Guy (Original Mix)",
     "similarity": 0.7451,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
@@ -2873,9 +3773,29 @@
     "entity_type": "track",
     "artist_id": "8e497eb3a215ff54fb9cea87",
     "track_a_id": "8fbaa5bdb64f128064305fbb",
-    "track_a_title": "Iskhathi (Main Mix)",
+    "track_a_title": "Iskhathi - Main Mix",
     "track_b_id": "6f2307342cb2275d230cad22",
-    "track_b_title": "LiYoshona (Main Mix)",
+    "track_b_title": "LiYoshona - Main Mix",
+    "similarity": 0.7429,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "e4d707f05fbda2e7adb5011a",
+    "track_a_id": "fb82f44d2286037818519116",
+    "track_a_title": "No, No, No Pt. 2",
+    "track_b_id": "da78c42afd9f111b88063f1c",
+    "track_b_title": "No, No, No Pt. 2 - #1's Edit",
+    "similarity": 0.7429,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "e4d707f05fbda2e7adb5011a",
+    "track_a_id": "aead21930e7a8f2331446c91",
+    "track_a_title": "No, No, No, Pt. 1",
+    "track_b_id": "da78c42afd9f111b88063f1c",
+    "track_b_title": "No, No, No Pt. 2 - #1's Edit",
     "similarity": 0.7429,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
@@ -2897,6 +3817,16 @@
     "track_b_id": "a2f0847c8dd46cce5fbd0d10",
     "track_b_title": "What You Need - Original",
     "similarity": 0.7429,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "a40410fb3a4705c23a02b3fb",
+    "track_a_id": "a9d328f0c19a1281ba64691b",
+    "track_a_title": "Another Day in Paradise",
+    "track_b_id": "1a8d6b9e760674f4a5c93cf2",
+    "track_b_title": "Another Day in Paradise - R&B-Version",
+    "similarity": 0.7419,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
   {
@@ -2925,7 +3855,7 @@
     "track_a_id": "e52a11d25481ad0604ac727a",
     "track_a_title": "Best of Me",
     "track_b_id": "7f2453218a55a00758b09ff8",
-    "track_b_title": "Best of Me, Part 2",
+    "track_b_title": "Best Of Me, Part 2",
     "similarity": 0.7407,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
@@ -3024,6 +3954,16 @@
     "artist_id": "d62d8461364625e462df0305",
     "track_a_id": "39221f1ecf182f2b9d6fbdc8",
     "track_a_title": "Come and Get with Me - Single Version; 2007 Remaster",
+    "track_b_id": "89e021424fc7bda41e146b64",
+    "track_b_title": "Make You Sweat - Single Version; 2007 Remaster",
+    "similarity": 0.7391,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "d62d8461364625e462df0305",
+    "track_a_id": "39221f1ecf182f2b9d6fbdc8",
+    "track_a_title": "Come and Get with Me - Single Version; 2007 Remaster",
     "track_b_id": "036d029d5a0d5a1477509cd0",
     "track_b_title": "Merry Go Round - Single Version; 2007 Remaster",
     "similarity": 0.7391,
@@ -3111,6 +4051,16 @@
   },
   {
     "entity_type": "track",
+    "artist_id": "1d70648f3345705d32218dc3",
+    "track_a_id": "bc0e4618fa4c528b3d88ec4f",
+    "track_a_title": "Perfect",
+    "track_b_id": "8bc463d0686e0846802bee0e",
+    "track_b_title": "Perfect Duet",
+    "similarity": 0.7368,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
     "artist_id": "e3180e310b54bb07866b78f3",
     "track_a_id": "5ec7d0f7f383d067d2657a45",
     "track_a_title": "The Colour of My Love",
@@ -3147,6 +4097,36 @@
     "track_b_id": "b8a9fb79b83947d372c6a0b8",
     "track_b_title": "Use Your Heart - Interlude",
     "similarity": 0.7368,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "d4b4d6c3df118803e75af84b",
+    "track_a_id": "52970d635ad70d0e4d025739",
+    "track_a_title": "FIND YOUR WAY BACK",
+    "track_b_id": "be53bf6b733db3d07a806398",
+    "track_b_title": "FIND YOUR WAY BACK - MELO-X Remix",
+    "similarity": 0.7347,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "bf2e51e0ef29f405495dd012",
+    "track_a_id": "b6a51bc5e5ea52ef64417bc3",
+    "track_a_title": "Confessions",
+    "track_b_id": "233b6c1b051ccf681394d839",
+    "track_b_title": "Confessions Part II",
+    "similarity": 0.7333,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "da87aaeffa775bcf3a66b3f2",
+    "track_a_id": "a731927ad2faad53d5405ab5",
+    "track_a_title": "Don’t You (Taylor’s Version) (From The Vault)",
+    "track_b_id": "9b739d09f906492f55fa6b54",
+    "track_b_title": "Mr. Perfectly Fine (Taylor’s Version) (From The Vault)",
+    "similarity": 0.7333,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
   {
@@ -3251,12 +4231,52 @@
   },
   {
     "entity_type": "track",
+    "artist_id": "da87aaeffa775bcf3a66b3f2",
+    "track_a_id": "f236887903f1e4628d120414",
+    "track_a_title": "Bye Bye Baby (Taylor’s Version) (From The Vault)",
+    "track_b_id": "9b739d09f906492f55fa6b54",
+    "track_b_title": "Mr. Perfectly Fine (Taylor’s Version) (From The Vault)",
+    "similarity": 0.7312,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "55dff6000cac58d014a134c8",
+    "track_a_id": "2293c4c973eab2c79af5a43b",
+    "track_a_title": "Get Money - 2007 Remaster",
+    "track_b_id": "b04f4bb252d3e8138c479db5",
+    "track_b_title": "One More Chance - 2005 Remaster",
+    "similarity": 0.7308,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
     "artist_id": "cf3e92f42e66850d79a81298",
     "track_a_id": "e50022bcabddd3f83f78a7e4",
     "track_a_title": "Calling All My Lovelies",
     "track_b_id": "e024bb1cc39a07c0be8361b3",
     "track_b_title": "Calling All My Lovelies || StreetHipHop.net",
     "similarity": 0.7302,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "c9754d01cd182b725ddf9667",
+    "track_a_id": "28b5cb717ad17876b9b4f13f",
+    "track_a_title": "I Am Your Leader - Album Version (Edited)",
+    "track_b_id": "a06999d2f782a93777a99ee3",
+    "track_b_title": "Right By My Side - Album Version (Edited)",
+    "similarity": 0.7297,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "da87aaeffa775bcf3a66b3f2",
+    "track_a_id": "9b739d09f906492f55fa6b54",
+    "track_a_title": "Mr. Perfectly Fine (Taylor’s Version) (From The Vault)",
+    "track_b_id": "e11ae0ce9fb49a9b3e929a9e",
+    "track_b_title": "You All Over Me (Taylor’s Version) (From The Vault)",
+    "similarity": 0.7292,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
   {
@@ -3296,6 +4316,26 @@
     "track_a_title": "Boss Bitch",
     "track_b_id": "168e0dacd56f1e874702dff4",
     "track_b_title": "Bottom Bitch",
+    "similarity": 0.7273,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "c9754d01cd182b725ddf9667",
+    "track_a_id": "36c7a75077b8e16eda6c7f4f",
+    "track_a_title": "Champion - Album Version (Edited)",
+    "track_b_id": "28b5cb717ad17876b9b4f13f",
+    "track_b_title": "I Am Your Leader - Album Version (Edited)",
+    "similarity": 0.7273,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "c9754d01cd182b725ddf9667",
+    "track_a_id": "36c7a75077b8e16eda6c7f4f",
+    "track_a_title": "Champion - Album Version (Edited)",
+    "track_b_id": "a06999d2f782a93777a99ee3",
+    "track_b_title": "Right By My Side - Album Version (Edited)",
     "similarity": 0.7273,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
@@ -3352,6 +4392,16 @@
   {
     "entity_type": "track",
     "artist_id": "625e64bb0ef497b3435a7ebd",
+    "track_a_id": "b3c51ddf6ecbea4dbf78be9e",
+    "track_a_title": "Interlude: Come Back",
+    "track_b_id": "33f16089abe58e335c6e7dca",
+    "track_b_title": "Interlude: Race",
+    "similarity": 0.7273,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "625e64bb0ef497b3435a7ebd",
     "track_a_id": "1a26cdec2922c918efc23816",
     "track_a_title": "Interlude: No Acid",
     "track_b_id": "8039336d8af8d3019e42611f",
@@ -3396,6 +4446,16 @@
     "track_a_title": "One Hundred Ways",
     "track_b_id": "9e6dd8c4fa2d8b18288f0dc0",
     "track_b_title": "One Hundred Ways - New Version",
+    "similarity": 0.7273,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "55dff6000cac58d014a134c8",
+    "track_a_id": "b04f4bb252d3e8138c479db5",
+    "track_a_title": "One More Chance - 2005 Remaster",
+    "track_b_id": "c37d1594d3084007a369180c",
+    "track_b_title": "One More Chance / Stay with Me - Remix; 2007 Remaster",
     "similarity": 0.7273,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
@@ -3451,6 +4511,16 @@
   },
   {
     "entity_type": "track",
+    "artist_id": "2aad910689433872264901c8",
+    "track_a_id": "ad47cbf830a30ddd1cdaf14a",
+    "track_a_title": "Only Girl (In The World) - CCW Radio Mix",
+    "track_b_id": "1377606d28c34c2f8b40ab35",
+    "track_b_title": "Only Girl (In The World) - The Bimbo Jones Radio",
+    "similarity": 0.725,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
     "artist_id": "e5f640efe82ccee4ea59c7d2",
     "track_a_id": "206e62efb86d873907182499",
     "track_a_title": "Deep Rolling Thunder and Rain",
@@ -3465,7 +4535,7 @@
     "track_a_id": "c44412a5fb52607e9ff403a1",
     "track_a_title": "Always Be My Baby",
     "track_b_id": "ba059ce58c53f64c5f1e4528",
-    "track_b_title": "Always Be My Baby (Mr. Dupri Mix)",
+    "track_b_title": "Always Be My Baby - Mr. Dupri Mix",
     "similarity": 0.7234,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
@@ -3495,7 +4565,7 @@
     "track_a_id": "9d5cd055656975d73618c22b",
     "track_a_title": "Back for Good",
     "track_b_id": "be027bbf9c0a12462d3ecfd1",
-    "track_b_title": "Back For Good - Radio Mix",
+    "track_b_title": "Back for Good - Radio Mix",
     "similarity": 0.7222,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
@@ -3531,12 +4601,32 @@
   },
   {
     "entity_type": "track",
+    "artist_id": "c9754d01cd182b725ddf9667",
+    "track_a_id": "28b5cb717ad17876b9b4f13f",
+    "track_a_title": "I Am Your Leader - Album Version (Edited)",
+    "track_b_id": "4132e275a6470c46888996e7",
+    "track_b_title": "Roman Reloaded - Album Version (Edited)",
+    "similarity": 0.7222,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
     "artist_id": "f25f0007b4f4e6af25472ef6",
     "track_a_id": "5477a735ca0c41cd6c26aa52",
     "track_a_title": "Father's Day Song | CoComelon Nursery Rhymes & Kids Songs",
     "track_b_id": "b8c3a216f649e36257a6cbb8",
     "track_b_title": "If You're Happy and You Know It Song | CoComelon Nursery Rhymes & Kids Songs",
     "similarity": 0.7218,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "f6e0a45440a790e7ff61ad04",
+    "track_a_id": "b91b1946ee5290b1b69210cb",
+    "track_a_title": "Give Me All Your Luvin'",
+    "track_b_id": "915beccd4cc91aa613c7d478",
+    "track_b_title": "Give Me All Your Luvin' - Party Rock Remix",
+    "similarity": 0.7213,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
   {
@@ -3561,11 +4651,51 @@
   },
   {
     "entity_type": "track",
+    "artist_id": "55dff6000cac58d014a134c8",
+    "track_a_id": "c08c66648fd3297bce62e275",
+    "track_a_title": "Another - 2014 Remaster",
+    "track_b_id": "799464e8e83ec1cdd0239537",
+    "track_b_title": "Notorious Thugs - 2014 Remaster",
+    "similarity": 0.72,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
     "artist_id": "0f82792eefe3cbf090481849",
     "track_a_id": "b5a7e11c952be3b6d025a991",
     "track_a_title": "Another Part of Me",
     "track_b_id": "76dc89adb4e8e266a79a64fa",
-    "track_b_title": "Another Part Of Me - 2012 Remaster",
+    "track_b_title": "Another Part of Me - 2012 Remaster",
+    "similarity": 0.72,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "625e64bb0ef497b3435a7ebd",
+    "track_a_id": "5c5f517afbe2645f8deda568",
+    "track_a_title": "Any Time, Any Place",
+    "track_b_id": "08d73cc31dfdee444125cc81",
+    "track_b_title": "Any Time, Any Place - R.Kelly Remix",
+    "similarity": 0.72,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "88af971d2c8b325fe4208dde",
+    "track_a_id": "9848f5c07ada16821816509a",
+    "track_a_title": "balance (mufasa interlude)",
+    "track_b_id": "baa1e6c5c7c32f3b545cafc1",
+    "track_b_title": "the stars (mufasa interlude)",
+    "similarity": 0.72,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "0f82792eefe3cbf090481849",
+    "track_a_id": "13c6ec3e1509e2be8ff028e6",
+    "track_a_title": "Dirty Diana - 2012 Remaster",
+    "track_b_id": "48838b11b88e9df89aaf565a",
+    "track_b_title": "Speed Demon - 2012 Remaster",
     "similarity": 0.72,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
@@ -3573,7 +4703,7 @@
     "entity_type": "track",
     "artist_id": "1732bfeda5a02335133b6033",
     "track_a_id": "b428333b040d861a530d1dd6",
-    "track_a_title": "eMcimbini",
+    "track_a_title": "Emcimbini",
     "track_b_id": "76a0e80f9ae9dfd218ba4a0f",
     "track_b_title": "eMcimbini (Lyrics)",
     "similarity": 0.72,
@@ -3621,6 +4751,16 @@
   },
   {
     "entity_type": "track",
+    "artist_id": "c9754d01cd182b725ddf9667",
+    "track_a_id": "36c7a75077b8e16eda6c7f4f",
+    "track_a_title": "Champion - Album Version (Edited)",
+    "track_b_id": "4132e275a6470c46888996e7",
+    "track_b_title": "Roman Reloaded - Album Version (Edited)",
+    "similarity": 0.7188,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
     "artist_id": "2457d15a7791014bac4dec8e",
     "track_a_id": "4ba9a13550381bd3ed9b57ac",
     "track_a_title": "Girl I'm Gonna Miss You",
@@ -3637,6 +4777,16 @@
     "track_b_id": "b2c082ab9b020fd0822cd662",
     "track_b_title": "Girl You Know It's True - Long Maxi Version",
     "similarity": 0.7188,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "71a23f673b3e21b97e58a68b",
+    "track_a_id": "6f584aa270a42686ba740951",
+    "track_a_title": "Happy Birthday",
+    "track_b_id": "664a93e77edf2ecf584b6ddb",
+    "track_b_title": "Happy Birthday | Fakaza.com",
+    "similarity": 0.7179,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
   {
@@ -3691,6 +4841,36 @@
   },
   {
     "entity_type": "track",
+    "artist_id": "2fc8ae64f34795cde74ada7e",
+    "track_a_id": "6cf7526ad159dd30c172034f",
+    "track_a_title": "Anytime You Need a Friend - Live at the Tokyo Dome",
+    "track_b_id": "777223e2bf52affbad4d97be",
+    "track_b_title": "One Sweet Day - Live at the Tokyo Dome",
+    "similarity": 0.7143,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "0f82792eefe3cbf090481849",
+    "track_a_id": "a613f823409ae32c1b4b5c1e",
+    "track_a_title": "Bad - 2012 Remaster",
+    "track_b_id": "13c6ec3e1509e2be8ff028e6",
+    "track_b_title": "Dirty Diana - 2012 Remaster",
+    "similarity": 0.7143,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "0f82792eefe3cbf090481849",
+    "track_a_id": "a613f823409ae32c1b4b5c1e",
+    "track_a_title": "Bad - 2012 Remaster",
+    "track_b_id": "48838b11b88e9df89aaf565a",
+    "track_b_title": "Speed Demon - 2012 Remaster",
+    "similarity": 0.7143,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
     "artist_id": "55dff6000cac58d014a134c8",
     "track_a_id": "8ca519d962ee3093bc5e3604",
     "track_a_title": "Big Poppa - 2005 Remaster",
@@ -3713,7 +4893,7 @@
     "entity_type": "track",
     "artist_id": "a722c6ecd3d22c6ab2bec06b",
     "track_a_id": "7d05fd8e54c7fb0d0abf0fb5",
-    "track_a_title": "CLOSE TO YOU",
+    "track_a_title": "Close to You",
     "track_b_id": "33991e89f3470942a32cb286",
     "track_b_title": "Lost Without You",
     "similarity": 0.7143,
@@ -3726,6 +4906,16 @@
     "track_a_title": "Closure",
     "track_b_id": "1e56cd633a956be233536fe0",
     "track_b_title": "Colours",
+    "similarity": 0.7143,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "1df033c19e13fa6b217294ec",
+    "track_a_id": "d4501b8ad13db1ea8be8556e",
+    "track_a_title": "come home (nala interlude)",
+    "track_b_id": "1b8603c7780e00a34249396d",
+    "track_b_title": "war (nala interlude)",
     "similarity": 0.7143,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
@@ -3841,6 +5031,16 @@
   },
   {
     "entity_type": "track",
+    "artist_id": "55dff6000cac58d014a134c8",
+    "track_a_id": "844c22d1f4f53aa9272ca5c4",
+    "track_a_title": "Nasty Girl - 2005 Remaster",
+    "track_b_id": "125047c3d404fa5df0b0a569",
+    "track_b_title": "Warning - 2005 Remaster",
+    "similarity": 0.7111,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
     "artist_id": "b1d37ab641c4d521a43a9d3b",
     "track_a_id": "45a80f9cb8f39f187ea10870",
     "track_a_title": "Ex for a Reason",
@@ -3911,11 +5111,41 @@
   },
   {
     "entity_type": "track",
+    "artist_id": "55dff6000cac58d014a134c8",
+    "track_a_id": "8ca519d962ee3093bc5e3604",
+    "track_a_title": "Big Poppa - 2005 Remaster",
+    "track_b_id": "1e2df32778caa27244bc3d92",
+    "track_b_title": "Who Shot Ya? - 2005 Remaster",
+    "similarity": 0.7083,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
     "artist_id": "9191fe4528ef2c238e0e1f8a",
     "track_a_id": "c7d73fb68109560ae7b4990b",
     "track_a_title": "Cold Rock a Party",
     "track_b_id": "d19a0833cb3973f40bebd3a4",
     "track_b_title": "Cold Rock a Party - Bad Boy Remix",
+    "similarity": 0.7083,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "0f82792eefe3cbf090481849",
+    "track_a_id": "c37ce5bf15d33c8125a6c453",
+    "track_a_title": "Just Good Friends",
+    "track_b_id": "2dcac32d69c9643d68e46e91",
+    "track_b_title": "Just Good Friends - 2012 Remaster",
+    "similarity": 0.7083,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "0f82792eefe3cbf090481849",
+    "track_a_id": "26727d860282083f10eff219",
+    "track_a_title": "Man in the Mirror",
+    "track_b_id": "47d8faec9b6038762bedc9a5",
+    "track_b_title": "Man in the Mirror - 2012 Remaster",
     "similarity": 0.7083,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
@@ -4083,9 +5313,19 @@
     "entity_type": "track",
     "artist_id": "5ea0670481ca27b68f1804e0",
     "track_a_id": "02900c013ce0a5554a0ce1aa",
-    "track_a_title": "Kiss Of Life",
+    "track_a_title": "Kiss of Life",
     "track_b_id": "982ee65b3ecc98bb7fc8904f",
     "track_b_title": "Kiss Of Life - Live 2011",
+    "similarity": 0.7059,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "55dff6000cac58d014a134c8",
+    "track_a_id": "f7f4852fd75019b197b40fe5",
+    "track_a_title": "Machine Gun Funk - 2005 Remaster",
+    "track_b_id": "125047c3d404fa5df0b0a569",
+    "track_b_title": "Warning - 2005 Remaster",
     "similarity": 0.7059,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
@@ -4106,6 +5346,16 @@
     "track_a_title": "No Ordinary Love - Live 2011",
     "track_b_id": "c015846bcaa9ca73da90263e",
     "track_b_title": "Soldier Of Love - Live 2011",
+    "similarity": 0.7059,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "88af971d2c8b325fe4208dde",
+    "track_a_id": "3beaa9396da2894d355eb893",
+    "track_a_title": "remember (mufasa interlude)",
+    "track_b_id": "baa1e6c5c7c32f3b545cafc1",
+    "track_b_title": "the stars (mufasa interlude)",
     "similarity": 0.7059,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
@@ -4146,6 +5396,16 @@
     "track_a_title": "Thank You",
     "track_b_id": "e243ef085c2656299ab2b176",
     "track_b_title": "With You",
+    "similarity": 0.7059,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
+    "artist_id": "625e64bb0ef497b3435a7ebd",
+    "track_a_id": "84482553dd172a035c1c0d49",
+    "track_a_title": "That's The Way Love Goes",
+    "track_b_id": "0164319c7bb912be4bf82b7e",
+    "track_b_title": "That's The Way Love Goes - CJ FXTC Club Mix 12''",
     "similarity": 0.7059,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
@@ -4201,11 +5461,21 @@
   },
   {
     "entity_type": "track",
+    "artist_id": "55dff6000cac58d014a134c8",
+    "track_a_id": "b04f4bb252d3e8138c479db5",
+    "track_a_title": "One More Chance - 2005 Remaster",
+    "track_b_id": "1e2df32778caa27244bc3d92",
+    "track_b_title": "Who Shot Ya? - 2005 Remaster",
+    "similarity": 0.7037,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
     "artist_id": "c9754d01cd182b725ddf9667",
     "track_a_id": "04d61b89da9a69b63449d7d6",
-    "track_a_title": "Get on Your Knees",
+    "track_a_title": "Get On Your Knees",
     "track_b_id": "cc9b91bd15926d4088c39360",
-    "track_b_title": "Regret in Your Tears",
+    "track_b_title": "Regret In Your Tears",
     "similarity": 0.7027,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },
@@ -4341,6 +5611,16 @@
   },
   {
     "entity_type": "track",
+    "artist_id": "363ae7977c5d52e573cff554",
+    "track_a_id": "f48e22a369c0f95a6c650d77",
+    "track_a_title": "Hey Love",
+    "track_b_id": "10ca66bac2dfe4de7faad1bc",
+    "track_b_title": "Lonely Lover",
+    "similarity": 0.7,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
     "artist_id": "b766bf2a41702c9497909c95",
     "track_a_id": "795adafc55fa845de8ea5bc7",
     "track_a_title": "Hood Scars",
@@ -4361,11 +5641,21 @@
   },
   {
     "entity_type": "track",
+    "artist_id": "0f82792eefe3cbf090481849",
+    "track_a_id": "2dcac32d69c9643d68e46e91",
+    "track_a_title": "Just Good Friends - 2012 Remaster",
+    "track_b_id": "3415c4dae8d9ffa102e980c8",
+    "track_b_title": "Smooth Criminal - 2012 Remaster",
+    "similarity": 0.7,
+    "action": "review_candidate_below_80_percent_auto_merge_threshold"
+  },
+  {
+    "entity_type": "track",
     "artist_id": "61d4861e9764f699ba10fdbe",
     "track_a_id": "584f57e1d16327fca396e5be",
-    "track_a_title": "Next to You",
+    "track_a_title": "Next To You",
     "track_b_id": "a5c655c7342dd44c2f9ff5af",
-    "track_b_title": "Up to You",
+    "track_b_title": "Up To You",
     "similarity": 0.7,
     "action": "review_candidate_below_80_percent_auto_merge_threshold"
   },

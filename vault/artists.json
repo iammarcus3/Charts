@@ -1,5 +1,11 @@
 [
   {
+    "id": "0001c9680605e0412a378a7f",
+    "name": "Monark",
+    "normalized_name": "monark",
+    "aliases": []
+  },
+  {
     "id": "0002893e14def3fe9e947cca",
     "name": "Little Symphony",
     "normalized_name": "little symphony",
@@ -66,9 +72,21 @@
     "aliases": []
   },
   {
+    "id": "00e68232046234c548481815",
+    "name": "Waka Flocka Flame",
+    "normalized_name": "waka flocka flame",
+    "aliases": []
+  },
+  {
     "id": "00eab5ccf34d30f1e75c2b2b",
     "name": "Troye Lilley",
     "normalized_name": "troye lilley",
+    "aliases": []
+  },
+  {
+    "id": "00f1df5119a8e3de79400589",
+    "name": "Ro James",
+    "normalized_name": "ro james",
     "aliases": []
   },
   {
@@ -157,10 +175,10 @@
   },
   {
     "id": "015dcbdd9434cdd4fadea827",
-    "name": "Lil Mo",
+    "name": "Lil' Mo",
     "normalized_name": "lil mo",
     "aliases": [
-      "Lil' Mo",
+      "Lil Mo",
       "Lil'mo"
     ]
   },
@@ -309,6 +327,12 @@
     "aliases": []
   },
   {
+    "id": "026e2312cbf78d3c46aa624e",
+    "name": "Robin Pahlman",
+    "normalized_name": "robin pahlman",
+    "aliases": []
+  },
+  {
     "id": "02740929e9809506fbb2211d",
     "name": "Bloodstone",
     "normalized_name": "bloodstone",
@@ -330,6 +354,18 @@
     "id": "02cd959605b41c56c8790ebf",
     "name": "African enchanting tales by Ada",
     "normalized_name": "african enchanting tales by ada",
+    "aliases": []
+  },
+  {
+    "id": "02d46b18a78d77970b1391f9",
+    "name": "Duffy",
+    "normalized_name": "duffy",
+    "aliases": []
+  },
+  {
+    "id": "02dce63ce2f4cbc218d7c548",
+    "name": "Dangerflex",
+    "normalized_name": "dangerflex",
     "aliases": []
   },
   {
@@ -398,6 +434,12 @@
     "id": "0349a36f23822f2c5b7405fc",
     "name": "Kabza De Small, DJ Maphorisa",
     "normalized_name": "kabza de small dj maphorisa",
+    "aliases": []
+  },
+  {
+    "id": "0350502558d1e5b32a4d1d7a",
+    "name": "Avery Wilson",
+    "normalized_name": "avery wilson",
     "aliases": []
   },
   {
@@ -635,6 +677,12 @@
     "aliases": []
   },
   {
+    "id": "04913e354aba898862e70bd9",
+    "name": "The Cranberries",
+    "normalized_name": "the cranberries",
+    "aliases": []
+  },
+  {
     "id": "049e877ccce302f21e6aeec7",
     "name": "Amanda Mo",
     "normalized_name": "amanda mo",
@@ -662,6 +710,12 @@
     "id": "04fffbb092a058b2e7d87f7b",
     "name": "King Gizzard",
     "normalized_name": "king gizzard",
+    "aliases": []
+  },
+  {
+    "id": "050861b5e8a8f4d4a4417ef6",
+    "name": "Souloho",
+    "normalized_name": "souloho",
     "aliases": []
   },
   {
@@ -725,9 +779,27 @@
     "aliases": []
   },
   {
+    "id": "058ae1a25c7de24fc74e821d",
+    "name": "Koko Love",
+    "normalized_name": "koko love",
+    "aliases": []
+  },
+  {
+    "id": "05a426f20bc1c30d778f68d6",
+    "name": "Louis Lunch",
+    "normalized_name": "louis lunch",
+    "aliases": []
+  },
+  {
     "id": "05b5ba80a749ebc2fc5f5f2f",
     "name": "DJ Maphorisa & Major Lazer",
     "normalized_name": "dj maphorisa and major lazer",
+    "aliases": []
+  },
+  {
+    "id": "05b6e801adfc1560479fc271",
+    "name": "Apryl Sashay",
+    "normalized_name": "apryl sashay",
     "aliases": []
   },
   {
@@ -746,6 +818,12 @@
     "id": "05ef8f1e453d5ba6a5a25a0b",
     "name": "DJ Tunez",
     "normalized_name": "dj tunez",
+    "aliases": []
+  },
+  {
+    "id": "05f0fafa9f0e681dc79e3f04",
+    "name": "Paravi",
+    "normalized_name": "paravi",
     "aliases": []
   },
   {
@@ -812,6 +890,12 @@
     "id": "068b8976de2b1bd2d6981fb9",
     "name": "Blxst",
     "normalized_name": "blxst",
+    "aliases": []
+  },
+  {
+    "id": "06b3ad4e2222833c4748b0fc",
+    "name": "These Girls These Boys",
+    "normalized_name": "these girls these boys",
     "aliases": []
   },
   {
@@ -905,6 +989,12 @@
     "aliases": []
   },
   {
+    "id": "0736095b67af5723180c0db0",
+    "name": "Malome Vector",
+    "normalized_name": "malome vector",
+    "aliases": []
+  },
+  {
     "id": "074f50ba0edcb7444f494523",
     "name": "Ms. Patti Labelle",
     "normalized_name": "ms patti labelle",
@@ -923,6 +1013,12 @@
     "aliases": []
   },
   {
+    "id": "077d1848704c76dfa9983940",
+    "name": "Chris Curry",
+    "normalized_name": "chris curry",
+    "aliases": []
+  },
+  {
     "id": "077d726415b5f06dad99240e",
     "name": "Zanda Zakuza",
     "normalized_name": "zanda zakuza",
@@ -938,6 +1034,12 @@
     "id": "07951a449e1aec0192317650",
     "name": "Shakka",
     "normalized_name": "shakka",
+    "aliases": []
+  },
+  {
+    "id": "07b10a743930ba6dad817868",
+    "name": "Paul Wall",
+    "normalized_name": "paul wall",
     "aliases": []
   },
   {
@@ -996,9 +1098,11 @@
   },
   {
     "id": "0816078c73f91d64e52f7c21",
-    "name": "Sault",
+    "name": "SAULT",
     "normalized_name": "sault",
-    "aliases": []
+    "aliases": [
+      "Sault"
+    ]
   },
   {
     "id": "0819be0035014048d9f5652f",
@@ -1031,9 +1135,21 @@
     "aliases": []
   },
   {
+    "id": "084c3f97b7bdc163b5c44ed1",
+    "name": "Ryan Leslie",
+    "normalized_name": "ryan leslie",
+    "aliases": []
+  },
+  {
     "id": "084c671f5307f671eeb3b65d",
     "name": "Funky Qla",
     "normalized_name": "funky qla",
+    "aliases": []
+  },
+  {
+    "id": "085d4514cf83413568a58a5d",
+    "name": "Theophilus London",
+    "normalized_name": "theophilus london",
     "aliases": []
   },
   {
@@ -1121,6 +1237,12 @@
     "aliases": []
   },
   {
+    "id": "08f8c0cfb00df38437b1d5d3",
+    "name": "Apple Gule",
+    "normalized_name": "apple gule",
+    "aliases": []
+  },
+  {
     "id": "0905a51302e0acb046cc279d",
     "name": "TBO",
     "normalized_name": "tbo",
@@ -1187,6 +1309,12 @@
     "aliases": []
   },
   {
+    "id": "09520d74e1c9c2fa0fdd4b8a",
+    "name": "Big Tymers",
+    "normalized_name": "big tymers",
+    "aliases": []
+  },
+  {
     "id": "09567ad0591c702632277739",
     "name": "Solange",
     "normalized_name": "solange",
@@ -1236,9 +1364,11 @@
   },
   {
     "id": "098371ef3319a9b223913909",
-    "name": "WATT",
+    "name": "watt",
     "normalized_name": "watt",
-    "aliases": []
+    "aliases": [
+      "WATT"
+    ]
   },
   {
     "id": "098a4196e83e75acff162897",
@@ -1403,9 +1533,21 @@
     "aliases": []
   },
   {
+    "id": "0af1923a5dc466cbc9cae78c",
+    "name": "Tatyana Ali",
+    "normalized_name": "tatyana ali",
+    "aliases": []
+  },
+  {
     "id": "0b17d55d462e9b8468ea8142",
     "name": "Zee Nxumalo & Azana",
     "normalized_name": "zee nxumalo and azana",
+    "aliases": []
+  },
+  {
+    "id": "0b1d76f679ac770f2bc723c5",
+    "name": "DRAM",
+    "normalized_name": "dram",
     "aliases": []
   },
   {
@@ -1541,6 +1683,12 @@
     "aliases": []
   },
   {
+    "id": "0bed503b06e7415734f90bf7",
+    "name": "Icona Pop",
+    "normalized_name": "icona pop",
+    "aliases": []
+  },
+  {
     "id": "0c01abd41bc5f0323104373c",
     "name": "Solo Lucci",
     "normalized_name": "solo lucci",
@@ -1574,6 +1722,12 @@
     "id": "0c357794706abcfd13ab7b32",
     "name": "keyshia cole, monica",
     "normalized_name": "keyshia cole monica",
+    "aliases": []
+  },
+  {
+    "id": "0c424d070a47fa117c98e224",
+    "name": "Chloe Parché",
+    "normalized_name": "chloe parche",
     "aliases": []
   },
   {
@@ -1655,6 +1809,18 @@
     "aliases": []
   },
   {
+    "id": "0c924b3e7504d3f81393b25a",
+    "name": "Villosoul",
+    "normalized_name": "villosoul",
+    "aliases": []
+  },
+  {
+    "id": "0c959790f7e16cf7fa030c28",
+    "name": "Carter Cambio",
+    "normalized_name": "carter cambio",
+    "aliases": []
+  },
+  {
     "id": "0c998c742b1206a9e8c95c10",
     "name": "Humble the Great",
     "normalized_name": "humble the great",
@@ -1694,6 +1860,12 @@
     "id": "0cd5e333303174a676897e30",
     "name": "Nicki Minaj & Lil Baby",
     "normalized_name": "nicki minaj and lil baby",
+    "aliases": []
+  },
+  {
+    "id": "0cd9e277d5d5cb142cea58c4",
+    "name": "Dido",
+    "normalized_name": "dido",
     "aliases": []
   },
   {
@@ -1811,6 +1983,12 @@
     "aliases": []
   },
   {
+    "id": "0dc540f9842e6561c009bf37",
+    "name": "5 Seconds of Summer",
+    "normalized_name": "5 seconds of summer",
+    "aliases": []
+  },
+  {
     "id": "0dc58199e145f7da62d79c62",
     "name": "Cassie",
     "normalized_name": "cassie",
@@ -1853,6 +2031,12 @@
     "aliases": []
   },
   {
+    "id": "0e551ccc7dde933a3b5d2f5a",
+    "name": "The Verve",
+    "normalized_name": "the verve",
+    "aliases": []
+  },
+  {
     "id": "0e6e21ce68cb40c0307b2458",
     "name": "Yo-Yo Ma",
     "normalized_name": "yo yo ma",
@@ -1862,6 +2046,12 @@
     "id": "0e72260404563f0105bd72e4",
     "name": "T-Pain, B.o.B",
     "normalized_name": "t pain b o b",
+    "aliases": []
+  },
+  {
+    "id": "0e7f469a1816df1da4a47f7d",
+    "name": "JD McCrary",
+    "normalized_name": "jd mccrary",
     "aliases": []
   },
   {
@@ -2058,9 +2248,11 @@
   },
   {
     "id": "0fe7e94be672206a8d727b07",
-    "name": "MaWhoo",
+    "name": "Mawhoo",
     "normalized_name": "mawhoo",
-    "aliases": []
+    "aliases": [
+      "MaWhoo"
+    ]
   },
   {
     "id": "0ff5eb2a5ed2b4a19530150b",
@@ -2219,6 +2411,18 @@
     "aliases": []
   },
   {
+    "id": "10f3cddbb2d833cf126c4e8e",
+    "name": "D Mitch Da Messiah",
+    "normalized_name": "d mitch da messiah",
+    "aliases": []
+  },
+  {
+    "id": "10f7c22f3ae1abce4035f8a4",
+    "name": "sophie meiers",
+    "normalized_name": "sophie meiers",
+    "aliases": []
+  },
+  {
     "id": "110a5e03d66068cb469d6657",
     "name": "Brothers of Peace",
     "normalized_name": "brothers of peace",
@@ -2261,6 +2465,12 @@
     "aliases": []
   },
   {
+    "id": "115ccf71ec9557dbb4ec79fe",
+    "name": "The Brooklyn Tabernacle Choir",
+    "normalized_name": "the brooklyn tabernacle choir",
+    "aliases": []
+  },
+  {
     "id": "1182bffa4147cacc7595efa0",
     "name": "yaeow",
     "normalized_name": "yaeow",
@@ -2294,6 +2504,12 @@
     "id": "11d45e1c74007be062e4110f",
     "name": "Jeremih",
     "normalized_name": "jeremih",
+    "aliases": []
+  },
+  {
+    "id": "11e5a20b7b4d1faead813105",
+    "name": "Sevyn",
+    "normalized_name": "sevyn",
     "aliases": []
   },
   {
@@ -2345,6 +2561,12 @@
     "aliases": []
   },
   {
+    "id": "121ba7c1b6162df1803cdc0b",
+    "name": "SHELOVESKAMO",
+    "normalized_name": "sheloveskamo",
+    "aliases": []
+  },
+  {
     "id": "1226e758866b5a6e12aa14f8",
     "name": "Outlawz",
     "normalized_name": "outlawz",
@@ -2368,6 +2590,12 @@
     "id": "123b5318352bcba651d8aff5",
     "name": "Karri",
     "normalized_name": "karri",
+    "aliases": []
+  },
+  {
+    "id": "124399be981f36c9425dda75",
+    "name": "Trisha Yearwood",
+    "normalized_name": "trisha yearwood",
     "aliases": []
   },
   {
@@ -2488,7 +2716,9 @@
     "id": "130ac7ed557c1d0a6c7d163b",
     "name": "R. Kelly",
     "normalized_name": "r kelly",
-    "aliases": []
+    "aliases": [
+      "R.Kelly"
+    ]
   },
   {
     "id": "13159a44f9887267f0c8f1ce",
@@ -2545,6 +2775,12 @@
     "aliases": []
   },
   {
+    "id": "1388a056b33cc25bca85c987",
+    "name": "The S.O.S Band",
+    "normalized_name": "the s o s band",
+    "aliases": []
+  },
+  {
     "id": "138acc89a0d3f6e8a5a21b72",
     "name": "DJ Milo",
     "normalized_name": "dj milo",
@@ -2590,6 +2826,18 @@
     "id": "13d0d1be961bd29702a0cf5a",
     "name": "Trompies, Lebo Mathosa",
     "normalized_name": "trompies lebo mathosa",
+    "aliases": []
+  },
+  {
+    "id": "13e1c20354a6760d48618649",
+    "name": "Change",
+    "normalized_name": "change",
+    "aliases": []
+  },
+  {
+    "id": "14020b08ca4c36621b6a91b9",
+    "name": "King Matalic SA",
+    "normalized_name": "king matalic sa",
     "aliases": []
   },
   {
@@ -2701,6 +2949,12 @@
     "aliases": []
   },
   {
+    "id": "14eb272fad2be57f9d173a58",
+    "name": "Common",
+    "normalized_name": "common",
+    "aliases": []
+  },
+  {
     "id": "14eda3da11e41e3c24deb993",
     "name": "IAmJohnDuff",
     "normalized_name": "iamjohnduff",
@@ -2743,6 +2997,12 @@
     "aliases": []
   },
   {
+    "id": "1540a3b49419cee8698b5851",
+    "name": "RealMuzikSK",
+    "normalized_name": "realmuziksk",
+    "aliases": []
+  },
+  {
     "id": "154f83041818c1161894d46f",
     "name": "Jermaine Jackson",
     "normalized_name": "jermaine jackson",
@@ -2764,6 +3024,12 @@
     "id": "1569b331b8a2349c6f05e251",
     "name": "Mapaputsi",
     "normalized_name": "mapaputsi",
+    "aliases": []
+  },
+  {
+    "id": "1569d96dd6bc1220c961e1b8",
+    "name": "Liz Kennedy",
+    "normalized_name": "liz kennedy",
     "aliases": []
   },
   {
@@ -2893,6 +3159,12 @@
     "aliases": []
   },
   {
+    "id": "16709812866e6b91387d8f4c",
+    "name": "Socrab",
+    "normalized_name": "socrab",
+    "aliases": []
+  },
+  {
     "id": "16794183140015c1353dc4da",
     "name": "moi je",
     "normalized_name": "moi je",
@@ -2989,6 +3261,12 @@
     "aliases": []
   },
   {
+    "id": "170719f7e1c3cf976ae81583",
+    "name": "Somethin' For The People",
+    "normalized_name": "somethin for the people",
+    "aliases": []
+  },
+  {
     "id": "1709b88dc0276c1baa5a0f1c",
     "name": "gatarharo",
     "normalized_name": "gatarharo",
@@ -3008,9 +3286,11 @@
   },
   {
     "id": "1732bfeda5a02335133b6033",
-    "name": "Kabza De Small & DJ Maphorisa",
+    "name": "Kabza De Small&Dj Maphorisa",
     "normalized_name": "kabza de small and dj maphorisa",
-    "aliases": []
+    "aliases": [
+      "Kabza De Small & DJ Maphorisa"
+    ]
   },
   {
     "id": "17336e27b8b6d9569df18b5c",
@@ -3092,9 +3372,11 @@
   },
   {
     "id": "1786cdbe9bde9244ceb91b12",
-    "name": "Loony",
+    "name": "LOONY",
     "normalized_name": "loony",
-    "aliases": []
+    "aliases": [
+      "Loony"
+    ]
   },
   {
     "id": "178c49fc77992cab30dcbcde",
@@ -3138,6 +3420,12 @@
     "id": "17e293f97575573976e775ba",
     "name": "DJ Ngamla",
     "normalized_name": "dj ngamla",
+    "aliases": []
+  },
+  {
+    "id": "17e68fea75e7aae3fb8e24d4",
+    "name": "Thug Life",
+    "normalized_name": "thug life",
     "aliases": []
   },
   {
@@ -3204,6 +3492,12 @@
     "id": "1850aa4f312cfd75cae46525",
     "name": "DJ Snake",
     "normalized_name": "dj snake",
+    "aliases": []
+  },
+  {
+    "id": "185ca1828bd86b90fbfbaa15",
+    "name": "Jane Olivor",
+    "normalized_name": "jane olivor",
     "aliases": []
   },
   {
@@ -3293,6 +3587,18 @@
     "aliases": []
   },
   {
+    "id": "18e4edd7e4c918504f01aa98",
+    "name": "Nastee Nev",
+    "normalized_name": "nastee nev",
+    "aliases": []
+  },
+  {
+    "id": "18fabcb98a53127c57494891",
+    "name": "Newcleus",
+    "normalized_name": "newcleus",
+    "aliases": []
+  },
+  {
     "id": "19064dc8e5b57061dbeae2d3",
     "name": "Diamond Platnumz",
     "normalized_name": "diamond platnumz",
@@ -3302,6 +3608,12 @@
     "id": "191a14d1ca04c62bea9c2a5f",
     "name": "Kevin Abstract",
     "normalized_name": "kevin abstract",
+    "aliases": []
+  },
+  {
+    "id": "19293fde88b7ab327aa7ddcd",
+    "name": "Panic! At The Disco",
+    "normalized_name": "panic at the disco",
     "aliases": []
   },
   {
@@ -3377,6 +3689,12 @@
     "aliases": []
   },
   {
+    "id": "1994bfc18023f1c2d109196e",
+    "name": "The Dramatics",
+    "normalized_name": "the dramatics",
+    "aliases": []
+  },
+  {
     "id": "19aa00b918dd76d7b8fbd8b4",
     "name": "Joey Bada$$",
     "normalized_name": "joey bada",
@@ -3389,9 +3707,27 @@
     "aliases": []
   },
   {
+    "id": "19d4ad2b7608d8a5d08ffc99",
+    "name": "Digital Farm Animals",
+    "normalized_name": "digital farm animals",
+    "aliases": []
+  },
+  {
+    "id": "19e5372b26ec0c496085366b",
+    "name": "Run",
+    "normalized_name": "run",
+    "aliases": []
+  },
+  {
     "id": "19ef679237118ce238fc3f81",
     "name": "The Script",
     "normalized_name": "the script",
+    "aliases": []
+  },
+  {
+    "id": "19f72f45215c2777f50e4314",
+    "name": "Jaicko Lawrence",
+    "normalized_name": "jaicko lawrence",
     "aliases": []
   },
   {
@@ -3410,6 +3746,12 @@
     "id": "1a05fc8f79ac8d98a312021f",
     "name": "Mickey & Sylvia",
     "normalized_name": "mickey and sylvia",
+    "aliases": []
+  },
+  {
+    "id": "1a17cb63a8726cf03ad9e61e",
+    "name": "Chamillionaire",
+    "normalized_name": "chamillionaire",
     "aliases": []
   },
   {
@@ -3476,6 +3818,12 @@
     "id": "1a7fa63f7360af012e429f51",
     "name": "Rod Stewart",
     "normalized_name": "rod stewart",
+    "aliases": []
+  },
+  {
+    "id": "1a94c4902cd6a597280e59d6",
+    "name": "Dee Koala",
+    "normalized_name": "dee koala",
     "aliases": []
   },
   {
@@ -3605,9 +3953,27 @@
     "aliases": []
   },
   {
+    "id": "1b6e77e084ea3e0e6ac5bf4b",
+    "name": "Lil $o$o",
+    "normalized_name": "lil o o",
+    "aliases": []
+  },
+  {
+    "id": "1b76f03eabb764cf08a01dcb",
+    "name": "Megan McKenna",
+    "normalized_name": "megan mckenna",
+    "aliases": []
+  },
+  {
     "id": "1b7f43d6ee6bdbc248a6315e",
     "name": "Modjo",
     "normalized_name": "modjo",
+    "aliases": []
+  },
+  {
+    "id": "1b98de198999d91c778beeda",
+    "name": "Rufus & Chaka Khan",
+    "normalized_name": "rufus and chaka khan",
     "aliases": []
   },
   {
@@ -3821,6 +4187,12 @@
     "aliases": []
   },
   {
+    "id": "1d066587a6ea18810c765af9",
+    "name": "Freak Slug",
+    "normalized_name": "freak slug",
+    "aliases": []
+  },
+  {
     "id": "1d077e5291ddc6f7cd542df9",
     "name": "Gideon Matthew",
     "normalized_name": "gideon matthew",
@@ -3875,6 +4247,12 @@
     "aliases": []
   },
   {
+    "id": "1d92fd3e13b58f859a62186e",
+    "name": "and Jhené Aiko",
+    "normalized_name": "and jhene aiko",
+    "aliases": []
+  },
+  {
     "id": "1dc0e0e02e338d3c1298fafc",
     "name": "Carly Simon, Janet Jackson, Missy Elliott & P. Diddy",
     "normalized_name": "carly simon janet jackson missy elliott and p diddy",
@@ -3896,6 +4274,12 @@
     "id": "1de98e1b5c3ff2c500b038df",
     "name": "SjDaFlippa",
     "normalized_name": "sjdaflippa",
+    "aliases": []
+  },
+  {
+    "id": "1df033c19e13fa6b217294ec",
+    "name": "Beyoncé Knowles Carter",
+    "normalized_name": "beyonce knowles carter",
     "aliases": []
   },
   {
@@ -4170,16 +4554,22 @@
   },
   {
     "id": "204df2a167a3fe9c44304116",
-    "name": "YEBBA",
+    "name": "Yebba",
     "normalized_name": "yebba",
     "aliases": [
-      "Yebba"
+      "YEBBA"
     ]
   },
   {
     "id": "205aafcf7757cf5718f4a352",
     "name": "Kabza De Small & Dlala Thukzin",
     "normalized_name": "kabza de small and dlala thukzin",
+    "aliases": []
+  },
+  {
+    "id": "206308e49fd3ba929c1ff69d",
+    "name": "Plan B",
+    "normalized_name": "plan b",
     "aliases": []
   },
   {
@@ -4225,6 +4615,12 @@
     "aliases": []
   },
   {
+    "id": "20f0708d3e048f6747bf3513",
+    "name": "Yashna",
+    "normalized_name": "yashna",
+    "aliases": []
+  },
+  {
     "id": "210dcb1517cf3657b7eea37e",
     "name": "girl ultra",
     "normalized_name": "girl ultra",
@@ -4243,6 +4639,12 @@
     "aliases": []
   },
   {
+    "id": "2128b01be2b2c748cb18f98e",
+    "name": "Selena Gomez & The Scene",
+    "normalized_name": "selena gomez and the scene",
+    "aliases": []
+  },
+  {
     "id": "212eafb2ec2709b406756185",
     "name": "Phil Fearon & Phil Fearon & Galaxy",
     "normalized_name": "phil fearon and phil fearon and galaxy",
@@ -4256,14 +4658,22 @@
   },
   {
     "id": "21357123c815fd97c6c9b6ce",
-    "name": "Zacari",
+    "name": "ZACARI.",
     "normalized_name": "zacari",
-    "aliases": []
+    "aliases": [
+      "Zacari"
+    ]
   },
   {
     "id": "213d1fdc00f0367a7994bd65",
     "name": "Yallunder",
     "normalized_name": "yallunder",
+    "aliases": []
+  },
+  {
+    "id": "2154bd2c6282f16d9d10bf72",
+    "name": "Louis Tomlinson",
+    "normalized_name": "louis tomlinson",
     "aliases": []
   },
   {
@@ -4320,6 +4730,12 @@
     "id": "219ba3d9a439491852900109",
     "name": "Tyga",
     "normalized_name": "tyga",
+    "aliases": []
+  },
+  {
+    "id": "219e0a5513b059d35461ab26",
+    "name": "K'Jon",
+    "normalized_name": "k jon",
     "aliases": []
   },
   {
@@ -4485,6 +4901,18 @@
     "aliases": []
   },
   {
+    "id": "229b08dafc971a3b173cb0ac",
+    "name": "Elle Varner",
+    "normalized_name": "elle varner",
+    "aliases": []
+  },
+  {
+    "id": "22a674b9b3bbc9266851c704",
+    "name": "Rockie Fresh",
+    "normalized_name": "rockie fresh",
+    "aliases": []
+  },
+  {
     "id": "22a6a54743c7d191bcc7efc7",
     "name": "iann dior",
     "normalized_name": "iann dior",
@@ -4539,9 +4967,27 @@
     "aliases": []
   },
   {
+    "id": "22dba829467aa1eb866127cc",
+    "name": "Jessica Simpson",
+    "normalized_name": "jessica simpson",
+    "aliases": []
+  },
+  {
     "id": "22e6ef71d42603931c7e8e9f",
     "name": "Drizabone",
     "normalized_name": "drizabone",
+    "aliases": []
+  },
+  {
+    "id": "22ee8cbb0b2687892109f399",
+    "name": "Salatiel",
+    "normalized_name": "salatiel",
+    "aliases": []
+  },
+  {
+    "id": "2317993501181e6d7ebb3143",
+    "name": "Van Morrison",
+    "normalized_name": "van morrison",
     "aliases": []
   },
   {
@@ -4560,6 +5006,12 @@
     "id": "231b55a52f11bd52bb830931",
     "name": "Ariana Grande",
     "normalized_name": "ariana grande",
+    "aliases": []
+  },
+  {
+    "id": "23236af7fc2690ccb1888753",
+    "name": "Sara Bareilles",
+    "normalized_name": "sara bareilles",
     "aliases": []
   },
   {
@@ -4677,6 +5129,12 @@
     "aliases": []
   },
   {
+    "id": "23c4137733c077626affbcf1",
+    "name": "BIG30",
+    "normalized_name": "big30",
+    "aliases": []
+  },
+  {
     "id": "23c5e3b4a192db45392adcd0",
     "name": "Leon Bridges",
     "normalized_name": "leon bridges",
@@ -4762,9 +5220,11 @@
   },
   {
     "id": "2447df18f4948a1fab00ac59",
-    "name": "Soul for Real",
+    "name": "Soul For Real",
     "normalized_name": "soul for real",
-    "aliases": []
+    "aliases": [
+      "Soul for Real"
+    ]
   },
   {
     "id": "244d745c78e0a7474cf8bbbc",
@@ -4803,6 +5263,18 @@
     "aliases": [
       "MYZTRO"
     ]
+  },
+  {
+    "id": "246cae3666a6643e83eaf34c",
+    "name": "O-Town",
+    "normalized_name": "o town",
+    "aliases": []
+  },
+  {
+    "id": "247b79d6849aefda4858adca",
+    "name": "mike.",
+    "normalized_name": "mike",
+    "aliases": []
   },
   {
     "id": "2485696e242c8d6674a43dcc",
@@ -4849,6 +5321,12 @@
     "aliases": []
   },
   {
+    "id": "24d68e6c4836c63f7c2c5583",
+    "name": "StaySolidRocky",
+    "normalized_name": "staysolidrocky",
+    "aliases": []
+  },
+  {
     "id": "24d7c4c0471bc5e139722395",
     "name": "TWO LANES",
     "normalized_name": "two lanes",
@@ -4858,6 +5336,12 @@
     "id": "24e9b8767117a61ebc7a28f2",
     "name": "Durand Bernarr",
     "normalized_name": "durand bernarr",
+    "aliases": []
+  },
+  {
+    "id": "24edb78a53438e6d7707e8eb",
+    "name": "Force M.D.'s",
+    "normalized_name": "force m d s",
     "aliases": []
   },
   {
@@ -4975,6 +5459,12 @@
     "aliases": []
   },
   {
+    "id": "25a9e427cf95675115a7f567",
+    "name": "Florida Georgia Line",
+    "normalized_name": "florida georgia line",
+    "aliases": []
+  },
+  {
     "id": "25aee5338d45181d5ca45c4f",
     "name": "Sosamann",
     "normalized_name": "sosamann",
@@ -5011,6 +5501,12 @@
     "aliases": []
   },
   {
+    "id": "25d99870af1e97b5aca25c51",
+    "name": "Peyton List",
+    "normalized_name": "peyton list",
+    "aliases": []
+  },
+  {
     "id": "25e348bf97a71d0ba1f458e7",
     "name": "NxWorries, Anderson .Paak & Knxwledge",
     "normalized_name": "nxworries anderson paak and knxwledge",
@@ -5032,6 +5528,12 @@
     "id": "25f9f8d3a71064903a722545",
     "name": "Red Cafe",
     "normalized_name": "red cafe",
+    "aliases": []
+  },
+  {
+    "id": "2613974275976dacd33212ed",
+    "name": "Bantu) - Spider-Man: Into the Spider-Verse",
+    "normalized_name": "bantu spider man into the spider verse",
     "aliases": []
   },
   {
@@ -5074,6 +5576,12 @@
     "id": "26538fb79adbac92bcda96ee",
     "name": "Tyla, Tems",
     "normalized_name": "tyla tems",
+    "aliases": []
+  },
+  {
+    "id": "266d2877ae367a5cba594756",
+    "name": "Haley Reinhart",
+    "normalized_name": "haley reinhart",
     "aliases": []
   },
   {
@@ -5132,9 +5640,11 @@
   },
   {
     "id": "26ce122aebaf11eae0f5548b",
-    "name": "Kat DeLuna",
+    "name": "Kat Deluna",
     "normalized_name": "kat deluna",
-    "aliases": []
+    "aliases": [
+      "Kat DeLuna"
+    ]
   },
   {
     "id": "26da378eb92fc11e6adef8e0",
@@ -5173,6 +5683,12 @@
     "aliases": []
   },
   {
+    "id": "273e45a151cafe8d65aff415",
+    "name": "Eyedress",
+    "normalized_name": "eyedress",
+    "aliases": []
+  },
+  {
     "id": "27488ad3e4f3353aa33cf37a",
     "name": "BATUNDI",
     "normalized_name": "batundi",
@@ -5180,9 +5696,11 @@
   },
   {
     "id": "2751b98562fc1ad2f634e964",
-    "name": "HEVI",
+    "name": "Hevi",
     "normalized_name": "hevi",
-    "aliases": []
+    "aliases": [
+      "HEVI"
+    ]
   },
   {
     "id": "275d92f63abc1bbd6dc18672",
@@ -5287,6 +5805,12 @@
     "aliases": []
   },
   {
+    "id": "27fbf3c2bf9fb888ab474f6a",
+    "name": "Joy Williams",
+    "normalized_name": "joy williams",
+    "aliases": []
+  },
+  {
     "id": "27ffa5237a6cf8f6ec59dae7",
     "name": "Ron Browz",
     "normalized_name": "ron browz",
@@ -5359,9 +5883,21 @@
     "aliases": []
   },
   {
+    "id": "28ad53fb7f020204a73c42ca",
+    "name": "SEB",
+    "normalized_name": "seb",
+    "aliases": []
+  },
+  {
     "id": "28b3ebc0917a83d074b61571",
     "name": "Dave Hollister",
     "normalized_name": "dave hollister",
+    "aliases": []
+  },
+  {
+    "id": "28b4b12ca863e99e22ef29d3",
+    "name": "Jasmine Thompson",
+    "normalized_name": "jasmine thompson",
     "aliases": []
   },
   {
@@ -5491,6 +6027,12 @@
     "aliases": []
   },
   {
+    "id": "2969129ec85cbfcd8b4102f8",
+    "name": "Cool Million",
+    "normalized_name": "cool million",
+    "aliases": []
+  },
+  {
     "id": "296c92c1f42e7111ebe867e3",
     "name": "Michael Jackson & Janet Jackson",
     "normalized_name": "michael jackson and janet jackson",
@@ -5504,9 +6046,11 @@
   },
   {
     "id": "29795c8d00751c2474c6e5e2",
-    "name": "bEcKy G",
+    "name": "Becky G",
     "normalized_name": "becky g",
-    "aliases": []
+    "aliases": [
+      "bEcKy G"
+    ]
   },
   {
     "id": "29850ffed9cb96830b5188a0",
@@ -5632,6 +6176,12 @@
     "id": "2a4b01c8acbc5abb282c8337",
     "name": "Vetkuk & Mahoota",
     "normalized_name": "vetkuk and mahoota",
+    "aliases": []
+  },
+  {
+    "id": "2a58498a9721d1ae4f0d5879",
+    "name": "The Goo Goo Dolls",
+    "normalized_name": "the goo goo dolls",
     "aliases": []
   },
   {
@@ -5821,11 +6371,17 @@
     "aliases": []
   },
   {
+    "id": "2ba146c66af751d56db8d9da",
+    "name": "Ying Yang Twins",
+    "normalized_name": "ying yang twins",
+    "aliases": []
+  },
+  {
     "id": "2ba9444fdc1a1d8dbe3ea210",
-    "name": "Sphectacula & DJ Naves",
+    "name": "Sphectacula and DJ Naves",
     "normalized_name": "sphectacula and dj naves",
     "aliases": [
-      "Sphectacula and DJ Naves"
+      "Sphectacula & DJ Naves"
     ]
   },
   {
@@ -5844,6 +6400,12 @@
     "id": "2bc9140efad52616a9f9e30b",
     "name": "Nonso Amadi, Tumelo_za, SjavasDaDeejay",
     "normalized_name": "nonso amadi tumelo_za sjavasdadeejay",
+    "aliases": []
+  },
+  {
+    "id": "2bcd9c3b3b79e54d8feae0a5",
+    "name": "Adina Thembi",
+    "normalized_name": "adina thembi",
     "aliases": []
   },
   {
@@ -5872,11 +6434,17 @@
   },
   {
     "id": "2c035b80d7760c294f69bd71",
-    "name": "junior taurus",
+    "name": "Junior Taurus",
     "normalized_name": "junior taurus",
     "aliases": [
-      "Junior Taurus"
+      "junior taurus"
     ]
+  },
+  {
+    "id": "2c0f107eafe11bd751da6cc2",
+    "name": "Mike Jones",
+    "normalized_name": "mike jones",
+    "aliases": []
   },
   {
     "id": "2c23881c42858bcc364c6932",
@@ -5972,6 +6540,12 @@
     "id": "2ccb61a34204a96e15f7722e",
     "name": "L'vovo Derrango",
     "normalized_name": "l vovo derrango",
+    "aliases": []
+  },
+  {
+    "id": "2ced08c00885bc2443eb7438",
+    "name": "Tee Jay",
+    "normalized_name": "tee jay",
     "aliases": []
   },
   {
@@ -6146,9 +6720,11 @@
   },
   {
     "id": "2dabe221ac8f5d04bfb0e0aa",
-    "name": "Tears for Fears",
+    "name": "Tears For Fears",
     "normalized_name": "tears for fears",
-    "aliases": []
+    "aliases": [
+      "Tears for Fears"
+    ]
   },
   {
     "id": "2db9a6279cc53d8b792bd68a",
@@ -6178,6 +6754,12 @@
     "id": "2dd9674e89db59ece8068aa8",
     "name": "C+C Music Factory",
     "normalized_name": "c c music factory",
+    "aliases": []
+  },
+  {
+    "id": "2df773497a17715a6564f0a4",
+    "name": "Macklemore & Ryan Lewis",
+    "normalized_name": "macklemore and ryan lewis",
     "aliases": []
   },
   {
@@ -6241,6 +6823,12 @@
     "aliases": []
   },
   {
+    "id": "2eac95bdfddc7cbd3398a38b",
+    "name": "Colbie Caillat",
+    "normalized_name": "colbie caillat",
+    "aliases": []
+  },
+  {
     "id": "2eb1d88bdd86babb56ca7dd8",
     "name": "Jade Novah",
     "normalized_name": "jade novah",
@@ -6286,6 +6874,12 @@
     "id": "2ed9fde7537233c2ef5df1fb",
     "name": "Macasket",
     "normalized_name": "macasket",
+    "aliases": []
+  },
+  {
+    "id": "2ee5169395de8c16b20a5acd",
+    "name": "Tynisha Keli",
+    "normalized_name": "tynisha keli",
     "aliases": []
   },
   {
@@ -6397,6 +6991,12 @@
     "aliases": []
   },
   {
+    "id": "301e35e51c1fafabe5576ae4",
+    "name": "Jacob Latimore",
+    "normalized_name": "jacob latimore",
+    "aliases": []
+  },
+  {
     "id": "301f24431a63d43eff37672a",
     "name": "Lady Gaga, Bruno Mars",
     "normalized_name": "lady gaga bruno mars",
@@ -6406,6 +7006,12 @@
     "id": "30248c60df5a2eee063ecf1a",
     "name": "Vox",
     "normalized_name": "vox",
+    "aliases": []
+  },
+  {
+    "id": "30428a72925f3cc5ebe4335c",
+    "name": "Softwilly",
+    "normalized_name": "softwilly",
     "aliases": []
   },
   {
@@ -6472,6 +7078,12 @@
     "id": "30a01a484728c2c648cc2004",
     "name": "Ms. Lauryn Hill",
     "normalized_name": "ms lauryn hill",
+    "aliases": []
+  },
+  {
+    "id": "30b945da9e16513562fe5f08",
+    "name": "John Adams",
+    "normalized_name": "john adams",
     "aliases": []
   },
   {
@@ -6729,6 +7341,18 @@
     "aliases": []
   },
   {
+    "id": "3223d0286e74e2dc2da1db5b",
+    "name": "Yung Von",
+    "normalized_name": "yung von",
+    "aliases": []
+  },
+  {
+    "id": "3225034048e903ab66ad6a00",
+    "name": "Kodaline",
+    "normalized_name": "kodaline",
+    "aliases": []
+  },
+  {
     "id": "322be2a45bb6cde86c0aa443",
     "name": "SOSOCAMO",
     "normalized_name": "sosocamo",
@@ -6771,6 +7395,12 @@
     "aliases": []
   },
   {
+    "id": "329bc7dbf3ffa3b2ca542fc8",
+    "name": "Witties",
+    "normalized_name": "witties",
+    "aliases": []
+  },
+  {
     "id": "329c9445e20c7f4323df53b2",
     "name": "Madonna, Martin Garrix",
     "normalized_name": "madonna martin garrix",
@@ -6789,10 +7419,18 @@
     "aliases": []
   },
   {
-    "id": "32f29e15bd9f35a1ef4d26eb",
-    "name": "Elhae",
-    "normalized_name": "elhae",
+    "id": "32c7304c9df55ba7500c4d68",
+    "name": "Conor Ross",
+    "normalized_name": "conor ross",
     "aliases": []
+  },
+  {
+    "id": "32f29e15bd9f35a1ef4d26eb",
+    "name": "ELHAE",
+    "normalized_name": "elhae",
+    "aliases": [
+      "Elhae"
+    ]
   },
   {
     "id": "3302d38d9507386e5b48f0dc",
@@ -6947,6 +7585,12 @@
     "aliases": []
   },
   {
+    "id": "33e131b356e25583405addec",
+    "name": "INNA",
+    "normalized_name": "inna",
+    "aliases": []
+  },
+  {
     "id": "33eef6f5893f4e4e1c1c9345",
     "name": "Drake | JamBaze.com",
     "normalized_name": "drake jambaze com",
@@ -7031,6 +7675,12 @@
     "aliases": []
   },
   {
+    "id": "3495f96df5aaf77200408d9f",
+    "name": "Sarah Close",
+    "normalized_name": "sarah close",
+    "aliases": []
+  },
+  {
     "id": "34ab8e22ec893218d7466164",
     "name": "Babalwa M",
     "normalized_name": "babalwa m",
@@ -7049,9 +7699,21 @@
     "aliases": []
   },
   {
+    "id": "34d9098deefd92059d227222",
+    "name": "Allie X",
+    "normalized_name": "allie x",
+    "aliases": []
+  },
+  {
     "id": "34fce9b485bfe6bdcffc4079",
     "name": "JT Soul",
     "normalized_name": "jt soul",
+    "aliases": []
+  },
+  {
+    "id": "34fe553368207ce1aa30ba84",
+    "name": "The Natural Four",
+    "normalized_name": "the natural four",
     "aliases": []
   },
   {
@@ -7102,6 +7764,12 @@
     "id": "3536aa84b6dad09be83af673",
     "name": "Rick Ross - Curtain Call",
     "normalized_name": "rick ross curtain call",
+    "aliases": []
+  },
+  {
+    "id": "353e5066eb883243baffa01a",
+    "name": "NOTD",
+    "normalized_name": "notd",
     "aliases": []
   },
   {
@@ -7219,10 +7887,18 @@
     "aliases": []
   },
   {
-    "id": "35bb4ca4d1c7194114611fe0",
-    "name": "Sixpence None the Richer",
-    "normalized_name": "sixpence none the richer",
+    "id": "35b4989850f2a10c59e49dd7",
+    "name": "Gwyza",
+    "normalized_name": "gwyza",
     "aliases": []
+  },
+  {
+    "id": "35bb4ca4d1c7194114611fe0",
+    "name": "Sixpence None The Richer",
+    "normalized_name": "sixpence none the richer",
+    "aliases": [
+      "Sixpence None the Richer"
+    ]
   },
   {
     "id": "35bf6bf7a70acf2937416eb4",
@@ -7291,6 +7967,12 @@
     "aliases": []
   },
   {
+    "id": "362ecfe2cf3470e532ee24e5",
+    "name": "Prodigy",
+    "normalized_name": "prodigy",
+    "aliases": []
+  },
+  {
     "id": "363a86a5e8cea2f451cd8591",
     "name": "Jungle, Joshua Lloyd-Watson, Thomas McFarland, Lydia Kitto",
     "normalized_name": "jungle joshua lloyd watson thomas mcfarland lydia kitto",
@@ -7334,10 +8016,10 @@
   },
   {
     "id": "36c90c7dd7224f7113ad24ea",
-    "name": "the Lox",
+    "name": "The Lox",
     "normalized_name": "the lox",
     "aliases": [
-      "The Lox",
+      "the Lox",
       "The LOX"
     ]
   },
@@ -7439,9 +8121,11 @@
   },
   {
     "id": "37505010457ef0f2644ede4b",
-    "name": "Enny",
+    "name": "ENNY",
     "normalized_name": "enny",
-    "aliases": []
+    "aliases": [
+      "Enny"
+    ]
   },
   {
     "id": "3768d95ad9f79945c9b682dc",
@@ -7456,6 +8140,12 @@
     "aliases": []
   },
   {
+    "id": "379364eecba3a3d5608e7483",
+    "name": "Roy Ayers",
+    "normalized_name": "roy ayers",
+    "aliases": []
+  },
+  {
     "id": "379725d06351736caef794ce",
     "name": "Brigitte Macron",
     "normalized_name": "brigitte macron",
@@ -7465,6 +8155,12 @@
     "id": "3798a412a8b21d75311ca93c",
     "name": "Chloe x Halle",
     "normalized_name": "chloe x halle",
+    "aliases": []
+  },
+  {
+    "id": "379bb2a95299e4abb92534d6",
+    "name": "Portrait",
+    "normalized_name": "portrait",
     "aliases": []
   },
   {
@@ -7613,10 +8309,10 @@
   },
   {
     "id": "38ef95ffd30ad19a36a608b9",
-    "name": "LeVert",
+    "name": "Levert",
     "normalized_name": "levert",
     "aliases": [
-      "Levert"
+      "LeVert"
     ]
   },
   {
@@ -7644,6 +8340,12 @@
     "aliases": []
   },
   {
+    "id": "3935c014b338df8e337682e8",
+    "name": "OMI",
+    "normalized_name": "omi",
+    "aliases": []
+  },
+  {
     "id": "39541d71a06b1a2ff3864774",
     "name": "Marlon D & Underground Collection",
     "normalized_name": "marlon d and underground collection",
@@ -7659,6 +8361,12 @@
     "id": "395ca333c6932bb5e747dd0c",
     "name": "J. Cole",
     "normalized_name": "j cole",
+    "aliases": []
+  },
+  {
+    "id": "398312768a5eae7d4fa65b1f",
+    "name": "Katzù Oso",
+    "normalized_name": "katzu oso",
     "aliases": []
   },
   {
@@ -7704,6 +8412,12 @@
     "aliases": []
   },
   {
+    "id": "39e07dada044179063433278",
+    "name": "Natalie Imbruglia",
+    "normalized_name": "natalie imbruglia",
+    "aliases": []
+  },
+  {
     "id": "39e0f43a52415d54f60d38fd",
     "name": "Uncle Waffles & Royal Musiq",
     "normalized_name": "uncle waffles and royal musiq",
@@ -7719,6 +8433,12 @@
     "id": "39e84a8800ddc4ed1740ca84",
     "name": "Riky Rick, Tyler ICU, Young Stunna, Kelvin Momo, Baby S.O.N, Zādok, Mas Musiq",
     "normalized_name": "riky rick tyler icu young stunna kelvin momo baby s o n zadok mas musiq",
+    "aliases": []
+  },
+  {
+    "id": "39f3aad1610e286a62580cdb",
+    "name": "Glee Cast",
+    "normalized_name": "glee cast",
     "aliases": []
   },
   {
@@ -7776,6 +8496,12 @@
     "aliases": []
   },
   {
+    "id": "3a68a7377afeadfc453a2421",
+    "name": "Takiya Mason",
+    "normalized_name": "takiya mason",
+    "aliases": []
+  },
+  {
     "id": "3a77c4e7ec0c413e166cb313",
     "name": "Nicole Elocin",
     "normalized_name": "nicole elocin",
@@ -7825,9 +8551,11 @@
   },
   {
     "id": "3abea76799d65e4d69ac84f9",
-    "name": "PnB Rock",
+    "name": "PnB Rock)",
     "normalized_name": "pnb rock",
-    "aliases": []
+    "aliases": [
+      "PnB Rock"
+    ]
   },
   {
     "id": "3b1d07d2dbeb6e5cc7aa1b0d",
@@ -7914,6 +8642,12 @@
     "aliases": []
   },
   {
+    "id": "3b66ca6865087a6220b9f19f",
+    "name": "Off The Record Karaoke",
+    "normalized_name": "off the record karaoke",
+    "aliases": []
+  },
+  {
     "id": "3b680d31f65f0dce7f65ed21",
     "name": "Stephanie Mills",
     "normalized_name": "stephanie mills",
@@ -7979,6 +8713,12 @@
     "id": "3bc860ae94667d99a8476d79",
     "name": "Emmit Fenn",
     "normalized_name": "emmit fenn",
+    "aliases": []
+  },
+  {
+    "id": "3bd57addc3475e12f83e4000",
+    "name": "Roy Blair",
+    "normalized_name": "roy blair",
     "aliases": []
   },
   {
@@ -8103,9 +8843,11 @@
   },
   {
     "id": "3c965dfd631a022f93bc8a9d",
-    "name": "IVAN MATIAS",
+    "name": "Ivan Matias",
     "normalized_name": "ivan matias",
-    "aliases": []
+    "aliases": [
+      "IVAN MATIAS"
+    ]
   },
   {
     "id": "3cae88297d38dacd6304a3c9",
@@ -8235,11 +8977,17 @@
   },
   {
     "id": "3d8854b05b32e4be1d1f88ee",
-    "name": "Schoolboy Q",
+    "name": "ScHoolboy Q",
     "normalized_name": "schoolboy q",
     "aliases": [
-      "ScHoolboy Q"
+      "Schoolboy Q"
     ]
+  },
+  {
+    "id": "3d89baa68a3eb7757b3fb3f1",
+    "name": "Dwyer",
+    "normalized_name": "dwyer",
+    "aliases": []
   },
   {
     "id": "3d8bf54db5f17327a7b20491",
@@ -8263,6 +9011,12 @@
     "id": "3dc72caf143e14a9d60cc489",
     "name": "Loaded Honey",
     "normalized_name": "loaded honey",
+    "aliases": []
+  },
+  {
+    "id": "3dce2f7ca52beb49425297c0",
+    "name": "LaToiya Williams",
+    "normalized_name": "latoiya williams",
     "aliases": []
   },
   {
@@ -8295,6 +9049,18 @@
     "id": "3e283555701c7fd3387148a8",
     "name": "Donnyy",
     "normalized_name": "donnyy",
+    "aliases": []
+  },
+  {
+    "id": "3e306637e5ce2b570a25506b",
+    "name": "Makhadzi",
+    "normalized_name": "makhadzi",
+    "aliases": []
+  },
+  {
+    "id": "3e3a23b6f0e70101d7a307de",
+    "name": "Ru Spits",
+    "normalized_name": "ru spits",
     "aliases": []
   },
   {
@@ -8376,6 +9142,12 @@
     "aliases": []
   },
   {
+    "id": "3ecb5a6735d5c3930934e35e",
+    "name": "Rick James",
+    "normalized_name": "rick james",
+    "aliases": []
+  },
+  {
     "id": "3ed7f6d304f1899b4dca275e",
     "name": "P. Diddy & Ma$e",
     "normalized_name": "p diddy and ma e",
@@ -8397,6 +9169,12 @@
     "id": "3ef447c4f3e39b2e3391838c",
     "name": "Ai Bendr",
     "normalized_name": "ai bendr",
+    "aliases": []
+  },
+  {
+    "id": "3f0045f3d87b026153465553",
+    "name": "Carmen Ejogo",
+    "normalized_name": "carmen ejogo",
     "aliases": []
   },
   {
@@ -8424,9 +9202,21 @@
     "aliases": []
   },
   {
+    "id": "3f2afb15da4d94a72fb4ad27",
+    "name": "Mike Shorey",
+    "normalized_name": "mike shorey",
+    "aliases": []
+  },
+  {
     "id": "3f33756350ad18de08a3430a",
     "name": "Dave Chappelle",
     "normalized_name": "dave chappelle",
+    "aliases": []
+  },
+  {
+    "id": "3f3431a44177e317df5281f7",
+    "name": "Colours in Context",
+    "normalized_name": "colours in context",
     "aliases": []
   },
   {
@@ -8475,6 +9265,18 @@
     "id": "3f70ef8733cd4801ed6f282e",
     "name": "Q-Burn",
     "normalized_name": "q burn",
+    "aliases": []
+  },
+  {
+    "id": "3f7e6518f75b067072a32167",
+    "name": "DAY26",
+    "normalized_name": "day26",
+    "aliases": []
+  },
+  {
+    "id": "3f9596a22cd7bce980d989a2",
+    "name": "gnash",
+    "normalized_name": "gnash",
     "aliases": []
   },
   {
@@ -8529,6 +9331,12 @@
     "id": "4015b8ebf3a6c2cb082265a5",
     "name": "Shelly",
     "normalized_name": "shelly",
+    "aliases": []
+  },
+  {
+    "id": "4016b7393f077ece65a14115",
+    "name": "Ayanis",
+    "normalized_name": "ayanis",
     "aliases": []
   },
   {
@@ -8605,9 +9413,11 @@
   },
   {
     "id": "4088839021fe3b5642f6d0ab",
-    "name": "The-Dream",
+    "name": "the Dream",
     "normalized_name": "the dream",
-    "aliases": []
+    "aliases": [
+      "The-Dream"
+    ]
   },
   {
     "id": "4089e663ffe64c2e4a381efb",
@@ -8676,9 +9486,27 @@
     "aliases": []
   },
   {
+    "id": "410e67e37a052130bf55f2ac",
+    "name": "FIG",
+    "normalized_name": "fig",
+    "aliases": []
+  },
+  {
     "id": "411e71f62b64cd38a7b87534",
     "name": "Suzanna Son",
     "normalized_name": "suzanna son",
+    "aliases": []
+  },
+  {
+    "id": "4125624871bbe42104020ab7",
+    "name": "eli.",
+    "normalized_name": "eli",
+    "aliases": []
+  },
+  {
+    "id": "412b0b873d30816798420f40",
+    "name": "Twennynine",
+    "normalized_name": "twennynine",
     "aliases": []
   },
   {
@@ -8703,6 +9531,12 @@
     "id": "41636b1a581e23020cbf3417",
     "name": "Natasha Bedingfield & Nicki Minaj",
     "normalized_name": "natasha bedingfield and nicki minaj",
+    "aliases": []
+  },
+  {
+    "id": "416b2dadea4bc796bbbc87da",
+    "name": "Dreamville",
+    "normalized_name": "dreamville",
     "aliases": []
   },
   {
@@ -8742,6 +9576,12 @@
     "aliases": []
   },
   {
+    "id": "41c14a0876b4c3d1124418b7",
+    "name": "House Victimz",
+    "normalized_name": "house victimz",
+    "aliases": []
+  },
+  {
     "id": "41d51421e0e39f28cebb46e6",
     "name": "House Junkies ZA",
     "normalized_name": "house junkies za",
@@ -8766,6 +9606,12 @@
     "aliases": []
   },
   {
+    "id": "41f15b079acf06a86212ad52",
+    "name": "Ina Wroldsen",
+    "normalized_name": "ina wroldsen",
+    "aliases": []
+  },
+  {
     "id": "420773318cf4d8ad57adb529",
     "name": "Shai",
     "normalized_name": "shai",
@@ -8787,6 +9633,12 @@
     "id": "423392fc56bde5b8f64eaafa",
     "name": "Alphaville",
     "normalized_name": "alphaville",
+    "aliases": []
+  },
+  {
+    "id": "42381270e9a6868a4876abd7",
+    "name": "Organized Noize",
+    "normalized_name": "organized noize",
     "aliases": []
   },
   {
@@ -8833,9 +9685,11 @@
   },
   {
     "id": "427aefb1562f0780b4160f0e",
-    "name": "YoungBoy Never Broke Again",
+    "name": "Youngboy Never Broke Again",
     "normalized_name": "youngboy never broke again",
-    "aliases": []
+    "aliases": [
+      "YoungBoy Never Broke Again"
+    ]
   },
   {
     "id": "428fdf88ae9c59cb7c376c5e",
@@ -8922,6 +9776,12 @@
     "aliases": []
   },
   {
+    "id": "43280361153c01a45e631c89",
+    "name": "Ntandose",
+    "normalized_name": "ntandose",
+    "aliases": []
+  },
+  {
     "id": "43297ec8166761620290a23c",
     "name": "Brandy & Monica",
     "normalized_name": "brandy and monica",
@@ -8977,10 +9837,10 @@
   },
   {
     "id": "438a144b0be1cc5153b3fd33",
-    "name": "Jon B",
+    "name": "Jon B.",
     "normalized_name": "jon b",
     "aliases": [
-      "Jon B."
+      "Jon B"
     ]
   },
   {
@@ -9044,6 +9904,12 @@
     "aliases": []
   },
   {
+    "id": "43d0e1689c7bfa2250f90e93",
+    "name": "TFDI",
+    "normalized_name": "tfdi",
+    "aliases": []
+  },
+  {
     "id": "43d9372552832a2c6bca5ea9",
     "name": "Artists Stand Up To Cancer",
     "normalized_name": "artists stand up to cancer",
@@ -9055,6 +9921,12 @@
     "id": "43dbc6c25a92bd60df2614af",
     "name": "Jhove",
     "normalized_name": "jhove",
+    "aliases": []
+  },
+  {
+    "id": "43f4c7328d4324eafe6bf19b",
+    "name": "Katelyn Tarver",
+    "normalized_name": "katelyn tarver",
     "aliases": []
   },
   {
@@ -9083,9 +9955,11 @@
   },
   {
     "id": "4414b495caa2884a6ae2a95d",
-    "name": "Adekunle GOLD",
+    "name": "Adekunle Gold",
     "normalized_name": "adekunle gold",
-    "aliases": []
+    "aliases": [
+      "Adekunle GOLD"
+    ]
   },
   {
     "id": "4416e064501276c9a732308e",
@@ -9139,6 +10013,12 @@
     "id": "444da3cc2e26b3ba02950ec0",
     "name": "Coyote",
     "normalized_name": "coyote",
+    "aliases": []
+  },
+  {
+    "id": "4450f804770428ea6b657431",
+    "name": "Kar Vogue",
+    "normalized_name": "kar vogue",
     "aliases": []
   },
   {
@@ -9244,9 +10124,27 @@
     "aliases": []
   },
   {
+    "id": "4528bfad7375cff57684ca02",
+    "name": "Example",
+    "normalized_name": "example",
+    "aliases": []
+  },
+  {
     "id": "452a5848480f811fbb937458",
     "name": "Zakes Bantwini",
     "normalized_name": "zakes bantwini",
+    "aliases": []
+  },
+  {
+    "id": "453ed9e0e1bb6ab91b86e613",
+    "name": "A Great Big World",
+    "normalized_name": "a great big world",
+    "aliases": []
+  },
+  {
+    "id": "4547a1b4b2ab80062567e53e",
+    "name": "Nija",
+    "normalized_name": "nija",
     "aliases": []
   },
   {
@@ -9298,9 +10196,21 @@
     "aliases": []
   },
   {
+    "id": "459a359121e481c228b4d84d",
+    "name": "Dan + Shay",
+    "normalized_name": "dan shay",
+    "aliases": []
+  },
+  {
     "id": "45a71d7793fc76a28b58544e",
     "name": "Chuck",
     "normalized_name": "chuck",
+    "aliases": []
+  },
+  {
+    "id": "45aec6a725b6e3b56314526f",
+    "name": "Zoey Dollaz",
+    "normalized_name": "zoey dollaz",
     "aliases": []
   },
   {
@@ -9331,6 +10241,12 @@
     "id": "45d8e8ca3442b454c6d6c7f7",
     "name": "Gloria Estefan",
     "normalized_name": "gloria estefan",
+    "aliases": []
+  },
+  {
+    "id": "4610df26654949854213c8aa",
+    "name": "Aaliyah Tribute",
+    "normalized_name": "aaliyah tribute",
     "aliases": []
   },
   {
@@ -9415,6 +10331,12 @@
     "id": "46a5e89118795670ad3384b7",
     "name": "Alex Isley, Masego & Jack Dine",
     "normalized_name": "alex isley masego and jack dine",
+    "aliases": []
+  },
+  {
+    "id": "46c84024bfffc2588d68ab4d",
+    "name": "R. City",
+    "normalized_name": "r city",
     "aliases": []
   },
   {
@@ -9580,6 +10502,12 @@
     "aliases": []
   },
   {
+    "id": "4833e1b2b43dfcf6e12278ff",
+    "name": "Shad Da God",
+    "normalized_name": "shad da god",
+    "aliases": []
+  },
+  {
     "id": "483924603e21379574876ca4",
     "name": "TKZEE, Geuzin",
     "normalized_name": "tkzee geuzin",
@@ -9666,6 +10594,12 @@
     "aliases": []
   },
   {
+    "id": "48e211812062bff585c4ff9c",
+    "name": "Riff Raff",
+    "normalized_name": "riff raff",
+    "aliases": []
+  },
+  {
     "id": "48f252009cdfc8096128c14f",
     "name": "Lukas Graham",
     "normalized_name": "lukas graham",
@@ -9720,6 +10654,12 @@
     "aliases": []
   },
   {
+    "id": "4946388b6abbaa5c66c819b5",
+    "name": "Lil Bibby",
+    "normalized_name": "lil bibby",
+    "aliases": []
+  },
+  {
     "id": "49492b99ae28e3a46fc92e23",
     "name": "BIA, Tyler ICU & Khalil Harrison",
     "normalized_name": "bia tyler icu and khalil harrison",
@@ -9735,6 +10675,12 @@
     "id": "4950e46144c502e81e3909a7",
     "name": "Kyle McEvoy & wowflower",
     "normalized_name": "kyle mcevoy and wowflower",
+    "aliases": []
+  },
+  {
+    "id": "4951c46548eadd95cfc4859a",
+    "name": "James Morrison",
+    "normalized_name": "james morrison",
     "aliases": []
   },
   {
@@ -10062,6 +11008,12 @@
     "aliases": []
   },
   {
+    "id": "4ba8a34625686412509a3fb6",
+    "name": "Artful Dodger",
+    "normalized_name": "artful dodger",
+    "aliases": []
+  },
+  {
     "id": "4ba989c3a4e80edbee372ddd",
     "name": "Blu Detiger",
     "normalized_name": "blu detiger",
@@ -10095,6 +11047,12 @@
     "id": "4bd414a347d1fd7aa88496dc",
     "name": "Noxious DJ",
     "normalized_name": "noxious dj",
+    "aliases": []
+  },
+  {
+    "id": "4be6f2a0420767c7e9f25edf",
+    "name": "The Click Five",
+    "normalized_name": "the click five",
     "aliases": []
   },
   {
@@ -10137,6 +11095,12 @@
     "id": "4c35da34caad4f01c2df6593",
     "name": "DJ Ace",
     "normalized_name": "dj ace",
+    "aliases": []
+  },
+  {
+    "id": "4c39c2a74af5a0d4125b65f1",
+    "name": "J. Cozier",
+    "normalized_name": "j cozier",
     "aliases": []
   },
   {
@@ -10311,10 +11275,10 @@
   },
   {
     "id": "4db0f575b0e8853c40823d65",
-    "name": "Mdu aka TRP",
+    "name": "MDU aka TRP",
     "normalized_name": "mdu aka trp",
     "aliases": [
-      "MDU aka TRP"
+      "Mdu aka TRP"
     ]
   },
   {
@@ -10327,6 +11291,12 @@
     "id": "4dc0c0ae4944ee59579a75ed",
     "name": "Nelccia",
     "normalized_name": "nelccia",
+    "aliases": []
+  },
+  {
+    "id": "4dc173479c460a4d7ceb259d",
+    "name": "Il Divo",
+    "normalized_name": "il divo",
     "aliases": []
   },
   {
@@ -10357,6 +11327,12 @@
     "id": "4df32345f53084c2c77cb25d",
     "name": "Busta Rhymes",
     "normalized_name": "busta rhymes",
+    "aliases": []
+  },
+  {
+    "id": "4e0f7aebdb61b8c2ce45844a",
+    "name": "Niykee Heaton",
+    "normalized_name": "niykee heaton",
     "aliases": []
   },
   {
@@ -10498,6 +11474,12 @@
     "aliases": []
   },
   {
+    "id": "4f0d0d859f1f3b74de481460",
+    "name": "H.E.R. (feat. H.E.R.)",
+    "normalized_name": "h e r feat h e r",
+    "aliases": []
+  },
+  {
     "id": "4f246d524712913b38e59c54",
     "name": "Jessie Murph",
     "normalized_name": "jessie murph",
@@ -10528,6 +11510,12 @@
     "aliases": []
   },
   {
+    "id": "4f512b22acef361d3f1fa371",
+    "name": "Ethan Parker",
+    "normalized_name": "ethan parker",
+    "aliases": []
+  },
+  {
     "id": "4f7d30f7dce879e415b1d6f3",
     "name": "Young Buck",
     "normalized_name": "young buck",
@@ -10547,10 +11535,10 @@
   },
   {
     "id": "4f970bf3f9ccbf95aab1f5fc",
-    "name": "Givēon",
+    "name": "Giveon",
     "normalized_name": "giveon",
     "aliases": [
-      "Giveon"
+      "Givēon"
     ]
   },
   {
@@ -10572,6 +11560,12 @@
     "aliases": []
   },
   {
+    "id": "4fb690045f995178c271514f",
+    "name": "Darude",
+    "normalized_name": "darude",
+    "aliases": []
+  },
+  {
     "id": "4fb81bba6e790d80b0952b6b",
     "name": "Raleigh Ritchie",
     "normalized_name": "raleigh ritchie",
@@ -10581,6 +11575,12 @@
     "id": "4fbb7392bea732d71adfedc2",
     "name": "beabadoobee",
     "normalized_name": "beabadoobee",
+    "aliases": []
+  },
+  {
+    "id": "4fc6702090cf3f7921842b9e",
+    "name": "Lake Street Dive",
+    "normalized_name": "lake street dive",
     "aliases": []
   },
   {
@@ -10707,6 +11707,12 @@
     "id": "5070fee1fb52092a338ae9fa",
     "name": "Justice",
     "normalized_name": "justice",
+    "aliases": []
+  },
+  {
+    "id": "5078547ca5e22dc2069c67e4",
+    "name": "LaSauce",
+    "normalized_name": "lasauce",
     "aliases": []
   },
   {
@@ -10914,6 +11920,12 @@
     "aliases": []
   },
   {
+    "id": "51a44f9eafeaad8b817444a0",
+    "name": "Katrina & The Waves",
+    "normalized_name": "katrina and the waves",
+    "aliases": []
+  },
+  {
     "id": "51af67f6c6660f2214f6fe50",
     "name": "B.o.B",
     "normalized_name": "b o b",
@@ -10950,6 +11962,12 @@
     "aliases": []
   },
   {
+    "id": "51f17e4b39f2255e933e4968",
+    "name": "Zaniah",
+    "normalized_name": "zaniah",
+    "aliases": []
+  },
+  {
     "id": "51f5cfd389bae51c96c86b80",
     "name": "Daniel Caesar, Ty Dolla $ign",
     "normalized_name": "daniel caesar ty dolla ign",
@@ -10971,6 +11989,12 @@
     "id": "521fe14c7ec06b2ef20c5a0f",
     "name": "Khalil Harrison & Tyler ICU",
     "normalized_name": "khalil harrison and tyler icu",
+    "aliases": []
+  },
+  {
+    "id": "522d07827c2645f231e51898",
+    "name": "ChianoSky",
+    "normalized_name": "chianosky",
     "aliases": []
   },
   {
@@ -11205,14 +12229,22 @@
   },
   {
     "id": "53a8773c681c84b6bbc8018a",
-    "name": "Kudo",
+    "name": "kudo",
     "normalized_name": "kudo",
-    "aliases": []
+    "aliases": [
+      "Kudo"
+    ]
   },
   {
     "id": "53bc2c456cb9c7ff547cf03a",
     "name": "2021 Citroen C3",
     "normalized_name": "2021 citroen c3",
+    "aliases": []
+  },
+  {
+    "id": "53bcd34722cbaa90f2f06483",
+    "name": "Nea",
+    "normalized_name": "nea",
     "aliases": []
   },
   {
@@ -11288,6 +12320,12 @@
     "aliases": []
   },
   {
+    "id": "545116261d369a603769f2ab",
+    "name": "Sjava",
+    "normalized_name": "sjava",
+    "aliases": []
+  },
+  {
     "id": "5463282d4610dc4b4ce7696d",
     "name": "Des'ree",
     "normalized_name": "des ree",
@@ -11303,6 +12341,18 @@
     "id": "546c6c479cf83ffac1d32bf1",
     "name": "2wo Bunnies",
     "normalized_name": "2wo bunnies",
+    "aliases": []
+  },
+  {
+    "id": "548494640cd2955736f82abf",
+    "name": "Sculptured Music",
+    "normalized_name": "sculptured music",
+    "aliases": []
+  },
+  {
+    "id": "548716e0db36e42f340fb691",
+    "name": "Topic",
+    "normalized_name": "topic",
     "aliases": []
   },
   {
@@ -11414,6 +12464,12 @@
     "aliases": []
   },
   {
+    "id": "5523da98128f3806bb906749",
+    "name": "Murphy Lee",
+    "normalized_name": "murphy lee",
+    "aliases": []
+  },
+  {
     "id": "553417db2419a07a5722af87",
     "name": "Method Man & Redman",
     "normalized_name": "method man and redman",
@@ -11450,6 +12506,24 @@
     "aliases": []
   },
   {
+    "id": "5557bd13abef078167c8b73c",
+    "name": "DJ T-Man SA",
+    "normalized_name": "dj t man sa",
+    "aliases": []
+  },
+  {
+    "id": "555bbf4fa88a919132d35658",
+    "name": "Senyaka",
+    "normalized_name": "senyaka",
+    "aliases": []
+  },
+  {
+    "id": "556a31b00acdd78f5f518d0c",
+    "name": "Rude Boys with Gerald Levert",
+    "normalized_name": "rude boys with gerald levert",
+    "aliases": []
+  },
+  {
     "id": "556ad8b3afd449fc5e2ff453",
     "name": "Eric Bellinger",
     "normalized_name": "eric bellinger",
@@ -11474,6 +12548,12 @@
     "aliases": []
   },
   {
+    "id": "558229f037736e58005bbf6b",
+    "name": "Stormzy",
+    "normalized_name": "stormzy",
+    "aliases": []
+  },
+  {
     "id": "5588903bef0d9d6efffcfaf4",
     "name": "Dat Nigga Daz",
     "normalized_name": "dat nigga daz",
@@ -11489,6 +12569,12 @@
     "id": "55933f0a951d7e02cc1d3cb2",
     "name": "Teyana Taylor & Wale",
     "normalized_name": "teyana taylor and wale",
+    "aliases": []
+  },
+  {
+    "id": "55a3399d0418198ad1f68c90",
+    "name": "Farruko",
+    "normalized_name": "farruko",
     "aliases": []
   },
   {
@@ -11560,6 +12646,12 @@
     "aliases": []
   },
   {
+    "id": "5649616d4da12b2fdd5cb455",
+    "name": "Paris Hilton",
+    "normalized_name": "paris hilton",
+    "aliases": []
+  },
+  {
     "id": "565479ff660f99c16d312889",
     "name": "Ebony Riley & Skilla Baby",
     "normalized_name": "ebony riley and skilla baby",
@@ -11593,6 +12685,12 @@
     "id": "5681faaae0e4098f4a054623",
     "name": "Robin Hannibal",
     "normalized_name": "robin hannibal",
+    "aliases": []
+  },
+  {
+    "id": "5691209c394002a264514f50",
+    "name": "ProSoul",
+    "normalized_name": "prosoul",
     "aliases": []
   },
   {
@@ -11647,6 +12745,12 @@
     "id": "56c95f2009a7ce76e2806f8e",
     "name": "Jaheim",
     "normalized_name": "jaheim",
+    "aliases": []
+  },
+  {
+    "id": "56dbfeb177d3d4efbc5f5159",
+    "name": "Omar Wilson",
+    "normalized_name": "omar wilson",
     "aliases": []
   },
   {
@@ -11728,6 +12832,18 @@
     "aliases": []
   },
   {
+    "id": "576f7c7d7b691e4d1d11e74a",
+    "name": "E the profit",
+    "normalized_name": "e the profit",
+    "aliases": []
+  },
+  {
+    "id": "578ccd564f20efb425ee0a3b",
+    "name": "Alice Kristiansen",
+    "normalized_name": "alice kristiansen",
+    "aliases": []
+  },
+  {
     "id": "579af7999377ae0c57793974",
     "name": "Jo.Ke & Nu",
     "normalized_name": "jo ke and nu",
@@ -11800,6 +12916,12 @@
     "aliases": []
   },
   {
+    "id": "580bf8604a558fe746e790ad",
+    "name": "Madilyn",
+    "normalized_name": "madilyn",
+    "aliases": []
+  },
+  {
     "id": "581235f7e477310a66b78a45",
     "name": "BETTY BROWN",
     "normalized_name": "betty brown",
@@ -11824,9 +12946,21 @@
     "aliases": []
   },
   {
+    "id": "585917fd2791f7bdd789efa7",
+    "name": "White Lion",
+    "normalized_name": "white lion",
+    "aliases": []
+  },
+  {
     "id": "5877ffe2d33ff15f9a88e2f8",
     "name": "Calvin Harris, Dua Lipa",
     "normalized_name": "calvin harris dua lipa",
+    "aliases": []
+  },
+  {
+    "id": "58796b8c440a2e4b0e47b517",
+    "name": "Ricky Martin",
+    "normalized_name": "ricky martin",
     "aliases": []
   },
   {
@@ -11884,6 +13018,12 @@
     "aliases": []
   },
   {
+    "id": "5901e178af5e888cd84c69dc",
+    "name": "Le Soul",
+    "normalized_name": "le soul",
+    "aliases": []
+  },
+  {
     "id": "59048ea6e9dac497dab83b24",
     "name": "Bay Swag",
     "normalized_name": "bay swag",
@@ -11899,6 +13039,12 @@
     "id": "590edb6137cc63ce99c8b358",
     "name": "Syd & Lucky Daye",
     "normalized_name": "syd and lucky daye",
+    "aliases": []
+  },
+  {
+    "id": "591bc1dd16af67ded65ce4ff",
+    "name": "Maddie Jay",
+    "normalized_name": "maddie jay",
     "aliases": []
   },
   {
@@ -12001,9 +13147,11 @@
   },
   {
     "id": "5a4e384e59e4332a941e5447",
-    "name": "JUNGLEPUSSY",
+    "name": "Junglepussy",
     "normalized_name": "junglepussy",
-    "aliases": []
+    "aliases": [
+      "JUNGLEPUSSY"
+    ]
   },
   {
     "id": "5a5210c8f7598f8c80a0ded9",
@@ -12021,6 +13169,12 @@
     "id": "5a76d8742ec6019afaced671",
     "name": "Yumbs & Simmy",
     "normalized_name": "yumbs and simmy",
+    "aliases": []
+  },
+  {
+    "id": "5a82822897b40ea6d6ef4947",
+    "name": "T Roc",
+    "normalized_name": "t roc",
     "aliases": []
   },
   {
@@ -12075,6 +13229,12 @@
     "id": "5ad9b9167bd1440bea4dbe45",
     "name": "Shimza & Cuebur",
     "normalized_name": "shimza and cuebur",
+    "aliases": []
+  },
+  {
+    "id": "5ae44f3ee20e222d085f478e",
+    "name": "Bianca Hester",
+    "normalized_name": "bianca hester",
     "aliases": []
   },
   {
@@ -12168,6 +13328,12 @@
     "aliases": []
   },
   {
+    "id": "5b72e2a40d4eeddb84e74555",
+    "name": "Full",
+    "normalized_name": "full",
+    "aliases": []
+  },
+  {
     "id": "5b7fc2da4100f11b1763c51a",
     "name": "TheBuu",
     "normalized_name": "thebuu",
@@ -12198,6 +13364,12 @@
     "aliases": []
   },
   {
+    "id": "5bad9ac02bd105ae13c16015",
+    "name": "The Wanted",
+    "normalized_name": "the wanted",
+    "aliases": []
+  },
+  {
     "id": "5bb064a7677efb7539299c80",
     "name": "Worldtraveller & Otaam",
     "normalized_name": "worldtraveller and otaam",
@@ -12217,10 +13389,10 @@
   },
   {
     "id": "5bc209b8448c1014bd62e099",
-    "name": "Tyler， The Creator",
+    "name": "Tyler, The Creator",
     "normalized_name": "tyler the creator",
     "aliases": [
-      "Tyler, The Creator"
+      "Tyler， The Creator"
     ]
   },
   {
@@ -12310,6 +13482,12 @@
     "aliases": []
   },
   {
+    "id": "5c40079458257362cf6e2ac9",
+    "name": "Musketeers",
+    "normalized_name": "musketeers",
+    "aliases": []
+  },
+  {
     "id": "5c4da333d4c638234b55aa07",
     "name": "Chris Stapleton",
     "normalized_name": "chris stapleton",
@@ -12322,6 +13500,12 @@
     "aliases": []
   },
   {
+    "id": "5c5cb516782bba3252b8e542",
+    "name": "OGMASTERJOC",
+    "normalized_name": "ogmasterjoc",
+    "aliases": []
+  },
+  {
     "id": "5c6413187bfbd58503ee77b7",
     "name": "Alonestar",
     "normalized_name": "alonestar",
@@ -12329,8 +13513,16 @@
   },
   {
     "id": "5c684ca6754d40b4f5ddf8c9",
-    "name": "Shasha",
+    "name": "ShaSha",
     "normalized_name": "shasha",
+    "aliases": [
+      "Shasha"
+    ]
+  },
+  {
+    "id": "5c73e3d995096b21e9c0ab7d",
+    "name": "K'ron",
+    "normalized_name": "k ron",
     "aliases": []
   },
   {
@@ -12430,6 +13622,12 @@
     "aliases": []
   },
   {
+    "id": "5cfe09c1a7f0714b98ab3fe4",
+    "name": "Edwin Birdsong",
+    "normalized_name": "edwin birdsong",
+    "aliases": []
+  },
+  {
     "id": "5d03045115a0987a1bd68357",
     "name": "Tyrone Davis",
     "normalized_name": "tyrone davis",
@@ -12515,9 +13713,10 @@
   },
   {
     "id": "5d6b219ec16f5a949a6db575",
-    "name": "DJ STOKIE",
+    "name": "DJ Stokie",
     "normalized_name": "dj stokie",
     "aliases": [
+      "DJ STOKIE",
       "Dj Stokie"
     ]
   },
@@ -12617,6 +13816,12 @@
     "id": "5e434823c0a0bcac1e4fb1e6",
     "name": "WhatCulture",
     "normalized_name": "whatculture",
+    "aliases": []
+  },
+  {
+    "id": "5e47f39e67ef4ffaa3d71073",
+    "name": "Scouting For Girls",
+    "normalized_name": "scouting for girls",
     "aliases": []
   },
   {
@@ -12772,6 +13977,12 @@
     ]
   },
   {
+    "id": "5f29f15d11e77ef911d1d30b",
+    "name": "Nu Flavor",
+    "normalized_name": "nu flavor",
+    "aliases": []
+  },
+  {
     "id": "5f2e52c09bfa55a21ba3d419",
     "name": "The Weeknd & Suzanna Son",
     "normalized_name": "the weeknd and suzanna son",
@@ -12823,6 +14034,12 @@
     "id": "5f75df30ecab63c18b46cf86",
     "name": "Tyga & Doja Cat",
     "normalized_name": "tyga and doja cat",
+    "aliases": []
+  },
+  {
+    "id": "5f774e7ac53881434e74f751",
+    "name": "J&S Projects",
+    "normalized_name": "j and s projects",
     "aliases": []
   },
   {
@@ -12946,6 +14163,12 @@
     "aliases": []
   },
   {
+    "id": "60acb7d25481eb02907714b0",
+    "name": "S.A.S",
+    "normalized_name": "s a s",
+    "aliases": []
+  },
+  {
     "id": "60c38167721ddd1e7ccb20e3",
     "name": "Saint Harison & Tiana Major9",
     "normalized_name": "saint harison and tiana major9",
@@ -13018,9 +14241,27 @@
     "aliases": []
   },
   {
+    "id": "61420d112d3deed19bde076e",
+    "name": "Soundmachine",
+    "normalized_name": "soundmachine",
+    "aliases": []
+  },
+  {
+    "id": "6149453fac59d5c284609e82",
+    "name": "Dreamer Boy",
+    "normalized_name": "dreamer boy",
+    "aliases": []
+  },
+  {
     "id": "615057f02e97717631d5b6c2",
     "name": "CeCe Winans",
     "normalized_name": "cece winans",
+    "aliases": []
+  },
+  {
+    "id": "6152081deba017df870850cc",
+    "name": "Tribesoul & Bido Vega",
+    "normalized_name": "tribesoul and bido vega",
     "aliases": []
   },
   {
@@ -13063,6 +14304,12 @@
     "id": "6174d3ac09d120aa861ffec1",
     "name": "MfanaTouchLine",
     "normalized_name": "mfanatouchline",
+    "aliases": []
+  },
+  {
+    "id": "6176394e23bd06d74b42f4ab",
+    "name": "Roscoe Dash",
+    "normalized_name": "roscoe dash",
     "aliases": []
   },
   {
@@ -13180,6 +14427,12 @@
     "aliases": []
   },
   {
+    "id": "624631f2149b5e89f1603cb5",
+    "name": "Thami",
+    "normalized_name": "thami",
+    "aliases": []
+  },
+  {
     "id": "624db594628277241d4cff2e",
     "name": "Dionne Warwick",
     "normalized_name": "dionne warwick",
@@ -13189,6 +14442,12 @@
     "id": "6256fc6c2bc7d922a71edf29",
     "name": "Coolio & L.V.",
     "normalized_name": "coolio and l v",
+    "aliases": []
+  },
+  {
+    "id": "625e0fd8a5774fda8eb5a917",
+    "name": "Shaun Escoffery",
+    "normalized_name": "shaun escoffery",
     "aliases": []
   },
   {
@@ -13258,6 +14517,18 @@
     "aliases": []
   },
   {
+    "id": "6304d2b1d10571417c77c8ac",
+    "name": "Savannah Cristina",
+    "normalized_name": "savannah cristina",
+    "aliases": []
+  },
+  {
+    "id": "63070bfc4f9a756b2e8a4f4c",
+    "name": "DeCarlo",
+    "normalized_name": "decarlo",
+    "aliases": []
+  },
+  {
     "id": "630c5ec6e6e4729163bac419",
     "name": "Clara Hill",
     "normalized_name": "clara hill",
@@ -13291,6 +14562,12 @@
     "id": "6364b6877ebfa83c9e029207",
     "name": "Hips Dance Fitness",
     "normalized_name": "hips dance fitness",
+    "aliases": []
+  },
+  {
+    "id": "637999bdafea154b82c3d1fc",
+    "name": "Fall Out Boy",
+    "normalized_name": "fall out boy",
     "aliases": []
   },
   {
@@ -13342,6 +14619,12 @@
     "aliases": []
   },
   {
+    "id": "63bf42b0bfabd11750a3d66f",
+    "name": "PrinceKuhle",
+    "normalized_name": "princekuhle",
+    "aliases": []
+  },
+  {
     "id": "63c1bbddfe4e67a41a240c4f",
     "name": "TDK Macassette",
     "normalized_name": "tdk macassette",
@@ -13381,6 +14664,18 @@
     "id": "64312c71052b7d499eb444ba",
     "name": "Clairo",
     "normalized_name": "clairo",
+    "aliases": []
+  },
+  {
+    "id": "6432cd77f5ba24aaa42c9210",
+    "name": "Wyvern Lingo",
+    "normalized_name": "wyvern lingo",
+    "aliases": []
+  },
+  {
+    "id": "643d077d8aabe29f8b1d689f",
+    "name": "Maren Morris",
+    "normalized_name": "maren morris",
     "aliases": []
   },
   {
@@ -13439,9 +14734,11 @@
   },
   {
     "id": "64901b611dcac833f43b985d",
-    "name": "Kaygee DaKing",
+    "name": "KayGee DaKing",
     "normalized_name": "kaygee daking",
-    "aliases": []
+    "aliases": [
+      "Kaygee DaKing"
+    ]
   },
   {
     "id": "64924bf10f784d8aa0043505",
@@ -13570,6 +14867,12 @@
     "aliases": []
   },
   {
+    "id": "6591ad851844fc8ecaff4f34",
+    "name": "Lidell Townsell",
+    "normalized_name": "lidell townsell",
+    "aliases": []
+  },
+  {
     "id": "6594427a8458e0084d703ff0",
     "name": "Etta James",
     "normalized_name": "etta james",
@@ -13606,6 +14909,12 @@
     "aliases": []
   },
   {
+    "id": "65cec995021a6f7e40e2ae9a",
+    "name": "Mzulu Kakhulu",
+    "normalized_name": "mzulu kakhulu",
+    "aliases": []
+  },
+  {
     "id": "65d3118149d396dd6ff57303",
     "name": "Wale & Leon Thomas",
     "normalized_name": "wale and leon thomas",
@@ -13624,15 +14933,33 @@
     "aliases": []
   },
   {
+    "id": "65f82d765e82d575b9cd9ab7",
+    "name": "BLACKPINK",
+    "normalized_name": "blackpink",
+    "aliases": []
+  },
+  {
     "id": "65fb0f9c2ecb432784f60cdf",
     "name": "Kenny Lattimore",
     "normalized_name": "kenny lattimore",
     "aliases": []
   },
   {
+    "id": "65fb96de19119e93f11b9b8a",
+    "name": "Chiwetel Ejiofor",
+    "normalized_name": "chiwetel ejiofor",
+    "aliases": []
+  },
+  {
     "id": "660c70a28002cfa16b883f3e",
     "name": "Tyla, Gunna & Skillibeng",
     "normalized_name": "tyla gunna and skillibeng",
+    "aliases": []
+  },
+  {
+    "id": "660d4eccbc95f1709d2407c3",
+    "name": "Thomas Reid",
+    "normalized_name": "thomas reid",
     "aliases": []
   },
   {
@@ -13663,6 +14990,12 @@
     "id": "66499d39d8ff74381400b155",
     "name": "Kirk Whalum",
     "normalized_name": "kirk whalum",
+    "aliases": []
+  },
+  {
+    "id": "664a6fa9f455716235a767aa",
+    "name": "Lily Grace",
+    "normalized_name": "lily grace",
     "aliases": []
   },
   {
@@ -13738,6 +15071,12 @@
     "aliases": []
   },
   {
+    "id": "671e07473ad7c5fbbb7d3f82",
+    "name": "Calabasas",
+    "normalized_name": "calabasas",
+    "aliases": []
+  },
+  {
     "id": "672a089761a9c8e9b1927d1c",
     "name": "HONNE & Izzy Bizu",
     "normalized_name": "honne and izzy bizu",
@@ -13775,14 +15114,22 @@
   },
   {
     "id": "67739860365566d5bba51e3f",
-    "name": "VEDO",
+    "name": "Vedo",
     "normalized_name": "vedo",
-    "aliases": []
+    "aliases": [
+      "VEDO"
+    ]
   },
   {
     "id": "67744512b6a66ee3d36af083",
     "name": "Tania Doko",
     "normalized_name": "tania doko",
+    "aliases": []
+  },
+  {
+    "id": "677c021f6b412e6dcce14ce2",
+    "name": "Rich Boy",
+    "normalized_name": "rich boy",
     "aliases": []
   },
   {
@@ -13865,9 +15212,11 @@
   },
   {
     "id": "681b84118e63f88022efa5b0",
-    "name": "Willow",
+    "name": "WILLOW",
     "normalized_name": "willow",
-    "aliases": []
+    "aliases": [
+      "Willow"
+    ]
   },
   {
     "id": "6833a1ca5d91e851cf14e685",
@@ -13885,6 +15234,18 @@
     "id": "68600d03f07ab0f55a0f56f7",
     "name": "DJ Rico",
     "normalized_name": "dj rico",
+    "aliases": []
+  },
+  {
+    "id": "6861e9492f1f963df15ca065",
+    "name": "Brooke Candy",
+    "normalized_name": "brooke candy",
+    "aliases": []
+  },
+  {
+    "id": "686d163faf3bd2b65342d18a",
+    "name": "Offer Nissim",
+    "normalized_name": "offer nissim",
     "aliases": []
   },
   {
@@ -13936,6 +15297,12 @@
     "aliases": []
   },
   {
+    "id": "68cdfe2e17ad3cd565159374",
+    "name": "Ohio Players",
+    "normalized_name": "ohio players",
+    "aliases": []
+  },
+  {
     "id": "68d57d13b280cc48eadb4e29",
     "name": "Rjay",
     "normalized_name": "rjay",
@@ -13974,6 +15341,12 @@
     "aliases": []
   },
   {
+    "id": "6917af0ee4317a4dd61e983c",
+    "name": "DJ Big Sky",
+    "normalized_name": "dj big sky",
+    "aliases": []
+  },
+  {
     "id": "691ac289b66a94e0596cf3bb",
     "name": "Atmos",
     "normalized_name": "atmos",
@@ -14001,6 +15374,12 @@
     "id": "6950bd83122ed72ae7654e0e",
     "name": "Gotts Street Park & Pip Millett",
     "normalized_name": "gotts street park and pip millett",
+    "aliases": []
+  },
+  {
+    "id": "69576a9e6dc55ffd03911674",
+    "name": "Melanie Faye",
+    "normalized_name": "melanie faye",
     "aliases": []
   },
   {
@@ -14052,6 +15431,12 @@
     "aliases": []
   },
   {
+    "id": "69bf3fe27d9204a37ad51230",
+    "name": "Dj Zodi",
+    "normalized_name": "dj zodi",
+    "aliases": []
+  },
+  {
     "id": "69bfe6beed4be434b2cd52e8",
     "name": "Arrested Development",
     "normalized_name": "arrested development",
@@ -14082,6 +15467,12 @@
     "aliases": []
   },
   {
+    "id": "69fe584b19701496b8f0e0f3",
+    "name": "Hayley Kiyoko",
+    "normalized_name": "hayley kiyoko",
+    "aliases": []
+  },
+  {
     "id": "6a024ae6cbefb039064f39aa",
     "name": "Duncan Laurence",
     "normalized_name": "duncan laurence",
@@ -14103,6 +15494,12 @@
     "id": "6a103d41cf0c9ffbb44ab26f",
     "name": "Zapp",
     "normalized_name": "zapp",
+    "aliases": []
+  },
+  {
+    "id": "6a25dd061cb67ed4297b39d0",
+    "name": "FLEECE",
+    "normalized_name": "fleece",
     "aliases": []
   },
   {
@@ -14244,6 +15641,12 @@
     "aliases": []
   },
   {
+    "id": "6b38bf4a8d9c3416838378b7",
+    "name": "Men At Large",
+    "normalized_name": "men at large",
+    "aliases": []
+  },
+  {
     "id": "6b3ce494002a6286ce855dc9",
     "name": "DJ Moscow",
     "normalized_name": "dj moscow",
@@ -14352,6 +15755,12 @@
     "aliases": []
   },
   {
+    "id": "6c38e06d3bced46524e8f5f2",
+    "name": "Love, Sophie",
+    "normalized_name": "love sophie",
+    "aliases": []
+  },
+  {
     "id": "6c3e6539ff62ce30c9b0c8e7",
     "name": "Horace Brown",
     "normalized_name": "horace brown",
@@ -14373,6 +15782,12 @@
     "id": "6c55f1e7020d7c4f7116b836",
     "name": "Dj Jazzy D The GrooveMaster, Dr Victor",
     "normalized_name": "dj jazzy d the groovemaster dr victor",
+    "aliases": []
+  },
+  {
+    "id": "6c6698ef6c51c82b1bd77df0",
+    "name": "Zella Day",
+    "normalized_name": "zella day",
     "aliases": []
   },
   {
@@ -14403,6 +15818,24 @@
     "id": "6c9fd40ce99d91415bd8adbc",
     "name": "Samara Cyn",
     "normalized_name": "samara cyn",
+    "aliases": []
+  },
+  {
+    "id": "6ca44c8d3c399dca7842e779",
+    "name": "Mduduzi Ncube",
+    "normalized_name": "mduduzi ncube",
+    "aliases": []
+  },
+  {
+    "id": "6ca897b071c93ee9956c455b",
+    "name": "Echosmith",
+    "normalized_name": "echosmith",
+    "aliases": []
+  },
+  {
+    "id": "6cae522e3302bb3e06d52205",
+    "name": "10k.Caash",
+    "normalized_name": "10k caash",
     "aliases": []
   },
   {
@@ -14514,6 +15947,12 @@
     "aliases": []
   },
   {
+    "id": "6d78960db3d05af9f2e69ada",
+    "name": "Jam & Lewis",
+    "normalized_name": "jam and lewis",
+    "aliases": []
+  },
+  {
     "id": "6d7dbb188c3308616f935bfc",
     "name": "HarrisDontcare",
     "normalized_name": "harrisdontcare",
@@ -14592,6 +16031,12 @@
     "aliases": []
   },
   {
+    "id": "6e11a32f5b909aab82417807",
+    "name": "remy",
+    "normalized_name": "remy",
+    "aliases": []
+  },
+  {
     "id": "6e27b7f27ac97747c3cf4adf",
     "name": "Far East Movement",
     "normalized_name": "far east movement",
@@ -14613,6 +16058,12 @@
     "id": "6e3f66139a4d99eb206ecf9d",
     "name": "Noya",
     "normalized_name": "noya",
+    "aliases": []
+  },
+  {
+    "id": "6e44bc5738a5e81398c3a7c2",
+    "name": "Adrienne Foo",
+    "normalized_name": "adrienne foo",
     "aliases": []
   },
   {
@@ -14690,6 +16141,12 @@
     "aliases": []
   },
   {
+    "id": "6ef44f6a9772cf1e16e6444b",
+    "name": "Dynoro",
+    "normalized_name": "dynoro",
+    "aliases": []
+  },
+  {
     "id": "6efbb023b9df9a4c50e009fb",
     "name": "The King Of Amapiano",
     "normalized_name": "the king of amapiano",
@@ -14723,6 +16180,12 @@
     "id": "6f17bcaf7617405e5a256336",
     "name": "Tems, J. Cole",
     "normalized_name": "tems j cole",
+    "aliases": []
+  },
+  {
+    "id": "6f1fd438c82f9a7c766bd9c0",
+    "name": "Dzo 729",
+    "normalized_name": "dzo 729",
     "aliases": []
   },
   {
@@ -14840,6 +16303,18 @@
     "aliases": []
   },
   {
+    "id": "6feeef707fb3e12f57668ea7",
+    "name": "Sekiwe",
+    "normalized_name": "sekiwe",
+    "aliases": []
+  },
+  {
+    "id": "700e9e2fa28ed0b3a5ac82e5",
+    "name": "Pleasure P",
+    "normalized_name": "pleasure p",
+    "aliases": []
+  },
+  {
     "id": "7015aac720871c9326d13dc2",
     "name": "Buju Banton",
     "normalized_name": "buju banton",
@@ -14849,6 +16324,12 @@
     "id": "70208c31a2f66bf5e55b29ec",
     "name": "ShaunMusiq & Ftears, Xduppy, Myztro, Mellow & Sleazy, QuayR Musiq, Matute Boy",
     "normalized_name": "shaunmusiq and ftears xduppy myztro mellow and sleazy quayr musiq matute boy",
+    "aliases": []
+  },
+  {
+    "id": "7043d2e1e41655b6e96849cd",
+    "name": "Shawn Stockman",
+    "normalized_name": "shawn stockman",
     "aliases": []
   },
   {
@@ -14871,9 +16352,11 @@
   },
   {
     "id": "7054e6515729ffeed4a7bc15",
-    "name": "Destin Conrad",
+    "name": "DESTIN CONRAD",
     "normalized_name": "destin conrad",
-    "aliases": []
+    "aliases": [
+      "Destin Conrad"
+    ]
   },
   {
     "id": "7057f778eee38556221c3a85",
@@ -15104,6 +16587,12 @@
     "aliases": []
   },
   {
+    "id": "71e7c7888c1d2674375ea158",
+    "name": "Hearts & Colors",
+    "normalized_name": "hearts and colors",
+    "aliases": []
+  },
+  {
     "id": "7216377d00d99cf3f9d67893",
     "name": "Kloudink",
     "normalized_name": "kloudink",
@@ -15155,6 +16644,18 @@
     "id": "724d910ff4373745e6d875d4",
     "name": "Travis Scott",
     "normalized_name": "travis scott",
+    "aliases": []
+  },
+  {
+    "id": "725a1bc12a81ad8ba2357c61",
+    "name": "The Groove Experience",
+    "normalized_name": "the groove experience",
+    "aliases": []
+  },
+  {
+    "id": "726279e584af6ecbcf6cee34",
+    "name": "Smiley",
+    "normalized_name": "smiley",
     "aliases": []
   },
   {
@@ -15368,6 +16869,12 @@
     "aliases": []
   },
   {
+    "id": "73c11d213942287889e77258",
+    "name": "Thozi",
+    "normalized_name": "thozi",
+    "aliases": []
+  },
+  {
     "id": "73cf3bbd9a07ac5bda99f401",
     "name": "Omar Apollo, Kali Uchis",
     "normalized_name": "omar apollo kali uchis",
@@ -15377,6 +16884,12 @@
     "id": "73dc4b59db5ebb441ac694b6",
     "name": "Bette Midler",
     "normalized_name": "bette midler",
+    "aliases": []
+  },
+  {
+    "id": "73ed0b5c31e09caac2fb638e",
+    "name": "The 411",
+    "normalized_name": "the 411",
     "aliases": []
   },
   {
@@ -15434,6 +16947,12 @@
     "aliases": []
   },
   {
+    "id": "745c1da5f9c217fe9f4aa8e7",
+    "name": "Shanks & Bigfoot",
+    "normalized_name": "shanks and bigfoot",
+    "aliases": []
+  },
+  {
     "id": "7461b3576331fac4e70de6bf",
     "name": "Tracy",
     "normalized_name": "tracy",
@@ -15477,10 +16996,10 @@
   },
   {
     "id": "74b84d2d609c8339bb222122",
-    "name": "DJ SBU",
+    "name": "DJ Sbu",
     "normalized_name": "dj sbu",
     "aliases": [
-      "DJ Sbu"
+      "DJ SBU"
     ]
   },
   {
@@ -15601,6 +17120,12 @@
     "id": "75f104f4d1f9a4de432836fb",
     "name": "Malekinho",
     "normalized_name": "malekinho",
+    "aliases": []
+  },
+  {
+    "id": "75f2ec108e88d6119f8968ce",
+    "name": "Miami Sound Machine",
+    "normalized_name": "miami sound machine",
     "aliases": []
   },
   {
@@ -15754,6 +17279,12 @@
     "aliases": []
   },
   {
+    "id": "76feeecdfe96d45c6a4db809",
+    "name": "Jim Jones",
+    "normalized_name": "jim jones",
+    "aliases": []
+  },
+  {
     "id": "76ffd565c0793d21ea0d815f",
     "name": "Babyface, LL Cool J, Howard Hewett, Jody Watley, Jeffrey Daniels",
     "normalized_name": "babyface ll cool j howard hewett jody watley jeffrey daniels",
@@ -15773,9 +17304,11 @@
   },
   {
     "id": "7717887a58e4120c69fa9fd7",
-    "name": "Chika",
+    "name": "CHIKA",
     "normalized_name": "chika",
-    "aliases": []
+    "aliases": [
+      "Chika"
+    ]
   },
   {
     "id": "771dc64413791d47ec0884e4",
@@ -15841,6 +17374,12 @@
     "id": "777381284fc7c6081c61c773",
     "name": "bLAck pARty",
     "normalized_name": "black party",
+    "aliases": []
+  },
+  {
+    "id": "77772cecf4047ad4760299a4",
+    "name": "Trav",
+    "normalized_name": "trav",
     "aliases": []
   },
   {
@@ -15964,6 +17503,12 @@
     "aliases": []
   },
   {
+    "id": "7895d96bc3dbc4a152c949c9",
+    "name": "Avi",
+    "normalized_name": "avi",
+    "aliases": []
+  },
+  {
     "id": "78af1da0437f31e4a62f051c",
     "name": "Toian) - Spider-Verse Remix (Spider-Man: Across the Spider-Verse )",
     "normalized_name": "toian spider verse remix spider man across the spider verse",
@@ -16075,6 +17620,12 @@
     "id": "799a9f7a95793990c2d8c9bf",
     "name": "Big Pun",
     "normalized_name": "big pun",
+    "aliases": []
+  },
+  {
+    "id": "799b8c7b2a9a3a605357a55e",
+    "name": "Kota Embassy",
+    "normalized_name": "kota embassy",
     "aliases": []
   },
   {
@@ -16236,6 +17787,12 @@
     "aliases": []
   },
   {
+    "id": "7af23846fdecd4050581f607",
+    "name": "Cooper & Gatlin",
+    "normalized_name": "cooper and gatlin",
+    "aliases": []
+  },
+  {
     "id": "7b05c50a274129f701d9127e",
     "name": "Malaika",
     "normalized_name": "malaika",
@@ -16291,9 +17848,11 @@
   },
   {
     "id": "7b6378f1d4d0f73c2ef16edf",
-    "name": "bCalm",
+    "name": "Bcalm",
     "normalized_name": "bcalm",
-    "aliases": []
+    "aliases": [
+      "bCalm"
+    ]
   },
   {
     "id": "7b6e424b40aeeec5138afbb3",
@@ -16363,9 +17922,11 @@
   },
   {
     "id": "7bc68edd31a9707d5e188176",
-    "name": "Bia",
+    "name": "BIA",
     "normalized_name": "bia",
-    "aliases": []
+    "aliases": [
+      "Bia"
+    ]
   },
   {
     "id": "7bc742b02bb54ec1701ee227",
@@ -16586,9 +18147,21 @@
     "aliases": []
   },
   {
+    "id": "7d88d8348db4f45cb93bae07",
+    "name": "Ciaran Lavery",
+    "normalized_name": "ciaran lavery",
+    "aliases": []
+  },
+  {
     "id": "7d902c1ec95d66b010b8e3c3",
     "name": "Jack White",
     "normalized_name": "jack white",
+    "aliases": []
+  },
+  {
+    "id": "7d9273cb204e2961bc8c39dd",
+    "name": "feat. Bantu",
+    "normalized_name": "feat bantu",
     "aliases": []
   },
   {
@@ -16599,9 +18172,11 @@
   },
   {
     "id": "7da1851ea0c7e35b22f65e56",
-    "name": "Eliza",
+    "name": "ELIZA",
     "normalized_name": "eliza",
-    "aliases": []
+    "aliases": [
+      "Eliza"
+    ]
   },
   {
     "id": "7da3451d0d5d956f9ab2e9f4",
@@ -16649,6 +18224,12 @@
     "id": "7dc8ee46867d9ddd9e21a6c6",
     "name": "Rihanna | JamBaze.com",
     "normalized_name": "rihanna jambaze com",
+    "aliases": []
+  },
+  {
+    "id": "7dd5fb30dbada4f43d8b718c",
+    "name": "MJG",
+    "normalized_name": "mjg",
     "aliases": []
   },
   {
@@ -16748,6 +18329,12 @@
     "aliases": []
   },
   {
+    "id": "7ea14b19bd73c716e472b56b",
+    "name": "Prince Benza",
+    "normalized_name": "prince benza",
+    "aliases": []
+  },
+  {
     "id": "7ea207ee15c890701e28d5fd",
     "name": "Chase Shakur",
     "normalized_name": "chase shakur",
@@ -16844,6 +18431,12 @@
     "aliases": []
   },
   {
+    "id": "7f176d709eda5da7323e22b2",
+    "name": "DJ Dizzy Common Sense and the Freestyle Beats",
+    "normalized_name": "dj dizzy common sense and the freestyle beats",
+    "aliases": []
+  },
+  {
     "id": "7f1ea307fc2a2df9e4bfbc71",
     "name": "Kiddominant",
     "normalized_name": "kiddominant",
@@ -16865,6 +18458,12 @@
     "id": "7f2b28cd0f2c494bd038c310",
     "name": "ShaunMusiq",
     "normalized_name": "shaunmusiq",
+    "aliases": []
+  },
+  {
+    "id": "7f3245f01f278f646671751a",
+    "name": "3OH!3",
+    "normalized_name": "3oh 3",
     "aliases": []
   },
   {
@@ -16913,6 +18512,12 @@
     "id": "7f605a6387947dd207edd0ca",
     "name": "Lil Tecca",
     "normalized_name": "lil tecca",
+    "aliases": []
+  },
+  {
+    "id": "7f6ebc2cbe0a9cb8c03e9c21",
+    "name": "Howie Day",
+    "normalized_name": "howie day",
     "aliases": []
   },
   {
@@ -16965,9 +18570,11 @@
   },
   {
     "id": "7ffc41cc5003ad75ca735416",
-    "name": "René & Angela",
+    "name": "Rene & Angela",
     "normalized_name": "rene and angela",
-    "aliases": []
+    "aliases": [
+      "René & Angela"
+    ]
   },
   {
     "id": "7ffc5441ec9773c176353267",
@@ -16985,6 +18592,12 @@
     "id": "7ffd31bd0e0b91c7ec49795a",
     "name": "Marsha Ambrosius",
     "normalized_name": "marsha ambrosius",
+    "aliases": []
+  },
+  {
+    "id": "7ffdd46ab672201bb6f9d843",
+    "name": "Amy Grant",
+    "normalized_name": "amy grant",
     "aliases": []
   },
   {
@@ -17135,6 +18748,12 @@
     "id": "810fdd5bc2c91ad72dd945fa",
     "name": "Something About Gorillas ゴリラっぱTV",
     "normalized_name": "something about gorillas コリラっはtv",
+    "aliases": []
+  },
+  {
+    "id": "811897291729b48c3c6f446e",
+    "name": "Dj Coach",
+    "normalized_name": "dj coach",
     "aliases": []
   },
   {
@@ -17290,6 +18909,12 @@
     "aliases": []
   },
   {
+    "id": "825eb6d88c91dd9e152c443e",
+    "name": "William Tyler",
+    "normalized_name": "william tyler",
+    "aliases": []
+  },
+  {
     "id": "827270819742964e8c3da64e",
     "name": "Janet && Luther",
     "normalized_name": "janet and and luther",
@@ -17351,10 +18976,10 @@
   },
   {
     "id": "82d4e47cc84b934a593c2dd7",
-    "name": "LL Cool J",
+    "name": "LL COOL J",
     "normalized_name": "ll cool j",
     "aliases": [
-      "LL COOL J"
+      "LL Cool J"
     ]
   },
   {
@@ -17373,6 +18998,12 @@
     "id": "82f657f0d3e5554f1c74f14d",
     "name": "Amber Mark, Anderson .Paak",
     "normalized_name": "amber mark anderson paak",
+    "aliases": []
+  },
+  {
+    "id": "830055ed35c4517e3d18a964",
+    "name": "Xlcam",
+    "normalized_name": "xlcam",
     "aliases": []
   },
   {
@@ -17400,6 +19031,12 @@
     "aliases": []
   },
   {
+    "id": "83218c45e7eefbcb3774aeec",
+    "name": "Ritt Momney",
+    "normalized_name": "ritt momney",
+    "aliases": []
+  },
+  {
     "id": "832fc337d3a88468f25dd2d3",
     "name": "Victony, Crayon, Bella Shmurda",
     "normalized_name": "victony crayon bella shmurda",
@@ -17421,6 +19058,12 @@
     "id": "834ac136cde1d20a45e49403",
     "name": "RealestK",
     "normalized_name": "realestk",
+    "aliases": []
+  },
+  {
+    "id": "8351f5e7934a96db8984331a",
+    "name": "DJ Jawz",
+    "normalized_name": "dj jawz",
     "aliases": []
   },
   {
@@ -17451,6 +19094,12 @@
     "id": "83679c266522e742f80ea3e3",
     "name": "Simply Red, AGM, Andy Wright, Gota, Mick Hucknall",
     "normalized_name": "simply red agm andy wright gota mick hucknall",
+    "aliases": []
+  },
+  {
+    "id": "836ed5a19d3003edec9401b1",
+    "name": "Mary Chapin Carpenter",
+    "normalized_name": "mary chapin carpenter",
     "aliases": []
   },
   {
@@ -17517,6 +19166,12 @@
     "id": "83e639e90ba81189fd0071f4",
     "name": "Kora",
     "normalized_name": "kora",
+    "aliases": []
+  },
+  {
+    "id": "83ed49268ee64af353badbed",
+    "name": "Olivia Holt",
+    "normalized_name": "olivia holt",
     "aliases": []
   },
   {
@@ -17642,6 +19297,12 @@
     "aliases": []
   },
   {
+    "id": "84f2017ad1b6d21245e23d42",
+    "name": "Jean Carn",
+    "normalized_name": "jean carn",
+    "aliases": []
+  },
+  {
     "id": "8501712c4d2f80a81e97fb76",
     "name": "Dean Lewis",
     "normalized_name": "dean lewis",
@@ -17681,6 +19342,12 @@
     "id": "852f0b84170dcaba66b71445",
     "name": "Celine Dion ( I Love You",
     "normalized_name": "celine dion i love you",
+    "aliases": []
+  },
+  {
+    "id": "853280de315abd74f6309f2d",
+    "name": "GASHI",
+    "normalized_name": "gashi",
     "aliases": []
   },
   {
@@ -17786,6 +19453,12 @@
     "aliases": []
   },
   {
+    "id": "861c6b49e5410ee7f1140656",
+    "name": "Caitlyn Smith",
+    "normalized_name": "caitlyn smith",
+    "aliases": []
+  },
+  {
     "id": "8627338510a60da0572196ec",
     "name": "Bobby Womack",
     "normalized_name": "bobby womack",
@@ -17811,10 +19484,10 @@
   },
   {
     "id": "8667b280a1078a8c1a0e6383",
-    "name": "*NSync",
+    "name": "*NSYNC",
     "normalized_name": "nsync",
     "aliases": [
-      "*NSYNC"
+      "*NSync"
     ]
   },
   {
@@ -17920,6 +19593,12 @@
     "aliases": []
   },
   {
+    "id": "871a53bfb6281ffd55a54c2b",
+    "name": "The Chicks",
+    "normalized_name": "the chicks",
+    "aliases": []
+  },
+  {
     "id": "871c8372b98bedc8a9c6280e",
     "name": "DJ Mphyd",
     "normalized_name": "dj mphyd",
@@ -17968,6 +19647,12 @@
     "aliases": []
   },
   {
+    "id": "874d7408734e100eddc572b1",
+    "name": "Hether",
+    "normalized_name": "hether",
+    "aliases": []
+  },
+  {
     "id": "87589013dc2e986a0fb22580",
     "name": "D'Leesa",
     "normalized_name": "d leesa",
@@ -17983,6 +19668,18 @@
     "id": "87b873d2839bd17f54e9deb0",
     "name": "Nicki Minaj (Gospel Version) (but with Nicki gospel verse)",
     "normalized_name": "nicki minaj gospel version but with nicki gospel verse",
+    "aliases": []
+  },
+  {
+    "id": "87bded9fd90284ffabb75940",
+    "name": "Gostie",
+    "normalized_name": "gostie",
+    "aliases": []
+  },
+  {
+    "id": "87bfa49a74130bf1bcb3e977",
+    "name": "AJR",
+    "normalized_name": "ajr",
     "aliases": []
   },
   {
@@ -18025,6 +19722,12 @@
     "id": "8805db1e4d1acad84b82a0cc",
     "name": "HILLARI",
     "normalized_name": "hillari",
+    "aliases": []
+  },
+  {
+    "id": "8819b50170db318c4bc1160c",
+    "name": "Crisaunt",
+    "normalized_name": "crisaunt",
     "aliases": []
   },
   {
@@ -18082,9 +19785,21 @@
     "aliases": []
   },
   {
+    "id": "88af971d2c8b325fe4208dde",
+    "name": "James Earl Jones",
+    "normalized_name": "james earl jones",
+    "aliases": []
+  },
+  {
     "id": "88b01fae428534e8aa586bc8",
     "name": "Jimmy \"Bo\" Horne",
     "normalized_name": "jimmy bo horne",
+    "aliases": []
+  },
+  {
+    "id": "88b50bb55c5c0a611f2356da",
+    "name": "J.Howell",
+    "normalized_name": "j howell",
     "aliases": []
   },
   {
@@ -18226,6 +19941,12 @@
     "aliases": []
   },
   {
+    "id": "89a5f20dd6a6c71e12e19187",
+    "name": "Dj Jabs",
+    "normalized_name": "dj jabs",
+    "aliases": []
+  },
+  {
     "id": "89a7239368db6d7ed38830a3",
     "name": "James Vincent McMorrow",
     "normalized_name": "james vincent mcmorrow",
@@ -18244,9 +19965,21 @@
     "aliases": []
   },
   {
+    "id": "89cb6837d0d0f9e89b860683",
+    "name": "Liza Anne",
+    "normalized_name": "liza anne",
+    "aliases": []
+  },
+  {
     "id": "89cd64ce71ea063290268e14",
     "name": "Mr O & Funk Deepstar",
     "normalized_name": "mr o and funk deepstar",
+    "aliases": []
+  },
+  {
+    "id": "89d11b7651a744500f34f312",
+    "name": "Kota the Friend",
+    "normalized_name": "kota the friend",
     "aliases": []
   },
   {
@@ -18263,9 +19996,11 @@
   },
   {
     "id": "89e13d42c91830e2aa571eee",
-    "name": "Sage the Gemini",
+    "name": "Sage The Gemini",
     "normalized_name": "sage the gemini",
-    "aliases": []
+    "aliases": [
+      "Sage the Gemini"
+    ]
   },
   {
     "id": "89f9475feb33ab186954ebfa",
@@ -18301,6 +20036,12 @@
     "id": "8a3b56d5b0d5504c1b6f65bb",
     "name": "Michael Marshall",
     "normalized_name": "michael marshall",
+    "aliases": []
+  },
+  {
+    "id": "8a453e15e0c55e60758d01af",
+    "name": "Andrea von Kampen",
+    "normalized_name": "andrea von kampen",
     "aliases": []
   },
   {
@@ -18376,6 +20117,12 @@
     "aliases": []
   },
   {
+    "id": "8acced8af3dd4673e7a14913",
+    "name": "Holley Maher",
+    "normalized_name": "holley maher",
+    "aliases": []
+  },
+  {
     "id": "8ad06129fc4c9c87f642d21f",
     "name": "Moon Laika",
     "normalized_name": "moon laika",
@@ -18442,6 +20189,12 @@
     "aliases": []
   },
   {
+    "id": "8b383dc78393d1e36eb30615",
+    "name": "MKTO",
+    "normalized_name": "mkto",
+    "aliases": []
+  },
+  {
     "id": "8b3c7cbae199d97c01bab2ae",
     "name": "Jungle4eva",
     "normalized_name": "jungle4eva",
@@ -18451,6 +20204,12 @@
     "id": "8b7135be3d2908b464c54266",
     "name": "MIKExANGEL",
     "normalized_name": "mikexangel",
+    "aliases": []
+  },
+  {
+    "id": "8b71cc3f8b340e73e21449bc",
+    "name": "Molly Parden",
+    "normalized_name": "molly parden",
     "aliases": []
   },
   {
@@ -18526,6 +20285,12 @@
     "aliases": []
   },
   {
+    "id": "8c29776546d3e3784bd2d11a",
+    "name": "Ryan Caraveo",
+    "normalized_name": "ryan caraveo",
+    "aliases": []
+  },
+  {
     "id": "8c3d1494937d54e98bfbcd18",
     "name": "Ch'cco",
     "normalized_name": "ch cco",
@@ -18539,10 +20304,10 @@
   },
   {
     "id": "8c4c62caa524057d7fe8fb37",
-    "name": "KODAK BLACK",
+    "name": "Kodak Black",
     "normalized_name": "kodak black",
     "aliases": [
-      "Kodak Black"
+      "KODAK BLACK"
     ]
   },
   {
@@ -18645,9 +20410,11 @@
   },
   {
     "id": "8d7a5ec0a9df4476f42926e4",
-    "name": "Gabrielle",
+    "name": "GABRIELLE",
     "normalized_name": "gabrielle",
-    "aliases": []
+    "aliases": [
+      "Gabrielle"
+    ]
   },
   {
     "id": "8d981b5793088bc5d74bb240",
@@ -18657,10 +20424,10 @@
   },
   {
     "id": "8d9b8b9038ea5631f6ac084d",
-    "name": "Dej Loaf",
+    "name": "DeJ Loaf",
     "normalized_name": "dej loaf",
     "aliases": [
-      "DeJ Loaf"
+      "Dej Loaf"
     ]
   },
   {
@@ -18772,9 +20539,21 @@
     "aliases": []
   },
   {
+    "id": "8e22f6876bd5915eeb834ac4",
+    "name": "Jawsh 685",
+    "normalized_name": "jawsh 685",
+    "aliases": []
+  },
+  {
     "id": "8e2689df91685daeb895af8c",
     "name": "Calvin Harris, Disciples",
     "normalized_name": "calvin harris disciples",
+    "aliases": []
+  },
+  {
+    "id": "8e320c7077e3a28aca6f6856",
+    "name": "Pimp C",
+    "normalized_name": "pimp c",
     "aliases": []
   },
   {
@@ -18797,10 +20576,10 @@
   },
   {
     "id": "8e497eb3a215ff54fb9cea87",
-    "name": "KWiiSH SA",
+    "name": "Kwiish SA",
     "normalized_name": "kwiish sa",
     "aliases": [
-      "Kwiish SA"
+      "KWiiSH SA"
     ]
   },
   {
@@ -18864,6 +20643,12 @@
     "aliases": []
   },
   {
+    "id": "8ea4ada7fcd73b31d12673f2",
+    "name": "Dawn Landes",
+    "normalized_name": "dawn landes",
+    "aliases": []
+  },
+  {
     "id": "8eaa2f4677cd3533dac4e511",
     "name": "RANI",
     "normalized_name": "rani",
@@ -18895,9 +20680,11 @@
   },
   {
     "id": "8ef5964b04f9a04fd61e1bf4",
-    "name": "Softy",
+    "name": "softy",
     "normalized_name": "softy",
-    "aliases": []
+    "aliases": [
+      "Softy"
+    ]
   },
   {
     "id": "8ef622b1a613e88353f3f9c7",
@@ -18933,6 +20720,12 @@
     "id": "8f28b4b9e10eb3ce3f20f581",
     "name": "The 8 Series",
     "normalized_name": "the 8 series",
+    "aliases": []
+  },
+  {
+    "id": "8f318c5c814a41475e260eb2",
+    "name": "YK Osiris",
+    "normalized_name": "yk osiris",
     "aliases": []
   },
   {
@@ -19088,6 +20881,12 @@
     "aliases": []
   },
   {
+    "id": "904022c208ec3ca6b6975e99",
+    "name": "ReaDaSoul",
+    "normalized_name": "readasoul",
+    "aliases": []
+  },
+  {
     "id": "9045e9b80593d1ab1c3b937f",
     "name": "Ariana Grande & Doja Cat",
     "normalized_name": "ariana grande and doja cat",
@@ -19217,6 +21016,12 @@
     "id": "9144eba4554f78ee74844f07",
     "name": "Skylar Grey",
     "normalized_name": "skylar grey",
+    "aliases": []
+  },
+  {
+    "id": "9145e2de2e8a905be682a58c",
+    "name": "Nayer",
+    "normalized_name": "nayer",
     "aliases": []
   },
   {
@@ -19444,6 +21249,12 @@
     "aliases": []
   },
   {
+    "id": "92c859b7eea6e9335b88e377",
+    "name": "Andile Mpisane",
+    "normalized_name": "andile mpisane",
+    "aliases": []
+  },
+  {
     "id": "92d1ab6d6b219eb35125e36b",
     "name": "Donny Hathaway",
     "normalized_name": "donny hathaway",
@@ -19480,6 +21291,24 @@
     "aliases": []
   },
   {
+    "id": "92fb7ba4ff94dd1a2947a1f5",
+    "name": "Guordan Banks",
+    "normalized_name": "guordan banks",
+    "aliases": []
+  },
+  {
+    "id": "92fb81de5052c4b92a21b4a6",
+    "name": "Capital Cities",
+    "normalized_name": "capital cities",
+    "aliases": []
+  },
+  {
+    "id": "92fc37aa4d108a5aca9ada28",
+    "name": "Dom Kennedy",
+    "normalized_name": "dom kennedy",
+    "aliases": []
+  },
+  {
     "id": "930f479d5d1b007c24cc5217",
     "name": "DJ Zinhle & Dr Duda",
     "normalized_name": "dj zinhle and dr duda",
@@ -19501,6 +21330,12 @@
     "id": "9329b4758370746e3a9abe2b",
     "name": "Pcee, Sgija'Disciples, Zan'Ten, Justin99, Mema_Percent, Mr JazziQ",
     "normalized_name": "pcee sgija disciples zan ten justin99 mema_percent mr jazziq",
+    "aliases": []
+  },
+  {
+    "id": "9333e7086cee21cec805e98e",
+    "name": "Rizzle Kicks",
+    "normalized_name": "rizzle kicks",
     "aliases": []
   },
   {
@@ -19543,6 +21378,12 @@
     "id": "937848b3e8017a5dcdbf53be",
     "name": "Samica",
     "normalized_name": "samica",
+    "aliases": []
+  },
+  {
+    "id": "9378de4a927c26a436483398",
+    "name": "Lapalux",
+    "normalized_name": "lapalux",
     "aliases": []
   },
   {
@@ -19679,9 +21520,11 @@
   },
   {
     "id": "9415b2d1137788f2798bc7b7",
-    "name": "HM SURF",
+    "name": "HM Surf",
     "normalized_name": "hm surf",
-    "aliases": []
+    "aliases": [
+      "HM SURF"
+    ]
   },
   {
     "id": "9423d6439bc77650314f039d",
@@ -19912,6 +21755,12 @@
     "aliases": []
   },
   {
+    "id": "95e14c40a44016c0f4b59020",
+    "name": "Luis Fonsi",
+    "normalized_name": "luis fonsi",
+    "aliases": []
+  },
+  {
     "id": "95e321b27bda6559b313c8b4",
     "name": "Happy Jazzman",
     "normalized_name": "happy jazzman",
@@ -19963,6 +21812,18 @@
     "id": "9628d54bbf210cf7a00d0782",
     "name": "Christina Milian",
     "normalized_name": "christina milian",
+    "aliases": []
+  },
+  {
+    "id": "9674e6b631ce3871b2373afe",
+    "name": "Lele Pons",
+    "normalized_name": "lele pons",
+    "aliases": []
+  },
+  {
+    "id": "9684304936259b07e9fb11cb",
+    "name": "Imagine Dragons",
+    "normalized_name": "imagine dragons",
     "aliases": []
   },
   {
@@ -20194,6 +22055,12 @@
     "aliases": []
   },
   {
+    "id": "9807b25f0208a68485f7f972",
+    "name": "Lil Tunechi",
+    "normalized_name": "lil tunechi",
+    "aliases": []
+  },
+  {
     "id": "98224b998e3ec56c711f3063",
     "name": "JRemy",
     "normalized_name": "jremy",
@@ -20201,10 +22068,10 @@
   },
   {
     "id": "982943ccf74074bdc3c66d99",
-    "name": "VUSI NOVA",
+    "name": "Vusi Nova",
     "normalized_name": "vusi nova",
     "aliases": [
-      "Vusi Nova"
+      "VUSI NOVA"
     ]
   },
   {
@@ -20235,6 +22102,18 @@
     "id": "98369f2f5f589568a9a09430",
     "name": "lordkez",
     "normalized_name": "lordkez",
+    "aliases": []
+  },
+  {
+    "id": "9856423208ca372f6e1ddce8",
+    "name": "Chris Walker",
+    "normalized_name": "chris walker",
+    "aliases": []
+  },
+  {
+    "id": "9861cb831deac0dc6af315d3",
+    "name": "Kaysha",
+    "normalized_name": "kaysha",
     "aliases": []
   },
   {
@@ -20275,9 +22154,11 @@
   },
   {
     "id": "98987997a82c5dbd5554e9a4",
-    "name": "Njomza",
+    "name": "NJOMZA",
     "normalized_name": "njomza",
-    "aliases": []
+    "aliases": [
+      "Njomza"
+    ]
   },
   {
     "id": "98ac385634cf12942c8e8eea",
@@ -20295,6 +22176,12 @@
     "id": "98aedcdc89d3f1dcf110222f",
     "name": "Killian Donnelly",
     "normalized_name": "killian donnelly",
+    "aliases": []
+  },
+  {
+    "id": "98b28b985accc9c1df8cc6ea",
+    "name": "Skrillex",
+    "normalized_name": "skrillex",
     "aliases": []
   },
   {
@@ -20322,6 +22209,12 @@
     "aliases": []
   },
   {
+    "id": "98ec92bf8a120df9c0f601cd",
+    "name": "Nickelback",
+    "normalized_name": "nickelback",
+    "aliases": []
+  },
+  {
     "id": "98fbec84be33c85c875bf82f",
     "name": "James Quinn",
     "normalized_name": "james quinn",
@@ -20331,6 +22224,12 @@
     "id": "9909c79c3171cf516b41f678",
     "name": "midnite library",
     "normalized_name": "midnite library",
+    "aliases": []
+  },
+  {
+    "id": "991990cf71f678b819b898eb",
+    "name": "DJ Hotday",
+    "normalized_name": "dj hotday",
     "aliases": []
   },
   {
@@ -20385,6 +22284,12 @@
     "id": "998dce88ad0cce0d9e56954c",
     "name": "Carrie Underwood",
     "normalized_name": "carrie underwood",
+    "aliases": []
+  },
+  {
+    "id": "999ad51f29325293dc1c50a4",
+    "name": "FLOOR CRY",
+    "normalized_name": "floor cry",
     "aliases": []
   },
   {
@@ -20454,6 +22359,12 @@
     "aliases": []
   },
   {
+    "id": "9a05191fb70c22c0f1bd03ba",
+    "name": "Cher Lloyd",
+    "normalized_name": "cher lloyd",
+    "aliases": []
+  },
+  {
     "id": "9a090571655a839843f74ef1",
     "name": "Empress Of",
     "normalized_name": "empress of",
@@ -20515,10 +22426,10 @@
   },
   {
     "id": "9a55df591db1b269f4f2c59d",
-    "name": "Aka",
+    "name": "AKA",
     "normalized_name": "aka",
     "aliases": [
-      "AKA"
+      "Aka"
     ]
   },
   {
@@ -20637,8 +22548,17 @@
   },
   {
     "id": "9b041cc5a2962549dcbb71ef",
-    "name": "The Creator",
+    "name": "THE CREATOR",
     "normalized_name": "the creator",
+    "aliases": [
+      "the Creator",
+      "The Creator"
+    ]
+  },
+  {
+    "id": "9b1f793d4bb9c836c902efbe",
+    "name": "Gus Dapperton",
+    "normalized_name": "gus dapperton",
     "aliases": []
   },
   {
@@ -20669,7 +22589,9 @@
     "id": "9b2925059f321d63e8bee759",
     "name": "Kiana Ledé",
     "normalized_name": "kiana lede",
-    "aliases": []
+    "aliases": [
+      "Kiana Lede"
+    ]
   },
   {
     "id": "9b2b117b6d48a820900c8ec6",
@@ -20684,9 +22606,21 @@
     "aliases": []
   },
   {
+    "id": "9b3d361fe48c6c7c466d98fa",
+    "name": "DJ Mustard",
+    "normalized_name": "dj mustard",
+    "aliases": []
+  },
+  {
     "id": "9b4c8f37a8df68586029c858",
     "name": "Chris Brown, Tank",
     "normalized_name": "chris brown tank",
+    "aliases": []
+  },
+  {
+    "id": "9b55ede0096e6c6c75500756",
+    "name": "Brendon Urie of Panic! At The Disco",
+    "normalized_name": "brendon urie of panic at the disco",
     "aliases": []
   },
   {
@@ -20726,9 +22660,27 @@
     "aliases": []
   },
   {
+    "id": "9b877c7d12acf107b6889d2b",
+    "name": "Shift K3Y",
+    "normalized_name": "shift k3y",
+    "aliases": []
+  },
+  {
     "id": "9b8f9a18c7d85b10fdcc3eb4",
     "name": "Cousin Stizz",
     "normalized_name": "cousin stizz",
+    "aliases": []
+  },
+  {
+    "id": "9b9218e638462156fc6241a9",
+    "name": "Felix Jaehn",
+    "normalized_name": "felix jaehn",
+    "aliases": []
+  },
+  {
+    "id": "9b95166cf80945e57a9c00c8",
+    "name": "Kina Grannis",
+    "normalized_name": "kina grannis",
     "aliases": []
   },
   {
@@ -20753,6 +22705,18 @@
     "id": "9bc21a54236df11189b57db0",
     "name": "monelle",
     "normalized_name": "monelle",
+    "aliases": []
+  },
+  {
+    "id": "9bc51a3ba16c0ab8fb88aeb3",
+    "name": "Dj Obza",
+    "normalized_name": "dj obza",
+    "aliases": []
+  },
+  {
+    "id": "9be19df07d109c179186ffb9",
+    "name": "Shotty Horroh",
+    "normalized_name": "shotty horroh",
     "aliases": []
   },
   {
@@ -20810,6 +22774,12 @@
     "aliases": []
   },
   {
+    "id": "9c505eb8455ad5c81e6f0a15",
+    "name": "Everything But The Girl",
+    "normalized_name": "everything but the girl",
+    "aliases": []
+  },
+  {
     "id": "9c55f02fc89048adf12afa90",
     "name": "Luther Vandross & Janet Jackson",
     "normalized_name": "luther vandross and janet jackson",
@@ -20846,6 +22816,24 @@
     "aliases": []
   },
   {
+    "id": "9c9ebb71dc37b3348736a21d",
+    "name": "FYB",
+    "normalized_name": "fyb",
+    "aliases": []
+  },
+  {
+    "id": "9ca53872b1268cab9ed82004",
+    "name": "BOYS LIKE GIRLS",
+    "normalized_name": "boys like girls",
+    "aliases": []
+  },
+  {
+    "id": "9ca5ba6bd09ef7030d09607f",
+    "name": "Bob Baldwin",
+    "normalized_name": "bob baldwin",
+    "aliases": []
+  },
+  {
     "id": "9cb4cba2ee114da1953dcc2a",
     "name": "HUSH FORTE",
     "normalized_name": "hush forte",
@@ -20861,6 +22849,12 @@
     "id": "9ccf5b1f42dc192e0050d1be",
     "name": "Cha Se-Eun",
     "normalized_name": "cha se eun",
+    "aliases": []
+  },
+  {
+    "id": "9ce1577058be2bb1db742211",
+    "name": "De nax",
+    "normalized_name": "de nax",
     "aliases": []
   },
   {
@@ -20885,6 +22879,12 @@
     "id": "9cfdc67e5fc226f675d7740e",
     "name": "Montell Fish",
     "normalized_name": "montell fish",
+    "aliases": []
+  },
+  {
+    "id": "9d0755d4909abefbd1a2bd69",
+    "name": "2 Brothers On The 4th Floor",
+    "normalized_name": "2 brothers on the 4th floor",
     "aliases": []
   },
   {
@@ -21034,9 +23034,21 @@
     "aliases": []
   },
   {
+    "id": "9e79df92c6d9000f0460f9f9",
+    "name": "Verzache",
+    "normalized_name": "verzache",
+    "aliases": []
+  },
+  {
     "id": "9e85e4d9cb508df3187430ee",
     "name": "Neya",
     "normalized_name": "neya",
+    "aliases": []
+  },
+  {
+    "id": "9e85f0f5bb199dd4358febf3",
+    "name": "AfroToniQ",
+    "normalized_name": "afrotoniq",
     "aliases": []
   },
   {
@@ -21139,6 +23151,12 @@
     "id": "9f8335b988e6a07a6062d73e",
     "name": "Lil Bow Wow",
     "normalized_name": "lil bow wow",
+    "aliases": []
+  },
+  {
+    "id": "9f85c3a39b0137979315ed90",
+    "name": "Maximus Drake",
+    "normalized_name": "maximus drake",
     "aliases": []
   },
   {
@@ -21250,6 +23268,12 @@
     "aliases": []
   },
   {
+    "id": "a06efa75bbdba3b4aaa216dc",
+    "name": "So Solid Crew",
+    "normalized_name": "so solid crew",
+    "aliases": []
+  },
+  {
     "id": "a074ecf39351fa8eb788210d",
     "name": "Shakes & Les, DBN Gogo & Zee Nxumalo",
     "normalized_name": "shakes and les dbn gogo and zee nxumalo",
@@ -21277,6 +23301,12 @@
     "id": "a0a4fdba9fe033036490ae3b",
     "name": "CavaTheKwaal",
     "normalized_name": "cavathekwaal",
+    "aliases": []
+  },
+  {
+    "id": "a0b047c8a1783d6df8e9d14c",
+    "name": "Frederick",
+    "normalized_name": "frederick",
     "aliases": []
   },
   {
@@ -21382,6 +23412,12 @@
     "aliases": []
   },
   {
+    "id": "a1603874584b29f52b6ff40f",
+    "name": "Alesso",
+    "normalized_name": "alesso",
+    "aliases": []
+  },
+  {
     "id": "a1671d09c6d94d8e933e33d0",
     "name": "Clipse",
     "normalized_name": "clipse",
@@ -21394,6 +23430,12 @@
     "aliases": []
   },
   {
+    "id": "a184a660378c547a9404cd90",
+    "name": "Swagga Boss",
+    "normalized_name": "swagga boss",
+    "aliases": []
+  },
+  {
     "id": "a18c907decaf42e230013981",
     "name": "Bob Carlisle",
     "normalized_name": "bob carlisle",
@@ -21403,6 +23445,12 @@
     "id": "a1965013a0f0de8b9f328b1e",
     "name": "DJ Fresh",
     "normalized_name": "dj fresh",
+    "aliases": []
+  },
+  {
+    "id": "a1a3ad2cd602270b09239017",
+    "name": "Tyla Yaweh",
+    "normalized_name": "tyla yaweh",
     "aliases": []
   },
   {
@@ -21460,6 +23508,12 @@
     "aliases": []
   },
   {
+    "id": "a2227814c315ecae64b61d2c",
+    "name": "Lee Henke",
+    "normalized_name": "lee henke",
+    "aliases": []
+  },
+  {
     "id": "a227f3c128eab195023a057a",
     "name": "Ceeka RSA, Tyler ICU, LeeMcKrazy, Khalil Harrison",
     "normalized_name": "ceeka rsa tyler icu leemckrazy khalil harrison",
@@ -21514,6 +23568,12 @@
     "aliases": []
   },
   {
+    "id": "a27fdfd9d676d555c0ab7aa5",
+    "name": "Flowtexx",
+    "normalized_name": "flowtexx",
+    "aliases": []
+  },
+  {
     "id": "a29e5bd54ca0d231df87e5b9",
     "name": "CowBoii",
     "normalized_name": "cowboii",
@@ -21544,6 +23604,18 @@
     "aliases": []
   },
   {
+    "id": "a2c375d308cd0436d9beb568",
+    "name": "The Woodlands",
+    "normalized_name": "the woodlands",
+    "aliases": []
+  },
+  {
+    "id": "a2cad0822f6b0f60aee1ebed",
+    "name": "Yazz",
+    "normalized_name": "yazz",
+    "aliases": []
+  },
+  {
     "id": "a2d5a4b92552192c1e6f517f",
     "name": "iogi",
     "normalized_name": "iogi",
@@ -21569,10 +23641,10 @@
   },
   {
     "id": "a2f20c00e7d842869ac0e88b",
-    "name": "Bobby V",
+    "name": "Bobby V.",
     "normalized_name": "bobby v",
     "aliases": [
-      "Bobby V."
+      "Bobby V"
     ]
   },
   {
@@ -21726,6 +23798,12 @@
     "aliases": []
   },
   {
+    "id": "a3f1acc2e5cbc8afa9c8ac1f",
+    "name": "The Paper Kites",
+    "normalized_name": "the paper kites",
+    "aliases": []
+  },
+  {
     "id": "a3f37addb481f2ef1628a8c7",
     "name": "Raheem DeVaughn",
     "normalized_name": "raheem devaughn",
@@ -21811,9 +23889,11 @@
   },
   {
     "id": "a46e6bd0a65c1df151e8e2c2",
-    "name": "q-mark",
+    "name": "Q-Mark",
     "normalized_name": "q mark",
-    "aliases": []
+    "aliases": [
+      "q-mark"
+    ]
   },
   {
     "id": "a46fe939ef707df41b870586",
@@ -21849,6 +23929,12 @@
     "id": "a4971e4613acdd016fb0faca",
     "name": "Rouge",
     "normalized_name": "rouge",
+    "aliases": []
+  },
+  {
+    "id": "a4aad97cbbb5b752c7de85a2",
+    "name": "Omen feat. Ty Dolla $ign",
+    "normalized_name": "omen feat ty dolla ign",
     "aliases": []
   },
   {
@@ -21918,9 +24004,21 @@
     "aliases": []
   },
   {
+    "id": "a5047402cb6ed3043016811b",
+    "name": "Sylvester",
+    "normalized_name": "sylvester",
+    "aliases": []
+  },
+  {
     "id": "a50c3880a5576ce2801c1c92",
     "name": "Chaka Khan",
     "normalized_name": "chaka khan",
+    "aliases": []
+  },
+  {
+    "id": "a51bf9ce38725b9229b6cbbe",
+    "name": "Ben Howard",
+    "normalized_name": "ben howard",
     "aliases": []
   },
   {
@@ -21984,6 +24082,12 @@
     "aliases": []
   },
   {
+    "id": "a5c058d6670c7737257dca3a",
+    "name": "OneInThe4Rest",
+    "normalized_name": "oneinthe4rest",
+    "aliases": []
+  },
+  {
     "id": "a5c65cf4da438b4161d473dc",
     "name": "Robin Thicke",
     "normalized_name": "robin thicke",
@@ -22008,6 +24112,12 @@
     "aliases": []
   },
   {
+    "id": "a5f5bcbd2f1d03e0bd48b2be",
+    "name": "Pabllo Vittar",
+    "normalized_name": "pabllo vittar",
+    "aliases": []
+  },
+  {
     "id": "a5f7f951d20e7c963384a33a",
     "name": "類人猿研究所 Great Apes Zoo",
     "normalized_name": "類人猿研究所 great apes zoo",
@@ -22026,9 +24136,21 @@
     "aliases": []
   },
   {
+    "id": "a61fa4088205801736b2c44f",
+    "name": "Marc Broussard",
+    "normalized_name": "marc broussard",
+    "aliases": []
+  },
+  {
     "id": "a64d67466d9eb045ca627ed4",
     "name": "Love Black",
     "normalized_name": "love black",
+    "aliases": []
+  },
+  {
+    "id": "a64e14ced2a648a1e8c33b44",
+    "name": "Bobo Mbhele",
+    "normalized_name": "bobo mbhele",
     "aliases": []
   },
   {
@@ -22233,9 +24355,11 @@
   },
   {
     "id": "a7ce36bfad6681a236842511",
-    "name": "Ja Rule",
+    "name": "Ja-Rule",
     "normalized_name": "ja rule",
-    "aliases": []
+    "aliases": [
+      "Ja Rule"
+    ]
   },
   {
     "id": "a7d2e8e3aa40368e479ec2fd",
@@ -22268,6 +24392,12 @@
     "aliases": []
   },
   {
+    "id": "a7f680d240c9346a17275881",
+    "name": "Mary Lambert",
+    "normalized_name": "mary lambert",
+    "aliases": []
+  },
+  {
     "id": "a7faa6c9bd73a3b4180cac2a",
     "name": "Naomi Sharon",
     "normalized_name": "naomi sharon",
@@ -22283,6 +24413,12 @@
     "id": "a810a35d74ef9ed3d97f4cee",
     "name": "SYML",
     "normalized_name": "syml",
+    "aliases": []
+  },
+  {
+    "id": "a817cdd9010b4872f23778d5",
+    "name": "Ronan Keating",
+    "normalized_name": "ronan keating",
     "aliases": []
   },
   {
@@ -22406,6 +24542,12 @@
     "aliases": []
   },
   {
+    "id": "a8eb490d4929604ad90c485c",
+    "name": "The Saturdays",
+    "normalized_name": "the saturdays",
+    "aliases": []
+  },
+  {
     "id": "a8efe9e39da7f29babb2682a",
     "name": "erwOn",
     "normalized_name": "erwon",
@@ -22463,6 +24605,12 @@
     "id": "a963fe0588de30c040e09a7f",
     "name": "Eden Mary",
     "normalized_name": "eden mary",
+    "aliases": []
+  },
+  {
+    "id": "a96882d4ae9168d71c8b0246",
+    "name": "Dave Matthews Band",
+    "normalized_name": "dave matthews band",
     "aliases": []
   },
   {
@@ -22604,6 +24752,18 @@
     "aliases": []
   },
   {
+    "id": "a9f97172bfdcfcf30f5619d9",
+    "name": "KLY",
+    "normalized_name": "kly",
+    "aliases": []
+  },
+  {
+    "id": "a9fca7f097c3a70dc610cbcb",
+    "name": "Eagle-Eye Cherry",
+    "normalized_name": "eagle eye cherry",
+    "aliases": []
+  },
+  {
     "id": "aa065fd53b3201378a0afeb1",
     "name": "Judy Boucher",
     "normalized_name": "judy boucher",
@@ -22631,6 +24791,12 @@
     "id": "aa4f21f57c98c4c1418227f2",
     "name": "Samantha James",
     "normalized_name": "samantha james",
+    "aliases": []
+  },
+  {
+    "id": "aa6ad5f5ec7442cb9a3f624f",
+    "name": "Jamie Drake",
+    "normalized_name": "jamie drake",
     "aliases": []
   },
   {
@@ -22766,6 +24932,12 @@
     "aliases": []
   },
   {
+    "id": "ab757e8dd4c8d732491e65fe",
+    "name": "Applewood Road",
+    "normalized_name": "applewood road",
+    "aliases": []
+  },
+  {
     "id": "ab75ea0fbcbb88cd51483642",
     "name": "Stefflon Don",
     "normalized_name": "stefflon don",
@@ -22817,6 +24989,12 @@
     "id": "abb76c36ce2e3ba971a5a402",
     "name": "Gladys Knight",
     "normalized_name": "gladys knight",
+    "aliases": []
+  },
+  {
+    "id": "abd01d2e5ba6d171a9c92208",
+    "name": "Stacy Barthe",
+    "normalized_name": "stacy barthe",
     "aliases": []
   },
   {
@@ -22874,15 +25052,33 @@
     "aliases": []
   },
   {
+    "id": "ac4d834d1d8899ee2fe37f3c",
+    "name": "Cici",
+    "normalized_name": "cici",
+    "aliases": []
+  },
+  {
     "id": "ac4daf8d86dd151010d3347f",
     "name": "Ian Whitelaw",
     "normalized_name": "ian whitelaw",
     "aliases": []
   },
   {
+    "id": "ac531c8cb63d3b5050e0ae7f",
+    "name": "Mucky Brian",
+    "normalized_name": "mucky brian",
+    "aliases": []
+  },
+  {
     "id": "ac5dff6df0755a5a27e41c29",
     "name": "Boity & Nasty C",
     "normalized_name": "boity and nasty c",
+    "aliases": []
+  },
+  {
+    "id": "ac6e8ce82572fbf3cd20bc26",
+    "name": "Deante' Hitchcock",
+    "normalized_name": "deante hitchcock",
     "aliases": []
   },
   {
@@ -22900,6 +25096,12 @@
     ]
   },
   {
+    "id": "ac8c349a0f975070e77850cb",
+    "name": "De La Soul",
+    "normalized_name": "de la soul",
+    "aliases": []
+  },
+  {
     "id": "ac946941be9bcddd588abe8d",
     "name": "Monika XYZ",
     "normalized_name": "monika xyz",
@@ -22915,7 +25117,9 @@
     "id": "ac9e0203a4e464aff56e1a31",
     "name": "Mark Ronson",
     "normalized_name": "mark ronson",
-    "aliases": []
+    "aliases": [
+      "Mark Ronson)"
+    ]
   },
   {
     "id": "aca06d906fcdfb84e8d0ee57",
@@ -23074,6 +25278,12 @@
     "aliases": []
   },
   {
+    "id": "adadf30d28daf30f50dc1417",
+    "name": "24hrs",
+    "normalized_name": "24hrs",
+    "aliases": []
+  },
+  {
     "id": "adb5932e55414b3e9ce103f3",
     "name": "Howard",
     "normalized_name": "howard",
@@ -23104,6 +25314,12 @@
     "aliases": []
   },
   {
+    "id": "adfb812be004de1d6abee83e",
+    "name": "Quality Control",
+    "normalized_name": "quality control",
+    "aliases": []
+  },
+  {
     "id": "ae07815994bac411a1a3444e",
     "name": "H.E.R.",
     "normalized_name": "h e r",
@@ -23125,6 +25341,12 @@
     "id": "ae20f8f19d9c6c830fb9cc48",
     "name": "Doja Cat & The Weeknd",
     "normalized_name": "doja cat and the weeknd",
+    "aliases": []
+  },
+  {
+    "id": "ae4b008c46fbcd3d2e6c0bc7",
+    "name": "Paperboy",
+    "normalized_name": "paperboy",
     "aliases": []
   },
   {
@@ -23152,6 +25374,12 @@
     "aliases": []
   },
   {
+    "id": "ae90693217432d92103e397c",
+    "name": "Dan Owen",
+    "normalized_name": "dan owen",
+    "aliases": []
+  },
+  {
     "id": "aea75e0ab73f71bf9ed5f261",
     "name": "Martin Garrix & Troye Sivan",
     "normalized_name": "martin garrix and troye sivan",
@@ -23161,6 +25389,12 @@
     "id": "aeabefe322824e0333adf2bc",
     "name": "Prince",
     "normalized_name": "prince",
+    "aliases": []
+  },
+  {
+    "id": "aeb7dae54314de4f0fd6b254",
+    "name": "DeMthuda",
+    "normalized_name": "demthuda",
     "aliases": []
   },
   {
@@ -23230,10 +25464,18 @@
     "aliases": []
   },
   {
-    "id": "af45088546eaa8e2cf2afa9c",
-    "name": "Unlimited Soul",
-    "normalized_name": "unlimited soul",
+    "id": "af28ac86c17d9ff85820657e",
+    "name": "Robyn",
+    "normalized_name": "robyn",
     "aliases": []
+  },
+  {
+    "id": "af45088546eaa8e2cf2afa9c",
+    "name": "UNLIMITED SOUL",
+    "normalized_name": "unlimited soul",
+    "aliases": [
+      "Unlimited Soul"
+    ]
   },
   {
     "id": "af59baa745c825aad6093b6e",
@@ -23287,6 +25529,12 @@
     "id": "aff9d9cb6e3b1ca9040a2cab",
     "name": "TO Starquality",
     "normalized_name": "to starquality",
+    "aliases": []
+  },
+  {
+    "id": "b015fd751900f104d739606e",
+    "name": "Snenaah",
+    "normalized_name": "snenaah",
     "aliases": []
   },
   {
@@ -23344,6 +25592,12 @@
     "aliases": []
   },
   {
+    "id": "b06b8363cbf56d7777e45f7b",
+    "name": "Supertramp",
+    "normalized_name": "supertramp",
+    "aliases": []
+  },
+  {
     "id": "b0721e530df53c784368af7d",
     "name": "Maze, Frankie Beverly",
     "normalized_name": "maze frankie beverly",
@@ -23353,6 +25607,12 @@
     "id": "b07d925796dbbe147781bdc0",
     "name": "Lenny Kravitz",
     "normalized_name": "lenny kravitz",
+    "aliases": []
+  },
+  {
+    "id": "b080b22623fa43d411ab92a2",
+    "name": "Banx & Ranx",
+    "normalized_name": "banx and ranx",
     "aliases": []
   },
   {
@@ -23415,6 +25675,12 @@
     "id": "b0dfde21c9451d10d95a3994",
     "name": "Cheryl Lynn",
     "normalized_name": "cheryl lynn",
+    "aliases": []
+  },
+  {
+    "id": "b0e87e84ac9f12e8c49c3cdd",
+    "name": "CRITTER",
+    "normalized_name": "critter",
     "aliases": []
   },
   {
@@ -23568,6 +25834,12 @@
     "aliases": []
   },
   {
+    "id": "b21dad91198c4bb732ccd48c",
+    "name": "Frank Pole",
+    "normalized_name": "frank pole",
+    "aliases": []
+  },
+  {
     "id": "b233e7520ef7767a7569a9c4",
     "name": "Keri Hilson",
     "normalized_name": "keri hilson",
@@ -23600,6 +25872,12 @@
     "aliases": []
   },
   {
+    "id": "b249f8faadf57ee0d71caccc",
+    "name": "Rahsaan Patterson",
+    "normalized_name": "rahsaan patterson",
+    "aliases": []
+  },
+  {
     "id": "b27bd7300c60ef0860caec58",
     "name": "Lonestar",
     "normalized_name": "lonestar",
@@ -23620,9 +25898,21 @@
     ]
   },
   {
+    "id": "b29c7b9e50972f04e642caed",
+    "name": "Intro",
+    "normalized_name": "intro",
+    "aliases": []
+  },
+  {
     "id": "b2bb1a1f0e3cc3bdf04966a0",
     "name": "Stephen Sanchez",
     "normalized_name": "stephen sanchez",
+    "aliases": []
+  },
+  {
+    "id": "b2bb7f29845888cf87fdec20",
+    "name": "Bonj",
+    "normalized_name": "bonj",
     "aliases": []
   },
   {
@@ -23674,6 +25964,12 @@
     "aliases": []
   },
   {
+    "id": "b331b1bd5e0b1792cd76128b",
+    "name": "Daniel Bedingfield",
+    "normalized_name": "daniel bedingfield",
+    "aliases": []
+  },
+  {
     "id": "b3377d51414f4c37fe5ec482",
     "name": "Lola Brooke",
     "normalized_name": "lola brooke",
@@ -23687,9 +25983,10 @@
   },
   {
     "id": "b33b1f497a357cc869bb6598",
-    "name": "A Boogie Wit Da Hoodie",
+    "name": "A Boogie Wit da Hoodie",
     "normalized_name": "a boogie wit da hoodie",
     "aliases": [
+      "A Boogie Wit Da Hoodie",
       "A Boogie wit da Hoodie"
     ]
   },
@@ -23858,6 +26155,12 @@
     "aliases": []
   },
   {
+    "id": "b4980e8b6d53d7dd70f4b8b4",
+    "name": "Alann8h",
+    "normalized_name": "alann8h",
+    "aliases": []
+  },
+  {
     "id": "b49e47b7d603a0751ec357ba",
     "name": "DJ Drama",
     "normalized_name": "dj drama",
@@ -23906,6 +26209,12 @@
     "aliases": []
   },
   {
+    "id": "b4f6a53825b5f55999662e25",
+    "name": "Tiwa Savage",
+    "normalized_name": "tiwa savage",
+    "aliases": []
+  },
+  {
     "id": "b4f6c679f6eb0e259c156b90",
     "name": "Etta Bond",
     "normalized_name": "etta bond",
@@ -23915,6 +26224,12 @@
     "id": "b4f85f1a57dc1153fc1fb0e5",
     "name": "Semaj da dj",
     "normalized_name": "semaj da dj",
+    "aliases": []
+  },
+  {
+    "id": "b51573e6bc81f34ff4a59650",
+    "name": "Baby Storme",
+    "normalized_name": "baby storme",
     "aliases": []
   },
   {
@@ -23957,6 +26272,12 @@
     "id": "b5691859d6bc232a8137f301",
     "name": "Josh Kempen",
     "normalized_name": "josh kempen",
+    "aliases": []
+  },
+  {
+    "id": "b589f3aeb0f8eda38b029305",
+    "name": "Lydia Luce",
+    "normalized_name": "lydia luce",
     "aliases": []
   },
   {
@@ -24026,6 +26347,12 @@
     "aliases": []
   },
   {
+    "id": "b60b8cbefd12df70addab58b",
+    "name": "Famous Dex",
+    "normalized_name": "famous dex",
+    "aliases": []
+  },
+  {
     "id": "b60f196bd2d766f2cf273475",
     "name": "Kiesza",
     "normalized_name": "kiesza",
@@ -24035,6 +26362,12 @@
     "id": "b623bd254f2bc643fb190cc8",
     "name": "Mr Vince",
     "normalized_name": "mr vince",
+    "aliases": []
+  },
+  {
+    "id": "b625e936d9cf2a58787ee3e5",
+    "name": "Dj Melzi",
+    "normalized_name": "dj melzi",
     "aliases": []
   },
   {
@@ -24075,9 +26408,11 @@
   },
   {
     "id": "b662b35fed6e02a9658700de",
-    "name": "jae",
+    "name": "Jae",
     "normalized_name": "jae",
-    "aliases": []
+    "aliases": [
+      "jae"
+    ]
   },
   {
     "id": "b663412b69173d5a30b914ba",
@@ -24110,9 +26445,21 @@
     "aliases": []
   },
   {
+    "id": "b685f8c16c2879e819d2176e",
+    "name": "Mavado",
+    "normalized_name": "mavado",
+    "aliases": []
+  },
+  {
     "id": "b68fb9ef4d432cae643d80c5",
     "name": "SleazyWorld Go",
     "normalized_name": "sleazyworld go",
+    "aliases": []
+  },
+  {
+    "id": "b697ac20fa2d87fd62934f06",
+    "name": "chloe moriondo",
+    "normalized_name": "chloe moriondo",
     "aliases": []
   },
   {
@@ -24146,6 +26493,18 @@
     "aliases": []
   },
   {
+    "id": "b6ec17e4696b84be1a2996f2",
+    "name": "Q Twins",
+    "normalized_name": "q twins",
+    "aliases": []
+  },
+  {
+    "id": "b6ed09ae34a9ebb59a6b1d37",
+    "name": "TeaMarrr",
+    "normalized_name": "teamarrr",
+    "aliases": []
+  },
+  {
     "id": "b7032ad1fa358843841dad8b",
     "name": "Samson",
     "normalized_name": "samson",
@@ -24155,6 +26514,12 @@
     "id": "b704349e317dead92d475a33",
     "name": "Ma Gang Official",
     "normalized_name": "ma gang official",
+    "aliases": []
+  },
+  {
+    "id": "b70603c28589a9d264fe40b5",
+    "name": "Anna Sofia",
+    "normalized_name": "anna sofia",
     "aliases": []
   },
   {
@@ -24239,6 +26604,12 @@
     "id": "b788331bef87d97247fddee9",
     "name": "Almighty Jay & YBN Nahmir",
     "normalized_name": "almighty jay and ybn nahmir",
+    "aliases": []
+  },
+  {
+    "id": "b79ba78b552de8592dfd8167",
+    "name": "Brenda Mtambo",
+    "normalized_name": "brenda mtambo",
     "aliases": []
   },
   {
@@ -24392,6 +26763,12 @@
     "aliases": []
   },
   {
+    "id": "b870b2477a2372cc1b10e489",
+    "name": "Bhad Bhabie",
+    "normalized_name": "bhad bhabie",
+    "aliases": []
+  },
+  {
     "id": "b8747dc4bb7c3511a018544d",
     "name": "R.L. KING",
     "normalized_name": "r l king",
@@ -24413,6 +26790,12 @@
     "id": "b8a2d4742716e66b1be9474f",
     "name": "Dlala Thukzin, Froote, Nitefreak & Dj Cliad",
     "normalized_name": "dlala thukzin froote nitefreak and dj cliad",
+    "aliases": []
+  },
+  {
+    "id": "b8a35887ccd111e759ec8cde",
+    "name": "Jewel",
+    "normalized_name": "jewel",
     "aliases": []
   },
   {
@@ -24452,6 +26835,12 @@
     "aliases": []
   },
   {
+    "id": "b8f6b9995b5c3537621b9841",
+    "name": "Plested",
+    "normalized_name": "plested",
+    "aliases": []
+  },
+  {
     "id": "b8ff14ab302af33a5aa6a22a",
     "name": "Jay-Z & Alicia Keys",
     "normalized_name": "jay z and alicia keys",
@@ -24463,6 +26852,12 @@
     "id": "b91893cf4660334b059dc3a1",
     "name": "The Thing About Noise",
     "normalized_name": "the thing about noise",
+    "aliases": []
+  },
+  {
+    "id": "b918f6cfa5a5647373bd4dfa",
+    "name": "Rivers Cuomo",
+    "normalized_name": "rivers cuomo",
     "aliases": []
   },
   {
@@ -24481,6 +26876,12 @@
     "id": "b942a363aec083ff65a67d41",
     "name": "Megan Thee Stallion & Normani",
     "normalized_name": "megan thee stallion and normani",
+    "aliases": []
+  },
+  {
+    "id": "b9448bf18935ddb2a6200d4e",
+    "name": "Bren Joy",
+    "normalized_name": "bren joy",
     "aliases": []
   },
   {
@@ -24526,6 +26927,18 @@
     "aliases": []
   },
   {
+    "id": "b9a4f75a53f8982914d60c09",
+    "name": "Mdu Masilela",
+    "normalized_name": "mdu masilela",
+    "aliases": []
+  },
+  {
+    "id": "b9d639e647885d8f006d1a80",
+    "name": "Twenty One Pilots",
+    "normalized_name": "twenty one pilots",
+    "aliases": []
+  },
+  {
     "id": "b9da446158f971aaa8d819a9",
     "name": "Thandi Draai",
     "normalized_name": "thandi draai",
@@ -24535,6 +26948,12 @@
     "id": "ba02fb22b5edb3f7a79c1085",
     "name": "Dj Jazzy D The GrooveMaster, GrooveMaster Band",
     "normalized_name": "dj jazzy d the groovemaster groovemaster band",
+    "aliases": []
+  },
+  {
+    "id": "ba06bebe97732d8b1c36195c",
+    "name": "Pressha",
+    "normalized_name": "pressha",
     "aliases": []
   },
   {
@@ -24551,10 +26970,10 @@
   },
   {
     "id": "ba1b80e4c488dae3feae3c22",
-    "name": "Refugee Camp All Stars",
+    "name": "Refugee Camp All-Stars",
     "normalized_name": "refugee camp all stars",
     "aliases": [
-      "Refugee Camp All-Stars"
+      "Refugee Camp All Stars"
     ]
   },
   {
@@ -24585,6 +27004,12 @@
     "id": "ba5a9720264231b9396936fb",
     "name": "Hoax & Trankilo",
     "normalized_name": "hoax and trankilo",
+    "aliases": []
+  },
+  {
+    "id": "ba5b9d87c5dd367c0fcbaf48",
+    "name": "Lupe Fiasco",
+    "normalized_name": "lupe fiasco",
     "aliases": []
   },
   {
@@ -24690,6 +27115,12 @@
     "aliases": []
   },
   {
+    "id": "bb0fdc4a49e6493c5b1136d2",
+    "name": "IAMNOBODI",
+    "normalized_name": "iamnobodi",
+    "aliases": []
+  },
+  {
     "id": "bb1c19426814c6a4a69a7f86",
     "name": "charlie houston",
     "normalized_name": "charlie houston",
@@ -24768,6 +27199,18 @@
     "aliases": []
   },
   {
+    "id": "bb846a6c24cc58d53ffd8e65",
+    "name": "Kris Berry",
+    "normalized_name": "kris berry",
+    "aliases": []
+  },
+  {
+    "id": "bb8800f927e380048163f663",
+    "name": "Kim Waters",
+    "normalized_name": "kim waters",
+    "aliases": []
+  },
+  {
     "id": "bb9a472d467a271140275b5d",
     "name": "Flyte",
     "normalized_name": "flyte",
@@ -24828,6 +27271,12 @@
     "aliases": []
   },
   {
+    "id": "bbf5247a007db6cf6e6469d1",
+    "name": "#Chelete",
+    "normalized_name": "chelete",
+    "aliases": []
+  },
+  {
     "id": "bbfc717535147a711d965aaf",
     "name": "Tom Walker",
     "normalized_name": "tom walker",
@@ -24867,6 +27316,12 @@
     "id": "bc25636f38ed9fbfbb2fae53",
     "name": "The Beatles",
     "normalized_name": "the beatles",
+    "aliases": []
+  },
+  {
+    "id": "bc43efd6ee463c7d2b81d5ef",
+    "name": "mgk",
+    "normalized_name": "mgk",
     "aliases": []
   },
   {
@@ -25074,6 +27529,12 @@
     "aliases": []
   },
   {
+    "id": "bdccf08097cacae8e98da075",
+    "name": "John Holiday",
+    "normalized_name": "john holiday",
+    "aliases": []
+  },
+  {
     "id": "bdf9e3b1951bc4d8b236cfb2",
     "name": "NEW Facelifted Omoda C5 LUX",
     "normalized_name": "new facelifted omoda c5 lux",
@@ -25154,6 +27615,12 @@
     "aliases": []
   },
   {
+    "id": "be960b051fc5f3c092acb3aa",
+    "name": "Odd Future",
+    "normalized_name": "odd future",
+    "aliases": []
+  },
+  {
     "id": "be9ffb50b6cfd419938e3b89",
     "name": "RM",
     "normalized_name": "rm",
@@ -25208,12 +27675,24 @@
     "aliases": []
   },
   {
+    "id": "bf23c20dc84cb842f813d390",
+    "name": "Mally Mall",
+    "normalized_name": "mally mall",
+    "aliases": []
+  },
+  {
     "id": "bf2e51e0ef29f405495dd012",
     "name": "Usher",
     "normalized_name": "usher",
     "aliases": [
       "USHER"
     ]
+  },
+  {
+    "id": "bf386d85d0f533717ff2c87b",
+    "name": "Sadfriendd",
+    "normalized_name": "sadfriendd",
+    "aliases": []
   },
   {
     "id": "bf3d2b503eec56ff5155dc17",
@@ -25294,6 +27773,12 @@
     "aliases": []
   },
   {
+    "id": "bff7389626b15e23e652c252",
+    "name": "Kid X",
+    "normalized_name": "kid x",
+    "aliases": []
+  },
+  {
     "id": "bffd83ca0b43fc56461b32a0",
     "name": "Veties",
     "normalized_name": "veties",
@@ -25348,6 +27833,12 @@
     "aliases": []
   },
   {
+    "id": "c07876c1ede739ee55faae23",
+    "name": "Josiah De Disciple",
+    "normalized_name": "josiah de disciple",
+    "aliases": []
+  },
+  {
     "id": "c07b7d8ae6d64e496900c2cd",
     "name": "Ruby Gold",
     "normalized_name": "ruby gold",
@@ -25357,6 +27848,12 @@
     "id": "c08cfce6dc293f1d37fed629",
     "name": "Yuna",
     "normalized_name": "yuna",
+    "aliases": []
+  },
+  {
+    "id": "c08f6ace4183d9c08902f05e",
+    "name": "Victor Internet",
+    "normalized_name": "victor internet",
     "aliases": []
   },
   {
@@ -25381,6 +27878,12 @@
     "id": "c0a5463a1293bd1804ef0b22",
     "name": "FKJ & ((( O )))",
     "normalized_name": "fkj and o",
+    "aliases": []
+  },
+  {
+    "id": "c0a9a00f18b00918eb4f35aa",
+    "name": "Halston Dare",
+    "normalized_name": "halston dare",
     "aliases": []
   },
   {
@@ -25421,9 +27924,11 @@
   },
   {
     "id": "c11b1caea1abce7295ffae76",
-    "name": "Tyler",
+    "name": "TYLER",
     "normalized_name": "tyler",
-    "aliases": []
+    "aliases": [
+      "Tyler"
+    ]
   },
   {
     "id": "c1362bd852c193d241f5b3a8",
@@ -25433,10 +27938,11 @@
   },
   {
     "id": "c136cf9756f83c34e6bb7d8b",
-    "name": "JAŸ-Z",
+    "name": "Jay-Z",
     "normalized_name": "jay z",
     "aliases": [
-      "JAY-Z"
+      "JAY-Z",
+      "JAŸ-Z"
     ]
   },
   {
@@ -25590,6 +28096,12 @@
     "aliases": []
   },
   {
+    "id": "c272521d307339f8950a0f29",
+    "name": "KIRBY",
+    "normalized_name": "kirby",
+    "aliases": []
+  },
+  {
     "id": "c272bd256d1c6ea3ad176dee",
     "name": "Sugababes",
     "normalized_name": "sugababes",
@@ -25677,6 +28189,12 @@
     "id": "c2e59ac88dd991903c4c1869",
     "name": "Mr Pilato, Ego Slimflow, Tebogo G Mashego, SJE Konka, Focalistic, DJ Maphorisa, Scotts Maphuma, CowBoii",
     "normalized_name": "mr pilato ego slimflow tebogo g mashego sje konka focalistic dj maphorisa scotts maphuma cowboii",
+    "aliases": []
+  },
+  {
+    "id": "c2fb377051177063c819f45e",
+    "name": "Aly & AJ",
+    "normalized_name": "aly and aj",
     "aliases": []
   },
   {
@@ -25771,9 +28289,11 @@
   },
   {
     "id": "c39594a7fa8da8b535c8d3b1",
-    "name": "Broods",
+    "name": "BROODS",
     "normalized_name": "broods",
-    "aliases": []
+    "aliases": [
+      "Broods"
+    ]
   },
   {
     "id": "c39ecca82666fe288d3391f5",
@@ -25785,6 +28305,12 @@
     "id": "c3b58620d8d3907b44f78860",
     "name": "Damian Marley",
     "normalized_name": "damian marley",
+    "aliases": []
+  },
+  {
+    "id": "c3b878b5838f0450329ea4b7",
+    "name": "The Chopper City Boyz",
+    "normalized_name": "the chopper city boyz",
     "aliases": []
   },
   {
@@ -25803,6 +28329,12 @@
     "id": "c3e46914e6868bfa0efcb3b6",
     "name": "Lauryn Hill, 蘿倫希爾, Mary J. Blige",
     "normalized_name": "lauryn hill 蘿倫希爾 mary j blige",
+    "aliases": []
+  },
+  {
+    "id": "c3e8df26d8d7830d716ca934",
+    "name": "Nathaniel Rateliff",
+    "normalized_name": "nathaniel rateliff",
     "aliases": []
   },
   {
@@ -25827,6 +28359,12 @@
     "id": "c415d6a737ded0ab385f1bc6",
     "name": "Black Coffee & USHER",
     "normalized_name": "black coffee and usher",
+    "aliases": []
+  },
+  {
+    "id": "c41fdd0e11696c28622eb926",
+    "name": "Flowers in the Rain",
+    "normalized_name": "flowers in the rain",
     "aliases": []
   },
   {
@@ -25869,6 +28407,12 @@
     "id": "c449f7528d6442f238548888",
     "name": "B2K",
     "normalized_name": "b2k",
+    "aliases": []
+  },
+  {
+    "id": "c460676ee57f757ead39041f",
+    "name": "Marcus Rodriguez",
+    "normalized_name": "marcus rodriguez",
     "aliases": []
   },
   {
@@ -25929,6 +28473,12 @@
     "id": "c4c9a1dbd7e51a3bb27346c5",
     "name": "Time Bandits",
     "normalized_name": "time bandits",
+    "aliases": []
+  },
+  {
+    "id": "c4d5e05f3cf5658756618650",
+    "name": "Sam Woods",
+    "normalized_name": "sam woods",
     "aliases": []
   },
   {
@@ -26023,9 +28573,11 @@
   },
   {
     "id": "c54ed167cb915d85328455a9",
-    "name": "Iman",
+    "name": "IMAN",
     "normalized_name": "iman",
-    "aliases": []
+    "aliases": [
+      "Iman"
+    ]
   },
   {
     "id": "c55990849f63e0d1e8f7b184",
@@ -26085,6 +28637,12 @@
     "id": "c5876dc468e12a989aa091e1",
     "name": "Dr. Hook",
     "normalized_name": "dr hook",
+    "aliases": []
+  },
+  {
+    "id": "c58f9a3e77b28baa26a7b36f",
+    "name": "Green Day",
+    "normalized_name": "green day",
     "aliases": []
   },
   {
@@ -26160,6 +28718,12 @@
     "aliases": []
   },
   {
+    "id": "c61e5a8a1e4de59e7fb49b4f",
+    "name": "Eloise Viola",
+    "normalized_name": "eloise viola",
+    "aliases": []
+  },
+  {
     "id": "c621c1d48bc3a29fd6e2b768",
     "name": "Kendrick Lamar, AzChike",
     "normalized_name": "kendrick lamar azchike",
@@ -26226,6 +28790,12 @@
     "aliases": []
   },
   {
+    "id": "c6ac87c5d1375256759edef2",
+    "name": "Linda Ronstadt",
+    "normalized_name": "linda ronstadt",
+    "aliases": []
+  },
+  {
     "id": "c6ad08f16a8311f5e8f8dbb9",
     "name": "Method Man",
     "normalized_name": "method man",
@@ -26235,6 +28805,24 @@
     "id": "c6adeabdbbcdbb16c84bf173",
     "name": "Playboi Carti",
     "normalized_name": "playboi carti",
+    "aliases": []
+  },
+  {
+    "id": "c6b0e9f700ebdd9987576cf9",
+    "name": "Tonic",
+    "normalized_name": "tonic",
+    "aliases": []
+  },
+  {
+    "id": "c6b77ff1a2c9b6589fcd9a83",
+    "name": "Moneoa",
+    "normalized_name": "moneoa",
+    "aliases": []
+  },
+  {
+    "id": "c6cf95dddf68242ea76c0af0",
+    "name": "J-Kwon",
+    "normalized_name": "j kwon",
     "aliases": []
   },
   {
@@ -26253,6 +28841,18 @@
     "id": "c6fe0a2f57789a24c40c7043",
     "name": "Pharrell Williams and Nile Rodgers",
     "normalized_name": "pharrell williams and nile rodgers",
+    "aliases": []
+  },
+  {
+    "id": "c6fff95e773fbc0d97314024",
+    "name": "D Smoke",
+    "normalized_name": "d smoke",
+    "aliases": []
+  },
+  {
+    "id": "c7128f2ba5268ef08c6443e3",
+    "name": "Paula Cole",
+    "normalized_name": "paula cole",
     "aliases": []
   },
   {
@@ -26277,6 +28877,12 @@
     "id": "c7359ede90e13570fcb17df1",
     "name": "Backstreet Boys",
     "normalized_name": "backstreet boys",
+    "aliases": []
+  },
+  {
+    "id": "c73647cb0864cbea0b5ca19a",
+    "name": "Loote",
+    "normalized_name": "loote",
     "aliases": []
   },
   {
@@ -26372,6 +28978,12 @@
     "aliases": []
   },
   {
+    "id": "c7c3bfd381ed364bd3eec044",
+    "name": "C & C Music Factory",
+    "normalized_name": "c and c music factory",
+    "aliases": []
+  },
+  {
     "id": "c7eaed22c7defb6ba877b3d9",
     "name": "Britney Spears",
     "normalized_name": "britney spears",
@@ -26393,6 +29005,12 @@
     "id": "c7faf1f14b01b16b93b1f649",
     "name": "Iman Europe",
     "normalized_name": "iman europe",
+    "aliases": []
+  },
+  {
+    "id": "c800b7719e4b956e5678dc5b",
+    "name": "Charlene Soraia",
+    "normalized_name": "charlene soraia",
     "aliases": []
   },
   {
@@ -26546,6 +29164,12 @@
     "aliases": []
   },
   {
+    "id": "c93c4a7113cf6de11e2ea32b",
+    "name": "The Worship Crew",
+    "normalized_name": "the worship crew",
+    "aliases": []
+  },
+  {
     "id": "c93e3ff40422c28a85468aeb",
     "name": "Joy Oladokun & Penny and Sparrow",
     "normalized_name": "joy oladokun and penny and sparrow",
@@ -26555,6 +29179,12 @@
     "id": "c9425d558a1b55c552bf13ed",
     "name": "Shyne",
     "normalized_name": "shyne",
+    "aliases": []
+  },
+  {
+    "id": "c94ee1b8cc024dd8e1e7f96b",
+    "name": "spill tab",
+    "normalized_name": "spill tab",
     "aliases": []
   },
   {
@@ -26636,6 +29266,12 @@
     "aliases": []
   },
   {
+    "id": "c9b510feac1c445df78eefec",
+    "name": "YNG Martyr",
+    "normalized_name": "yng martyr",
+    "aliases": []
+  },
+  {
     "id": "c9bc4e76a51b5c3f4d6006a9",
     "name": "Sola Vimi",
     "normalized_name": "sola vimi",
@@ -26708,6 +29344,12 @@
     "aliases": []
   },
   {
+    "id": "ca738a3023129903b2b883d5",
+    "name": "Nicholas Lentz",
+    "normalized_name": "nicholas lentz",
+    "aliases": []
+  },
+  {
     "id": "ca756f28162602ab3270857b",
     "name": "GRACEY",
     "normalized_name": "gracey",
@@ -26735,6 +29377,12 @@
     "id": "caad2ee0b5db30528ad2d41b",
     "name": "Christopher Williams",
     "normalized_name": "christopher williams",
+    "aliases": []
+  },
+  {
+    "id": "cab81326965a6e66a6b6effb",
+    "name": "Regard",
+    "normalized_name": "regard",
     "aliases": []
   },
   {
@@ -27014,6 +29662,12 @@
     "aliases": []
   },
   {
+    "id": "cc78b3e3098abab04647289c",
+    "name": "Billy Eichner",
+    "normalized_name": "billy eichner",
+    "aliases": []
+  },
+  {
     "id": "cc7dc000fec1e3b4130664ff",
     "name": "Tink & Summer Walker",
     "normalized_name": "tink and summer walker",
@@ -27069,14 +29723,22 @@
   },
   {
     "id": "ccc95626314e38f9dc53caa8",
-    "name": "Kool & the Gang",
+    "name": "Kool & The Gang",
     "normalized_name": "kool and the gang",
-    "aliases": []
+    "aliases": [
+      "Kool & the Gang"
+    ]
   },
   {
     "id": "ccd5debcc147e2d771d0a49f",
     "name": "Beyoncé & Blue Ivy Carter",
     "normalized_name": "beyonce and blue ivy carter",
+    "aliases": []
+  },
+  {
+    "id": "cce70fc3a70ef5a77551d928",
+    "name": "Mandrill",
+    "normalized_name": "mandrill",
     "aliases": []
   },
   {
@@ -27092,9 +29754,21 @@
     "aliases": []
   },
   {
+    "id": "cd098fdcb04c4e0f30ee994b",
+    "name": "Juicy",
+    "normalized_name": "juicy",
+    "aliases": []
+  },
+  {
     "id": "cd0e02639ec4f403dc188f8e",
     "name": "Dabeull",
     "normalized_name": "dabeull",
+    "aliases": []
+  },
+  {
+    "id": "cd1c594271b358f172de1e4c",
+    "name": "Wu-Tang Clan",
+    "normalized_name": "wu tang clan",
     "aliases": []
   },
   {
@@ -27235,6 +29909,12 @@
     "id": "cdc5d68ed5a5d4612a8208ff",
     "name": "Collect 200",
     "normalized_name": "collect 200",
+    "aliases": []
+  },
+  {
+    "id": "cdd0d3242fffc17cb762da79",
+    "name": "Tim Berg",
+    "normalized_name": "tim berg",
     "aliases": []
   },
   {
@@ -27382,6 +30062,18 @@
     "aliases": []
   },
   {
+    "id": "cec00c185bdd704ccbc7889e",
+    "name": "Ready For The World",
+    "normalized_name": "ready for the world",
+    "aliases": []
+  },
+  {
+    "id": "cecaa00b101136faf58289b0",
+    "name": "Freeway",
+    "normalized_name": "freeway",
+    "aliases": []
+  },
+  {
     "id": "cecfb6935660bec9e5ad7c6f",
     "name": "Amil",
     "normalized_name": "amil",
@@ -27424,6 +30116,12 @@
     "aliases": []
   },
   {
+    "id": "cf4a166caf5f86e6348ffef8",
+    "name": "No Doubt",
+    "normalized_name": "no doubt",
+    "aliases": []
+  },
+  {
     "id": "cf64dbea382a6721c82fad29",
     "name": "Wah!",
     "normalized_name": "wah",
@@ -27463,6 +30161,12 @@
     "id": "cfc19b88cd8c574b1718b68b",
     "name": "Caye",
     "normalized_name": "caye",
+    "aliases": []
+  },
+  {
+    "id": "cfd7eb74e015bdff995a4189",
+    "name": "CHAI",
+    "normalized_name": "chai",
     "aliases": []
   },
   {
@@ -27610,6 +30314,12 @@
     "aliases": []
   },
   {
+    "id": "d1113dcb405c97aaf2d58890",
+    "name": "Evann McIntosh",
+    "normalized_name": "evann mcintosh",
+    "aliases": []
+  },
+  {
     "id": "d121de711e392d89b5437f9e",
     "name": "Juicy J",
     "normalized_name": "juicy j",
@@ -27694,6 +30404,12 @@
     "aliases": []
   },
   {
+    "id": "d19cd9c5344744e12424298f",
+    "name": "Martin Garrix",
+    "normalized_name": "martin garrix",
+    "aliases": []
+  },
+  {
     "id": "d19f97b23b2c7c72c9b2e314",
     "name": "Bon Garcon",
     "normalized_name": "bon garcon",
@@ -27715,6 +30431,12 @@
     "id": "d1b2ffeedbeab5355c6eedfb",
     "name": "Consequence",
     "normalized_name": "consequence",
+    "aliases": []
+  },
+  {
+    "id": "d1c0123740d3f27e70f07112",
+    "name": "Kaoma",
+    "normalized_name": "kaoma",
     "aliases": []
   },
   {
@@ -27799,6 +30521,12 @@
     "id": "d2646c2089dc32302f050d37",
     "name": "SIR Linho",
     "normalized_name": "sir linho",
+    "aliases": []
+  },
+  {
+    "id": "d26965cc44ca01094578f70b",
+    "name": "Yot Club",
+    "normalized_name": "yot club",
     "aliases": []
   },
   {
@@ -28088,6 +30816,12 @@
     "aliases": []
   },
   {
+    "id": "d46df859eced0e2dbc929242",
+    "name": "Portugal. The Man",
+    "normalized_name": "portugal the man",
+    "aliases": []
+  },
+  {
     "id": "d490e179c569593cbf240c18",
     "name": "Paul Woolford, Diplo & Kareen Lomax",
     "normalized_name": "paul woolford diplo and kareen lomax",
@@ -28157,6 +30891,12 @@
     "aliases": []
   },
   {
+    "id": "d525dc26afa0eaaf712b1e16",
+    "name": "The National",
+    "normalized_name": "the national",
+    "aliases": []
+  },
+  {
     "id": "d526f8567f3a9d2604d822ee",
     "name": "Benzy",
     "normalized_name": "benzy",
@@ -28187,6 +30927,12 @@
     "aliases": []
   },
   {
+    "id": "d5664ed60ceb9ff43bc25fdb",
+    "name": "ElusiveBoy SA",
+    "normalized_name": "elusiveboy sa",
+    "aliases": []
+  },
+  {
     "id": "d56773d9f4a98146cabbe6d0",
     "name": "Uhuru",
     "normalized_name": "uhuru",
@@ -28212,16 +30958,22 @@
   },
   {
     "id": "d5910cfc030f731b37994cc8",
-    "name": "Tony Toni Toné",
+    "name": "Tony! Toni! Toné!",
     "normalized_name": "tony toni tone",
     "aliases": [
-      "Tony! Toni! Toné!"
+      "Tony Toni Toné"
     ]
   },
   {
     "id": "d5a398ebf58ad1066f0a5a6d",
     "name": "Kyllex",
     "normalized_name": "kyllex",
+    "aliases": []
+  },
+  {
+    "id": "d5aeed60d7b1bec9d3d5c96d",
+    "name": "Michael Seyer",
+    "normalized_name": "michael seyer",
     "aliases": []
   },
   {
@@ -28321,6 +31073,12 @@
     "aliases": []
   },
   {
+    "id": "d669888a48a64de2ea65466a",
+    "name": "Adrian Marcel",
+    "normalized_name": "adrian marcel",
+    "aliases": []
+  },
+  {
     "id": "d66a5a5b68b32c4388784b14",
     "name": "Bell Biv DeVoe",
     "normalized_name": "bell biv devoe",
@@ -28378,6 +31136,12 @@
     "id": "d6b24cd42b5c293c8292cdf8",
     "name": "KC and The Sunshine Band",
     "normalized_name": "kc and the sunshine band",
+    "aliases": []
+  },
+  {
+    "id": "d6c93a81b33f45e0c8ff540f",
+    "name": "Lutricia McNeal",
+    "normalized_name": "lutricia mcneal",
     "aliases": []
   },
   {
@@ -28533,6 +31297,18 @@
     "aliases": []
   },
   {
+    "id": "d7cc915dfbc714b3e9d2d515",
+    "name": "Leo's Sunshipp",
+    "normalized_name": "leo s sunshipp",
+    "aliases": []
+  },
+  {
+    "id": "d7dd9e3234b9a0987159212a",
+    "name": "JP Saxe",
+    "normalized_name": "jp saxe",
+    "aliases": []
+  },
+  {
     "id": "d7e4b909f2f5d893dcf8cd47",
     "name": "Natasha Ghosh, IMA & Rinz.",
     "normalized_name": "natasha ghosh ima and rinz",
@@ -28560,6 +31336,12 @@
     "id": "d81731d0285b1a77db812bd1",
     "name": "Kina & Kehard",
     "normalized_name": "kina and kehard",
+    "aliases": []
+  },
+  {
+    "id": "d8188e7b2739961fae1a9f05",
+    "name": "Venus and the Moon",
+    "normalized_name": "venus and the moon",
     "aliases": []
   },
   {
@@ -28596,6 +31378,12 @@
     "id": "d8255efd7a846bc32b2b561f",
     "name": "Rowlene",
     "normalized_name": "rowlene",
+    "aliases": []
+  },
+  {
+    "id": "d82d51fc9c1302e35ba51b93",
+    "name": "Cali Swag District",
+    "normalized_name": "cali swag district",
     "aliases": []
   },
   {
@@ -28683,6 +31471,12 @@
     "aliases": []
   },
   {
+    "id": "d8f5b4128c678675dce19b0f",
+    "name": "Sarah McLachlan",
+    "normalized_name": "sarah mclachlan",
+    "aliases": []
+  },
+  {
     "id": "d8fb086d8c434a6d24d51108",
     "name": "Kulud",
     "normalized_name": "kulud",
@@ -28719,6 +31513,12 @@
     "aliases": []
   },
   {
+    "id": "d93dfc7e4209c241e4eb4e5d",
+    "name": "Smooth Jazz All Stars",
+    "normalized_name": "smooth jazz all stars",
+    "aliases": []
+  },
+  {
     "id": "d946b7c5fcf7717e2ff6792c",
     "name": "Kabza De Small, Buckz",
     "normalized_name": "kabza de small buckz",
@@ -28728,6 +31528,12 @@
     "id": "d94e304e60a7afbed29239d3",
     "name": "Vince Staples",
     "normalized_name": "vince staples",
+    "aliases": []
+  },
+  {
+    "id": "d95343caece3bd79138740e2",
+    "name": "Natasha Mosley",
+    "normalized_name": "natasha mosley",
     "aliases": []
   },
   {
@@ -28786,9 +31592,11 @@
   },
   {
     "id": "d9f55f17586be1e4d2964738",
-    "name": "Anuel AA",
+    "name": "Anuel Aa",
     "normalized_name": "anuel aa",
-    "aliases": []
+    "aliases": [
+      "Anuel AA"
+    ]
   },
   {
     "id": "d9ff5f0794e3e6b90f357221",
@@ -28842,6 +31650,12 @@
     "id": "da32afaf34f3f8682b038223",
     "name": "Foxy Brown",
     "normalized_name": "foxy brown",
+    "aliases": []
+  },
+  {
+    "id": "da3d2a3bae5b2554e6d63983",
+    "name": "Locnville",
+    "normalized_name": "locnville",
     "aliases": []
   },
   {
@@ -28917,6 +31731,12 @@
     "aliases": []
   },
   {
+    "id": "dac10d55b455e0744773a109",
+    "name": "Robbie Williams",
+    "normalized_name": "robbie williams",
+    "aliases": []
+  },
+  {
     "id": "dac4f0f4ad713af85574a1c5",
     "name": "Jungle, Josh Lloyd Watson, Thomas McFarland, Lydia Kitto",
     "normalized_name": "jungle josh lloyd watson thomas mcfarland lydia kitto",
@@ -28972,9 +31792,11 @@
   },
   {
     "id": "db21cfc8c1203359db31d36c",
-    "name": "Kali",
+    "name": "KALI",
     "normalized_name": "kali",
-    "aliases": []
+    "aliases": [
+      "Kali"
+    ]
   },
   {
     "id": "db25cd6c8198956389086421",
@@ -29031,6 +31853,12 @@
     "aliases": []
   },
   {
+    "id": "db9544dc04bdb9529d096406",
+    "name": "Sonny Fodera",
+    "normalized_name": "sonny fodera",
+    "aliases": []
+  },
+  {
     "id": "db971fcfab9e89d6ab803942",
     "name": "ぬいぐるみクレヨン Lush Crayon",
     "normalized_name": "ぬいくるみクレヨン lush crayon",
@@ -29056,9 +31884,11 @@
   },
   {
     "id": "dbc60703a5d375177d9a7b91",
-    "name": "DJ STOKS",
+    "name": "DJ Stoks",
     "normalized_name": "dj stoks",
-    "aliases": []
+    "aliases": [
+      "DJ STOKS"
+    ]
   },
   {
     "id": "dbd81604841d6668d1cf6366",
@@ -29229,6 +32059,12 @@
     "aliases": []
   },
   {
+    "id": "dd34c55fced25e88e0c4337b",
+    "name": "Eddie Kendricks",
+    "normalized_name": "eddie kendricks",
+    "aliases": []
+  },
+  {
     "id": "dd677fe9dd1a232941186da3",
     "name": "Leon Thomas & Halle",
     "normalized_name": "leon thomas and halle",
@@ -29250,6 +32086,18 @@
     "id": "dd85f0bc08016a31671b0a03",
     "name": "Jonny Brenns",
     "normalized_name": "jonny brenns",
+    "aliases": []
+  },
+  {
+    "id": "dda3228e3b320411b14815ca",
+    "name": "Pixie Lott",
+    "normalized_name": "pixie lott",
+    "aliases": []
+  },
+  {
+    "id": "dda5a261c42cb6fd6920ef1e",
+    "name": "DJ Jaivane",
+    "normalized_name": "dj jaivane",
     "aliases": []
   },
   {
@@ -29322,9 +32170,11 @@
   },
   {
     "id": "de3e1f2f2f7b9aa0272c292f",
-    "name": "MK XYZ",
+    "name": "MK xyz",
     "normalized_name": "mk xyz",
-    "aliases": []
+    "aliases": [
+      "MK XYZ"
+    ]
   },
   {
     "id": "de3e79403e887c6f75ebc7fa",
@@ -29336,6 +32186,12 @@
     "id": "de8575ae7e8c6b7e9e603c14",
     "name": "Calvin Harris, The Weeknd",
     "normalized_name": "calvin harris the weeknd",
+    "aliases": []
+  },
+  {
+    "id": "de882042275650d61e58df94",
+    "name": "Tiësto",
+    "normalized_name": "tiesto",
     "aliases": []
   },
   {
@@ -29603,6 +32459,12 @@
     "aliases": []
   },
   {
+    "id": "e04ff591197a2c29a07d7647",
+    "name": "Mis-Teeq",
+    "normalized_name": "mis teeq",
+    "aliases": []
+  },
+  {
     "id": "e054f0d155435098ecbc3664",
     "name": "brando",
     "normalized_name": "brando",
@@ -29627,6 +32489,12 @@
     "aliases": []
   },
   {
+    "id": "e079fe36fa05910f8d2b2b32",
+    "name": "Don Omar",
+    "normalized_name": "don omar",
+    "aliases": []
+  },
+  {
     "id": "e084cd5c8b46851ac3acd564",
     "name": "Route 94",
     "normalized_name": "route 94",
@@ -29639,9 +32507,21 @@
     "aliases": []
   },
   {
+    "id": "e0a63b26ba1b9af471d7b9f6",
+    "name": "Dreezy",
+    "normalized_name": "dreezy",
+    "aliases": []
+  },
+  {
     "id": "e0b8740f1344b047533241c6",
     "name": "Khalid & Normani",
     "normalized_name": "khalid and normani",
+    "aliases": []
+  },
+  {
+    "id": "e0c6ff995a4aec661aad5398",
+    "name": "Peter Bradley Adams",
+    "normalized_name": "peter bradley adams",
     "aliases": []
   },
   {
@@ -29731,6 +32611,12 @@
     "aliases": []
   },
   {
+    "id": "e17bb5e3bf98b6600525762e",
+    "name": "Assertive Fam",
+    "normalized_name": "assertive fam",
+    "aliases": []
+  },
+  {
     "id": "e18011463d7ad91a83b9b98b",
     "name": "Jamie Lidell",
     "normalized_name": "jamie lidell",
@@ -29746,6 +32632,12 @@
     "id": "e18f10bae1cefd92e1e4059a",
     "name": "JP Cooper",
     "normalized_name": "jp cooper",
+    "aliases": []
+  },
+  {
+    "id": "e1925932449912a71886d5a9",
+    "name": "The Future Kingz",
+    "normalized_name": "the future kingz",
     "aliases": []
   },
   {
@@ -29803,9 +32695,21 @@
     "aliases": []
   },
   {
+    "id": "e205ed7bdcd2518693c68dc8",
+    "name": "Bluestaeb",
+    "normalized_name": "bluestaeb",
+    "aliases": []
+  },
+  {
     "id": "e20decb968b96fb845055587",
     "name": "Bryson Tiller/Musicfire.in",
     "normalized_name": "bryson tiller musicfire in",
+    "aliases": []
+  },
+  {
+    "id": "e20f45108ceaefef5d005d3b",
+    "name": "Matt Cardle",
+    "normalized_name": "matt cardle",
     "aliases": []
   },
   {
@@ -29902,6 +32806,12 @@
     "id": "e2a7b97ae46905f98f03cf0e",
     "name": "Bolden.",
     "normalized_name": "bolden",
+    "aliases": []
+  },
+  {
+    "id": "e2a8349fa8f5b7e153f65557",
+    "name": "Ric Wilson",
+    "normalized_name": "ric wilson",
     "aliases": []
   },
   {
@@ -30085,9 +32995,23 @@
     "aliases": []
   },
   {
+    "id": "e3b95da5ab8931ec924e6a71",
+    "name": "Isaiah Firebrace",
+    "normalized_name": "isaiah firebrace",
+    "aliases": []
+  },
+  {
     "id": "e3c463141d328b61b54c466f",
-    "name": "hz.",
+    "name": "Hz.",
     "normalized_name": "hz",
+    "aliases": [
+      "hz."
+    ]
+  },
+  {
+    "id": "e3c8f2598750c9ff051845ac",
+    "name": "Silvia Machete",
+    "normalized_name": "silvia machete",
     "aliases": []
   },
   {
@@ -30145,9 +33069,21 @@
     "aliases": []
   },
   {
+    "id": "e414b5cb64c7bb35666b776a",
+    "name": "Huck",
+    "normalized_name": "huck",
+    "aliases": []
+  },
+  {
     "id": "e42b4a20f26944292531bf63",
     "name": "John Tejada",
     "normalized_name": "john tejada",
+    "aliases": []
+  },
+  {
+    "id": "e437aec0cb1f2dc230bb9623",
+    "name": "DJ E.Sudd",
+    "normalized_name": "dj e sudd",
     "aliases": []
   },
   {
@@ -30301,6 +33237,12 @@
     "aliases": []
   },
   {
+    "id": "e56832144c18059a68249df1",
+    "name": "Sky McCreery",
+    "normalized_name": "sky mccreery",
+    "aliases": []
+  },
+  {
     "id": "e574b7c551a0a83f028f580e",
     "name": "Abidoza",
     "normalized_name": "abidoza",
@@ -30331,6 +33273,12 @@
     "aliases": [
       "Nicki Minaj & Mike WiLL Made-It"
     ]
+  },
+  {
+    "id": "e5cbe077f910beed8e2e1b79",
+    "name": "Kindred The Family Soul",
+    "normalized_name": "kindred the family soul",
+    "aliases": []
   },
   {
     "id": "e5f640efe82ccee4ea59c7d2",
@@ -30423,9 +33371,21 @@
     "aliases": []
   },
   {
+    "id": "e6752767ff3e5ef99edc7f21",
+    "name": "Steve Angello",
+    "normalized_name": "steve angello",
+    "aliases": []
+  },
+  {
     "id": "e67be35310fffa7feb84ccb3",
     "name": "Doso",
     "normalized_name": "doso",
+    "aliases": []
+  },
+  {
+    "id": "e6a7e0b846d166162941f47e",
+    "name": "IZA",
+    "normalized_name": "iza",
     "aliases": []
   },
   {
@@ -30495,6 +33455,12 @@
     "aliases": []
   },
   {
+    "id": "e6efab175feed52f3fa132a0",
+    "name": "King Princess",
+    "normalized_name": "king princess",
+    "aliases": []
+  },
+  {
     "id": "e6f2539f2e1459b4995ab4d7",
     "name": "Fish Go Deep",
     "normalized_name": "fish go deep",
@@ -30552,6 +33518,12 @@
     "id": "e76205ffed944211faa8c3fb",
     "name": "Tyla & Becky G",
     "normalized_name": "tyla and becky g",
+    "aliases": []
+  },
+  {
+    "id": "e76702df613cb8a8844aba54",
+    "name": "Wanya Morris",
+    "normalized_name": "wanya morris",
     "aliases": []
   },
   {
@@ -30644,6 +33616,12 @@
     "id": "e84d67b734b924d94d2c9cfd",
     "name": "Versus Deez",
     "normalized_name": "versus deez",
+    "aliases": []
+  },
+  {
+    "id": "e8528c4b34518a0dfe71d200",
+    "name": "Premo Rice",
+    "normalized_name": "premo rice",
     "aliases": []
   },
   {
@@ -30769,6 +33747,12 @@
     "aliases": []
   },
   {
+    "id": "e91978a73977a1e37f22a33d",
+    "name": "Vanessa Carlton",
+    "normalized_name": "vanessa carlton",
+    "aliases": []
+  },
+  {
     "id": "e9224ea7878ccf4237fc967a",
     "name": "Demor",
     "normalized_name": "demor",
@@ -30817,6 +33801,12 @@
     "aliases": []
   },
   {
+    "id": "e9a35fc3bb648637ceaaedaa",
+    "name": "History In The Making",
+    "normalized_name": "history in the making",
+    "aliases": []
+  },
+  {
     "id": "e9c67c1dcc4d60780a9bfe72",
     "name": "Da Brat, The Notorious B.I.G.",
     "normalized_name": "da brat the notorious b i g",
@@ -30862,6 +33852,12 @@
     "id": "ea0cfb48bc522af51f1eb611",
     "name": "Olympia Vitalis",
     "normalized_name": "olympia vitalis",
+    "aliases": []
+  },
+  {
+    "id": "ea0f82657f09cfb0d9dfd41b",
+    "name": "Tish Hyman",
+    "normalized_name": "tish hyman",
     "aliases": []
   },
   {
@@ -31039,6 +34035,12 @@
     "aliases": []
   },
   {
+    "id": "eb83360b21bb721cf3e23e99",
+    "name": "Janice Dowlen",
+    "normalized_name": "janice dowlen",
+    "aliases": []
+  },
+  {
     "id": "eb8796193e3b9ab858f0fdcc",
     "name": "Dj Pelco",
     "normalized_name": "dj pelco",
@@ -31064,8 +34066,16 @@
   },
   {
     "id": "ebcfdec3b3f3045f85817605",
-    "name": "orion sun",
+    "name": "Orion Sun",
     "normalized_name": "orion sun",
+    "aliases": [
+      "orion sun"
+    ]
+  },
+  {
+    "id": "ebd29a0866839ff6e3c38097",
+    "name": "Joan Shelley",
+    "normalized_name": "joan shelley",
     "aliases": []
   },
   {
@@ -31090,6 +34100,12 @@
     "id": "ec096bd90b5ee5c85c193b1b",
     "name": "Jeremih and PnB Rock",
     "normalized_name": "jeremih and pnb rock",
+    "aliases": []
+  },
+  {
+    "id": "ec19aa71c2d4dc47a2a07cf9",
+    "name": "Tim McGraw",
+    "normalized_name": "tim mcgraw",
     "aliases": []
   },
   {
@@ -31177,6 +34193,12 @@
     "aliases": []
   },
   {
+    "id": "ecba85bebb0449bee598d97e",
+    "name": "Mullage",
+    "normalized_name": "mullage",
+    "aliases": []
+  },
+  {
     "id": "ecc79a8addc7cb3f7e5a5a8b",
     "name": "Karol G & Nicki Minaj",
     "normalized_name": "karol g and nicki minaj",
@@ -31206,6 +34228,12 @@
     "id": "ecd6f2cb575a24e57bb0270d",
     "name": "Hunter Rose",
     "normalized_name": "hunter rose",
+    "aliases": []
+  },
+  {
+    "id": "ecdb9a91d50938db13c1b978",
+    "name": "Lesego",
+    "normalized_name": "lesego",
     "aliases": []
   },
   {
@@ -31278,6 +34306,18 @@
     "id": "ed9e53af9e61121e68a33999",
     "name": "Duncan",
     "normalized_name": "duncan",
+    "aliases": []
+  },
+  {
+    "id": "ed9f661aa5a2fced69fce81c",
+    "name": "Junior",
+    "normalized_name": "junior",
+    "aliases": []
+  },
+  {
+    "id": "eda55b4c31f25659bd5d3b90",
+    "name": "Kelly Khumalo",
+    "normalized_name": "kelly khumalo",
     "aliases": []
   },
   {
@@ -31449,6 +34489,12 @@
     "aliases": []
   },
   {
+    "id": "eefb07c4f8b1ee65b4b91c2d",
+    "name": "Yung Baby Tate",
+    "normalized_name": "yung baby tate",
+    "aliases": []
+  },
+  {
     "id": "eefecda48302f0de63bb9c0b",
     "name": "Kash Doll",
     "normalized_name": "kash doll",
@@ -31503,6 +34549,12 @@
     "aliases": []
   },
   {
+    "id": "ef54193767bc85783f628787",
+    "name": "Weisser Quiff",
+    "normalized_name": "weisser quiff",
+    "aliases": []
+  },
+  {
     "id": "ef57599a3a3a7ce3989706cd",
     "name": "Samsung Galaxy S24 FE vs S23 FE",
     "normalized_name": "samsung galaxy s24 fe vs s23 fe",
@@ -31510,9 +34562,11 @@
   },
   {
     "id": "ef5a980a9dc3cd9558082d73",
-    "name": "Beatking",
+    "name": "BeatKing",
     "normalized_name": "beatking",
-    "aliases": []
+    "aliases": [
+      "Beatking"
+    ]
   },
   {
     "id": "ef5de2381be5f1a3935c2ef4",
@@ -31602,6 +34656,12 @@
     "id": "f0851b5cda66c7b19b81329e",
     "name": "Womack & Womack",
     "normalized_name": "womack and womack",
+    "aliases": []
+  },
+  {
+    "id": "f086a2040f3b5bf823167e08",
+    "name": "and Labrinth",
+    "normalized_name": "and labrinth",
     "aliases": []
   },
   {
@@ -31707,6 +34767,12 @@
     "aliases": []
   },
   {
+    "id": "f12ae92f772cea0798dfc11a",
+    "name": "Indians",
+    "normalized_name": "indians",
+    "aliases": []
+  },
+  {
     "id": "f136f53c42790fb6ca14a113",
     "name": "Otis Kane",
     "normalized_name": "otis kane",
@@ -31720,10 +34786,10 @@
   },
   {
     "id": "f14a961e2f1d30c9cc228b01",
-    "name": "Mike Will Made-It",
+    "name": "Mike WiLL Made-It",
     "normalized_name": "mike will made it",
     "aliases": [
-      "Mike WiLL Made-It"
+      "Mike Will Made-It"
     ]
   },
   {
@@ -31748,6 +34814,12 @@
     "id": "f16499452c6a981eef634de0",
     "name": "Migos, Nicki Minaj & Cardi B",
     "normalized_name": "migos nicki minaj and cardi b",
+    "aliases": []
+  },
+  {
+    "id": "f18343fec57a979912a030f8",
+    "name": "Timeflies",
+    "normalized_name": "timeflies",
     "aliases": []
   },
   {
@@ -31787,6 +34859,12 @@
     "aliases": []
   },
   {
+    "id": "f1c8e24d7838f8bace21569c",
+    "name": "Slave",
+    "normalized_name": "slave",
+    "aliases": []
+  },
+  {
     "id": "f1d14d534da1adca4e769ebf",
     "name": "D-Nice",
     "normalized_name": "d nice",
@@ -31823,6 +34901,12 @@
     "aliases": []
   },
   {
+    "id": "f217887976aae877dd270f29",
+    "name": "Una Healy",
+    "normalized_name": "una healy",
+    "aliases": []
+  },
+  {
     "id": "f21c165c318600b9dd5a4212",
     "name": "Jay Sean",
     "normalized_name": "jay sean",
@@ -31835,15 +34919,29 @@
     "aliases": []
   },
   {
-    "id": "f23846788cc2d4702ce5858f",
-    "name": "Smokey Robinson and The Miracles",
-    "normalized_name": "smokey robinson and the miracles",
+    "id": "f236a0883f182246baeed3e0",
+    "name": "Teboho Moruti",
+    "normalized_name": "teboho moruti",
     "aliases": []
+  },
+  {
+    "id": "f23846788cc2d4702ce5858f",
+    "name": "Smokey Robinson & The Miracles",
+    "normalized_name": "smokey robinson and the miracles",
+    "aliases": [
+      "Smokey Robinson and The Miracles"
+    ]
   },
   {
     "id": "f24bb7dfa3782fa81058f5fd",
     "name": "Deitrick Haddon, Zaytoven",
     "normalized_name": "deitrick haddon zaytoven",
+    "aliases": []
+  },
+  {
+    "id": "f253c72d410cde168d83ca49",
+    "name": "Kris Allen",
+    "normalized_name": "kris allen",
     "aliases": []
   },
   {
@@ -31931,9 +35029,21 @@
     "aliases": []
   },
   {
+    "id": "f2f9b76e5dddb4ba6fc3662e",
+    "name": "olivia o'brien",
+    "normalized_name": "olivia o brien",
+    "aliases": []
+  },
+  {
     "id": "f3200e693914f2c06820a4a7",
     "name": "Ta Skippa",
     "normalized_name": "ta skippa",
+    "aliases": []
+  },
+  {
+    "id": "f329572d06cd01f84896404a",
+    "name": "Mandy Moore",
+    "normalized_name": "mandy moore",
     "aliases": []
   },
   {
@@ -32096,6 +35206,12 @@
     "id": "f430c88b8c70a587193d520d",
     "name": "Paro Deez",
     "normalized_name": "paro deez",
+    "aliases": []
+  },
+  {
+    "id": "f443b6fbbaa1d1a83b89a8f7",
+    "name": "Sam Fischer",
+    "normalized_name": "sam fischer",
     "aliases": []
   },
   {
@@ -32345,6 +35461,12 @@
     "aliases": []
   },
   {
+    "id": "f6271397aa180afae9aae180",
+    "name": "Da Louf Stering",
+    "normalized_name": "da louf stering",
+    "aliases": []
+  },
+  {
     "id": "f6335d8a3b8a499ea6c30d7c",
     "name": "Celebrity Glance",
     "normalized_name": "celebrity glance",
@@ -32393,6 +35515,12 @@
     "aliases": []
   },
   {
+    "id": "f69dfa90b12cbd691dfbb789",
+    "name": "2 Chainz and Nicki Minaj",
+    "normalized_name": "2 chainz and nicki minaj",
+    "aliases": []
+  },
+  {
     "id": "f69e7011a97ad9b4584a56e8",
     "name": "The Weeknd, Future",
     "normalized_name": "the weeknd future",
@@ -32402,6 +35530,12 @@
     "id": "f6ab420b2747490e6907be2d",
     "name": "Metro Boomin, Future & Chris Brown",
     "normalized_name": "metro boomin future and chris brown",
+    "aliases": []
+  },
+  {
+    "id": "f6bd2f3ae25f3be7c0d98caf",
+    "name": "Adam Levine",
+    "normalized_name": "adam levine",
     "aliases": []
   },
   {
@@ -32527,6 +35661,12 @@
     "aliases": []
   },
   {
+    "id": "f7707a5295819b1562f3ef35",
+    "name": "Brandy Haze",
+    "normalized_name": "brandy haze",
+    "aliases": []
+  },
+  {
     "id": "f77b196adfe9d9cfa448c219",
     "name": "Krayzie Bone",
     "normalized_name": "krayzie bone",
@@ -32575,6 +35715,12 @@
     "aliases": []
   },
   {
+    "id": "f7d2bb9e4f4d99648ee96fac",
+    "name": "G.Q.",
+    "normalized_name": "g q",
+    "aliases": []
+  },
+  {
     "id": "f7e57e1eb35887100a3c2c80",
     "name": "Mellow & Sleazy & Felo Le Tee",
     "normalized_name": "mellow and sleazy and felo le tee",
@@ -32584,6 +35730,12 @@
     "id": "f7e9753e70a15629a0110a15",
     "name": "Van Hunt",
     "normalized_name": "van hunt",
+    "aliases": []
+  },
+  {
+    "id": "f7f3433a85c4b065d80ad455",
+    "name": "Double You",
+    "normalized_name": "double you",
     "aliases": []
   },
   {
@@ -32703,6 +35855,12 @@
     "aliases": []
   },
   {
+    "id": "f8b8f7de76a2ba6f6819a5d5",
+    "name": "Mshayi",
+    "normalized_name": "mshayi",
+    "aliases": []
+  },
+  {
     "id": "f8bd71f1b95ce1bfa331bf72",
     "name": "Ashford & Simpson",
     "normalized_name": "ashford and simpson",
@@ -32712,6 +35870,12 @@
     "id": "f8cb3da7375855110d57b7e9",
     "name": "Jermaine Stewart",
     "normalized_name": "jermaine stewart",
+    "aliases": []
+  },
+  {
+    "id": "f8cd4828c1ee9db613dd0ff1",
+    "name": "Lee Vincent",
+    "normalized_name": "lee vincent",
     "aliases": []
   },
   {
@@ -32829,6 +35993,12 @@
     "aliases": []
   },
   {
+    "id": "f955ac24da9c1720438b1853",
+    "name": "K CAMP",
+    "normalized_name": "k camp",
+    "aliases": []
+  },
+  {
     "id": "f959582a20108af893793289",
     "name": "Diplo",
     "normalized_name": "diplo",
@@ -32907,6 +36077,12 @@
     "aliases": []
   },
   {
+    "id": "f9f74a430ea64db5e6060185",
+    "name": "Ray Dalton",
+    "normalized_name": "ray dalton",
+    "aliases": []
+  },
+  {
     "id": "fa230f449c0eb5c5d54d0f02",
     "name": "Global Citizen",
     "normalized_name": "global citizen",
@@ -32956,10 +36132,10 @@
   },
   {
     "id": "fa68b3a2d1e9913a97e62136",
-    "name": "bon iver",
+    "name": "Bon Iver",
     "normalized_name": "bon iver",
     "aliases": [
-      "Bon Iver"
+      "bon iver"
     ]
   },
   {
@@ -32993,6 +36169,12 @@
     "aliases": []
   },
   {
+    "id": "faa186570e4977613820548f",
+    "name": "JONES",
+    "normalized_name": "jones",
+    "aliases": []
+  },
+  {
     "id": "faa53920080dd0a074e3c655",
     "name": "2kultured",
     "normalized_name": "2kultured",
@@ -33017,6 +36199,12 @@
     "aliases": []
   },
   {
+    "id": "fac71fef12e6c4da8443a9b5",
+    "name": "J. Brown",
+    "normalized_name": "j brown",
+    "aliases": []
+  },
+  {
     "id": "face9982b73a73f2641eff24",
     "name": "Sharon Brown",
     "normalized_name": "sharon brown",
@@ -33035,6 +36223,12 @@
     "aliases": []
   },
   {
+    "id": "fae47d3b92ac71f44f739338",
+    "name": "Allman Brown",
+    "normalized_name": "allman brown",
+    "aliases": []
+  },
+  {
     "id": "faed96489d2aecc7f62ee360",
     "name": "2pac & Madonna",
     "normalized_name": "2pac and madonna",
@@ -33044,6 +36238,12 @@
     "id": "fb0dcff40b1f1d21681608aa",
     "name": "Mbali",
     "normalized_name": "mbali",
+    "aliases": []
+  },
+  {
+    "id": "fb13b744d7461166a4cf0f2d",
+    "name": "Phila Dlozi",
+    "normalized_name": "phila dlozi",
     "aliases": []
   },
   {
@@ -33060,9 +36260,11 @@
   },
   {
     "id": "fb19b78f36b7cbf7144c4b10",
-    "name": "hoogway",
+    "name": "Hoogway",
     "normalized_name": "hoogway",
-    "aliases": []
+    "aliases": [
+      "hoogway"
+    ]
   },
   {
     "id": "fb56c8e86682e0221d23636c",
@@ -33116,6 +36318,12 @@
     "id": "fba1bd19a62bbad012e5e024",
     "name": "Artwork sounds",
     "normalized_name": "artwork sounds",
+    "aliases": []
+  },
+  {
+    "id": "fba76c39bd66340b4fba7f6d",
+    "name": "Vettys",
+    "normalized_name": "vettys",
     "aliases": []
   },
   {
@@ -33221,6 +36429,12 @@
     "aliases": []
   },
   {
+    "id": "fc7269a5bf606e5ad7c7f816",
+    "name": "Madonna and Missy Elliott",
+    "normalized_name": "madonna and missy elliott",
+    "aliases": []
+  },
+  {
     "id": "fc81fd7d2a5b0e02e5a255de",
     "name": "G-Eazy and Rich the Kid",
     "normalized_name": "g eazy and rich the kid",
@@ -33248,6 +36462,12 @@
     "id": "fc9a7fadb98ea0bd4c174468",
     "name": "Tekno, Yemi Alade, Mr Eazi & Lord Afrixana",
     "normalized_name": "tekno yemi alade mr eazi and lord afrixana",
+    "aliases": []
+  },
+  {
+    "id": "fcabaf6d497aea270f0e8f34",
+    "name": "Sacario",
+    "normalized_name": "sacario",
     "aliases": []
   },
   {
@@ -33371,10 +36591,18 @@
     "aliases": []
   },
   {
-    "id": "fddb85d844ea91611005190e",
-    "name": "Ciza",
-    "normalized_name": "ciza",
+    "id": "fdb10d658e7845007aa9de35",
+    "name": "Jade Bird",
+    "normalized_name": "jade bird",
     "aliases": []
+  },
+  {
+    "id": "fddb85d844ea91611005190e",
+    "name": "CIZA",
+    "normalized_name": "ciza",
+    "aliases": [
+      "Ciza"
+    ]
   },
   {
     "id": "fdea446a80e0263b1a5eb3c0",
@@ -33407,6 +36635,12 @@
     "aliases": []
   },
   {
+    "id": "fe0e53d734a75e450af6ea5a",
+    "name": "Thalia",
+    "normalized_name": "thalia",
+    "aliases": []
+  },
+  {
     "id": "fe1b43a4782e12fa928e1402",
     "name": "Thabzin Bibo",
     "normalized_name": "thabzin bibo",
@@ -33434,6 +36668,12 @@
     "id": "fe46fff5e1c63e9c00b40fdf",
     "name": "Glass Animals",
     "normalized_name": "glass animals",
+    "aliases": []
+  },
+  {
+    "id": "fe494f9f0d73d7b5cb2fabef",
+    "name": "Ashley DuBose",
+    "normalized_name": "ashley dubose",
     "aliases": []
   },
   {
@@ -33614,6 +36854,12 @@
     "id": "ff3390bc9de6cf982d3f8c31",
     "name": "Lady Gaga",
     "normalized_name": "lady gaga",
+    "aliases": []
+  },
+  {
+    "id": "ff369e1f9cf4e9bbbd622c4a",
+    "name": "Extreme",
+    "normalized_name": "extreme",
     "aliases": []
   },
   {

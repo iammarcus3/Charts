@@ -239,6 +239,51 @@
     "canonicalization_rule": "bracketed_album_family"
   },
   {
+    "id": "029111ba5755039052345f81",
+    "title": "I Am The King Of Amapiano: Sweet & Dust",
+    "normalized_title": "i am the king of amapiano sweet and dust",
+    "primary_artist_id": "2c30c975ab864593a18cbe65",
+    "track_ids": [
+      "0d4fb0e88e99a9c179e875aa",
+      "2d953982caebde25d1f96ba6",
+      "32c50b3e78b260b8c735153c",
+      "5346b948abefffa1123560c6",
+      "561df5595ba8daa5d8353add",
+      "b2f68f33a96c8e85672f584f",
+      "bddd63733701f46b1e4d05be",
+      "d8955e402b982d268fd16100"
+    ],
+    "source_titles": [
+      "I Am The King Of Amapiano: Sweet & Dust",
+      "I am the king of amapiano: Sweet and dust",
+      "I Am the King of Amapiano: Sweet & Dust"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "029fa70bc31699bc3afa2df7",
+    "title": "Scorpion Kings Live",
+    "normalized_title": "scorpion kings live",
+    "primary_artist_id": "2c30c975ab864593a18cbe65",
+    "track_ids": [
+      "2441b37d912db00215ba1ea5",
+      "516d2ebf3c521982f81750a4",
+      "586a66b84dac8112c5e58d32",
+      "868ed9d34e664b05b96b775a",
+      "91c0e3a24d8cc3e941b26482",
+      "994214f7518c0e28b74d9f04",
+      "9c78bdf57b6946f5fdf86d88",
+      "a058ac22789884a173bf2130",
+      "ab4a85c75334675e5e475f74"
+    ],
+    "source_titles": [
+      "Scorpion Kings Live"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
     "id": "02f677f6422fb1ef00fae486",
     "title": "Diamonds & Dancefloors",
     "normalized_title": "diamonds and dancefloors",
@@ -274,6 +319,7 @@
       "0d2d30ecc62102bceff9f751",
       "1427520362442dc204028c1f",
       "256feaa8b7ac69fca8f8bfc1",
+      "302877037562dd5333d99dfa",
       "3584cb7765cb56197e85375f",
       "3c916d0abb8c5b22493d8464",
       "4d8a256b60b4f0b4ea6f3527",
@@ -337,6 +383,7 @@
     "track_ids": [
       "02ef6b9267d2ff5c6e576c93",
       "05ca230187536e6380082bdd",
+      "699615e587837e740049864d",
       "a21205d94f5dae6145f71af6",
       "d00545a57771c451fea4d31d",
       "e1aa2b9f5399772d4a2cdf14"
@@ -348,28 +395,48 @@
     "canonicalization_rule": "bracketed_album_family"
   },
   {
+    "id": "0396062872c7ad719f305f41",
+    "title": "The Essential Michael Jackson",
+    "normalized_title": "the essential michael jackson",
+    "primary_artist_id": "1a4c0c4d399b1f1932c00e1e",
+    "track_ids": [
+      "193bb5675fac467649029be5",
+      "77d7144a4cb6bb849f5f3681",
+      "b404cccb9cd337aa8783f425",
+      "b547f5d57b282b1089860fd0"
+    ],
+    "source_titles": [
+      "The Essential Michael Jackson"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
     "id": "03add95ce2eadc6d28da22ad",
     "title": "Loud",
     "normalized_title": "loud",
     "primary_artist_id": "2aad910689433872264901c8",
     "track_ids": [
       "0c5cb84e1fe0bcf0eba2ea68",
+      "1377606d28c34c2f8b40ab35",
       "1bc298ceb7a06e56c443eaca",
       "22a54fd4277b0a433993198a",
       "62533bcfc9ceaba6a1727a6c",
       "63b2a1d509b54cbe9d18f8b6",
+      "65def7416d1c06aa613d3cc9",
       "7c1a72d059f2bedb1101dae9",
       "81692b42dac91c0f2cad8891",
       "9b066c1d7a9ac5af2fc9f6a7",
       "a788d46f09146eb7fc039ef8",
       "ab0531816a2dbb487cc98530",
+      "ad47cbf830a30ddd1cdaf14a",
       "b70fcbfabb825de74a8475a8",
       "da58b8122de2e73afdde41d2",
       "e79b06e62fdd417c8d7dcc65"
     ],
     "source_titles": [
-      "Loud (Japan Version)",
       "Loud",
+      "Loud (Japan Version)",
       "Loud (Deluxe)",
       "Loud (Explicit Version)"
     ],
@@ -497,7 +564,7 @@
   },
   {
     "id": "0595ca02305ce14d01ec1ffe",
-    "title": "The Thrill of It All",
+    "title": "The Thrill Of It All",
     "normalized_title": "the thrill of it all",
     "primary_artist_id": "0d8a31f23243d0f29bebec70",
     "track_ids": [
@@ -514,6 +581,7 @@
       "f8896d275eb8fe3c4a46a8e4"
     ],
     "source_titles": [
+      "The Thrill Of It All",
       "The Thrill of It All",
       "The Thrill of It All (Special Edition)",
       "The Thrill of It All (Special Video Edition)"
@@ -533,6 +601,7 @@
       "09da983728d5710fe7e25d5d",
       "0fb4dd5890cfd50d76e1b813",
       "b8ba624f4f7de0d9dd407250",
+      "bf9a48aed31bac31102cee05",
       "e0dca33a089bbec0dc9b0f82"
     ],
     "source_titles": [
@@ -560,6 +629,7 @@
       "d18087dd48c4c0e5e1abe39e",
       "d23a51f05ca1dded2f9f6e5b",
       "d4825f4f4197b695eca5a0d3",
+      "d603de24de4231d4d2ec1f4e",
       "e24f142bf075115a62d411f4",
       "f5864f1f0c8008ae67a4ad87"
     ],
@@ -718,7 +788,7 @@
   },
   {
     "id": "07c34a8eb5eae9766bbe4b25",
-    "title": "Herstory In The Making",
+    "title": "Herstory in the Making",
     "normalized_title": "herstory in the making",
     "primary_artist_id": "5aa8d4e6b14d6a192d7d88c3",
     "track_ids": [
@@ -736,6 +806,7 @@
       "f30339ad164ce59ab8fe24b9"
     ],
     "source_titles": [
+      "Herstory in the Making",
       "Herstory In The Making"
     ],
     "edition_labels": [],
@@ -759,8 +830,8 @@
       "fc1f1050599c9e1e4dddb899"
     ],
     "source_titles": [
-      "Whitney Houston (The Deluxe Anniversary Edition)",
-      "Whitney Houston"
+      "Whitney Houston",
+      "Whitney Houston (The Deluxe Anniversary Edition)"
     ],
     "edition_labels": [
       "Whitney Houston (The Deluxe Anniversary Edition)"
@@ -794,8 +865,8 @@
       "de5e0d9f3167425f4ff2148c"
     ],
     "source_titles": [
-      "Guz Hits (Guz Hits)",
-      "Guz Hits"
+      "Guz Hits",
+      "Guz Hits (Guz Hits)"
     ],
     "edition_labels": [
       "Guz Hits (Guz Hits)"
@@ -921,8 +992,8 @@
       "fd9e3bce4004e91855f435fd"
     ],
     "source_titles": [
-      "Fever (Deluxe Edition)",
-      "Fever"
+      "Fever",
+      "Fever (Deluxe Edition)"
     ],
     "edition_labels": [
       "Fever (Deluxe Edition)"
@@ -962,17 +1033,19 @@
   },
   {
     "id": "0a2f2f1dff3d3692aba6a532",
-    "title": "Funk Wav Bounces Vol. 1",
+    "title": "Funk Wav Bounces Vol.1",
     "normalized_title": "funk wav bounces vol 1",
     "primary_artist_id": "e6376414a57b7daa9013f123",
     "track_ids": [
       "33cb28ad77cae42ad5a5036d",
+      "3f47ada01976dd1ea6a5583a",
       "490f64f5a6fe5d22dff327cc",
+      "78dfe33102ba54e179f8a4d9",
       "d7175b1cbe69049e648c530a"
     ],
     "source_titles": [
-      "Funk Wav Bounces Vol. 1",
-      "Funk Wav Bounces Vol.1"
+      "Funk Wav Bounces Vol.1",
+      "Funk Wav Bounces Vol. 1"
     ],
     "edition_labels": [],
     "canonicalization_rule": "bracketed_album_family"
@@ -1007,6 +1080,23 @@
     ],
     "source_titles": [
       "Truth Is"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "0ab3ce72bbc0180719d0a4a5",
+    "title": "The Life Of Pablo",
+    "normalized_title": "the life of pablo",
+    "primary_artist_id": "612196960ff379574cfdaf88",
+    "track_ids": [
+      "2ce2542c811bca3b86b11222",
+      "4a8b39a9e3328414b7af54d9",
+      "8ec8c4ab9bcb3318551c31c0"
+    ],
+    "source_titles": [
+      "The Life Of Pablo",
+      "The Life of Pablo"
     ],
     "edition_labels": [],
     "canonicalization_rule": "bracketed_album_family"
@@ -1057,13 +1147,51 @@
     "track_ids": [
       "1b8985a2bd519b68c522c25c",
       "3efb00c532a4751f774ab493",
+      "652d29f86dd9b6cf9416decc",
       "90352a6a102c2374ed6b1a20",
       "98dfe3ab694cf5432be98605",
       "b1fe7a1d94e2114664fb8865",
       "e90275a15505d8b478496774"
     ],
     "source_titles": [
-      "T R A P S O U L"
+      "T R A P S O U L",
+      "T R A P S O U L (Deluxe)"
+    ],
+    "edition_labels": [
+      "T R A P S O U L (Deluxe)"
+    ],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "0c248195d10fdb01ee38be3a",
+    "title": "A Star Is Born Soundtrack",
+    "normalized_title": "a star is born soundtrack",
+    "primary_artist_id": "ff3390bc9de6cf982d3f8c31",
+    "track_ids": [
+      "0941c4c09b37807d110ba61e",
+      "242d96643ed9453e2c69c301",
+      "85902585e49d185fd5adf192",
+      "ae613f3d7664a48ae91cc34a"
+    ],
+    "source_titles": [
+      "A Star Is Born Soundtrack"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "0c2c95982744af33b9cf6bd3",
+    "title": "Go",
+    "normalized_title": "go",
+    "primary_artist_id": "5bb0b964ff3437d6c046f859",
+    "track_ids": [
+      "0d0f124ea54aa1c691f08ad9",
+      "1f57254cc0125bf47156d2d6",
+      "a8767624c4acbf22cafc0ba4",
+      "dfd370607e42b1e6af7fdaee"
+    ],
+    "source_titles": [
+      "Go"
     ],
     "edition_labels": [],
     "canonicalization_rule": "bracketed_album_family"
@@ -1099,10 +1227,29 @@
       "72c17f0bc8401cea6b6754e3",
       "9f52947470d9257090f66233",
       "a1919ffca368ea12cdc684a4",
-      "aa65cf2b06305f0b0cafc900"
+      "aa65cf2b06305f0b0cafc900",
+      "ddce12275ffc138d839f0e2d",
+      "f1172eaf492d94389c0edbc7"
     ],
     "source_titles": [
       "CALL ME IF YOU GET LOST"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "0d0620c33be06c76fddb8e5a",
+    "title": "Taylor Swift",
+    "normalized_title": "taylor swift",
+    "primary_artist_id": "da87aaeffa775bcf3a66b3f2",
+    "track_ids": [
+      "47cce5b3b0c2d9b6b819833a",
+      "690b7ce83d94fb49775505a7",
+      "711631b13406fcd3e49a04d5",
+      "c7dc8d4b380749ad864a9b4e"
+    ],
+    "source_titles": [
+      "Taylor Swift"
     ],
     "edition_labels": [],
     "canonicalization_rule": "bracketed_album_family"
@@ -1118,8 +1265,8 @@
       "e8d44d597d55a52d7e844f04"
     ],
     "source_titles": [
-      "19 (Deluxe Edition)",
-      "19"
+      "19",
+      "19 (Deluxe Edition)"
     ],
     "edition_labels": [
       "19 (Deluxe Edition)"
@@ -1167,6 +1314,64 @@
     "canonicalization_rule": "bracketed_album_family"
   },
   {
+    "id": "0ee0e7096acf622a5e9b8cbc",
+    "title": "Graduation",
+    "normalized_title": "graduation",
+    "primary_artist_id": "612196960ff379574cfdaf88",
+    "track_ids": [
+      "01018190332b93be36cc4838",
+      "1078f3cd4af5a6205adf9566",
+      "67d6f29d8e243f23b25514f6"
+    ],
+    "source_titles": [
+      "Graduation"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "0ee1e08a863f8282c14f6eb8",
+    "title": "Fearless",
+    "normalized_title": "fearless",
+    "primary_artist_id": "da87aaeffa775bcf3a66b3f2",
+    "track_ids": [
+      "342735e6c6a1c6019f9653be",
+      "89f291bf2a6f8c62d36c3a1c",
+      "a731927ad2faad53d5405ab5",
+      "f236887903f1e4628d120414"
+    ],
+    "source_titles": [
+      "Fearless (Taylor's Version)"
+    ],
+    "edition_labels": [
+      "Fearless (Taylor's Version)"
+    ],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "0eef5897627402561794e136",
+    "title": "Remixed",
+    "normalized_title": "remixed",
+    "primary_artist_id": "625e64bb0ef497b3435a7ebd",
+    "track_ids": [
+      "0164319c7bb912be4bf82b7e",
+      "08d73cc31dfdee444125cc81",
+      "35b1b9e3234a87db75e00e2b",
+      "4dc9768160a20f022a8eb917",
+      "5c5f517afbe2645f8deda568",
+      "5e81ce3f4e0dbbad1b3f606a",
+      "67b03aec5ad99461094c5584",
+      "af97d27a00a80097674b38ee",
+      "bc7228064514890ca94dce04",
+      "d1224f91904e385101a14c55"
+    ],
+    "source_titles": [
+      "Remixed"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
     "id": "0f606e79fd043dfdc6563587",
     "title": "The Noise EP",
     "normalized_title": "the noise ep",
@@ -1204,6 +1409,23 @@
     ],
     "source_titles": [
       "One of Wun"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "0f9de0ce2a1b4128f83e8302",
+    "title": "Fearless - Big Machine Radio Release Special",
+    "normalized_title": "fearless big machine radio release special",
+    "primary_artist_id": "da87aaeffa775bcf3a66b3f2",
+    "track_ids": [
+      "25126707efcf5aabe7e5b07e",
+      "3d3b51f20664b014bd681cf3",
+      "3f252ae5a49760db68acab5e",
+      "d12d9c4af394dcd25e7eaa00"
+    ],
+    "source_titles": [
+      "Fearless - Big Machine Radio Release Special"
     ],
     "edition_labels": [],
     "canonicalization_rule": "bracketed_album_family"
@@ -1247,6 +1469,23 @@
     ],
     "source_titles": [
       "The Romantic"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "106a74b85e83eda97a5b442a",
+    "title": "Jagged Little Thrill",
+    "normalized_title": "jagged little thrill",
+    "primary_artist_id": "94b550f2a754bd79e168c911",
+    "track_ids": [
+      "465e4f95ffb891143eacd19d",
+      "85a19608332b30c2adb7bd9f",
+      "e09821cd02731566fa556c2d",
+      "e85d50bf68411374a054517f"
+    ],
+    "source_titles": [
+      "Jagged Little Thrill"
     ],
     "edition_labels": [],
     "canonicalization_rule": "bracketed_album_family"
@@ -1334,12 +1573,13 @@
     "primary_artist_id": "b833f67a9b51f3ff967945dd",
     "track_ids": [
       "00e047787270403025e959b4",
+      "23212c78c6f3f6568e1cc808",
       "8e293cf38e9f6f05bed6f600",
       "ebd4986c6855469ca1660927"
     ],
     "source_titles": [
-      "Back Of My Lac' (Deluxe)",
-      "Back Of My Lac'"
+      "Back Of My Lac'",
+      "Back Of My Lac' (Deluxe)"
     ],
     "edition_labels": [
       "Back Of My Lac' (Deluxe)"
@@ -1363,6 +1603,53 @@
     "canonicalization_rule": "bracketed_album_family"
   },
   {
+    "id": "12f3c7e76282714ea806b433",
+    "title": "folklore",
+    "normalized_title": "folklore",
+    "primary_artist_id": "da87aaeffa775bcf3a66b3f2",
+    "track_ids": [
+      "0a9515c5b74a008722476d8e",
+      "18b25d0eab83cc3432de7947",
+      "2469dc7a1bf3cfde4053b0c7",
+      "26113ce32c758863ec903e66",
+      "3c59d80d7d56d757421f0581",
+      "40b33e2c1d2e7bc0bce6c8da",
+      "5d680cf3daef4cbf57c86f87",
+      "5fada720376fb09df281f724",
+      "606d01ad47af76f3fc159369",
+      "76d7ab09e5794b094125ca6b",
+      "78ed2502c85f9133b8817e25",
+      "7af8f55a2ec5da24df4d053f",
+      "93eeb2e5ed5c5068eec23b69",
+      "af41140a5b839f158c8e7533",
+      "ce7634531ff6b969e567a461",
+      "f14cf8cc67306b1144136eae",
+      "f58530a2ff78fe6e01bab8ae"
+    ],
+    "source_titles": [
+      "folklore"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "134de60b1135b9317b96193f",
+    "title": "The Lion King: The Gift",
+    "normalized_title": "the lion king the gift",
+    "primary_artist_id": "88af971d2c8b325fe4208dde",
+    "track_ids": [
+      "3beaa9396da2894d355eb893",
+      "7ffe280b4b18a4ca34ffde72",
+      "9848f5c07ada16821816509a",
+      "baa1e6c5c7c32f3b545cafc1"
+    ],
+    "source_titles": [
+      "The Lion King: The Gift"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
     "id": "138446e094c0264ad82e022d",
     "title": "Ace Of Spades",
     "normalized_title": "ace of spades",
@@ -1373,12 +1660,29 @@
       "c4e66341e5639a480c97808b"
     ],
     "source_titles": [
-      "Ace Of Spades (Reshuffle)",
-      "Ace Of Spades"
+      "Ace Of Spades",
+      "Ace Of Spades (Reshuffle)"
     ],
     "edition_labels": [
       "Ace Of Spades (Reshuffle)"
     ],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "138cec2e3528dab754f0f552",
+    "title": "Space and Time",
+    "normalized_title": "space and time",
+    "primary_artist_id": "098a4196e83e75acff162897",
+    "track_ids": [
+      "43ac3bfc7e89bcc7281d7cb6",
+      "81788723dee99849bc7f474c",
+      "cc08dc5477d8ca397eaee1e1"
+    ],
+    "source_titles": [
+      "Space and Time",
+      "Space And Time"
+    ],
+    "edition_labels": [],
     "canonicalization_rule": "bracketed_album_family"
   },
   {
@@ -1505,7 +1809,7 @@
   },
   {
     "id": "15a73660b2798e6d9360d0f1",
-    "title": "The Element of Freedom",
+    "title": "The Element Of Freedom",
     "normalized_title": "the element of freedom",
     "primary_artist_id": "5036be87b2566e368e97013a",
     "track_ids": [
@@ -1515,9 +1819,11 @@
       "c29c52c20b2320d84fca0502",
       "c8dee6ff103a58db5a8fd11a",
       "e418e5f3be7db1998b98fa6a",
+      "f61fd8081b03630cfebd6587",
       "fd6ece83ede330a639973862"
     ],
     "source_titles": [
+      "The Element Of Freedom",
       "The Element of Freedom"
     ],
     "edition_labels": [],
@@ -1546,6 +1852,7 @@
     "primary_artist_id": "5444cdd6a2cff34b63dd073b",
     "track_ids": [
       "1282bf34aaf2f2d431f17709",
+      "21f8a6f00a29ffc59487623b",
       "27be6779189d3f5262231a8f",
       "511c302df6d5e09e1301a13d",
       "6d4be41f8d810c86cabccc24",
@@ -1581,7 +1888,9 @@
       "576f11e532fc50e19f65e065",
       "5c1a183bd2619f99f06f07f6",
       "7ceefc369563ad945015d85d",
+      "822753ae1d2cfbcba2fc8322",
       "9208914716a0fbe81c88a21a",
+      "938ae0077bad36a6d1deb79f",
       "93be3536b34d1ddcb89f95e4",
       "99cf447f7bad88871d2c433a",
       "a5b25cde8a542768da183e0b",
@@ -1590,21 +1899,21 @@
       "f3fb3df39ea9439b9b43bbbd"
     ],
     "source_titles": [
-      "BEYONCÉ (Platinum Edition)",
       "BEYONCÉ [Platinum Edition]",
+      "BEYONCÉ (Platinum Edition)",
       "BEYONCÉ (Deluxe)",
       "Beyoncé"
     ],
     "edition_labels": [
-      "BEYONCÉ (Platinum Edition)",
       "BEYONCÉ [Platinum Edition]",
+      "BEYONCÉ (Platinum Edition)",
       "BEYONCÉ (Deluxe)"
     ],
     "canonicalization_rule": "bracketed_album_family"
   },
   {
     "id": "168ef0646ab37907413b543e",
-    "title": "One in a Million",
+    "title": "One In A Million",
     "normalized_title": "one in a million",
     "primary_artist_id": "dfbaefff5f2d1d5168d4148d",
     "track_ids": [
@@ -1613,9 +1922,11 @@
       "7070cbcca01fb5895856cc78",
       "729997ddad127c0c4dc11cc2",
       "876bfb4ae063637bb4f25e0d",
+      "9cec3e0d748df2eecc4ee0d3",
       "b186ec62f21de7b81a35d27d"
     ],
     "source_titles": [
+      "One In A Million",
       "One in a Million"
     ],
     "edition_labels": [],
@@ -1677,6 +1988,7 @@
       "403c23ede5229313fdc21de2",
       "423bf1f98a03aecab6d8cc2e",
       "4bd2744181bd103aac456462",
+      "612905e503b50ef83a373951",
       "6ff309fb7f6da863e03443c6",
       "718640de1b3389d4a5b90da9",
       "b2fea57cac8ca4c27461fa85",
@@ -1687,8 +1999,8 @@
       "ff69f0771ee24ddac85d8f88"
     ],
     "source_titles": [
-      "Amala (Deluxe Version)",
-      "Amala"
+      "Amala",
+      "Amala (Deluxe Version)"
     ],
     "edition_labels": [
       "Amala (Deluxe Version)"
@@ -1708,6 +2020,22 @@
     ],
     "source_titles": [
       "Pronounced Jah-Nay"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "178dac166f07806bfa3b1367",
+    "title": "Faith",
+    "normalized_title": "faith",
+    "primary_artist_id": "dc8cab53e9469157c9980752",
+    "track_ids": [
+      "96c793863fff38b73568ddfa",
+      "aead0495a2c4fd23a9ff31fd",
+      "e1b9adf30bf0c43f52e1d01b"
+    ],
+    "source_titles": [
+      "Faith"
     ],
     "edition_labels": [],
     "canonicalization_rule": "bracketed_album_family"
@@ -1778,6 +2106,27 @@
     "canonicalization_rule": "bracketed_album_family"
   },
   {
+    "id": "181bbb4edcbcb429eafe8210",
+    "title": "Born This Way",
+    "normalized_title": "born this way",
+    "primary_artist_id": "ff3390bc9de6cf982d3f8c31",
+    "track_ids": [
+      "1583e827308607cca298ab04",
+      "46e29cbcc4dee8633c279f6e",
+      "761f06df0aed45748aeb9b7d",
+      "d8698b63ff92ac384585dc64",
+      "e172e26da2fb95bd7839f3f9"
+    ],
+    "source_titles": [
+      "Born This Way",
+      "Born This Way (International Special Edition Version)"
+    ],
+    "edition_labels": [
+      "Born This Way (International Special Edition Version)"
+    ],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
     "id": "181f47f256f21213ceaa531a",
     "title": "The Velvet Rope",
     "normalized_title": "the velvet rope",
@@ -1815,8 +2164,8 @@
       "f7ec35e9e1bd0f5db39001e3"
     ],
     "source_titles": [
-      "The Velvet Rope (Deluxe Edition)",
-      "The Velvet Rope"
+      "The Velvet Rope",
+      "The Velvet Rope (Deluxe Edition)"
     ],
     "edition_labels": [
       "The Velvet Rope (Deluxe Edition)"
@@ -1845,8 +2194,10 @@
     "normalized_title": "heartbreak on a full moon",
     "primary_artist_id": "61d4861e9764f699ba10fdbe",
     "track_ids": [
+      "0e7f189f0cf7a4584848206c",
       "45228b528e3175b536454684",
       "ae0418321848e1b37accdefe",
+      "bd79c6a660792e2526c4c89c",
       "bfb67c77a4e4d3466d49591e",
       "cfb92fe4092b8d90d1c89320",
       "e2b2693768e970e71ec26800",
@@ -1865,14 +2216,20 @@
     "normalized_title": "the miseducation of lauryn hill",
     "primary_artist_id": "30a01a484728c2c648cc2004",
     "track_ids": [
+      "10157e30c50b26ddda8fe5ad",
       "266a59a52eb1037f6974aa7c",
+      "313046c740de24ebef2c731b",
       "330c6f511fce28160d39dbb7",
       "3cc29d88cae91ea25571c3a9",
+      "4add990ccf557561a2b4c147",
       "7288de41e1ebcbcb252a1707",
       "7cc67a07599f8848499ba4ff",
       "80c832f530670765920854cb",
+      "8839eaaa338541fa810c06c8",
       "8eaffb060bb285ba612ee50c",
+      "b537ef678be7cccd4f35e9ae",
       "bc0c774b849777fac49c70c7",
+      "d4f6af926f7415756a22fdb1",
       "dfa539ab58bcc29701104878",
       "f3772df083cf0c8aff29469c"
     ],
@@ -1945,6 +2302,7 @@
     "track_ids": [
       "2bda332dcb6d9e0016345901",
       "3d515bb57ca3d516157772b2",
+      "780e0a94f4ecca4021091528",
       "81e7e432e10cfdadcd31acf9",
       "ddabda75afcfad75fca2f445",
       "f2cc621f9106a34ecf9768ea"
@@ -2208,6 +2566,22 @@
     "canonicalization_rule": "bracketed_album_family"
   },
   {
+    "id": "1b8165abf72a142da7d932b2",
+    "title": "The Product III: stateofEMERGEncy",
+    "normalized_title": "the product iii stateofemergency",
+    "primary_artist_id": "56bdf185d4a0b406442d209a",
+    "track_ids": [
+      "2430001aa6270b1061dd5117",
+      "77ff32a05e2592c21b73907f",
+      "834bab8b0c43344de2c825d6"
+    ],
+    "source_titles": [
+      "The Product III: stateofEMERGEncy"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
     "id": "1b8444e07c2232f435bee4cd",
     "title": "Music Box",
     "normalized_title": "music box",
@@ -2216,8 +2590,12 @@
       "1a27822607b8d35c97ec4b33",
       "47bcb604f240636245723f67",
       "5c8b081495045cfb02c4e8a9",
+      "8f71230699a1d29acd36116c",
+      "94b720fc0cce201face58476",
       "b1ed8fb7f9c5760afbd80eb5",
+      "b912204e562d37536c9896a4",
       "bbdc6037a8fb733586604c35",
+      "c6dd773a0574d3cbf4a06fe4",
       "fd32394dca8e455155bf6d77"
     ],
     "source_titles": [
@@ -2255,6 +2633,7 @@
       "d7a1da80d72645e1951cf609"
     ],
     "source_titles": [
+      "Fetty Wap",
       "Fetty Wap (Deluxe)",
       "Fetty Wap (Deluxe Edition)"
     ],
@@ -2294,8 +2673,8 @@
       "cb279b9385ed81a844cba7fe"
     ],
     "source_titles": [
-      "Doo-Wops & Hooligans (Deluxe)",
-      "Doo-Wops & Hooligans"
+      "Doo-Wops & Hooligans",
+      "Doo-Wops & Hooligans (Deluxe)"
     ],
     "edition_labels": [
       "Doo-Wops & Hooligans (Deluxe)"
@@ -2313,6 +2692,8 @@
       "2924fd857b3af6d2a6084495",
       "3c98b1432ea84feaadc3ec49",
       "401de0d9ec515624d6c0210f",
+      "5e3b7f1c3bcfed931fbd1be5",
+      "91df75552fac2205b4681650",
       "942c9435eb957b5f76c03df5",
       "e30f16899d61659283d24445"
     ],
@@ -2384,6 +2765,22 @@
     "canonicalization_rule": "bracketed_album_family"
   },
   {
+    "id": "1d5e5a8d61b0ed08b1c9f275",
+    "title": "Promise To Love",
+    "normalized_title": "promise to love",
+    "primary_artist_id": "54ef5a02b67b5ba1e7ee92c2",
+    "track_ids": [
+      "74ca961fcc4d930d76b688e9",
+      "7c95cefba7114cea6553b72f",
+      "dfaf5f775e6b3ee26955e702"
+    ],
+    "source_titles": [
+      "Promise To Love"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
     "id": "1d8893733fbd5aadf687a754",
     "title": "H.E.R.",
     "normalized_title": "h e r",
@@ -2422,6 +2819,22 @@
     ],
     "source_titles": [
       "She’s the Best"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "1dafd8988179ee68902e19ae",
+    "title": "Jason Derulo",
+    "normalized_title": "jason derulo",
+    "primary_artist_id": "0335d68cae80eadff0629cbb",
+    "track_ids": [
+      "68bed24371128ea374406b5c",
+      "aa5014eafbc17083f311d7bd",
+      "faab38604f8f8c3c8fd4b360"
+    ],
+    "source_titles": [
+      "Jason Derulo"
     ],
     "edition_labels": [],
     "canonicalization_rule": "bracketed_album_family"
@@ -2475,6 +2888,22 @@
     "canonicalization_rule": "bracketed_album_family"
   },
   {
+    "id": "1ec56db27552908da68ac33d",
+    "title": "Dance Again...The Hits",
+    "normalized_title": "dance again the hits",
+    "primary_artist_id": "4ce1d714e124aaef797cb5b5",
+    "track_ids": [
+      "49ecd06c5718f9ec12ef5523",
+      "5ad3a26817c9896379e47682",
+      "81eb3f0d6479d2a00063c5b8"
+    ],
+    "source_titles": [
+      "Dance Again...The Hits"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
     "id": "1ed90957dce3e09be245fb89",
     "title": "american dream",
     "normalized_title": "american dream",
@@ -2510,6 +2939,22 @@
     ],
     "source_titles": [
       "Piano Hub"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "1f7c1fd07f1c9710122ab1fa",
+    "title": "dont smile at me",
+    "normalized_title": "dont smile at me",
+    "primary_artist_id": "748f7e23bd6799fc60613e94",
+    "track_ids": [
+      "bdf49f50efe206c4621f54dd",
+      "c771c39b3a13631d608d89d1",
+      "fdf72b64f7b7d451c6b4eec7"
+    ],
+    "source_titles": [
+      "dont smile at me"
     ],
     "edition_labels": [],
     "canonicalization_rule": "bracketed_album_family"
@@ -2622,7 +3067,7 @@
   },
   {
     "id": "200ba91bef4ef2f6abec93c4",
-    "title": "Fuck a Friend Zone",
+    "title": "Fuck A Friend Zone",
     "normalized_title": "fuck a friend zone",
     "primary_artist_id": "8d9b8b9038ea5631f6ac084d",
     "track_ids": [
@@ -2633,6 +3078,7 @@
       "f73886b2414ac1fe281d75fa"
     ],
     "source_titles": [
+      "Fuck A Friend Zone",
       "Fuck a Friend Zone"
     ],
     "edition_labels": [],
@@ -2782,10 +3228,12 @@
       "d5ab3f017c111fede9626840"
     ],
     "source_titles": [
+      "My Everything - Deluxe",
       "My Everything (Deluxe)",
       "My Everything"
     ],
     "edition_labels": [
+      "My Everything - Deluxe",
       "My Everything (Deluxe)"
     ],
     "canonicalization_rule": "bracketed_album_family"
@@ -2866,13 +3314,17 @@
       "0a65a8cbc2e76168249edf47",
       "0a86a6bd38b6d2513b8b1873",
       "2c832a59487c2c0ac8912b9d",
+      "342c038097e3874fe8071529",
+      "40108b86003655c2f65f5aed",
       "40bbd6d3ae276670b17c142b",
       "44c955fa141f705f64889d79",
       "48e5726fed6927843b9d590d",
       "5247bc35c801edcb124756aa",
       "56cf35a922a0890282548967",
       "61b554ab2709f2e2c2b8e38e",
+      "65fd60ff15cd2d0eeb6bd9d7",
       "6b583aa8fdc2e7b3b5791acb",
+      "6e874f41aef34e1336deee7d",
       "76fec88cb0537692121995d7",
       "7b6aa5717efb61e95c982808",
       "7c6c574e26d5cc88c18aa354",
@@ -2887,16 +3339,18 @@
       "a92b96a5e20373c81ad35fc6",
       "ac4de26b65e7d248b2650d83",
       "c48219a3053d951dac7b0b18",
+      "d4498fa4d9f4733dc1a8e572",
       "d81bc78f66154a56429e0662",
       "e8db3665b09df72cd1cb0708",
       "eb5b86792fdcd061d95d48f4",
+      "f3517c5637eb1bf31af74e35",
       "f9271386b2d4eb693cc71d4c",
       "fa2968fd57cf1323df62c346",
       "fba6f961dd8773a22e003e0f"
     ],
     "source_titles": [
-      "Celebration (Deluxe Version)",
       "Celebration",
+      "Celebration (Deluxe Version)",
       "Celebration (Deluxe Video Edition)"
     ],
     "edition_labels": [
@@ -2954,16 +3408,40 @@
     "canonicalization_rule": "bracketed_album_family"
   },
   {
+    "id": "254cbe19395c8b76bf186e1a",
+    "title": "Palo Santo",
+    "normalized_title": "palo santo",
+    "primary_artist_id": "2c26b906e5187b1db00c1fc8",
+    "track_ids": [
+      "6dcc22b2cc619f7cb56e63a7",
+      "7d962a501bed60af3e2f72d5",
+      "be23f8e7d9397376ab899ed5",
+      "d1f63fc37caedb806d4881a1",
+      "ddd5d06c9275c28a5a4fd66d",
+      "f9aa41472b62809c29044076"
+    ],
+    "source_titles": [
+      "Palo Santo",
+      "Palo Santo (Deluxe)"
+    ],
+    "edition_labels": [
+      "Palo Santo (Deluxe)"
+    ],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
     "id": "2614a3ca5af29b7da36299f0",
     "title": "Dutty Rock",
     "normalized_title": "dutty rock",
     "primary_artist_id": "3353e1bb22d865e9fb6cd5bd",
     "track_ids": [
       "90f9b1bc879f71be6407b5e9",
+      "ca799a157a47359715a09b15",
       "dba722bd4c2202c357e75799",
       "f5e74481526f47d5a07f6155"
     ],
     "source_titles": [
+      "Dutty Rock",
       "Dutty Rock (20th Anniversary)"
     ],
     "edition_labels": [
@@ -3013,12 +3491,16 @@
     "primary_artist_id": "55dff6000cac58d014a134c8",
     "track_ids": [
       "125047c3d404fa5df0b0a569",
+      "1e2df32778caa27244bc3d92",
       "46836666c5138ecc3bad015b",
       "8ca519d962ee3093bc5e3604",
+      "b04f4bb252d3e8138c479db5",
       "bcda385744b31467d1b1d515",
-      "ee7c2a8c315258034817df6d"
+      "ee7c2a8c315258034817df6d",
+      "f7f4852fd75019b197b40fe5"
     ],
     "source_titles": [
+      "Ready to Die",
       "Ready to Die (The Remaster; 2015 Remaster)",
       "Ready To Die (The Remaster)"
     ],
@@ -3049,6 +3531,22 @@
     ],
     "source_titles": [
       "Fine Line"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "2683e7ea8491ffdaed605b09",
+    "title": "God Decides",
+    "normalized_title": "god decides",
+    "primary_artist_id": "14b263c1d2c43612dd629b32",
+    "track_ids": [
+      "3586e84ca7e656424486bf10",
+      "3e89cdb2ffd1465a32aa0507",
+      "e8ef32b95efd269af9215aae"
+    ],
+    "source_titles": [
+      "God Decides"
     ],
     "edition_labels": [],
     "canonicalization_rule": "bracketed_album_family"
@@ -3142,7 +3640,7 @@
   },
   {
     "id": "27d49343b216c6f009f8a136",
-    "title": "Divinely Uninspired to a Hellish Extent",
+    "title": "Divinely Uninspired To A Hellish Extent",
     "normalized_title": "divinely uninspired to a hellish extent",
     "primary_artist_id": "864af36bd6092826fa2ed768",
     "track_ids": [
@@ -3161,6 +3659,7 @@
       "fec1aeb9f98446f1c9f76bdf"
     ],
     "source_titles": [
+      "Divinely Uninspired To A Hellish Extent",
       "Divinely Uninspired to a Hellish Extent",
       "Divinely Uninspired to a Hellish Extent (Extended Edition)"
     ],
@@ -3276,14 +3775,33 @@
     "canonicalization_rule": "bracketed_album_family"
   },
   {
+    "id": "28a8d289e83d607d31b7529f",
+    "title": "2000AND4EVA",
+    "normalized_title": "2000and4eva",
+    "primary_artist_id": "bba36110a9f19a92b2366398",
+    "track_ids": [
+      "5199772e3cb1cd3406f1d039",
+      "9a245bd94da8322f3302c9ae",
+      "db37af439fd5380e3b5222d2"
+    ],
+    "source_titles": [
+      "2000AND4EVA"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
     "id": "28fc0b94eed9eec45e9f0817",
     "title": "Raymond v Raymond",
     "normalized_title": "raymond v raymond",
     "primary_artist_id": "bf2e51e0ef29f405495dd012",
     "track_ids": [
+      "24bdc183fe6da9382ac42186",
+      "712239e442f0b28d5e26a980",
       "80bc5e1f3a73c66f55541b34",
       "c9bab271e219a337e1a110ea",
-      "cd562366df1ada48052ce5ab"
+      "cd562366df1ada48052ce5ab",
+      "f1782fc52c81b785dbb60127"
     ],
     "source_titles": [
       "Raymond v Raymond (Expanded Edition)"
@@ -3332,7 +3850,7 @@
   },
   {
     "id": "294f4ee749d78869fc66152c",
-    "title": "Industry Games",
+    "title": "INDUSTRY GAMES",
     "normalized_title": "industry games",
     "primary_artist_id": "7717887a58e4120c69fa9fd7",
     "track_ids": [
@@ -3341,6 +3859,7 @@
       "cce5d08e03ab69e76767cfb9"
     ],
     "source_titles": [
+      "INDUSTRY GAMES",
       "Industry Games"
     ],
     "edition_labels": [],
@@ -3358,6 +3877,22 @@
     ],
     "source_titles": [
       "Purrr! - EP"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "2a3bb79a19b71ea430f64177",
+    "title": "Vivian",
+    "normalized_title": "vivian",
+    "primary_artist_id": "4d94c15c273ec8fcb278e35a",
+    "track_ids": [
+      "615fd9e3775ed67f53ebc37e",
+      "6cb2ed300470584f6116fd60",
+      "eb01994b83d4b70bf0fa8d78"
+    ],
+    "source_titles": [
+      "Vivian"
     ],
     "edition_labels": [],
     "canonicalization_rule": "bracketed_album_family"
@@ -3426,15 +3961,17 @@
   },
   {
     "id": "2b9738b195a76abd49a02257",
-    "title": "Girl on Fire",
+    "title": "Girl On Fire",
     "normalized_title": "girl on fire",
     "primary_artist_id": "5036be87b2566e368e97013a",
     "track_ids": [
       "01e40abb8b8c5d9b16adc96d",
       "41af61cf4a95e93e06243ca8",
+      "8911cd2b7ef8c8371126a9ab",
       "97327e16da6bbe8905b9da55"
     ],
     "source_titles": [
+      "Girl On Fire",
       "Girl on Fire"
     ],
     "edition_labels": [],
@@ -3442,15 +3979,17 @@
   },
   {
     "id": "2bae0a4ba4aeeb9ca6a36936",
-    "title": "Our Version of Events",
+    "title": "Our Version Of Events",
     "normalized_title": "our version of events",
     "primary_artist_id": "0a1663e4e307089c30b7ec1c",
     "track_ids": [
       "6906828bfa5f1a07796da1d5",
+      "75c40dea7265abb50a0f2a59",
       "76aff9ebb2c65692d844456a",
       "7a46386617fe5573785f03b4"
     ],
     "source_titles": [
+      "Our Version Of Events",
       "Our Version of Events (Special Edition)"
     ],
     "edition_labels": [
@@ -3476,6 +4015,7 @@
       "5550125edf8c1620c08b7dc1",
       "55dbf998dd3eaab902ecdfed",
       "5834c463907661b4e0a07170",
+      "5adeb1d27005fa58fe45283f",
       "754564d50137dbecdf700edb",
       "80b8307e718fdbe0e9f0c500",
       "8fb4b634ded889a8ab09b4ef",
@@ -3487,6 +4027,7 @@
       "bc8b76ccc176472aa744db0f",
       "cb429369418b106c2c8e6ee1",
       "d17fc581f9371f0d83fbfc5b",
+      "d60131e0f87c8037cfb85b17",
       "db3715fdd5291873ac418525",
       "ddac8dd4301169e6e86f3aef",
       "ddbf032bd7cb45f886c0ba2e",
@@ -3532,6 +4073,7 @@
       "2a3816893b6c43e31ca40c10",
       "3d4961adc57e3d0ab101af12",
       "3fb9612682ba7a594fb5713a",
+      "52a8befbbce66cf726db9ff1",
       "76ca57893dad58b30f516c5a",
       "9d6df6be16959f74ff38323e",
       "9ed12cc722f5a80976bcb259",
@@ -3544,6 +4086,29 @@
     ],
     "edition_labels": [
       "4275 (Bonus Version)"
+    ],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "2d1fad3050c76745498c49c1",
+    "title": "÷",
+    "normalized_title": "",
+    "primary_artist_id": "1d70648f3345705d32218dc3",
+    "track_ids": [
+      "11ec8d4d3f2c39359d3effd4",
+      "481249dc3d4ec4d231a6fb80",
+      "938d5cdd308fd14be33890a7",
+      "b826ba4d6e045d12bc5bf5a5",
+      "bc0e4618fa4c528b3d88ec4f",
+      "c35d61476b302be66d20e96d"
+    ],
+    "source_titles": [
+      "÷",
+      "+",
+      "÷ (Deluxe)"
+    ],
+    "edition_labels": [
+      "÷ (Deluxe)"
     ],
     "canonicalization_rule": "bracketed_album_family"
   },
@@ -3574,21 +4139,51 @@
       "08fac0bde657f5e0e00ac48b",
       "0b76a2a70cc848f3c2070956",
       "181f960afc45fe983caf8bd6",
+      "20df0f4ffefc03efb8569687",
+      "2527da4d2774a64f2d39f458",
       "26727d860282083f10eff219",
       "44c777c637bf811479b6da60",
       "60e93a492a78ac2a7a2eac42",
       "6108c2a1e5a6c001a39cc7f7",
+      "62b1e2fb872a52d09b3bb8e7",
       "6f5296720f023ca95c3b803d",
       "74665c2f27d381add85fa7fa",
       "7779e0b684a4f84bdcd4e94c",
       "80055ae94aa90d543f3314db",
+      "8a85887ba8089d107aefa487",
+      "91317d8b9d162d3f77441bf2",
       "99c6c9de7fb97b8ef84c6481",
+      "a1753d50037e063c5366c8ea",
       "ab961eb202b788057ea927e8",
+      "b5a7e11c952be3b6d025a991",
       "bb77280f42a5931baae46d70",
-      "ddad6f2ff0805412a4d3b273"
+      "c649347f69cf236c6b4e42fb",
+      "cb17eb817682b82c90062f79",
+      "ddad6f2ff0805412a4d3b273",
+      "e5855b306a163426f1106f67",
+      "f16e53f901525fef6d5d3435",
+      "f69e0c0c9bfe1a56d119deb2",
+      "fb67af77511867683f36ba28",
+      "feb84aaac967c66cf61bce2d"
     ],
     "source_titles": [
       "The Essential Michael Jackson"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "2db78d3d5b7d9c20d20cd5db",
+    "title": "Supernatural",
+    "normalized_title": "supernatural",
+    "primary_artist_id": "5463282d4610dc4b4ce7696d",
+    "track_ids": [
+      "0c1bc0f658a48f8f7d619642",
+      "31b711bc8007bbb88c2ffa7d",
+      "bb4e4d3bcaaa8d15d12b582d"
+    ],
+    "source_titles": [
+      "Supernatural"
     ],
     "edition_labels": [],
     "canonicalization_rule": "bracketed_album_family"
@@ -3819,7 +4414,7 @@
   },
   {
     "id": "30c49ef5f2aebe1cc61f0122",
-    "title": "Ladies & Gentlemen: The Best of George Michael",
+    "title": "Ladies And Gentlemen... The Best Of George Michael",
     "normalized_title": "ladies and gentlemen the best of george michael",
     "primary_artist_id": "39a692e5ae8b3d6a8341e20d",
     "track_ids": [
@@ -3830,8 +4425,8 @@
       "c28e025252163d57068a1930"
     ],
     "source_titles": [
-      "Ladies & Gentlemen: The Best of George Michael",
-      "Ladies And Gentlemen... The Best Of George Michael"
+      "Ladies And Gentlemen... The Best Of George Michael",
+      "Ladies & Gentlemen: The Best of George Michael"
     ],
     "edition_labels": [],
     "canonicalization_rule": "bracketed_album_family"
@@ -4118,6 +4713,7 @@
     "normalized_title": "full moon",
     "primary_artist_id": "a40410fb3a4705c23a02b3fb",
     "track_ids": [
+      "1a8d6b9e760674f4a5c93cf2",
       "7b99c0181cb04fd9f45a3b7b",
       "88d5b40981dd78137b9066a6",
       "a9d328f0c19a1281ba64691b",
@@ -4133,7 +4729,7 @@
   },
   {
     "id": "32dfb3c3da89dba39f636a62",
-    "title": "For Certain",
+    "title": "FOR CERTAIN",
     "normalized_title": "for certain",
     "primary_artist_id": "7bc68edd31a9707d5e188176",
     "track_ids": [
@@ -4142,6 +4738,7 @@
       "7f5a893e2e3a3020ab7c41e1"
     ],
     "source_titles": [
+      "FOR CERTAIN",
       "For Certain"
     ],
     "edition_labels": [],
@@ -4166,16 +4763,63 @@
     "canonicalization_rule": "bracketed_album_family"
   },
   {
+    "id": "3421d74913e273419e766b49",
+    "title": "Shanice",
+    "normalized_title": "shanice",
+    "primary_artist_id": "506f846cf5b89af53b764a9b",
+    "track_ids": [
+      "152bf5163162b900b09b2990",
+      "5884e8bcdfff5f20aad71524",
+      "88ee1c2d25e0bb9d1f5a8b0e"
+    ],
+    "source_titles": [
+      "Shanice"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "3439ee7061edd0d402da0541",
+    "title": "9 Lives",
+    "normalized_title": "9 lives",
+    "primary_artist_id": "26ce122aebaf11eae0f5548b",
+    "track_ids": [
+      "0dd7dbf21ab2ef5943e24797",
+      "7037bdeae22911749b301e68",
+      "d3e26c8ac0a86cd03ff88fce"
+    ],
+    "source_titles": [
+      "9 Lives"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
     "id": "34496496fd1c8a3e07fb0ce5",
     "title": "Encore",
     "normalized_title": "encore",
     "primary_artist_id": "d00a007f6d04b030be975e87",
     "track_ids": [
+      "02c7f234486b4713a339950c",
+      "15812ec7069146bddb8116e2",
       "1cc3658c46137a172a5272cc",
+      "26a5afdf519cab67dbdc400e",
+      "2ddacc3c288835725a82b008",
       "4c0515bb1f8b891da60014e7",
+      "5ad8f43f9b4e989f4a27cc3d",
+      "673e8391597c3120436adc66",
       "87c56e12435a36ecf6f2f23d",
+      "8a350838ff6f12c7e117f527",
+      "8a3c7c78f1eaf969857a2da3",
+      "9f62f6e3dd4438209bb43f29",
+      "a06e71f5b80d2ca01173f2e9",
       "a1b7fb15e5803785dffea87e",
-      "dbdeb12942bd3c81a7496770"
+      "ad753e18168f5b6b0c8b414e",
+      "b99ed01b3ceacdd6ecee764d",
+      "c0059a7812ad5793fa36c6ee",
+      "dbdeb12942bd3c81a7496770",
+      "ddb31d22ee503c998ee5560e",
+      "e8e6be7054a864cbdfac2aa6"
     ],
     "source_titles": [
       "Encore",
@@ -4184,6 +4828,25 @@
     "edition_labels": [
       "Encore (Deluxe Version)"
     ],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "345b266f94ae483bee7705c7",
+    "title": "KHALED KHALED",
+    "normalized_title": "khaled khaled",
+    "primary_artist_id": "84103aab7d8a4105d9a40936",
+    "track_ids": [
+      "3a9404f07e96a7208601ea3b",
+      "5f21dfebcba9140b0a76fd4c",
+      "92ddc6cf2f21d3743a492d1a",
+      "93981e72901db2ef3f0e9120",
+      "cb5afb65509d4b4e7e6a18bd"
+    ],
+    "source_titles": [
+      "KHALED KHALED",
+      "Khaled Khaled"
+    ],
+    "edition_labels": [],
     "canonicalization_rule": "bracketed_album_family"
   },
   {
@@ -4222,6 +4885,39 @@
     "canonicalization_rule": "bracketed_album_family"
   },
   {
+    "id": "34d0783f365b564e1a2aeae7",
+    "title": "Scorpion",
+    "normalized_title": "scorpion",
+    "primary_artist_id": "320bfe0258220904b4f1c23a",
+    "track_ids": [
+      "07a0ec883fe135cb934fab9c",
+      "69bcd0850ed9ce228a7fb593",
+      "b7807daf215574ccdc2df765"
+    ],
+    "source_titles": [
+      "Scorpion"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "34d8b4a56da881daec8c3abe",
+    "title": "We Are Young Money",
+    "normalized_title": "we are young money",
+    "primary_artist_id": "d775f4903ccf26a03098e114",
+    "track_ids": [
+      "030675f102c71d48a355a891",
+      "3f07dbfb18e32f2e09188b78",
+      "e20e76ab02358999d7aa122c",
+      "ef6c5636605fee22429a1d89"
+    ],
+    "source_titles": [
+      "We Are Young Money"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
     "id": "34d935c2e85b52c55129fad1",
     "title": "Share My World",
     "normalized_title": "share my world",
@@ -4246,7 +4942,8 @@
     "track_ids": [
       "b4e2309dccaa7b30a9cf4f21",
       "b5178ffb8547affb001b9a6b",
-      "cd47f629332425d22abf65e7"
+      "cd47f629332425d22abf65e7",
+      "f87c2e562f0068bbeb373dfe"
     ],
     "source_titles": [
       "Auti 'eSharp"
@@ -4274,6 +4971,8 @@
       "90417ca18621f35bb67a8b07",
       "a2e4ec1906a42def855656e7",
       "a8a8b046156fbde369bed195",
+      "b93e7b6b9c147c930a757d15",
+      "bc0d5d6c45982696bfad7b84",
       "cd19cc4708d09da4f8ad4d6b",
       "ebb80d574b7cadba272adb07",
       "f8ee83671cb054b2647e3554"
@@ -4302,8 +5001,8 @@
       "c788727626548c7a60c1e3c4"
     ],
     "source_titles": [
-      "Deborah Cox",
-      "Deborah Cox (Expanded)"
+      "Deborah Cox (Expanded)",
+      "Deborah Cox"
     ],
     "edition_labels": [
       "Deborah Cox (Expanded)"
@@ -4312,7 +5011,7 @@
   },
   {
     "id": "369db1c078000ed42f28dd3c",
-    "title": "Falling Into You",
+    "title": "Falling into You",
     "normalized_title": "falling into you",
     "primary_artist_id": "e3180e310b54bb07866b78f3",
     "track_ids": [
@@ -4335,6 +5034,7 @@
       "fde82b3d09010b99c13e5af7"
     ],
     "source_titles": [
+      "Falling into You",
       "Falling Into You"
     ],
     "edition_labels": [],
@@ -4346,6 +5046,8 @@
     "normalized_title": "jon secada",
     "primary_artist_id": "9dce79353bb7e0bcd478dddc",
     "track_ids": [
+      "02c3d2053103787d4e9968ea",
+      "04164b61542c0251ec243c19",
       "7c45a9645ab1e6bc1e329f45",
       "83815ee58c049067159fac98",
       "8a94867b2641c8de462ce789"
@@ -4401,7 +5103,7 @@
   },
   {
     "id": "37c6e2bd1953c0d6e70692e8",
-    "title": "I Look to You",
+    "title": "I Look To You",
     "normalized_title": "i look to you",
     "primary_artist_id": "e1e14c6c1c6d4046817c1c10",
     "track_ids": [
@@ -4411,6 +5113,7 @@
       "cdb109ec3b32f09ef879e1d5"
     ],
     "source_titles": [
+      "I Look To You",
       "I Look to You"
     ],
     "edition_labels": [],
@@ -4433,17 +5136,74 @@
     "canonicalization_rule": "bracketed_album_family"
   },
   {
+    "id": "386a4d60ad5395426aa18be1",
+    "title": "Lisa Stansfield",
+    "normalized_title": "lisa stansfield",
+    "primary_artist_id": "973b0de5511f0ab40c2fc610",
+    "track_ids": [
+      "43fe3e84154a6df9afa6652f",
+      "805a199a0c45d0e2c706e771",
+      "c88e7481a46a1a2ec6cd0679"
+    ],
+    "source_titles": [
+      "Lisa Stansfield (Deluxe)",
+      "Lisa Stansfield"
+    ],
+    "edition_labels": [
+      "Lisa Stansfield (Deluxe)"
+    ],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "390ddbb7b56ac121e6b270a1",
+    "title": "Animal",
+    "normalized_title": "animal",
+    "primary_artist_id": "73f2c23010ce33818099d967",
+    "track_ids": [
+      "2d9b9e8e2d4468c6f39c08c9",
+      "2dac42979e349f2fac0d08b0",
+      "f327fe183dee3e16438dd2ab"
+    ],
+    "source_titles": [
+      "Animal (Expanded Edition)"
+    ],
+    "edition_labels": [
+      "Animal (Expanded Edition)"
+    ],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
     "id": "3921ce51feb25934bc14473e",
     "title": "Afrodisiac",
     "normalized_title": "afrodisiac",
     "primary_artist_id": "a40410fb3a4705c23a02b3fb",
     "track_ids": [
+      "083f5a6f68898acea873aae8",
       "61a5b819bb0835afe2f5c876",
       "933ffccc3c398f6bd60c3aa1",
       "b0c06c4ea9b041bd0c99a6e2"
     ],
     "source_titles": [
       "Afrodisiac"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "394b802d2ed8fbeeb5fe6099",
+    "title": "Slime & B",
+    "normalized_title": "slime and b",
+    "primary_artist_id": "61d4861e9764f699ba10fdbe",
+    "track_ids": [
+      "17456347bb80e04350d0b4da",
+      "7fb1438f712aa43661eb86d5",
+      "b13c0774ba008df3f5a464a4",
+      "c3a3e4a9fbbe8b60e27ce95c",
+      "d2034b7bae7609fb43001812",
+      "d86698f44ec3290a37b2bdff"
+    ],
+    "source_titles": [
+      "Slime & B"
     ],
     "edition_labels": [],
     "canonicalization_rule": "bracketed_album_family"
@@ -4466,7 +5226,7 @@
   },
   {
     "id": "3977bc06d21c52e62d22b93c",
-    "title": "In the Lonely Hour",
+    "title": "In The Lonely Hour",
     "normalized_title": "in the lonely hour",
     "primary_artist_id": "0d8a31f23243d0f29bebec70",
     "track_ids": [
@@ -4474,9 +5234,11 @@
       "4198b461c69d8828fcc43f6d",
       "5b226f61508b188d4ee1d46d",
       "9994e81f05b3699d251b9bc5",
+      "d55a56525fca0026ed0eedad",
       "f37194a537e59ec5e761d5ed"
     ],
     "source_titles": [
+      "In The Lonely Hour",
       "In the Lonely Hour",
       "In The Lonely Hour (10th Anniversary Edition / Deluxe)",
       "In the Lonely Hour (Drowning Shadows Edition)",
@@ -4491,6 +5253,22 @@
       "In the Lonely Hour (Japanese Edition)",
       "In the Lonely Hour (Deluxe)"
     ],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "3a690c1e8c152b4265887ff2",
+    "title": "B.o.B Presents: The Adventures of Bobby Ray",
+    "normalized_title": "b o b presents the adventures of bobby ray",
+    "primary_artist_id": "51af67f6c6660f2214f6fe50",
+    "track_ids": [
+      "680df650677968d020c07cf5",
+      "7d557f4f85082361888dc129",
+      "bc6d670255b68b0ab0c5e364"
+    ],
+    "source_titles": [
+      "B.o.B Presents: The Adventures of Bobby Ray"
+    ],
+    "edition_labels": [],
     "canonicalization_rule": "bracketed_album_family"
   },
   {
@@ -4551,12 +5329,13 @@
     "primary_artist_id": "441eecdd2bd60095fa5272ce",
     "track_ids": [
       "0a4692b507d0cc36f524dd74",
+      "23c4b917893507325e008718",
       "63428b68e7b6248a5a470677",
       "b07346e141d5b8391e10b5f9"
     ],
     "source_titles": [
-      "Wildheart",
-      "Wildheart (Deluxe Version)"
+      "Wildheart (Deluxe Version)",
+      "Wildheart"
     ],
     "edition_labels": [
       "Wildheart (Deluxe Version)"
@@ -4564,24 +5343,58 @@
     "canonicalization_rule": "bracketed_album_family"
   },
   {
+    "id": "3ade9436d8ef133349c3c278",
+    "title": "Cuz I Love You",
+    "normalized_title": "cuz i love you",
+    "primary_artist_id": "ccfe98bafce838b925199286",
+    "track_ids": [
+      "2c882f341b17f437a75a7ae4",
+      "5525e58be058ad57d93cd468",
+      "581e55eabcd00e0f2d2ad8bd",
+      "625b14d1690768b858711923",
+      "738df95708548a2651c0beb0",
+      "84bd61ea9efbafa8724ee58b",
+      "85defa7677c9fd821f329a23",
+      "ada3ec3eeb17aa4048b8b2db",
+      "b45041c6243731bbf623ba88",
+      "d4fd2189e2ac8cbeb0a29739",
+      "f27ddd69dc0e05945be9ddd2",
+      "fc4a05e4039c2fb2f5d19871"
+    ],
+    "source_titles": [
+      "Cuz I Love You",
+      "Cuz I Love You (Super Deluxe)"
+    ],
+    "edition_labels": [
+      "Cuz I Love You (Super Deluxe)"
+    ],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
     "id": "3b0c575cbde119e4e669e78b",
-    "title": "E=MC2",
+    "title": "E=MC²",
     "normalized_title": "e mc2",
     "primary_artist_id": "2fc8ae64f34795cde74ada7e",
     "track_ids": [
       "0934c1b402b4bb8c6dae5b5a",
       "0a12ec129d162b9b7b38ae01",
       "1d15fba987c4afe16c68dec4",
+      "295a4868f47c1db00dcdc97a",
+      "2ec7917e7eed6c9aae595073",
       "3d3610520804b179fc6dd761",
+      "4d0e62a3e2b895204679bff3",
       "5a3caceb9b4e56079b1dc784",
+      "88392cd32257d177adea2433",
       "8f2347c038adc6b8cc19cb5d",
       "9721b94d550d836e0a9f8520",
+      "9e6b6471daa1fc6d86590e3b",
+      "a6a182bb3ada99fbffe204b4",
       "f0acbbea817253d819ed0614"
     ],
     "source_titles": [
-      "E=MC2 (Deluxe Version)",
+      "E=MC²",
       "E=MC2",
-      "E=MC²"
+      "E=MC2 (Deluxe Version)"
     ],
     "edition_labels": [
       "E=MC2 (Deluxe Version)"
@@ -4660,7 +5473,7 @@
   },
   {
     "id": "3c7a0ced49dc6625362b632a",
-    "title": "Songs for You",
+    "title": "Songs For You",
     "normalized_title": "songs for you",
     "primary_artist_id": "10100cdc05ed5af685e2b792",
     "track_ids": [
@@ -4669,6 +5482,7 @@
       "624bd3fd076b36ff19cdbb34"
     ],
     "source_titles": [
+      "Songs For You",
       "Songs for You"
     ],
     "edition_labels": [],
@@ -4676,7 +5490,7 @@
   },
   {
     "id": "3c9b669dca031abac7f623c1",
-    "title": "Who Is Jill Scott: Words and Sounds, Vol. 1",
+    "title": "Who Is Jill Scott?: Words and Sounds, Vol. 1",
     "normalized_title": "who is jill scott words and sounds vol 1",
     "primary_artist_id": "8f17bc2dd451b068eb98242d",
     "track_ids": [
@@ -4686,10 +5500,10 @@
       "7ad854152f698578764c50ae"
     ],
     "source_titles": [
-      "Who Is Jill Scott: Words and Sounds, Vol. 1",
-      "Who Is Jill Scott? - Words and Sounds, Vol. 1",
       "Who Is Jill Scott?: Words and Sounds, Vol. 1 (2020 Remastered)",
       "Who Is Jill Scott? Words and Sounds, Vol. 1",
+      "Who Is Jill Scott: Words and Sounds, Vol. 1",
+      "Who Is Jill Scott? - Words and Sounds, Vol. 1",
       "Who Is Jill Scott?: Words and Sounds, Vol. 1"
     ],
     "edition_labels": [
@@ -4699,20 +5513,25 @@
   },
   {
     "id": "3cd8bdd0aa1470919b3152b6",
-    "title": "Music of the Sun",
+    "title": "Music Of The Sun",
     "normalized_title": "music of the sun",
     "primary_artist_id": "2aad910689433872264901c8",
     "track_ids": [
       "11dfaa07586573c48b1e0aa2",
       "27849ae6dad9e2439fa21ef9",
+      "747dd40077e96bde7d39e3be",
+      "77b9a1ffb6429ba9ecc24d75",
       "89836c63b0044bed8ebef3e3",
+      "ad8ed42c95522aa9e4dd70a0",
       "c1fe7e5070befcf5a6561354",
       "e25b72904c1836bf32dd45c9",
       "e3052ae84fd3c2c3a4d53b32",
       "ef6d0c9af0e8b6d55e580593",
+      "ef9bb860c844e60d7167e0ef",
       "f55aa334088b0688a5559b8c"
     ],
     "source_titles": [
+      "Music Of The Sun",
       "Music of the Sun"
     ],
     "edition_labels": [],
@@ -4753,9 +5572,9 @@
       "e929db6108a488fbdf8e117d"
     ],
     "source_titles": [
+      "The Fame Monster",
       "The Fame Monster (International Deluxe)",
-      "The Fame Monster (Deluxe Edition)",
-      "The Fame Monster"
+      "The Fame Monster (Deluxe Edition)"
     ],
     "edition_labels": [
       "The Fame Monster (International Deluxe)",
@@ -4771,7 +5590,8 @@
     "track_ids": [
       "09c060a8badf3fbb9da4c10c",
       "1a4b957803c23307ee751271",
-      "96bdfdfe1a16e6672019ea55"
+      "96bdfdfe1a16e6672019ea55",
+      "c9a998ac5f00c60bd55f8204"
     ],
     "source_titles": [
       "East Coast Flava"
@@ -4809,6 +5629,23 @@
     ],
     "source_titles": [
       "MEGAN: ACT II"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "3de08bdcadd5ae46d56a1ce9",
+    "title": "Waking Up The Neighbours",
+    "normalized_title": "waking up the neighbours",
+    "primary_artist_id": "f76f7e2e4806d23798acd6ec",
+    "track_ids": [
+      "08b437bd32b4965079526f8a",
+      "37c6aef0655484b2ad8c797e",
+      "3f7ffc2341618f97c5d5d1ce"
+    ],
+    "source_titles": [
+      "Waking Up The Neighbours",
+      "Waking Up the Neighbours"
     ],
     "edition_labels": [],
     "canonicalization_rule": "bracketed_album_family"
@@ -4858,6 +5695,25 @@
       "Might Delete Later"
     ],
     "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "3ee121342af1f1945f540d28",
+    "title": "The Singles",
+    "normalized_title": "the singles",
+    "primary_artist_id": "0b3d49a14ae4f9e4d411a669",
+    "track_ids": [
+      "10f741983e1d6da8b1df3f87",
+      "85cc4f67884edc0ab77e0375",
+      "de93adaa5eecb0e7d1fdfd2b"
+    ],
+    "source_titles": [
+      "The Singles",
+      "The Singles (Deluxe Edition)"
+    ],
+    "edition_labels": [
+      "The Singles (Deluxe Edition)"
+    ],
     "canonicalization_rule": "bracketed_album_family"
   },
   {
@@ -5017,8 +5873,8 @@
       "d9df2027308dcc4c9dc7aaa9"
     ],
     "source_titles": [
-      "thank u, next (Bonus Videos)",
-      "thank u, next"
+      "thank u, next",
+      "thank u, next (Bonus Videos)"
     ],
     "edition_labels": [
       "thank u, next (Bonus Videos)"
@@ -5026,8 +5882,42 @@
     "canonicalization_rule": "bracketed_album_family"
   },
   {
+    "id": "40edea10df066e8bf3b2d4c4",
+    "title": "PINK PLANET",
+    "normalized_title": "pink planet",
+    "primary_artist_id": "041c7301ddbcf40cb028fa62",
+    "track_ids": [
+      "742fa3ec4aa29f12d2aa68ce",
+      "b5f7fdd4fe4312b92d46d5d6",
+      "ef5170cfecfda1125bdd50a3"
+    ],
+    "source_titles": [
+      "PINK PLANET",
+      "Pink Planet"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "41bc90e0933132a8c2d2f915",
+    "title": "New Amerykah Part Two: Return Of The Ankh",
+    "normalized_title": "new amerykah part two return of the ankh",
+    "primary_artist_id": "3e8c0e8b7cbfcbd2e8b8de79",
+    "track_ids": [
+      "14bbad032d737d1098456c3b",
+      "44cbbce328dbf7b563409e5e",
+      "459e8ced84396e303e446cf0"
+    ],
+    "source_titles": [
+      "New Amerykah Part Two: Return Of The Ankh",
+      "New Amerykah Part Two: Return of the Ankh"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
     "id": "42fd5555747302e48c49db26",
-    "title": "Not Tonight - EP",
+    "title": "Not Tonight EP",
     "normalized_title": "not tonight ep",
     "primary_artist_id": "6e54737eea2abdd85e7cb310",
     "track_ids": [
@@ -5037,8 +5927,8 @@
       "df9fb1338aed0fcfbf635485"
     ],
     "source_titles": [
-      "Not Tonight - EP",
-      "Not Tonight EP"
+      "Not Tonight EP",
+      "Not Tonight - EP"
     ],
     "edition_labels": [],
     "canonicalization_rule": "bracketed_album_family"
@@ -5260,14 +6150,18 @@
     "track_ids": [
       "4cf6605a1e210ea6bb954899",
       "4d6e108dcd35bbc8a2cc673c",
+      "7f7a124e917b2a7c91cf6199",
       "97a16acaf898ffda779e7311",
+      "b182daf30d37d876f53e1383",
+      "d61a3838168f7a6be6ba84e0",
       "d92fb3a286f92e6092484d5f",
       "e3519cf9d33e49d42c9cc2cc",
-      "e3b0eee6cfb9de52a5436442"
+      "e3b0eee6cfb9de52a5436442",
+      "e4a16e255424f7a9f9d78317"
     ],
     "source_titles": [
-      "Merry Christmas (Deluxe Anniversary Edition)",
-      "Merry Christmas"
+      "Merry Christmas",
+      "Merry Christmas (Deluxe Anniversary Edition)"
     ],
     "edition_labels": [
       "Merry Christmas (Deluxe Anniversary Edition)"
@@ -5310,7 +6204,7 @@
   },
   {
     "id": "455c7c8b1ca1b9f40d01126b",
-    "title": "Scorpion Kings Live",
+    "title": "Scorpion kings live",
     "normalized_title": "scorpion kings live",
     "primary_artist_id": "1732bfeda5a02335133b6033",
     "track_ids": [
@@ -5322,6 +6216,7 @@
       "fda6d156a675f5ec05f32538"
     ],
     "source_titles": [
+      "Scorpion kings live",
       "Scorpion Kings Live"
     ],
     "edition_labels": [],
@@ -5339,16 +6234,32 @@
       "39c687fd38cd92bb4c1c4030"
     ],
     "source_titles": [
+      "Me. I Am Mariah…The Elusive Chanteuse - Deluxe",
       "Me. I Am Mariah…The Elusive Chanteuse",
       "Me. I Am Mariah…The Elusive Chanteuse (Deluxe Version)",
-      "Me. I Am Mariah…The Elusive Chanteuse (Deluxe)",
-      "Me. I Am Mariah…The Elusive Chanteuse - Deluxe"
+      "Me. I Am Mariah…The Elusive Chanteuse (Deluxe)"
     ],
     "edition_labels": [
+      "Me. I Am Mariah…The Elusive Chanteuse - Deluxe",
       "Me. I Am Mariah…The Elusive Chanteuse (Deluxe Version)",
-      "Me. I Am Mariah…The Elusive Chanteuse (Deluxe)",
-      "Me. I Am Mariah…The Elusive Chanteuse - Deluxe"
+      "Me. I Am Mariah…The Elusive Chanteuse (Deluxe)"
     ],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "45c82aaea4e80e5f4700590d",
+    "title": "Unforgettable: With Love",
+    "normalized_title": "unforgettable with love",
+    "primary_artist_id": "2a003a22ab84c2061e0783ab",
+    "track_ids": [
+      "89c1929e54c57802ee65b2c6",
+      "9e9f579519f4f8f0236b1849",
+      "c4d66f4cf4247d25751db2c6"
+    ],
+    "source_titles": [
+      "Unforgettable: With Love"
+    ],
+    "edition_labels": [],
     "canonicalization_rule": "bracketed_album_family"
   },
   {
@@ -5404,15 +6315,20 @@
   },
   {
     "id": "462f262b26708c04fff507ff",
-    "title": "On the 6",
+    "title": "On The 6",
     "normalized_title": "on the 6",
     "primary_artist_id": "4ce1d714e124aaef797cb5b5",
     "track_ids": [
+      "1929f12508826b93b8f3f3b8",
       "42a43df5cbb2340e3c894519",
+      "6ca7240dcbc020fb60ac82ac",
+      "7880fbec9f69dd04c784d349",
+      "a2a98e529b9fc51de456e1f0",
       "adf8c71b1b93b8085dee821b",
       "c2d99d7983b4dfac1688f5ea"
     ],
     "source_titles": [
+      "On The 6",
       "On the 6"
     ],
     "edition_labels": [],
@@ -5474,7 +6390,7 @@
   },
   {
     "id": "46fd0557feeaddb3fd85d9ff",
-    "title": "The Colour of My Love",
+    "title": "The Colour Of My Love",
     "normalized_title": "the colour of my love",
     "primary_artist_id": "e3180e310b54bb07866b78f3",
     "track_ids": [
@@ -5495,6 +6411,7 @@
       "c0ccd96d03927be64f244fa4"
     ],
     "source_titles": [
+      "The Colour Of My Love",
       "The Colour of My Love"
     ],
     "edition_labels": [],
@@ -5531,6 +6448,7 @@
     "primary_artist_id": "6a8ae2a2465b717ce270da5b",
     "track_ids": [
       "4b1815a6c5621886c2b9f96d",
+      "5f52634216cada2c7fe951ba",
       "62ae582ccf5dd10fdd3a1625",
       "7ad72a4768513444f889c5d6",
       "aca824834cf4d27a080fee10",
@@ -5542,6 +6460,25 @@
       "Miracle"
     ],
     "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "4778ce3ad5e75db25faff2da",
+    "title": "On The 6 / J. Lo",
+    "normalized_title": "on the 6 j lo",
+    "primary_artist_id": "4ce1d714e124aaef797cb5b5",
+    "track_ids": [
+      "5ad3a26817c9896379e47682",
+      "adf8c71b1b93b8085dee821b",
+      "c2d99d7983b4dfac1688f5ea"
+    ],
+    "source_titles": [
+      "On The 6 / J. Lo (Coffret 2 CD)",
+      "On the 6 / J. Lo"
+    ],
+    "edition_labels": [
+      "On The 6 / J. Lo (Coffret 2 CD)"
+    ],
     "canonicalization_rule": "bracketed_album_family"
   },
   {
@@ -5569,6 +6506,7 @@
     "primary_artist_id": "082f688724f5becc6b31bb6c",
     "track_ids": [
       "af20090e2d60b5a408355fcd",
+      "db71ff5ba8ec7689084e09a2",
       "e523ced3d08bec1a4fde2131",
       "f31e9dad5d8a57263bc33d05"
     ],
@@ -5579,6 +6517,22 @@
     "edition_labels": [
       "PARTYMOBILE (Chopped Not Slopped)"
     ],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "47e20890a9430c298454282e",
+    "title": "Batman",
+    "normalized_title": "batman",
+    "primary_artist_id": "aeabefe322824e0333adf2bc",
+    "track_ids": [
+      "62b7f2fbc184810697ec47c4",
+      "6878324e694e11a484ca810b",
+      "d29ed2bcc0d53b11e86d7987"
+    ],
+    "source_titles": [
+      "Batman"
+    ],
+    "edition_labels": [],
     "canonicalization_rule": "bracketed_album_family"
   },
   {
@@ -5665,6 +6619,25 @@
     "canonicalization_rule": "bracketed_album_family"
   },
   {
+    "id": "49aa8f18237422ca800dead5",
+    "title": "King Zamar",
+    "normalized_title": "king zamar",
+    "primary_artist_id": "5cf459bbd2a2709bf999a060",
+    "track_ids": [
+      "0f3034e8ff528bc1a6797eaf",
+      "61277a9d957e4f9d0118404c",
+      "b3d6e8eb16a7ac642f242a94"
+    ],
+    "source_titles": [
+      "King Zamar",
+      "King Zamar (Deluxe)"
+    ],
+    "edition_labels": [
+      "King Zamar (Deluxe)"
+    ],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
     "id": "49b9d6b2c17f14b21ff186b9",
     "title": "Destiny Fulfilled",
     "normalized_title": "destiny fulfilled",
@@ -5723,18 +6696,38 @@
     "canonicalization_rule": "bracketed_album_family"
   },
   {
+    "id": "4a5ee8c3c4e31a8578a79497",
+    "title": "Banyana",
+    "normalized_title": "banyana",
+    "primary_artist_id": "e7f12a88a5b024b26a333b9e",
+    "track_ids": [
+      "016b8273038e4c74eac68949",
+      "5eda25da96b4e88c2729c31f",
+      "80c4f3cf4d35293ad3633b93"
+    ],
+    "source_titles": [
+      "Banyana"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
     "id": "4acfeab741399db3f07e263b",
     "title": "The Return Of The Scorpion Kings",
     "normalized_title": "the return of the scorpion kings",
     "primary_artist_id": "2c30c975ab864593a18cbe65",
     "track_ids": [
       "15cb895cb1c586d12b730e30",
+      "438f5aa9b012d784e9317869",
       "5a5e656acd9a9cd70fb882c7",
       "8573180e821b49e7609ec08e",
-      "c0271cabe2ba4e51efe4c159"
+      "88068e722bd6a2f982953981",
+      "c0271cabe2ba4e51efe4c159",
+      "e0d6f3eb2280b90907609726"
     ],
     "source_titles": [
-      "The Return Of The Scorpion Kings"
+      "The Return Of The Scorpion Kings",
+      "The Return of the Scorpion Kings"
     ],
     "edition_labels": [],
     "canonicalization_rule": "bracketed_album_family"
@@ -5756,9 +6749,9 @@
       "e60d6853f1550789edb631a0"
     ],
     "source_titles": [
+      "Take Care",
       "Take Care (Deluxe)",
-      "Take Care (Deluxe Version)",
-      "Take Care"
+      "Take Care (Deluxe Version)"
     ],
     "edition_labels": [
       "Take Care (Deluxe)",
@@ -5852,6 +6845,7 @@
       "6e874f41aef34e1336deee7d",
       "7b6aa5717efb61e95c982808",
       "7ce6b6f746bb650de0112501",
+      "84619bbb3ecc6701ce3f4a74",
       "8bc14ac2ca011cf6b395a891",
       "8ea1e85a9c9db9c4b923c5ce",
       "91d1492eaa014127394f0fc7",
@@ -5862,7 +6856,8 @@
       "bf9573d6fde7d0e57123469f",
       "d81bc78f66154a56429e0662",
       "eb5b86792fdcd061d95d48f4",
-      "f9271386b2d4eb693cc71d4c"
+      "f9271386b2d4eb693cc71d4c",
+      "fa3608d3913cd0bc96016dce"
     ],
     "source_titles": [
       "The Immaculate Collection"
@@ -5894,6 +6889,8 @@
     "primary_artist_id": "951210cefa412a1575c07a45",
     "track_ids": [
       "0c585f681631c879b7dbcf0e",
+      "3463f2b10bcbf24231470220",
+      "51d34d698b90d57957b111be",
       "67dfb90c8c605e3869813aab",
       "b8fd932fd6349f823be1f211"
     ],
@@ -5905,7 +6902,7 @@
   },
   {
     "id": "4c6043a7ca8d34cfd83c0921",
-    "title": "All for You",
+    "title": "All For You",
     "normalized_title": "all for you",
     "primary_artist_id": "625e64bb0ef497b3435a7ebd",
     "track_ids": [
@@ -5931,6 +6928,7 @@
       "cc92ada746f7c0ac8d118ca1"
     ],
     "source_titles": [
+      "All For You",
       "All for You"
     ],
     "edition_labels": [],
@@ -5995,17 +6993,18 @@
     "primary_artist_id": "da87aaeffa775bcf3a66b3f2",
     "track_ids": [
       "1304be045f2d9458d350ee25",
+      "8a386b497b4b0be9e6ac40f4",
       "8f102e5d0cfc58f40f31cd62",
       "a70b8c554f36d6683889c896",
       "c64c5f9ae71bb6cc4291e60b",
       "e74d47034c01d165bcd91e5f"
     ],
     "source_titles": [
+      "Red",
       "Red (Taylor’s Version) [+ A Message From Taylor]",
       "Red (Taylor's Version)",
       "Red (Big Machine Radio Release Special)",
-      "Red (Deluxe Version)",
-      "Red"
+      "Red (Deluxe Version)"
     ],
     "edition_labels": [
       "Red (Taylor’s Version) [+ A Message From Taylor]",
@@ -6106,13 +7105,15 @@
     "normalized_title": "pcd",
     "primary_artist_id": "5a9a6ef8d328fb51ac75b146",
     "track_ids": [
+      "0c1a6318a53147c608450a01",
       "4b0cc5ad78b8818fc2e7f88c",
+      "74e601016feea4d06ca9b9f6",
       "aa3c5c2f4d4ebe2c21d7d797",
       "b55bcde61ae6cec5d5416286"
     ],
     "source_titles": [
-      "PCD (Bonus Track Version)",
-      "PCD"
+      "PCD",
+      "PCD (Bonus Track Version)"
     ],
     "edition_labels": [
       "PCD (Bonus Track Version)"
@@ -6518,6 +7519,25 @@
     "canonicalization_rule": "bracketed_album_family"
   },
   {
+    "id": "53b27750332c31f38b4dc032",
+    "title": "Love Vs Money",
+    "normalized_title": "love vs money",
+    "primary_artist_id": "4088839021fe3b5642f6d0ab",
+    "track_ids": [
+      "7fc8a39902b0eb72f4071d06",
+      "924a35aae9278b9c2c90dd59",
+      "ba7263fafdc405cb126cad30"
+    ],
+    "source_titles": [
+      "Love Vs Money",
+      "Love Vs. Money (Deluxe)"
+    ],
+    "edition_labels": [
+      "Love Vs. Money (Deluxe)"
+    ],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
     "id": "53ee4e7aaba610710521a613",
     "title": "Something to Give Each Other",
     "normalized_title": "something to give each other",
@@ -6542,7 +7562,7 @@
   },
   {
     "id": "53f92def981b3c6aff45a659",
-    "title": "Get Rich Or Die Tryin",
+    "title": "Get Rich Or Die Tryin'",
     "normalized_title": "get rich or die tryin",
     "primary_artist_id": "6874344da6177edadb2b7ce5",
     "track_ids": [
@@ -6563,6 +7583,7 @@
       "fc2dc1137ae2576749e716a0"
     ],
     "source_titles": [
+      "Get Rich Or Die Tryin'",
       "Get Rich Or Die Tryin",
       "Get Rich or Die Tryin'"
     ],
@@ -6578,6 +7599,7 @@
       "1949fe4a9ee5b406ad0c9c00",
       "3158a411d42ef1d35d867163",
       "4516858fd02e4cdf4d2dd99f",
+      "799464e8e83ec1cdd0239537",
       "b22597513c61168aa885bd53",
       "b61e365726b315026b725f9f",
       "c08c66648fd3297bce62e275",
@@ -6630,6 +7652,24 @@
     "canonicalization_rule": "bracketed_album_family"
   },
   {
+    "id": "54e62d4b7ffb66e54524489d",
+    "title": "Ashi Nthwela",
+    "normalized_title": "ashi nthwela",
+    "primary_artist_id": "bb5b17e13831e140c3731880",
+    "track_ids": [
+      "1697ca509af6c46d14181de7",
+      "7d735c1877086a155f9a8625",
+      "8032e60ddf860841326efd10",
+      "ac70b1aa8252b4b0b5fd459f",
+      "d0650fc32176dc05c420ad82"
+    ],
+    "source_titles": [
+      "Ashi Nthwela"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
     "id": "55384d81dcc118e92ad6042b",
     "title": "2014 Forest Hills Drive",
     "normalized_title": "2014 forest hills drive",
@@ -6655,6 +7695,22 @@
     "edition_labels": [
       "2014 Forest Hills Drive (10 Year Anniversary Edition)"
     ],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "5551bc1ea851f8dd9a37a917",
+    "title": "Ciara",
+    "normalized_title": "ciara",
+    "primary_artist_id": "a04f4adaab09fe309bf2e85d",
+    "track_ids": [
+      "0f25d91fc0b70f0c25b5b20c",
+      "3d132a89bb0117fbb755d5a0",
+      "d5685c73102fa61f12c6b3b2"
+    ],
+    "source_titles": [
+      "Ciara"
+    ],
+    "edition_labels": [],
     "canonicalization_rule": "bracketed_album_family"
   },
   {
@@ -6688,6 +7744,45 @@
       "Rose Gold"
     ],
     "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "55f23d9374be4309f2d4a482",
+    "title": "Libra Scale",
+    "normalized_title": "libra scale",
+    "primary_artist_id": "429dcfdf0c5d99efb700b934",
+    "track_ids": [
+      "91ad23164271f7738d988844",
+      "de35df08a20f800aa1e6ac80",
+      "f84679131c7e772c8649143b"
+    ],
+    "source_titles": [
+      "Libra Scale",
+      "Libra Scale (Deluxe Edition)"
+    ],
+    "edition_labels": [
+      "Libra Scale (Deluxe Edition)"
+    ],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "561b142458e403d7182fdaf5",
+    "title": "Made In The A.M.",
+    "normalized_title": "made in the a m",
+    "primary_artist_id": "a91dd7012bebec57d7446bc6",
+    "track_ids": [
+      "98cfca1a1f137c54a545dbd6",
+      "bf6b74ff69e086786262adca",
+      "fef2deafbe14335d90f4d6ee"
+    ],
+    "source_titles": [
+      "Made In The A.M. - Deluxe Edition",
+      "Made in the A.M. (Deluxe Edition)"
+    ],
+    "edition_labels": [
+      "Made In The A.M. - Deluxe Edition",
+      "Made in the A.M. (Deluxe Edition)"
+    ],
     "canonicalization_rule": "bracketed_album_family"
   },
   {
@@ -6845,6 +7940,22 @@
     "canonicalization_rule": "bracketed_album_family"
   },
   {
+    "id": "586b05fd97f3da872ae1065d",
+    "title": "Lucid",
+    "normalized_title": "lucid",
+    "primary_artist_id": "e6c178f87a9d1b2a01f247cb",
+    "track_ids": [
+      "90017c4d06c602e96de23ba4",
+      "b4967ddbe1452cf14d61de3b",
+      "bbc5434ab6ef30ceb35c1390"
+    ],
+    "source_titles": [
+      "Lucid"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
     "id": "588b6ef2b665c38b0e270211",
     "title": "Passion, Pain & Pleasure",
     "normalized_title": "passion pain and pleasure",
@@ -6852,16 +7963,33 @@
     "track_ids": [
       "28468eeeedbbd2bb09625778",
       "683562e268ac2f938a5a70f5",
-      "a995fa886d95b5d89e1a106c"
+      "a995fa886d95b5d89e1a106c",
+      "c77330a903b76b6c2bda2aa1"
     ],
     "source_titles": [
+      "Passion, Pain & Pleasure",
       "Passion, Pain & Pleasure (Deluxe Version)",
-      "Passion Pain And Pleasure",
-      "Passion, Pain & Pleasure"
+      "Passion Pain And Pleasure"
     ],
     "edition_labels": [
       "Passion, Pain & Pleasure (Deluxe Version)"
     ],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "58b6c01695c0c9ca0984c3a1",
+    "title": "Tracy Chapman",
+    "normalized_title": "tracy chapman",
+    "primary_artist_id": "23d5ea0ddcfde93cc236afcd",
+    "track_ids": [
+      "1bfa5db99a885beedffec895",
+      "871c3e90ccbc724c3ad940fd",
+      "def101b8faf125383c03a843"
+    ],
+    "source_titles": [
+      "Tracy Chapman"
+    ],
+    "edition_labels": [],
     "canonicalization_rule": "bracketed_album_family"
   },
   {
@@ -6899,7 +8027,7 @@
   },
   {
     "id": "58fbad24cef8030fa9612dfa",
-    "title": "Last Day of Summer",
+    "title": "Last Day Of Summer",
     "normalized_title": "last day of summer",
     "primary_artist_id": "b1d37ab641c4d521a43a9d3b",
     "track_ids": [
@@ -6910,6 +8038,7 @@
       "e95c26514b1c82949aa54db5"
     ],
     "source_titles": [
+      "Last Day Of Summer",
       "Last Day of Summer"
     ],
     "edition_labels": [],
@@ -6978,11 +8107,13 @@
     "track_ids": [
       "0587e830dd5bb301e31aa5db",
       "68b9a033b22fd5bfc0e1f0d1",
+      "74ce0d8afc435beaac00918a",
+      "abcd422e5211188617372de5",
       "b56d864730ee4046ba21f928"
     ],
     "source_titles": [
-      "Johnny Gill (Expanded Edition)",
-      "Johnny Gill"
+      "Johnny Gill",
+      "Johnny Gill (Expanded Edition)"
     ],
     "edition_labels": [
       "Johnny Gill (Expanded Edition)"
@@ -7067,7 +8198,8 @@
     "track_ids": [
       "983b387a415c2f2032d3dd61",
       "a1090ce723ab54dbe9740acb",
-      "dc0c7febc0ab185ec6317bbd"
+      "dc0c7febc0ab185ec6317bbd",
+      "f4de289c96c11350d9e4d97b"
     ],
     "source_titles": [
       "Miss Thang"
@@ -7076,8 +8208,25 @@
     "canonicalization_rule": "bracketed_album_family"
   },
   {
+    "id": "5b6af40679242ec2a91d635d",
+    "title": "Harry Styles",
+    "normalized_title": "harry styles",
+    "primary_artist_id": "5262dc458929bbef3f0e1420",
+    "track_ids": [
+      "129bfa387ec3410185ac5d2c",
+      "2580f9c3f0be604b3a41e143",
+      "8c74e91caa5d4290e8f537ca",
+      "d36a7a6e61d3b8e75db977b9"
+    ],
+    "source_titles": [
+      "Harry Styles"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
     "id": "5c221c1b15c905fed6372c23",
-    "title": "Nothing Was the Same",
+    "title": "Nothing Was The Same",
     "normalized_title": "nothing was the same",
     "primary_artist_id": "92b4cfdb6782e6fec393332f",
     "track_ids": [
@@ -7086,14 +8235,17 @@
       "926ca5d309a51aa63f8e87f3",
       "9d1dbac836b651013f50dbf1",
       "ca0ab8b56515f1cbbc25c9d1",
-      "cd462c9a5a00067e833b5e6b"
+      "cd462c9a5a00067e833b5e6b",
+      "e0989d95b77a9da07f78fab6"
     ],
     "source_titles": [
+      "Nothing Was The Same - Deluxe",
       "Nothing Was the Same (Deluxe)",
       "Nothing Was the Same - Deluxe",
       "Nothing Was the Same"
     ],
     "edition_labels": [
+      "Nothing Was The Same - Deluxe",
       "Nothing Was the Same (Deluxe)",
       "Nothing Was the Same - Deluxe"
     ],
@@ -7119,6 +8271,7 @@
       "a0cf33c6b8ce02b2995c2389",
       "ac0d7b17187094778a199d3e",
       "b1df572ac1b4d0405a7b0615",
+      "b3c51ddf6ecbea4dbf78be9e",
       "b42fd873802aeeb01ec5b83f",
       "b88de778f303f18041340c4c",
       "bb6d146754d7b0d915fe3e48",
@@ -7214,7 +8367,7 @@
   },
   {
     "id": "5dc09c67d33ea241502863bd",
-    "title": "HIStory - Past, Present and Future - Book I",
+    "title": "HIStory - PAST, PRESENT AND FUTURE - BOOK I",
     "normalized_title": "history past present and future book i",
     "primary_artist_id": "0f82792eefe3cbf090481849",
     "track_ids": [
@@ -7249,6 +8402,7 @@
       "fd27a6e480f0e84f1d6da0ff"
     ],
     "source_titles": [
+      "HIStory - PAST, PRESENT AND FUTURE - BOOK I",
       "HIStory - Past, Present and Future - Book I",
       "HIStory: Past, Present and Future, Book I"
     ],
@@ -7283,6 +8437,8 @@
       "2876216242332c0ae16a6b14",
       "7cee95bf5cd8cc9063703671",
       "83656eb270e7823078403cdc",
+      "a6508196cbc10f927388c7e4",
+      "cc3f44dd82a1752d283acef7",
       "fa2790899ff945548db6ac69"
     ],
     "source_titles": [
@@ -7306,6 +8462,22 @@
     ],
     "source_titles": [
       "MY FACE HURTS FROM SMILING"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "5e7b53e2b424d748106df654",
+    "title": "Forever Your Girl",
+    "normalized_title": "forever your girl",
+    "primary_artist_id": "eaffd105e0b74129eef29ff7",
+    "track_ids": [
+      "03b53cad8deb42e9170a5612",
+      "462e0d8c2928fceca434b1fd",
+      "cb849195d33692383d7fdbf8"
+    ],
+    "source_titles": [
+      "Forever Your Girl"
     ],
     "edition_labels": [],
     "canonicalization_rule": "bracketed_album_family"
@@ -7344,8 +8516,25 @@
     "canonicalization_rule": "bracketed_album_family"
   },
   {
+    "id": "5ef34c97388bcf51b253cb3a",
+    "title": "I Will Always Love You: The Best Of Whitney Houston",
+    "normalized_title": "i will always love you the best of whitney houston",
+    "primary_artist_id": "e1e14c6c1c6d4046817c1c10",
+    "track_ids": [
+      "2939e709bbcaae0bd9316e5f",
+      "ab62148faff226bff30e111b",
+      "c581b8b74e9312c66d7196ed"
+    ],
+    "source_titles": [
+      "I Will Always Love You: The Best Of Whitney Houston",
+      "I Will Always Love You: The Best of Whitney Houston"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
     "id": "5f82168cea7d9c6c42c5cf27",
-    "title": "The Writing's on the Wall",
+    "title": "The Writing's On The Wall",
     "normalized_title": "the writing s on the wall",
     "primary_artist_id": "e4d707f05fbda2e7adb5011a",
     "track_ids": [
@@ -7361,6 +8550,7 @@
       "fe635670eadb23de2af8e1f0"
     ],
     "source_titles": [
+      "The Writing's On The Wall",
       "The Writing's on the Wall"
     ],
     "edition_labels": [],
@@ -7428,21 +8618,26 @@
   },
   {
     "id": "60236fa6757afb806872eebe",
-    "title": "The E.N.D.",
+    "title": "THE E.N.D.",
     "normalized_title": "the e n d",
     "primary_artist_id": "12decdb4f6448629dd0625be",
     "track_ids": [
       "5ff543f6fb3083f73a083c8f",
       "bff550b241038575382b5447",
+      "f37f49b8d9dcdddae91114fe",
       "f7334f5db35bf8209182744d"
     ],
     "source_titles": [
+      "THE E.N.D. (THE ENERGY NEVER DIES)",
+      "THE E.N.D. (THE ENERGY NEVER DIES) - Deluxe Version",
       "The E.N.D. (The Energy Never Dies) [Deluxe]",
       "The E.N.D. (The Energy Never Dies) [Deluxe Version]",
       "THE E.N.D. (THE ENERGY NEVER DIES) [International Version]",
       "The E.N.D. (The Energy Never Dies)"
     ],
     "edition_labels": [
+      "THE E.N.D. (THE ENERGY NEVER DIES)",
+      "THE E.N.D. (THE ENERGY NEVER DIES) - Deluxe Version",
       "The E.N.D. (The Energy Never Dies) [Deluxe]",
       "The E.N.D. (The Energy Never Dies) [Deluxe Version]",
       "THE E.N.D. (THE ENERGY NEVER DIES) [International Version]",
@@ -7499,8 +8694,56 @@
     "canonicalization_rule": "bracketed_album_family"
   },
   {
+    "id": "60555ab7cda556cb99909b80",
+    "title": "Double Up",
+    "normalized_title": "double up",
+    "primary_artist_id": "ccb26883c35e2a6e0bb7ae38",
+    "track_ids": [
+      "c207c37062ed9820f243c620",
+      "ccba88389f79a71b6383fa29",
+      "ee14e4b8588a27dc086c6157"
+    ],
+    "source_titles": [
+      "Double Up"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "6081c327ed7beaa77dbd4b0e",
+    "title": "R.U.L.E.",
+    "normalized_title": "r u l e",
+    "primary_artist_id": "a7ce36bfad6681a236842511",
+    "track_ids": [
+      "69c049dd887b621010217e39",
+      "b4e4a131abc33aa730fd96e7",
+      "d2b445ea4622885d5d3d6e0b"
+    ],
+    "source_titles": [
+      "R.U.L.E."
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "60e80962afbe236b94cd8cc0",
+    "title": "Best Of",
+    "normalized_title": "best of",
+    "primary_artist_id": "3364f00642504bcc6160b025",
+    "track_ids": [
+      "2855326c820d27d0dc77b002",
+      "be584e7b203de0c65c013a0c",
+      "edc4bb481e09d53d2133d904"
+    ],
+    "source_titles": [
+      "Best Of"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
     "id": "60f6c9257aae389e58a891f1",
-    "title": "The Best Of Tevin Campbell",
+    "title": "The Best of Tevin Campbell",
     "normalized_title": "the best of tevin campbell",
     "primary_artist_id": "ef35ff305b6e3f3884a80d81",
     "track_ids": [
@@ -7520,6 +8763,7 @@
       "fc1620adcb02b7bd8d930601"
     ],
     "source_titles": [
+      "The Best of Tevin Campbell",
       "The Best Of Tevin Campbell"
     ],
     "edition_labels": [],
@@ -7591,6 +8835,22 @@
     "canonicalization_rule": "bracketed_album_family"
   },
   {
+    "id": "61587b1193b2041cab9a4b7c",
+    "title": "Joyride",
+    "normalized_title": "joyride",
+    "primary_artist_id": "10100cdc05ed5af685e2b792",
+    "track_ids": [
+      "37788e27bfe220d31206725a",
+      "70846328757dee88e8f22c17",
+      "cf74a08d62c15b5c83a26f39"
+    ],
+    "source_titles": [
+      "Joyride"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
     "id": "6161937bfcde1c5f19abc733",
     "title": "MAYHEM",
     "normalized_title": "mayhem",
@@ -7624,6 +8884,7 @@
     "track_ids": [
       "6a2843b3e18006868691d5fc",
       "6ee406e832597433862957d2",
+      "8b115ebf6016823f3309f6a6",
       "b294c9116f1569289c85722c",
       "e5e33ee12f4eed04c3312fe2",
       "e686fd41c945bdfb349df2fb",
@@ -7641,10 +8902,13 @@
     "normalized_title": "maxwell s urban hang suite",
     "primary_artist_id": "d7985c836a35a37fcad71dce",
     "track_ids": [
+      "0940533009e2f1dda2567c07",
       "26db9e1cf777ef3ba41a9eef",
+      "2ebc59dfee5f3aaab19ee603",
       "70b5e7e1547c5c5d69ae6681",
       "7162a6f7c152606474bc01b1",
       "8186f2420bb0796bc239dc31",
+      "826400a83e64eb1b59b0ed43",
       "fdb5cc69313ad411a4f29fe0"
     ],
     "source_titles": [
@@ -7697,7 +8961,7 @@
   },
   {
     "id": "62f1483b1cc25df497c9cf76",
-    "title": "Beauty Behind the Madness",
+    "title": "Beauty Behind The Madness",
     "normalized_title": "beauty behind the madness",
     "primary_artist_id": "f2ecd660a31b873f0547540a",
     "track_ids": [
@@ -7717,6 +8981,7 @@
       "fe3ab4f95aa4004a4ee45e32"
     ],
     "source_titles": [
+      "Beauty Behind The Madness",
       "Beauty Behind the Madness"
     ],
     "edition_labels": [],
@@ -7778,8 +9043,8 @@
       "e59b8c264dcb022c14d4667b"
     ],
     "source_titles": [
-      "The Highlights (Deluxe)",
-      "The Highlights"
+      "The Highlights",
+      "The Highlights (Deluxe)"
     ],
     "edition_labels": [
       "The Highlights (Deluxe)"
@@ -7804,10 +9069,12 @@
       "e4b2f962a7f285f32f6b5e37"
     ],
     "source_titles": [
+      "Kiss Land - Deluxe",
       "Kiss Land (Deluxe)",
       "Kiss Land"
     ],
     "edition_labels": [
+      "Kiss Land - Deluxe",
       "Kiss Land (Deluxe)"
     ],
     "canonicalization_rule": "bracketed_album_family"
@@ -7821,6 +9088,7 @@
       "127cda25c75cf69c53be4f91",
       "20822f497c06c05321dde7a0",
       "3d8560588645647a57347fc1",
+      "3e17e0140a20a298fd46bef6",
       "48e5726fed6927843b9d590d",
       "4abad6d38fbbefe2b0560714",
       "65d5973addcc226ad0dda6ae",
@@ -7832,6 +9100,25 @@
     ],
     "source_titles": [
       "Confessions on a Dance Floor"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "648bbabd081335914f3afe4a",
+    "title": "Candy Rain",
+    "normalized_title": "candy rain",
+    "primary_artist_id": "2447df18f4948a1fab00ac59",
+    "track_ids": [
+      "4bb58613396e7fad5266d426",
+      "55306d2ed2d9d3fb824231ca",
+      "615e2452bdf8bcf06c55620a",
+      "7fe6ddea6675fcb33fd4f876",
+      "cae50f3ab3e837b8bc3dd661",
+      "d00de1f76513fa596516a029"
+    ],
+    "source_titles": [
+      "Candy Rain"
     ],
     "edition_labels": [],
     "canonicalization_rule": "bracketed_album_family"
@@ -7886,20 +9173,20 @@
       "fc6d065d9caa7ef9417bd41f"
     ],
     "source_titles": [
-      "Songs In A Minor (Deluxe Edition)",
       "Songs In A Minor (Expanded Edition)",
+      "Songs In A Minor (Deluxe Edition)",
       "Songs In A Minor (20th Anniversary Edition)"
     ],
     "edition_labels": [
-      "Songs In A Minor (Deluxe Edition)",
       "Songs In A Minor (Expanded Edition)",
+      "Songs In A Minor (Deluxe Edition)",
       "Songs In A Minor (20th Anniversary Edition)"
     ],
     "canonicalization_rule": "bracketed_album_family"
   },
   {
     "id": "65d4f30f344e785782994944",
-    "title": "The Diary of Alicia Keys",
+    "title": "The Diary Of Alicia Keys",
     "normalized_title": "the diary of alicia keys",
     "primary_artist_id": "5036be87b2566e368e97013a",
     "track_ids": [
@@ -7910,6 +9197,7 @@
       "fd8da9526538dd1b79f9e990"
     ],
     "source_titles": [
+      "The Diary Of Alicia Keys",
       "The Diary of Alicia Keys"
     ],
     "edition_labels": [],
@@ -8017,24 +9305,45 @@
     "normalized_title": "age ain t nothing but a number",
     "primary_artist_id": "dfbaefff5f2d1d5168d4148d",
     "track_ids": [
+      "1d2daf4cd7485cfd5c8534ac",
       "299e9ff08fc9761b5adcc19d",
+      "4555f5a3753813bf31264e4c",
       "4954ce185de11068334f34ca",
+      "8219303e78f7481290c21194",
       "8686f60a522085ada0017fdc",
       "9a38b1b97bd2faf593337652",
       "a9b64f0c1e3c63f11bf30d49",
       "aa2ff8a0dc3680d47562b256",
+      "bb8c18ea60151a559e5ac53d",
       "bce6ee8d581fd3d408f2b154",
       "c7dd929bf2c5d7361a299276",
       "cfbd0bb5bb92993c2f3407e6",
       "fccb22566c5740a5f80368e9"
     ],
     "source_titles": [
+      "Age Ain't Nothing But A Number",
       "Age Ain't Nothing But A Number (Deluxe)",
       "Age Ain't Nothing but a Number"
     ],
     "edition_labels": [
       "Age Ain't Nothing But A Number (Deluxe)"
     ],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "688c772fbfb52e87d7c42bdd",
+    "title": "The Best Of Stephanie Mills",
+    "normalized_title": "the best of stephanie mills",
+    "primary_artist_id": "3b680d31f65f0dce7f65ed21",
+    "track_ids": [
+      "3eaf1c60d5f6934fbe4af7bb",
+      "b8b1a1189dea5dd65200aa50",
+      "c92731bbb46c7d32427cf289"
+    ],
+    "source_titles": [
+      "The Best Of Stephanie Mills"
+    ],
+    "edition_labels": [],
     "canonicalization_rule": "bracketed_album_family"
   },
   {
@@ -8047,8 +9356,11 @@
       "3771ec2d9e4b9a5f61f3ff35",
       "6c529aa08bcdc05b14e4449c",
       "6dd883df7f5f73b934221bb3",
+      "6e2b6c62223edb89d4de3d5f",
+      "8499e44228063634df046d6c",
       "afa99a54ebdb9925f17f7c46",
-      "bc738b84546d2da1d5cffb48"
+      "bc738b84546d2da1d5cffb48",
+      "f7e3cf9471fc7043fa2cb63d"
     ],
     "source_titles": [
       "Sweetener"
@@ -8058,7 +9370,7 @@
   },
   {
     "id": "6908c3414524f525290f57b9",
-    "title": "The Best of Me",
+    "title": "The Best Of Me",
     "normalized_title": "the best of me",
     "primary_artist_id": "5bda8d121d92bd0103be362e",
     "track_ids": [
@@ -8076,6 +9388,7 @@
       "ff87ff54c5597888ade86f36"
     ],
     "source_titles": [
+      "The Best Of Me",
       "The Best of Me"
     ],
     "edition_labels": [],
@@ -8083,16 +9396,18 @@
   },
   {
     "id": "69b10fe66e588cac21157497",
-    "title": "Ready Is Always Too Late",
+    "title": "Ready is Always Too Late",
     "normalized_title": "ready is always too late",
     "primary_artist_id": "350e0567c11305a815c57022",
     "track_ids": [
+      "04d1fe260b8c786465c78333",
       "0faa025a42e891e29d8882c0",
       "43ff857ced6ffc1d94a1c1ac",
       "530477669d4c18f5e4c2cbce",
       "e139ea7ca092275124e90596"
     ],
     "source_titles": [
+      "Ready is Always Too Late",
       "Ready Is Always Too Late"
     ],
     "edition_labels": [],
@@ -8203,6 +9518,42 @@
     "canonicalization_rule": "bracketed_album_family"
   },
   {
+    "id": "6b49fbf87aba5ca24007b20e",
+    "title": "Verd",
+    "normalized_title": "verd",
+    "primary_artist_id": "d8fb086d8c434a6d24d51108",
+    "track_ids": [
+      "03d6a85e718af106b39135c8",
+      "085a0a27c4decf515a740ad5",
+      "d2f337dcd643c84520248403"
+    ],
+    "source_titles": [
+      "Verd"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "6b677dddccf6c18a638b50aa",
+    "title": "Speak Now",
+    "normalized_title": "speak now",
+    "primary_artist_id": "da87aaeffa775bcf3a66b3f2",
+    "track_ids": [
+      "165a4e032ec0727bf7747a67",
+      "260ad57a213c8bc9cb50f4e9",
+      "636b9eddaad64e16b53540da",
+      "8771ea3c1403d53a4fa42d57",
+      "8aed1dfe06cb6bc56eb99e0d",
+      "afcc6874d4260b0651c1dfb6",
+      "b569917ca80946cef776763a"
+    ],
+    "source_titles": [
+      "Speak Now"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
     "id": "6bdfe54cdc0b384eb7ef536c",
     "title": "Aquarius Today",
     "normalized_title": "aquarius today",
@@ -8265,6 +9616,7 @@
       "31223cd861037a2ae82b4ac8",
       "9736203fb281816f340b68d7",
       "9cdadd31bae7ffa2504e6411",
+      "9ddf5645947a78255ccdcff1",
       "b2073d0de3212ce2198d2517",
       "d2ab27c935205a72b9113dcd"
     ],
@@ -8292,6 +9644,7 @@
       "554d316864fa104b1fc4c87a",
       "5d14b5ac41ffe85a7cc23fb9",
       "6a8650910449619297b9c8ce",
+      "6ec1d1dc9183a590738482a4",
       "7ad78fafa3c20171db51f046",
       "7be50d0421247fb4240129bd",
       "9980a283141a97e9006be12b",
@@ -8299,6 +9652,22 @@
     ],
     "source_titles": [
       "Rainbow"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "6d8f165a9d7a36d82fdae347",
+    "title": "The Future",
+    "normalized_title": "the future",
+    "primary_artist_id": "131b1c3575eb92b1bdefdf65",
+    "track_ids": [
+      "35bf50289e1ef0a6962a3216",
+      "a87a7c5479a554ef82293bf0",
+      "fc033fcef351a89b1dbc2308"
+    ],
+    "source_titles": [
+      "The Future"
     ],
     "edition_labels": [],
     "canonicalization_rule": "bracketed_album_family"
@@ -8386,7 +9755,8 @@
     "track_ids": [
       "11d0a733b7aaf820f7e91cba",
       "197ee07f137ac3c867b24519",
-      "4035cb5f548d0869e09ed021"
+      "4035cb5f548d0869e09ed021",
+      "beb2bbe17812c5a910d03948"
     ],
     "source_titles": [
       "Dark Lane Demo Tapes"
@@ -8406,7 +9776,8 @@
       "819d42e3a62f4403ea820431",
       "9bc7e0484d0e6b850ab87320",
       "a19a5ae8141ba89aa5712ab5",
-      "d3ae9ab63bbaf12e62429cd7"
+      "d3ae9ab63bbaf12e62429cd7",
+      "d4a9cac0bc0df00f1132c0dc"
     ],
     "source_titles": [
       "Rapture"
@@ -8475,6 +9846,22 @@
     "canonicalization_rule": "bracketed_album_family"
   },
   {
+    "id": "6fd19a77e5ce781172e5c74d",
+    "title": "Please Excuse Me for Being Antisocial",
+    "normalized_title": "please excuse me for being antisocial",
+    "primary_artist_id": "f1e25c82250cb6cae83ee20a",
+    "track_ids": [
+      "252a247b59856ea4cf65fbe9",
+      "8aa452c2e789e8158c4afb9a",
+      "c4621a0dfc0d9ad5a6f13d1a"
+    ],
+    "source_titles": [
+      "Please Excuse Me for Being Antisocial"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
     "id": "6fec8b641dba922c5b574bd2",
     "title": "reputation",
     "normalized_title": "reputation",
@@ -8483,7 +9870,11 @@
       "3b9f80314a472637ba2f6a69",
       "593649e86dc59ce0d651a323",
       "84509d9c20c1de2cd7551cc4",
-      "ae473be39f16061fbd5c220c"
+      "93d48ed88a31c00b945219a1",
+      "a8f47ddeaa70e3aa35c54331",
+      "ae473be39f16061fbd5c220c",
+      "d8893e720d405cbd93770d67",
+      "f356ef0832e821924b7d11b5"
     ],
     "source_titles": [
       "reputation"
@@ -8527,6 +9918,28 @@
     "canonicalization_rule": "bracketed_album_family"
   },
   {
+    "id": "710f300a28ba949b3f49c3f6",
+    "title": "My Life II...The Journey Continues",
+    "normalized_title": "my life ii the journey continues",
+    "primary_artist_id": "4e2f259cc216856d65e57210",
+    "track_ids": [
+      "43daddaf1f18c0ca10b69f95",
+      "940696d8680c79875cac6743",
+      "a029806dac9e77fa2f131f22"
+    ],
+    "source_titles": [
+      "My Life II...The Journey Continues (Act 1)",
+      "My Life II...The Journey Continues (Act 1) (Deluxe)",
+      "My Life II...The Journey Continues (Act 1) [Deluxe]"
+    ],
+    "edition_labels": [
+      "My Life II...The Journey Continues (Act 1)",
+      "My Life II...The Journey Continues (Act 1) (Deluxe)",
+      "My Life II...The Journey Continues (Act 1) [Deluxe]"
+    ],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
     "id": "72847c5adeb7e89a77922342",
     "title": "Confessions",
     "normalized_title": "confessions",
@@ -8534,6 +9947,7 @@
     "track_ids": [
       "082eaa6e627c5ffea89e2d3f",
       "1fe48423c220bf664fcc99d8",
+      "233b6c1b051ccf681394d839",
       "29671f62a1f86a52e64b18ea",
       "50118cc43dc09d321593ea4f",
       "501783eaf20f11d2aba1d224",
@@ -8577,6 +9991,22 @@
     "canonicalization_rule": "bracketed_album_family"
   },
   {
+    "id": "72fef207a341b100df2483ff",
+    "title": "Cut Out",
+    "normalized_title": "cut out",
+    "primary_artist_id": "81c959bba2c9850b0f9d3edf",
+    "track_ids": [
+      "0cac371fd2197586103242c6",
+      "a8de583ed122e512a929f967",
+      "eb0d8fcff6098ceb15677b17"
+    ],
+    "source_titles": [
+      "Cut Out"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
     "id": "730b173c95f9a74d50baccc6",
     "title": "My Beautiful Dark Twisted Fantasy",
     "normalized_title": "my beautiful dark twisted fantasy",
@@ -8599,15 +10029,17 @@
     "primary_artist_id": "61d4861e9764f699ba10fdbe",
     "track_ids": [
       "0f5c002f84e310157fcfc711",
+      "56a2195ea1b757ebcd144753",
       "6f23356c4ab589988150043f",
       "946803b6f56f0c9ce20db547",
+      "d4df9408fb826f061ac45acb",
       "e243ef085c2656299ab2b176",
       "f881bfada537d2b0cb1f9ac3",
       "f8e6611331c40065fcef6dac"
     ],
     "source_titles": [
-      "Exclusive (Expanded Edition)",
-      "Exclusive"
+      "Exclusive",
+      "Exclusive (Expanded Edition)"
     ],
     "edition_labels": [
       "Exclusive (Expanded Edition)"
@@ -8623,11 +10055,13 @@
       "02670b98251adee8a90b6271",
       "39f79b43f064f8c0e1485887",
       "4239cd010f00652a5e6fe665",
+      "43891f6f433582ed73f38b7c",
       "5acb3c01d45c3e86ebc8493d",
       "7329e962fefb4655687665b4",
       "bb827d472871876d3d0dd40c",
       "c37b075b2b301eb1d5ea6b8c",
       "e57affe6d4410bb6d29a950f",
+      "e8fec055f1366e69b3607647",
       "ecedee47c579612139503cfc",
       "f583a8af0647f55d8b6903e9",
       "fea63bcff3379a38ecebe597",
@@ -8694,6 +10128,22 @@
     "canonicalization_rule": "bracketed_album_family"
   },
   {
+    "id": "74c1a99e9f1e9695a4e8b9e0",
+    "title": "The Documentary",
+    "normalized_title": "the documentary",
+    "primary_artist_id": "e05a3d18fa6a89643f057622",
+    "track_ids": [
+      "02a7224b92ef11ca19596a8c",
+      "8ad4adc3b7496c0274ce2fcd",
+      "ee0e4e3617771fcb9ba10640"
+    ],
+    "source_titles": [
+      "The Documentary"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
     "id": "74fb714e2f990f62858b88d7",
     "title": "Precious",
     "normalized_title": "precious",
@@ -8749,12 +10199,32 @@
     "normalized_title": "piano hub",
     "primary_artist_id": "2c30c975ab864593a18cbe65",
     "track_ids": [
+      "4472dde9af4fc17d1b90f06e",
       "44c9f7152b2060a32387583d",
       "591e6e26a37ebc0e4232c2b5",
-      "7d36bbe37114e8eeaa0d05b1"
+      "6eb696e70fd270898fd98be4",
+      "7d36bbe37114e8eeaa0d05b1",
+      "f493fec3ec01472103e7417e"
     ],
     "source_titles": [
       "Piano Hub"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "7573289c338e1d735a5a9517",
+    "title": "Off The Hook",
+    "normalized_title": "off the hook",
+    "primary_artist_id": "8e131e0d55b46c5c9da4eec5",
+    "track_ids": [
+      "288207c5a5e96faaafde3bb1",
+      "41f453467de8b105087c3a23",
+      "b6262fdfb7087d3eedc2ebc4",
+      "c01f377c32041c1a196a7fae"
+    ],
+    "source_titles": [
+      "Off The Hook"
     ],
     "edition_labels": [],
     "canonicalization_rule": "bracketed_album_family"
@@ -8810,6 +10280,7 @@
       "3674a5da1c11e2de638836f3"
     ],
     "source_titles": [
+      "x",
       "x (Deluxe Edition)"
     ],
     "edition_labels": [
@@ -8846,6 +10317,7 @@
       "4fe6e048a0f4765715c6daad",
       "5c88e26d7539a76b55594d0f",
       "6fc9cd02f2586860892132f1",
+      "8014f8b6bfcc6061124ac2dc",
       "939abee43c1ebed51c72fa07",
       "a984001a297f2c471ecf819e",
       "d818d793696085466b804a2d",
@@ -8868,6 +10340,7 @@
     "track_ids": [
       "154c552029d164b19cc00498",
       "1660dff1d710fc6cc6741f40",
+      "6972c783db52a74cd2764f75",
       "968d844587d87255bfadc194",
       "f68be32d19d8922474af74d1"
     ],
@@ -9038,6 +10511,7 @@
     "track_ids": [
       "339e42a6ad64d23d7202db3c",
       "56edc699ad5aa5b63782cb67",
+      "5975e94c5bebc3da0f39fc67",
       "651a1815e7692949bfc3e884",
       "a39906bf73c9fd61c9ad66e0",
       "c617ba3d0613819bccfc4c91"
@@ -9057,10 +10531,12 @@
       "0b94c92bb9a752faff1cb256",
       "13a69456e9cb65816b8d4403",
       "17aacf2ad9e9f478ee1e5eae",
+      "183003e2089858517149951a",
       "25e2d569e38f78f96f1ea2ff",
       "3d2aafec8a109d3ca2a47465",
       "60ca49ccd7a7503892abe635",
       "6b92cacef649917fa3f094b5",
+      "80903c468f05629399be46bb",
       "899cffe1ab876df6a93b95a6",
       "aa31d8ccad061111ae9bba5d",
       "b36c9c9c65dad4b7077bf7cf",
@@ -9085,8 +10561,10 @@
     "normalized_title": "tina snow",
     "primary_artist_id": "bbcbb8a477c59541c709e676",
     "track_ids": [
+      "1558a8270c605194ab77f17c",
       "22ed0af1df733331a3691f84",
       "40f2f173c8eca7b3274d6aa7",
+      "7e08b0cd488a4876f3bf4d23",
       "e6b5b390678576eb210c6931"
     ],
     "source_titles": [
@@ -9121,6 +10599,25 @@
       "City Cinderella"
     ],
     "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "79aaac4a0eab5fae8a9b48b4",
+    "title": "Nothing but the Beat",
+    "normalized_title": "nothing but the beat",
+    "primary_artist_id": "2c6ca32aadc8f78693cc3788",
+    "track_ids": [
+      "52228463f73b69ce1435edeb",
+      "58c71f514e62f3bb0a38db12",
+      "c67d2fd64e0f61a54db7674b"
+    ],
+    "source_titles": [
+      "Nothing but the Beat",
+      "Nothing But The Beat (Ultimate Edition)"
+    ],
+    "edition_labels": [
+      "Nothing But The Beat (Ultimate Edition)"
+    ],
     "canonicalization_rule": "bracketed_album_family"
   },
   {
@@ -9223,7 +10720,7 @@
   },
   {
     "id": "7b12115b538a69d3e7391be6",
-    "title": "BTNHResurrection",
+    "title": "BTNHRESURRECTION",
     "normalized_title": "btnhresurrection",
     "primary_artist_id": "dcb04ce2d9e4ee439fe0b863",
     "track_ids": [
@@ -9233,6 +10730,7 @@
       "bb55cb950ff0fefb1ec5dc44"
     ],
     "source_titles": [
+      "BTNHRESURRECTION",
       "BTNHResurrection"
     ],
     "edition_labels": [],
@@ -9261,22 +10759,45 @@
     "canonicalization_rule": "bracketed_album_family"
   },
   {
+    "id": "7b7617d2e41f9eb5f7db0b7c",
+    "title": "Live",
+    "normalized_title": "live",
+    "primary_artist_id": "3e8c0e8b7cbfcbd2e8b8de79",
+    "track_ids": [
+      "37ba142809e39c3e17435b1b",
+      "8191411a963c2e663275fd45",
+      "da22405d97a558aa419b7ade"
+    ],
+    "source_titles": [
+      "Live"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
     "id": "7b970cda88f76b541c0f05a3",
     "title": "Certified Lover Boy",
     "normalized_title": "certified lover boy",
     "primary_artist_id": "92b4cfdb6782e6fec393332f",
     "track_ids": [
+      "19c53f4853b381f71a61b7d6",
       "240485bc920616095d633062",
       "26c05387a89d995fae2ab393",
       "2db0f03d0857de8ba602219f",
+      "383ae7b852f7a9c19936f159",
       "47f906caaa92727927af9077",
+      "482ef30de80ff6acb3b945e6",
+      "4f9cf8dad66f6b678391dd27",
       "5f909039405be2c1828d9efa",
       "a4035a034bd3ef260748e10d",
       "a99f1c25323a5e10a93f0882",
+      "ab94c39ad424e6678fcf2bba",
       "b0dc2879bbab046a38d7a563",
       "b790bd2db9d05e10384d935c",
       "b819b9009637d65c2d6ef145",
       "bad591faf4abbf44f828e868",
+      "bd908b13a0c7681642f583bb",
+      "faf4d85087a0ccb33c24acf5",
       "ff7c636c3aa93d81c81c4bcb"
     ],
     "source_titles": [
@@ -9337,6 +10858,26 @@
       "King of R&B"
     ],
     "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "7bf13206c5ce15f6b4828a3c",
+    "title": "Let's Hear It for the Boy",
+    "normalized_title": "let s hear it for the boy",
+    "primary_artist_id": "c306da322690e8fb2561f6d1",
+    "track_ids": [
+      "94701ba3163253bbaf6e046b",
+      "956e745ee5b25cb82b2ebc7e",
+      "bf933d1219dbb7131206062a"
+    ],
+    "source_titles": [
+      "Let's Hear It for the Boy (Expanded Edition)",
+      "Let's Hear It For The Boy (Expanded Edition)"
+    ],
+    "edition_labels": [
+      "Let's Hear It for the Boy (Expanded Edition)",
+      "Let's Hear It For The Boy (Expanded Edition)"
+    ],
     "canonicalization_rule": "bracketed_album_family"
   },
   {
@@ -9445,7 +10986,7 @@
   },
   {
     "id": "7e786965fd306c6eb52e2ad3",
-    "title": "Fabrics of The Heart",
+    "title": "Fabrics of the Heart",
     "normalized_title": "fabrics of the heart",
     "primary_artist_id": "ba4e218797df4f08244287ce",
     "track_ids": [
@@ -9454,10 +10995,28 @@
       "67dc54eed65937190bb4e81f",
       "72ac5b861d422683b6d55be4",
       "80e2abf58eb61d6ce67ce407",
+      "b0829f7ddff11218f71aea3e",
       "df5ac5f800f9f4da86a0495c"
     ],
     "source_titles": [
+      "Fabrics of the Heart",
       "Fabrics of The Heart"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "7e7d320291bf205cf38ef6f1",
+    "title": "The Lion King: The Gift",
+    "normalized_title": "the lion king the gift",
+    "primary_artist_id": "1df033c19e13fa6b217294ec",
+    "track_ids": [
+      "05ebf32e4bef64210d20145d",
+      "1b8603c7780e00a34249396d",
+      "d4501b8ad13db1ea8be8556e"
+    ],
+    "source_titles": [
+      "The Lion King: The Gift"
     ],
     "edition_labels": [],
     "canonicalization_rule": "bracketed_album_family"
@@ -9469,6 +11028,7 @@
     "primary_artist_id": "55dff6000cac58d014a134c8",
     "track_ids": [
       "1f7f07e17f721280c370729f",
+      "2293c4c973eab2c79af5a43b",
       "4988b7c8088bcfb92bfea127",
       "5f90f2e2e43d842ed0d7aff0",
       "772ef99ede50c51885a33f78",
@@ -9480,6 +11040,23 @@
     ],
     "source_titles": [
       "Greatest Hits"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "7f0f0a32a7b97c91397e62fa",
+    "title": "Heart Of Stone",
+    "normalized_title": "heart of stone",
+    "primary_artist_id": "a82118674be0081520c476e1",
+    "track_ids": [
+      "83c913c330bd3d48ade44e17",
+      "a8679b92bcf2c83a3edf42ae",
+      "fc9d925a9e67fa78435824ba"
+    ],
+    "source_titles": [
+      "Heart Of Stone",
+      "Heart of Stone"
     ],
     "edition_labels": [],
     "canonicalization_rule": "bracketed_album_family"
@@ -9577,8 +11154,8 @@
       "c438768807ba175c93b3abb0"
     ],
     "source_titles": [
-      "The Score (Expanded Edition)",
-      "The Score"
+      "The Score",
+      "The Score (Expanded Edition)"
     ],
     "edition_labels": [
       "The Score (Expanded Edition)"
@@ -9629,6 +11206,26 @@
     "canonicalization_rule": "bracketed_album_family"
   },
   {
+    "id": "817c1b4f32986cad941078eb",
+    "title": "Mind Of Mine",
+    "normalized_title": "mind of mine",
+    "primary_artist_id": "18a7c11e235562d61a240a0b",
+    "track_ids": [
+      "ae6d5598bff7e4e9a10659e6",
+      "dccc3d66e786e201a21d531a",
+      "fcec97ad4d35e066e57587b2"
+    ],
+    "source_titles": [
+      "Mind Of Mine (Deluxe Edition)",
+      "Mind of Mine (Deluxe Edition)"
+    ],
+    "edition_labels": [
+      "Mind Of Mine (Deluxe Edition)",
+      "Mind of Mine (Deluxe Edition)"
+    ],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
     "id": "817d8dd8133f1c376fa12121",
     "title": "Scenic Drive",
     "normalized_title": "scenic drive",
@@ -9649,6 +11246,28 @@
     ],
     "edition_labels": [
       "Scenic Drive (The Tape)"
+    ],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "81c49b82f9dba1167637e3b3",
+    "title": "Madame X",
+    "normalized_title": "madame x",
+    "primary_artist_id": "f6e0a45440a790e7ff61ad04",
+    "track_ids": [
+      "29443252fa156ce90d8d251c",
+      "6831e732cecda9bc9ee90de9",
+      "a750124f8b81ee6457be1261",
+      "b0ff358a0d018f481b5e289b",
+      "d8f35d197d30e96be4dfd903",
+      "fcc87960c11579d22dcae8f4"
+    ],
+    "source_titles": [
+      "Madame X",
+      "Madame X (Deluxe)"
+    ],
+    "edition_labels": [
+      "Madame X (Deluxe)"
     ],
     "canonicalization_rule": "bracketed_album_family"
   },
@@ -9858,17 +11477,24 @@
     "normalized_title": "the lion king the gift",
     "primary_artist_id": "d4b4d6c3df118803e75af84b",
     "track_ids": [
+      "249eebd27b70138c9ba1892b",
+      "36695b87ac7822821e681c64",
       "52970d635ad70d0e4d025739",
       "800948ada3cf1aa48650ef6b",
+      "ac04bf55f85defece5023beb",
       "b50dcff0033306bd67f953a3",
+      "be53bf6b733db3d07a806398",
       "c1604189b6bb2a7738976fbe",
-      "e9b00043b63c8df59d4131d4"
+      "e9b00043b63c8df59d4131d4",
+      "edd308fcf979175f2f3f7ee0"
     ],
     "source_titles": [
-      "The Lion King: The Gift (Deluxe Edition)",
-      "The Lion King: The Gift"
+      "The Lion King: The Gift [Deluxe Edition]",
+      "The Lion King: The Gift",
+      "The Lion King: The Gift (Deluxe Edition)"
     ],
     "edition_labels": [
+      "The Lion King: The Gift [Deluxe Edition]",
       "The Lion King: The Gift (Deluxe Edition)"
     ],
     "canonicalization_rule": "bracketed_album_family"
@@ -9959,7 +11585,9 @@
       "97a9ea81c0b018ccc91811a8",
       "a6671be20ad455e0e3f38389",
       "b5f0e739e7743ce725cb184b",
+      "c16bf36a4eda047a9b1dfa4a",
       "c1cdf039ea1b9611ee4b1d33",
+      "e67a09004dca4a8904b1144b",
       "f2cfce8a2f8e7b97776e3af2"
     ],
     "source_titles": [
@@ -10022,6 +11650,22 @@
     ],
     "source_titles": [
       "SWAG"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "861d6868f2a6e9af0cc4622a",
+    "title": "Good Life - The Best Of Inner City",
+    "normalized_title": "good life the best of inner city",
+    "primary_artist_id": "4e3c333efaabcf187a3a47b3",
+    "track_ids": [
+      "30b9b22623696d30a284aab5",
+      "87047ad273f36ec4964be5df",
+      "cde8144b6dea784f66d136fb"
+    ],
+    "source_titles": [
+      "Good Life - The Best Of Inner City"
     ],
     "edition_labels": [],
     "canonicalization_rule": "bracketed_album_family"
@@ -10098,13 +11742,15 @@
       "3fc78f27974915d415a9b8b0",
       "41aabb354e15ba23ba125bb4",
       "83eefb3f75e64351605d603d",
+      "8bc5839abdee43b9256fe543",
+      "b6a0964f35518ebc0a4c0027",
       "c501379003f41ed9c4217dc7",
       "f3e57d6acdcc9926b3c15cd8"
     ],
     "source_titles": [
+      "1989",
       "1989 (Deluxe)",
-      "1989 (Deluxe Edition)",
-      "1989"
+      "1989 (Deluxe Edition)"
     ],
     "edition_labels": [
       "1989 (Deluxe)",
@@ -10288,7 +11934,7 @@
   },
   {
     "id": "8952efe4ce4fd305fc92f2a9",
-    "title": "janet.",
+    "title": "Janet",
     "normalized_title": "janet",
     "primary_artist_id": "625e64bb0ef497b3435a7ebd",
     "track_ids": [
@@ -10301,6 +11947,7 @@
       "4b859c3b10314d3d243acdd4",
       "5c5f517afbe2645f8deda568",
       "612a1f2a254b5ad99eeb4c39",
+      "69f0223b911fc7c76652abf2",
       "778762a2b265852bf06b8384",
       "79ea42bed11d30a5237feb3b",
       "7a5c6c8d8222ce1190727bd1",
@@ -10323,8 +11970,8 @@
       "fd5f629e380878488261d26e"
     ],
     "source_titles": [
-      "janet.",
       "Janet",
+      "janet.",
       "Janet. (Deluxe Edition)"
     ],
     "edition_labels": [
@@ -10403,8 +12050,8 @@
       "e762de08728411bb8d28847b"
     ],
     "source_titles": [
-      "A N N I V E R S A R Y",
-      "A N N I V E R S A R Y (Deluxe)"
+      "A N N I V E R S A R Y (Deluxe)",
+      "A N N I V E R S A R Y"
     ],
     "edition_labels": [
       "A N N I V E R S A R Y (Deluxe)"
@@ -10444,6 +12091,22 @@
     ],
     "source_titles": [
       "Queen Radio: Volume 1"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "8a8851b18a8970977f5d84b6",
+    "title": "For The Streets",
+    "normalized_title": "for the streets",
+    "primary_artist_id": "7c617942ac86723fa9952edf",
+    "track_ids": [
+      "2d0caaf27a1d2b2e591490d7",
+      "4dec6bc0d6579d9488023fd0",
+      "a5fdd04476a6477d93be3071"
+    ],
+    "source_titles": [
+      "For The Streets"
     ],
     "edition_labels": [],
     "canonicalization_rule": "bracketed_album_family"
@@ -10663,12 +12326,15 @@
       "06070542d4524cf6de1b879f",
       "0d5abee9b2c33155f033bb6a",
       "70430c422ad09710450f99bd",
+      "832add2fd9fe24893eb8f4bf",
       "a6d0b7fc14dff9574d650c3a",
-      "e29b859511be7f615bcf4c5d"
+      "c968d4add0d02fe4a2e37a6f",
+      "e29b859511be7f615bcf4c5d",
+      "e524e3edc2ef917ab2c02670"
     ],
     "source_titles": [
-      "Don't Be Cruel (Expanded Edition)",
-      "Don't Be Cruel"
+      "Don't Be Cruel",
+      "Don't Be Cruel (Expanded Edition)"
     ],
     "edition_labels": [
       "Don't Be Cruel (Expanded Edition)"
@@ -10695,16 +12361,51 @@
     "canonicalization_rule": "bracketed_album_family"
   },
   {
+    "id": "8ef81dfb92be21ec79289034",
+    "title": "Rated Next",
+    "normalized_title": "rated next",
+    "primary_artist_id": "1c863ce4fa8556be2a56536f",
+    "track_ids": [
+      "2f5e3a19094193c397b93d78",
+      "62c38c74c358feb2019003d3",
+      "63baf0e9d83bc0e30d8db9b7"
+    ],
+    "source_titles": [
+      "Rated Next"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "8efa8e5adfddebd094bc568f",
+    "title": "Legends Never Die",
+    "normalized_title": "legends never die",
+    "primary_artist_id": "5329e81612cc2d7fc11572c4",
+    "track_ids": [
+      "09d0c62419b01be2db36dc55",
+      "e2fe94a05ca5376aaaf9b877",
+      "e3ef5f89381efff9fbace670"
+    ],
+    "source_titles": [
+      "Legends Never Die"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
     "id": "8f4c516319452328dc886c07",
     "title": "Private Dancer",
     "normalized_title": "private dancer",
     "primary_artist_id": "a0bbfa5623e690c7bba57ffe",
     "track_ids": [
+      "0bb0ab7ac2a556152823d73d",
       "39b7531dc7935680bfb81b66",
+      "72c1db5ce07cfe276546de42",
       "89373a79cd7f02ddf858cc8e",
       "b7a7f71ebe2e7402bb7fa03c"
     ],
     "source_titles": [
+      "Private Dancer",
       "Private Dancer (2015 Remaster)"
     ],
     "edition_labels": [
@@ -10759,7 +12460,7 @@
   },
   {
     "id": "903099585db2f7f5edfb287f",
-    "title": "All The Way...A Decade of Song",
+    "title": "All the Way...A Decade of Song",
     "normalized_title": "all the way a decade of song",
     "primary_artist_id": "e3180e310b54bb07866b78f3",
     "track_ids": [
@@ -10781,6 +12482,7 @@
       "fc6ef37b49d5158aa9d8398e"
     ],
     "source_titles": [
+      "All the Way...A Decade of Song",
       "All The Way...A Decade of Song",
       "All the Way... A Decade of Song"
     ],
@@ -10906,21 +12608,61 @@
     "canonicalization_rule": "bracketed_album_family"
   },
   {
+    "id": "91ffa0dea96209b17eb3ef2c",
+    "title": "Home",
+    "normalized_title": "home",
+    "primary_artist_id": "3b680d31f65f0dce7f65ed21",
+    "track_ids": [
+      "077be9cf41f394c98374c35e",
+      "3b5c9c123790be5a0ae2db9f",
+      "945051a2bea5b0bd7e69a361"
+    ],
+    "source_titles": [
+      "Home"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "92b756840d06a774d7763264",
+    "title": "Diamonds and Pearls",
+    "normalized_title": "diamonds and pearls",
+    "primary_artist_id": "aeabefe322824e0333adf2bc",
+    "track_ids": [
+      "58abd13bdf1645b3487623ad",
+      "598bee228c138312f1d630e0",
+      "5ad0b856c2188516ffd65208"
+    ],
+    "source_titles": [
+      "Diamonds and Pearls",
+      "Diamonds And Pearls"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
     "id": "92ee91b374d0d4794b89a03f",
     "title": "Graffiti",
     "normalized_title": "graffiti",
     "primary_artist_id": "61d4861e9764f699ba10fdbe",
     "track_ids": [
       "045c6b371248ba6ec9e29c9b",
+      "26ddcb55c063c6751a72f28d",
+      "46217279e151a15abb2d9e9c",
       "4a31798f0695a19ef0e63225",
       "5202f81ef4feb2353f3c4da1",
       "5a95d5481f4c5325f56220e0",
+      "68e5d64187f21139d56f7f23",
       "6bb57ec8a6c92e95bbc38f23",
       "6f0c290081dfc6b9e199a2f0",
+      "8317828820a71c6c88177d17",
+      "8555042ec85e159a3f411561",
       "9abe73f3207b118a74e4abcd",
       "9fa10228c1d0bb89d9e52ff9",
       "aa0058b83eb528bc65c26298",
       "c7f454d663e801d0a0d85ebb",
+      "cf2d3fabb825806dd0c96f65",
+      "d94dfcb43503b54bea34584a",
       "e7e9b47467d64d34bb3d5f8a"
     ],
     "source_titles": [
@@ -10960,6 +12702,22 @@
     ],
     "source_titles": [
       "CAPRISONGS"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "9323cb572d400d27d704b508",
+    "title": "Morning After",
+    "normalized_title": "morning after",
+    "primary_artist_id": "eaa07178e6f370a21208acac",
+    "track_ids": [
+      "4b7acc0a1f0eb0f80454b257",
+      "842070555a9422568fff2020",
+      "baa0ae98f6923d414cb0a3d5"
+    ],
+    "source_titles": [
+      "Morning After"
     ],
     "edition_labels": [],
     "canonicalization_rule": "bracketed_album_family"
@@ -11024,29 +12782,51 @@
     "canonicalization_rule": "bracketed_album_family"
   },
   {
+    "id": "93d3b7023901270145e55744",
+    "title": "Baby Boi III",
+    "normalized_title": "baby boi iii",
+    "primary_artist_id": "540669ca3c509109c0643e1e",
+    "track_ids": [
+      "3dd0c4fb52d53b79d53f8e5d",
+      "a595a136be0fdc5c0c7136ad",
+      "c347977474ffbf4cbbdced38"
+    ],
+    "source_titles": [
+      "Baby Boi III"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
     "id": "94428ffa1f337462e8870f62",
     "title": "Pink Friday",
     "normalized_title": "pink friday",
     "primary_artist_id": "c9754d01cd182b725ddf9667",
     "track_ids": [
       "02f03d312bbff76043e4ad6f",
+      "05a551660a2de6b3de7ea264",
       "06782f243972e90470ab7154",
       "0ca9789a8b5af0040ac1f70f",
+      "2d377965311e5d3b02f13552",
       "351f89ff6751d9adb94656ff",
       "385939d8329be3943cd38f39",
       "3e8824e63a7933d38fc63416",
+      "48196e528d65a8e31bd823c5",
       "52d62431000f003ec92f6b89",
       "5829256560a5a291e996f447",
       "7c4e53061e9f54d3badc2f12",
       "8c5164d953a5a8f65de5bfb0",
       "91cab68a88cb7f1c3616cec9",
       "935b8b3b6c186bce155f3e97",
+      "96cd4a2600a003bb6468eacd",
       "96df82353eced307e240a4ef",
+      "9cd8cc9d753aa5bfe67e508e",
+      "e1ab4e68abb70daad893db94",
       "edd97ccd2dabbfe917d3d136"
     ],
     "source_titles": [
-      "Pink Friday (Deluxe Edition)",
       "Pink Friday",
+      "Pink Friday (Deluxe Edition)",
       "Pink Friday (Complete Edition)",
       "Pink Friday (Roman Reloaded) [Deluxe Edition]",
       "Pink Friday (Deluxe)"
@@ -11115,6 +12895,22 @@
     "canonicalization_rule": "bracketed_album_family"
   },
   {
+    "id": "957289905444d178cfd2a54f",
+    "title": "Heartbreak On A Full Moon Deluxe Edition: Cuffing Season - 12 Days Of Christmas",
+    "normalized_title": "heartbreak on a full moon deluxe edition cuffing season 12 days of christmas",
+    "primary_artist_id": "61d4861e9764f699ba10fdbe",
+    "track_ids": [
+      "115541a62d261b03a8aa9eba",
+      "bd4ce7c0cfbd8ca75dddad03",
+      "bfb67c77a4e4d3466d49591e"
+    ],
+    "source_titles": [
+      "Heartbreak On A Full Moon Deluxe Edition: Cuffing Season - 12 Days Of Christmas"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
     "id": "958a2b49465927e71630a258",
     "title": "I AM...SASHA FIERCE",
     "normalized_title": "i am sasha fierce",
@@ -11179,7 +12975,8 @@
       "6f5898587e94d47e61e48d02",
       "7e6da9a993780de3b0effbe5",
       "f50d6ca052fef28669f93eb1",
-      "fb4f0709aa8555f25f74c0bd"
+      "fb4f0709aa8555f25f74c0bd",
+      "fd87e4280f4ccec5bb3af722"
     ],
     "source_titles": [
       "Thank Me Later",
@@ -11218,12 +13015,14 @@
       "04d61b89da9a69b63449d7d6",
       "1d8573d0c25e4f5137db975d",
       "2173507393d1d98e0228075c",
+      "3ca2d3b7ac27142862a4089e",
       "485c04da01cd856131f542bc",
       "5b546d55a4251123d8c0d61c",
       "67b22e9431d765364acf62a7",
       "6c51ba92e22bf0ba8bfe1c06",
       "7237f2bd84f5618d6e066575",
       "76a80e0de7dd24a79b408c14",
+      "7bd3bdeabcae3150f3834d8f",
       "84d941c97ab999960366b753",
       "8f564babd781e4be2d459a23",
       "9b5ef3129e39007090fcc1f4",
@@ -11243,6 +13042,7 @@
     ],
     "source_titles": [
       "The Pinkprint",
+      "The Pinkprint - Deluxe Edition",
       "The Pinkprint (Tenth Anniversary Edition)",
       "The Pinkprint (Deluxe Edition)",
       "The Pinkprint (International Deluxe Explicit)",
@@ -11250,6 +13050,7 @@
       "The Pinkprint (Deluxe)"
     ],
     "edition_labels": [
+      "The Pinkprint - Deluxe Edition",
       "The Pinkprint (Tenth Anniversary Edition)",
       "The Pinkprint (Deluxe Edition)",
       "The Pinkprint (International Deluxe Explicit)",
@@ -11390,6 +13191,23 @@
     "canonicalization_rule": "bracketed_album_family"
   },
   {
+    "id": "98eb3d800ade6f62daaec398",
+    "title": "The Hits / The B-Sides",
+    "normalized_title": "the hits the b sides",
+    "primary_artist_id": "aeabefe322824e0333adf2bc",
+    "track_ids": [
+      "056964d3d26f5e6bc59fffcf",
+      "1dc9dac8bf40e53f42c29ca3",
+      "6fc7e877e6dc552c3b3595f8",
+      "f8e310165bd3523afd90ca4c"
+    ],
+    "source_titles": [
+      "The Hits / The B-Sides"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
     "id": "9900693f3795f8d583992806",
     "title": "100 GIGS",
     "normalized_title": "100 gigs",
@@ -11416,9 +13234,11 @@
       "84bdcc6bfbd261b417639237"
     ],
     "source_titles": [
+      "Everything Changes (Expanded Edition)",
       "Everything Changes (expanded edition)"
     ],
     "edition_labels": [
+      "Everything Changes (Expanded Edition)",
       "Everything Changes (expanded edition)"
     ],
     "canonicalization_rule": "bracketed_album_family"
@@ -11499,6 +13319,7 @@
       "bb9681786dba231af1ab507d"
     ],
     "source_titles": [
+      "FREE 6LACK",
       "FREE 6LACK (Bonus Track Version)"
     ],
     "edition_labels": [
@@ -11617,8 +13438,31 @@
     "canonicalization_rule": "bracketed_album_family"
   },
   {
+    "id": "9bc607231664752395c57e7e",
+    "title": "Trouble",
+    "normalized_title": "trouble",
+    "primary_artist_id": "de3e79403e887c6f75ebc7fa",
+    "track_ids": [
+      "0f77cfd9cebaed2b83a41610",
+      "c1981736d297542aa7bedb02",
+      "e367ec1642949ba69c708124"
+    ],
+    "source_titles": [
+      "Trouble",
+      "Trouble Deluxe Edition",
+      "Trouble (Deluxe Edition)",
+      "Trouble (Deluxe Edition) [International Version]"
+    ],
+    "edition_labels": [
+      "Trouble Deluxe Edition",
+      "Trouble (Deluxe Edition)",
+      "Trouble (Deluxe Edition) [International Version]"
+    ],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
     "id": "9bdc1d37ed9756ac57165bbe",
-    "title": "Good to Be Back",
+    "title": "Good To Be Back",
     "normalized_title": "good to be back",
     "primary_artist_id": "2a003a22ab84c2061e0783ab",
     "track_ids": [
@@ -11628,9 +13472,11 @@
       "51c026146aead831d4287cc4",
       "8ef81d14db0c4b2c5da1dc02",
       "cdbfa819652326595338c7b3",
-      "edc7ecf0e5d163cdf364de3f"
+      "edc7ecf0e5d163cdf364de3f",
+      "f9659c8367b0057dda5ebab0"
     ],
     "source_titles": [
+      "Good To Be Back",
       "Good to Be Back"
     ],
     "edition_labels": [],
@@ -11689,13 +13535,14 @@
     "normalized_title": "life is a song worth singing",
     "primary_artist_id": "06b6c696d5a7dfe56cab1481",
     "track_ids": [
+      "1b77ee17fc16c12576fe771c",
       "4866f2e6d9ab31e6ef170690",
       "74c7eabb1daedbba27eeb8b2",
       "8d5a65e18a920a2aba95cdda"
     ],
     "source_titles": [
-      "Life Is A Song Worth Singing (Expanded Edition)",
-      "Life Is A Song Worth Singing"
+      "Life Is A Song Worth Singing",
+      "Life Is A Song Worth Singing (Expanded Edition)"
     ],
     "edition_labels": [
       "Life Is A Song Worth Singing (Expanded Edition)"
@@ -11718,6 +13565,22 @@
     "edition_labels": [
       "Saturday Night Fever (The Original Movie Soundtrack Deluxe Edition)"
     ],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "9cbd0501c8886c9b30777882",
+    "title": "Got To Be There",
+    "normalized_title": "got to be there",
+    "primary_artist_id": "0f82792eefe3cbf090481849",
+    "track_ids": [
+      "432c10b667a76858d3bf3ff6",
+      "a4463dfb1788fda4329a82ac",
+      "a9fcd4e463ab0c30918ae7db"
+    ],
+    "source_titles": [
+      "Got To Be There"
+    ],
+    "edition_labels": [],
     "canonicalization_rule": "bracketed_album_family"
   },
   {
@@ -11755,6 +13618,22 @@
     ],
     "source_titles": [
       "Currents"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "9ce951ca75b0b1d442faf870",
+    "title": "No.6 Collaborations Project",
+    "normalized_title": "no 6 collaborations project",
+    "primary_artist_id": "1d70648f3345705d32218dc3",
+    "track_ids": [
+      "5574ad5448c7c53fcf91f0a9",
+      "8b79c3cbd2ea458c74838726",
+      "b37debb9268bf9e09a67867d"
+    ],
+    "source_titles": [
+      "No.6 Collaborations Project"
     ],
     "edition_labels": [],
     "canonicalization_rule": "bracketed_album_family"
@@ -11813,17 +13692,21 @@
   },
   {
     "id": "9ef7a821a7dc4da74e590121",
-    "title": "Positions",
+    "title": "positions",
     "normalized_title": "positions",
     "primary_artist_id": "231b55a52f11bd52bb830931",
     "track_ids": [
+      "1837c7789d45d5a81ba81c45",
       "390b65ceec7242447978f3a3",
       "392aaffb5d231ae41898041c",
       "5a40dfc71b743818fe6d4b20",
+      "6a22dab82f5de1464146c10e",
       "7267863e4b12af0e8137342f",
+      "769cd41648f5676cd3d33a60",
       "858358bba8b4696448d4c220",
       "8b3d373d37e3988723f35c33",
       "8c4b89ffba49abfd6f82343b",
+      "9b3b2b0640a4fa77d6dc6de7",
       "9dd6697193dd964aabe300a1",
       "a9c2f9d2f6cefd4d1ba62934",
       "d84d319b69941866a56be5a9",
@@ -11831,6 +13714,7 @@
       "f6138d01edbc89adea3804d6"
     ],
     "source_titles": [
+      "positions",
       "Positions",
       "Positions (Deluxe)"
     ],
@@ -11897,6 +13781,26 @@
     ],
     "source_titles": [
       "Let's Get The Mood Right"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "a03139e02cdcb593ff8962d6",
+    "title": "Once Upon a Time in Lockdown",
+    "normalized_title": "once upon a time in lockdown",
+    "primary_artist_id": "e7f12a88a5b024b26a333b9e",
+    "track_ids": [
+      "0c78302542019e8c657ec400",
+      "1ef5f6cd86538f070f7b6d6c",
+      "20c5971d8af4874cf0fb4f11",
+      "6a26cdf6291188aaf2acec25",
+      "a7941a28f49cfb93587e791f",
+      "e6d6ae343547459a1dec7666",
+      "e92e5184978e05076c5fb534"
+    ],
+    "source_titles": [
+      "Once Upon a Time in Lockdown"
     ],
     "edition_labels": [],
     "canonicalization_rule": "bracketed_album_family"
@@ -11980,6 +13884,7 @@
     "primary_artist_id": "a2f25fe6e99bb2228b2f241f",
     "track_ids": [
       "79efc27de2feb8ab082fc2f9",
+      "a88b2f8ebf8058f860d6b8c1",
       "d7c5b3e626b20d81c6f1e7da",
       "e8b477159ea78179cda6d689"
     ],
@@ -12002,6 +13907,7 @@
       "610b2bae236e0e84e969cf50",
       "76752e1c923afcc568cf95e2",
       "a9dfbee89d1e65cde197b383",
+      "f1e5745ef4d81c03c7cbda19",
       "fdadac4ed79d56e4da5bc897"
     ],
     "source_titles": [
@@ -12018,7 +13924,9 @@
     "track_ids": [
       "0389067487cc23c1b07cf91c",
       "1d552964ca1a71d81d4d917c",
-      "94948050c9094979af319e96"
+      "94948050c9094979af319e96",
+      "a2a79aa763d5dfe9c07a07f9",
+      "e12394ebb37d812a2847e03e"
     ],
     "source_titles": [
       "Flower Boy"
@@ -12176,6 +14084,25 @@
     "canonicalization_rule": "bracketed_album_family"
   },
   {
+    "id": "a48d2992677b86e73754d380",
+    "title": "What's The 411?",
+    "normalized_title": "what s the 411",
+    "primary_artist_id": "4e2f259cc216856d65e57210",
+    "track_ids": [
+      "351233d06610e7ae9f2b1656",
+      "9b9ca0ee5ac39c100c28e386",
+      "f36558432c1b6b9a10b248cc"
+    ],
+    "source_titles": [
+      "What's The 411?",
+      "What's the 411? (remix)"
+    ],
+    "edition_labels": [
+      "What's the 411? (remix)"
+    ],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
     "id": "a554d0739f277b114d832362",
     "title": "New Beginning",
     "normalized_title": "new beginning",
@@ -12189,6 +14116,25 @@
       "New Beginning"
     ],
     "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "a598a6669da099d3d84423a1",
+    "title": "Another Round",
+    "normalized_title": "another round",
+    "primary_artist_id": "56c95f2009a7ce76e2806f8e",
+    "track_ids": [
+      "5052ff6ae8060919c0496c88",
+      "5b5c25cdb1c4bce7b37d2c59",
+      "792a285716324706edfa3b05"
+    ],
+    "source_titles": [
+      "Another Round",
+      "Another Round (Deluxe Version)"
+    ],
+    "edition_labels": [
+      "Another Round (Deluxe Version)"
+    ],
     "canonicalization_rule": "bracketed_album_family"
   },
   {
@@ -12216,6 +14162,7 @@
       "f953845bd70c0f5da3aff71c"
     ],
     "source_titles": [
+      "Memoirs of an imperfect Angel",
       "Memoirs of an imperfect Angel (iTunes Version)",
       "Memoirs of an Imperfect Angel",
       "Memoirs of an Imperfect Angel (International Version)",
@@ -12278,6 +14225,7 @@
     ],
     "source_titles": [
       "The Emancipation of Mimi",
+      "The Emancipation Of Mimi",
       "The Emancipation of Mimi (Ultra Platinum Edition)",
       "The Emancipation of Mimi (International Jewel)"
     ],
@@ -12327,6 +14275,41 @@
     "canonicalization_rule": "bracketed_album_family"
   },
   {
+    "id": "a80d1fc4cf9297557601b494",
+    "title": "WILLOW",
+    "normalized_title": "willow",
+    "primary_artist_id": "681b84118e63f88022efa5b0",
+    "track_ids": [
+      "0c963385fe56846b4b661116",
+      "5b4a4cc0709bbcedd181e394",
+      "ce2275b6ad39ab2e8df463c4"
+    ],
+    "source_titles": [
+      "WILLOW"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "a8f8719bb0bd077f36535301",
+    "title": "The Evolution",
+    "normalized_title": "the evolution",
+    "primary_artist_id": "a04f4adaab09fe309bf2e85d",
+    "track_ids": [
+      "222453a5929820c161e47669",
+      "892b27501a34c01252d16434",
+      "d82dd2ce00f91f61175d0298"
+    ],
+    "source_titles": [
+      "The Evolution",
+      "The Evolution (Bonus Track Edition)"
+    ],
+    "edition_labels": [
+      "The Evolution (Bonus Track Edition)"
+    ],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
     "id": "a95fef201b471dd3b46de2d9",
     "title": "Cooleyhighharmony",
     "normalized_title": "cooleyhighharmony",
@@ -12340,15 +14323,15 @@
       "ea756078255d407600c1d694"
     ],
     "source_titles": [
-      "Cooleyhighharmony (Expanded Edition)",
-      "Cooleyhighharmony (Bonus Tracks Version)",
       "Cooleyhighharmony",
-      "Cooleyhighharmony - Expanded Edition"
+      "Cooleyhighharmony - Expanded Edition",
+      "Cooleyhighharmony (Expanded Edition)",
+      "Cooleyhighharmony (Bonus Tracks Version)"
     ],
     "edition_labels": [
+      "Cooleyhighharmony - Expanded Edition",
       "Cooleyhighharmony (Expanded Edition)",
-      "Cooleyhighharmony (Bonus Tracks Version)",
-      "Cooleyhighharmony - Expanded Edition"
+      "Cooleyhighharmony (Bonus Tracks Version)"
     ],
     "canonicalization_rule": "bracketed_album_family"
   },
@@ -12448,6 +14431,7 @@
     "primary_artist_id": "6fe15abefed1cff5b367ab3d",
     "track_ids": [
       "045f6f229a401a99204f75bb",
+      "42a983e1506534bba208a63e",
       "80645b33133f44d8444c082d",
       "94bf1a581d6a216832f8e02e",
       "a87f67a5ae68e87c6624cc21",
@@ -12559,6 +14543,22 @@
     "canonicalization_rule": "bracketed_album_family"
   },
   {
+    "id": "ab53e741dd0c33e07c9f0e57",
+    "title": "Never Forget: The Ultimate Collection",
+    "normalized_title": "never forget the ultimate collection",
+    "primary_artist_id": "f41cc75dda04b2d75140b216",
+    "track_ids": [
+      "08f73de22cf26bfdb62499ee",
+      "3789f09cdb4ad2a7ad06c8fb",
+      "a75ef26b56cb325a17b8df9f"
+    ],
+    "source_titles": [
+      "Never Forget: The Ultimate Collection"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
     "id": "ab5d394fbe15bda712be3672",
     "title": "Mars/Venus",
     "normalized_title": "mars venus",
@@ -12660,6 +14660,7 @@
       "fcb880e6b9e3cf3e5375b87b"
     ],
     "source_titles": [
+      "NOT ALL HEROES WEAR CAPES",
       "NOT ALL HEROES WEAR CAPES (Deluxe)",
       "Not All Heroes Wear Capes"
     ],
@@ -12731,10 +14732,27 @@
       "091a2dd7e6e14030f56dc51a",
       "265f56e48979c3b122c91dbb",
       "94990bbb5ac631c6bfee51b0",
+      "c8d0b87d34d0acd478c31491",
       "f9f7f317104c64551411fcae"
     ],
     "source_titles": [
       "Street Love"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "af31da0417c82462f415ebc3",
+    "title": "Harlem Romance: The Love Collection",
+    "normalized_title": "harlem romance the love collection",
+    "primary_artist_id": "d62d8461364625e462df0305",
+    "track_ids": [
+      "69ef4d5f7fcafb79f58702fa",
+      "6a0c8ac9bfcee06854771ed6",
+      "9262f0f4d3acc94dd9fa940c"
+    ],
+    "source_titles": [
+      "Harlem Romance: The Love Collection"
     ],
     "edition_labels": [],
     "canonicalization_rule": "bracketed_album_family"
@@ -12776,7 +14794,7 @@
   },
   {
     "id": "af6cc823a06fb060f5713f0e",
-    "title": "FutureSex / LoveSounds",
+    "title": "FutureSex/LoveSounds",
     "normalized_title": "futuresex lovesounds",
     "primary_artist_id": "dc1381331fff8e9d6e358464",
     "track_ids": [
@@ -12787,10 +14805,10 @@
       "ffc604032b608443fa2f55ed"
     ],
     "source_titles": [
-      "FutureSex / LoveSounds",
       "FutureSex/LoveSounds Deluxe Edition",
-      "FutureSex/LoveSounds (Deluxe Edition)",
       "FutureSex/LoveSounds",
+      "FutureSex / LoveSounds",
+      "FutureSex/LoveSounds (Deluxe Edition)",
       "FutureSex / LoveSounds (Deluxe Version)"
     ],
     "edition_labels": [
@@ -12806,6 +14824,7 @@
     "normalized_title": "333",
     "primary_artist_id": "10100cdc05ed5af685e2b792",
     "track_ids": [
+      "7b6eaf8ceeafc991c77dce48",
       "7cf880d7594aa3c34ae628ff",
       "960aaf23b8f9a34a8384053c",
       "9c405157ff2766ac75be68e5",
@@ -12948,8 +14967,8 @@
       "cf30d98685a2acca3540775c"
     ],
     "source_titles": [
-      "good kid, m.A.A.d city (Deluxe)",
       "good kid, m.A.A.d city",
+      "good kid, m.A.A.d city (Deluxe)",
       "good kid, m.A.A.d. city"
     ],
     "edition_labels": [
@@ -12980,22 +14999,40 @@
     "normalized_title": "pink friday roman reloaded",
     "primary_artist_id": "c9754d01cd182b725ddf9667",
     "track_ids": [
+      "0ce797a55a6a75e578d8bab8",
+      "1ec3a6c46ef730aed6c933ff",
+      "28b5cb717ad17876b9b4f13f",
       "2b1e23ddd8deee2e64c92b8f",
+      "36c7a75077b8e16eda6c7f4f",
+      "4132e275a6470c46888996e7",
       "41d6cc87d420ce8c49b67364",
+      "6a939110a89191723743e305",
+      "703205222611e0c2a6cfb03d",
+      "7cc58d5bbc03cb0387ced3bf",
       "7cd002eda78733e0fd0a2bbc",
+      "8f9ee92efd9a75bcbcd7ca2a",
+      "935b8b3b6c186bce155f3e97",
+      "9a90b9b6f150a126eebc7866",
       "9faa1c8aa4872f45a05ca938",
       "a01eb9e6b3c3c6718fb06989",
       "a06999d2f782a93777a99ee3",
-      "b343788339571afe141ef482"
+      "a0d33b0a780e88dcedfcb7e9",
+      "aab5e98fb1a8aff766af2a2d",
+      "b343788339571afe141ef482",
+      "e0cd6bc97740825faf29b600",
+      "e5fe0fb7af2c7432fbcf3cd4",
+      "eb6dce45e07416ed3475a255",
+      "f5cc80f4dae1558ff0d19b55"
     ],
     "source_titles": [
-      "Pink Friday ... Roman Reloaded (Deluxe)",
+      "Pink Friday ... Roman Reloaded",
       "Pink Friday ... Roman Reloaded - Deluxe",
+      "Pink Friday ... Roman Reloaded (Deluxe)",
       "Pink Friday ... Roman Reloaded (Deluxe Edition)"
     ],
     "edition_labels": [
-      "Pink Friday ... Roman Reloaded (Deluxe)",
       "Pink Friday ... Roman Reloaded - Deluxe",
+      "Pink Friday ... Roman Reloaded (Deluxe)",
       "Pink Friday ... Roman Reloaded (Deluxe Edition)"
     ],
     "canonicalization_rule": "bracketed_album_family"
@@ -13035,6 +15072,27 @@
     "canonicalization_rule": "bracketed_album_family"
   },
   {
+    "id": "b1ca9d7e8a3a6f9093bfedf5",
+    "title": "Street Dreams",
+    "normalized_title": "street dreams",
+    "primary_artist_id": "8e45d8070bade46acc77adad",
+    "track_ids": [
+      "06bd8158a0e2db26df5c079c",
+      "1783e727bd34843a46faf855",
+      "17a69f9fc03b516ec5d114d2",
+      "264df6e5b3ea4072ae0f6dee",
+      "dcfd33f17b4f0b9e239c82b0"
+    ],
+    "source_titles": [
+      "Street Dreams",
+      "Street Dreams (Bonus Track)"
+    ],
+    "edition_labels": [
+      "Street Dreams (Bonus Track)"
+    ],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
     "id": "b1cf4cc9ba4ea77fc05d0d39",
     "title": "he's just not that into you!",
     "normalized_title": "he s just not that into you",
@@ -13056,12 +15114,22 @@
     "normalized_title": "love goes",
     "primary_artist_id": "0d8a31f23243d0f29bebec70",
     "track_ids": [
+      "0a440503240337e753993bcc",
       "143fa2e7e269273c64415619",
       "1b110a797663cd2c092ffdcf",
+      "20ffe875a23468f4aaceadcd",
+      "2378c343b2fc395ee05aea00",
+      "2dbfd08ad5becb92c15d90c6",
       "487e81c9eafa61ec289bb961",
+      "611f123620dad27a3a955b23",
       "626c368002e5d146d2864318",
+      "82b18352ced599e8ce8b17eb",
+      "a016568644ab6ec774035431",
       "b6c0490eb181103fec120c10",
-      "f59032e08d0e7fa900a6bf5b"
+      "cf31bba41f3cc0a65bc5883e",
+      "e8ebd704cbbe71130cf3dd9d",
+      "f59032e08d0e7fa900a6bf5b",
+      "fdddba9290bfc746ef9860e8"
     ],
     "source_titles": [
       "Love Goes"
@@ -13143,6 +15211,23 @@
     ],
     "source_titles": [
       "Plan A"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "b274787ac9059106866db122",
+    "title": "Yours Truly",
+    "normalized_title": "yours truly",
+    "primary_artist_id": "231b55a52f11bd52bb830931",
+    "track_ids": [
+      "10fecd877b4c93be5eebd041",
+      "3dad1297e9a219c80e8099dd",
+      "6ecf6118e65336090fb91383",
+      "730a302556f33b61715ef13f"
+    ],
+    "source_titles": [
+      "Yours Truly"
     ],
     "edition_labels": [],
     "canonicalization_rule": "bracketed_album_family"
@@ -13238,12 +15323,29 @@
     "canonicalization_rule": "bracketed_album_family"
   },
   {
+    "id": "b3874a2cd3e28311796cf878",
+    "title": "A New Day Has Come",
+    "normalized_title": "a new day has come",
+    "primary_artist_id": "e3180e310b54bb07866b78f3",
+    "track_ids": [
+      "4592cd9a281dde340fe3ee64",
+      "7c082488661c699ecb240866",
+      "e4066a210828409d0ed2d9da"
+    ],
+    "source_titles": [
+      "A New Day Has Come"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
     "id": "b3dbd75e8ed9015d1c66766a",
     "title": "Spice",
     "normalized_title": "spice",
     "primary_artist_id": "353021f7f91aeea545ee29f6",
     "track_ids": [
       "642bfbb0239499e1c2510c88",
+      "97bac371c0c1ff7a4908f456",
       "d0bbb0986162671286f06ef4",
       "e7082a1fbf4153909a2936a9"
     ],
@@ -13267,6 +15369,22 @@
     ],
     "source_titles": [
       "Oh The Places You’ll Go"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "b4a071b4b97d58a02837e71f",
+    "title": "Parade - Music from the Motion Picture Under the Cherry Moon",
+    "normalized_title": "parade music from the motion picture under the cherry moon",
+    "primary_artist_id": "aeabefe322824e0333adf2bc",
+    "track_ids": [
+      "0b2f0b3b620b2ca24840e736",
+      "ab3ebb95c9bdc32ba099e5ff",
+      "bc374c600b41497e6b4941b2"
+    ],
+    "source_titles": [
+      "Parade - Music from the Motion Picture Under the Cherry Moon"
     ],
     "edition_labels": [],
     "canonicalization_rule": "bracketed_album_family"
@@ -13305,6 +15423,23 @@
     "edition_labels": [
       "3 (EP) - Single"
     ],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "b60438310abe6c4a6b07c84f",
+    "title": "Notumato",
+    "normalized_title": "notumato",
+    "primary_artist_id": "29558e4e3fcf02a176e9378d",
+    "track_ids": [
+      "1bf76ad86fad5ebb1397daf3",
+      "2a1820b82e92433a76c10df1",
+      "c8172683e0d0f28eb2d7abe1",
+      "cdf3c7c864237685cec916f2"
+    ],
+    "source_titles": [
+      "Notumato"
+    ],
+    "edition_labels": [],
     "canonicalization_rule": "bracketed_album_family"
   },
   {
@@ -13376,15 +15511,34 @@
       "a762c9386f2bcde806d0438c",
       "b7d94c2f32885ebbd011888b",
       "e5482e3c519c18b44c81666f",
-      "e65fa5412b94eddb14eca4e0"
+      "e65fa5412b94eddb14eca4e0",
+      "eb6fda1f372663de3036a8ea"
     ],
     "source_titles": [
-      "Disturbing Tha Peace Presents Bobby Valentino (UK Version)",
-      "Disturbing Tha Peace Presents Bobby Valentino"
+      "Disturbing Tha Peace Presents Bobby Valentino",
+      "Disturbing Tha Peace Presents Bobby Valentino (UK Version)"
     ],
     "edition_labels": [
       "Disturbing Tha Peace Presents Bobby Valentino (UK Version)"
     ],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "b7aaf52d9f3b3dbfdad91122",
+    "title": "Bad 25th Anniversary",
+    "normalized_title": "bad 25th anniversary",
+    "primary_artist_id": "0f82792eefe3cbf090481849",
+    "track_ids": [
+      "13c6ec3e1509e2be8ff028e6",
+      "72539b431fdffb8ddbe23906",
+      "76dc89adb4e8e266a79a64fa",
+      "83dbe9627038a9de40a5aef8",
+      "b40bc16eff48f8c7e59e49b5"
+    ],
+    "source_titles": [
+      "Bad 25th Anniversary"
+    ],
+    "edition_labels": [],
     "canonicalization_rule": "bracketed_album_family"
   },
   {
@@ -13400,6 +15554,22 @@
     ],
     "source_titles": [
       "The Lo-Fis"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "b7c0f1396119cfce867fc7ee",
+    "title": "Manic",
+    "normalized_title": "manic",
+    "primary_artist_id": "f33bb59fd0d696e91a14f09a",
+    "track_ids": [
+      "9e315fddf9ec094c137f753f",
+      "d06792d3e6543b03c054af19",
+      "d150050c65a4afaa6ef8a823"
+    ],
+    "source_titles": [
+      "Manic"
     ],
     "edition_labels": [],
     "canonicalization_rule": "bracketed_album_family"
@@ -13443,12 +15613,42 @@
     "canonicalization_rule": "bracketed_album_family"
   },
   {
+    "id": "b85c7ce1059ffbc77280a205",
+    "title": "evermore",
+    "normalized_title": "evermore",
+    "primary_artist_id": "da87aaeffa775bcf3a66b3f2",
+    "track_ids": [
+      "0d2fabf952817a980b123e36",
+      "11512a3ea3984dbfb5ce448d",
+      "1d790a0515f99ebd75e390ca",
+      "2c3a270c698d82ed304caa2e",
+      "2d55990f92de071c8582fd72",
+      "5feb887d1104d913742450bd",
+      "6ac7663489ea41d87a719e90",
+      "76f6284d47cca80ee8757a32",
+      "7b7bf448a83eeb132fb10611",
+      "809fe97a8d7974e1d89b1d6e",
+      "8400dc72c0ef928edaa6f12c",
+      "a88bdf26ab303dc4bca2c068",
+      "c091f78ea3433e53ba59638f",
+      "d1ccfbc2a6c2eba4b7714642",
+      "e1ba7b492883fdd17cb4fe9f",
+      "fe70ef26a9bfb36fc892d966"
+    ],
+    "source_titles": [
+      "evermore"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
     "id": "b8a0de73eb6e0241f17d713e",
     "title": "Sex & Cigarettes",
     "normalized_title": "sex and cigarettes",
     "primary_artist_id": "52a2c160a0104e1b0a9a53d1",
     "track_ids": [
       "3a85980957dc8482e7093cef",
+      "6aa415e28ff1eaa2b1570446",
       "6cd625dd22f4ed7a4a674485",
       "8e59407a64b3c40ae96e56d3",
       "96bda31a61da66b08f04bc0f",
@@ -13478,7 +15678,7 @@
   },
   {
     "id": "b8d50a7b67d261796a38a3bf",
-    "title": "Because of You",
+    "title": "Because Of You",
     "normalized_title": "because of you",
     "primary_artist_id": "429dcfdf0c5d99efb700b934",
     "track_ids": [
@@ -13488,6 +15688,7 @@
       "be52814b08a951ed684b5325"
     ],
     "source_titles": [
+      "Because Of You",
       "Because of You"
     ],
     "edition_labels": [],
@@ -13501,10 +15702,12 @@
     "track_ids": [
       "01d5c7b0aa82b4a6656326fb",
       "6ed78647856d3ecb86aaf6fc",
+      "7118d9e8f989a1b902dd9a5c",
       "97d2a48bba160236fc86e17d",
       "a7cf8e2312ca9b62279f77f2",
       "ce9eac2b7f3ee471a25d5d48",
       "d46cc0cc26e9f92bfc5491da",
+      "dc56a03786b81da48823efb4",
       "fe86481d4b76829deaf11b57"
     ],
     "source_titles": [
@@ -13557,6 +15760,42 @@
       "Erotica"
     ],
     "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "b9bcaa9f0f82d39e5688c3f8",
+    "title": "Do Me Baby",
+    "normalized_title": "do me baby",
+    "primary_artist_id": "ce10b41dbfd61f3e2dda625d",
+    "track_ids": [
+      "5abd05e13382b45cd89ee3c1",
+      "ceb248d4197da4f167a3cabe",
+      "d8ad9763d7edc8b17ad44dd6",
+      "e05926351d564fef404bc44f"
+    ],
+    "source_titles": [
+      "Do Me Baby"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "ba0af2d05ddd927ba3c00639",
+    "title": "...But Seriously",
+    "normalized_title": "but seriously",
+    "primary_artist_id": "0b3d49a14ae4f9e4d411a669",
+    "track_ids": [
+      "ab25e49d9c2798c7011aadd6",
+      "ec7bfca1f2a58185a791e003",
+      "f073083684ddbff4781d009a"
+    ],
+    "source_titles": [
+      "...But Seriously",
+      "...But Seriously (Remastered)"
+    ],
+    "edition_labels": [
+      "...But Seriously (Remastered)"
+    ],
     "canonicalization_rule": "bracketed_album_family"
   },
   {
@@ -13644,7 +15883,9 @@
     "track_ids": [
       "146897c8db2c866c9e1defd0",
       "2d89bcf4cb49863ad8c83c7b",
+      "586d690b3f89f2dd1aa72df8",
       "76a823f9ffc610aeac10e64a",
+      "94270a1a835551078338802e",
       "9c0f74ac6f955619d3c07157"
     ],
     "source_titles": [
@@ -13670,6 +15911,73 @@
     "canonicalization_rule": "bracketed_album_family"
   },
   {
+    "id": "bbcd114e570e100a87c3f0e2",
+    "title": "Teenage Dream: The Complete Confection",
+    "normalized_title": "teenage dream the complete confection",
+    "primary_artist_id": "23ab477622dd5fd5817b92a0",
+    "track_ids": [
+      "c5f078ea6ccb3647294ec56a",
+      "ce34160bb921317a25c12c01",
+      "da93c336dea4e51ba1ea51b4"
+    ],
+    "source_titles": [
+      "Teenage Dream: The Complete Confection"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "bbce4a2ddac495881475e15e",
+    "title": "Lover",
+    "normalized_title": "lover",
+    "primary_artist_id": "da87aaeffa775bcf3a66b3f2",
+    "track_ids": [
+      "0156f9b0c91d202dbfa0abf6",
+      "1c4c90a2a2970888362345d2",
+      "34a3dd634085d11a27361896",
+      "36d4f15384c27ee623ca4a3a",
+      "5cb32a6ba7ed1c6df6cf7679",
+      "5efb7bd4a452c8d62bf8c483",
+      "715d569bb189f9b58d5769ca",
+      "71d41348337719167f260c3f",
+      "7e60004bb2f1a14c544cb0fa",
+      "8c227b53a32be38b10f5df93",
+      "937bee25518faf54c675634f",
+      "c72ce4b6ce00745022c21c9e",
+      "cfe1f625c179c03e6000acea",
+      "d25269f6cfca9dd7e99b4f06",
+      "d4f8dce0d1750f509f8e59cd",
+      "d556b20b5f3cf3e66e4b300b",
+      "d59cf77ad152d53318f10c55",
+      "db71c359bf5f033732dfa945"
+    ],
+    "source_titles": [
+      "Lover",
+      "Lover (Remix) [feat. Shawn Mendes]"
+    ],
+    "edition_labels": [
+      "Lover (Remix) [feat. Shawn Mendes]"
+    ],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "bc01778abc92aeeaaf8c58f4",
+    "title": "Mambisa",
+    "normalized_title": "mambisa",
+    "primary_artist_id": "93f7330bd1e19c67e5c38017",
+    "track_ids": [
+      "62df5cefed8ef3bb892c9f8d",
+      "6bc2dca3d3427242dca7eeaa",
+      "965ee13f1b9402b527d80a77",
+      "9a0156c8a292d507dc07f6bb"
+    ],
+    "source_titles": [
+      "Mambisa"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
     "id": "bc0a706ec55021687d3f7d97",
     "title": "4",
     "normalized_title": "4",
@@ -13687,6 +15995,7 @@
       "8ea933d05ae7a77747f175b6",
       "9ffd9e631c26a5aa374444b6",
       "a6b2bcb02277805fb6320adc",
+      "d47e56e0c730e62f31db72d4",
       "e5fb2098331dc6dcb91bd7f2"
     ],
     "source_titles": [
@@ -13726,10 +16035,11 @@
   },
   {
     "id": "bc53295aaccb883c014dec6e",
-    "title": "Heaven or Hell",
+    "title": "Heaven Or Hell",
     "normalized_title": "heaven or hell",
     "primary_artist_id": "bca054b69807dd069ebb1aa0",
     "track_ids": [
+      "36a90df7188f05333267a37a",
       "3e6e3d8c9636944e6710e82b",
       "4cff4773dd6b39ea54a1d1e6",
       "885521f0db6a50b45b7ac5a9",
@@ -13739,6 +16049,7 @@
       "aabedd507df64cbda5196437"
     ],
     "source_titles": [
+      "Heaven Or Hell",
       "Heaven or Hell"
     ],
     "edition_labels": [],
@@ -13774,7 +16085,10 @@
     "primary_artist_id": "61d4861e9764f699ba10fdbe",
     "track_ids": [
       "0bd95b07087ff4191fb4de08",
+      "14ca03f96d139145d5e9d201",
+      "35973ed99ed3cf2fb734402a",
       "36403a3dc4659def5958abd0",
+      "3a35ecf47e20cc39cbfc8cdb",
       "a286e8b55ff15df332b17fc6",
       "e7b1dbce4bba707520e78ea1",
       "e95c5a7ebef13e8880a00ac5",
@@ -13787,6 +16101,22 @@
     "edition_labels": [
       "Fortune (Expanded Edition)"
     ],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "bcb6fa2f16a7b893dd4bc253",
+    "title": "I Need You",
+    "normalized_title": "i need you",
+    "primary_artist_id": "e12314b43042e9ca12163687",
+    "track_ids": [
+      "31e5b1cc1af36e97df98115b",
+      "94cd0cd20ab9189c39dba57c",
+      "f85ef0cf6ac8880007e1ddcb"
+    ],
+    "source_titles": [
+      "I Need You"
+    ],
+    "edition_labels": [],
     "canonicalization_rule": "bracketed_album_family"
   },
   {
@@ -13827,7 +16157,7 @@
   },
   {
     "id": "be2fe69ebb474c7dfebd49e2",
-    "title": "Pink Friday: Roman Reloaded the Re-Up",
+    "title": "Pink Friday: Roman Reloaded The Re-Up",
     "normalized_title": "pink friday roman reloaded the re up",
     "primary_artist_id": "c9754d01cd182b725ddf9667",
     "track_ids": [
@@ -13840,6 +16170,7 @@
       "4550e4963f86cd3ed99fe2a5",
       "48a7f6ff339a9d607097e263",
       "6a939110a89191723743e305",
+      "703205222611e0c2a6cfb03d",
       "7cc58d5bbc03cb0387ced3bf",
       "7cd002eda78733e0fd0a2bbc",
       "8f9ee92efd9a75bcbcd7ca2a",
@@ -13848,15 +16179,18 @@
       "9a90b9b6f150a126eebc7866",
       "9faa1c8aa4872f45a05ca938",
       "a01eb9e6b3c3c6718fb06989",
+      "a0d33b0a780e88dcedfcb7e9",
       "aab5e98fb1a8aff766af2a2d",
       "b343788339571afe141ef482",
       "df2bf97138787140ed037d76",
       "e0cd6bc97740825faf29b600",
       "e5fe0fb7af2c7432fbcf3cd4",
+      "eb6dce45e07416ed3475a255",
       "f5cc80f4dae1558ff0d19b55",
       "f741e76181db0074b072f0d1"
     ],
     "source_titles": [
+      "Pink Friday: Roman Reloaded The Re-Up",
       "Pink Friday: Roman Reloaded the Re-Up",
       "Pink Friday: Roman Reloaded the Re-Up (Booklet Version)",
       "Pink Friday: Roman Reloaded The Re-Up (Explicit Version)"
@@ -13865,6 +16199,27 @@
       "Pink Friday: Roman Reloaded the Re-Up (Booklet Version)",
       "Pink Friday: Roman Reloaded The Re-Up (Explicit Version)"
     ],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "bed9990536bb292698a13195",
+    "title": "The Pinkprint - International Deluxe Explicit",
+    "normalized_title": "the pinkprint international deluxe explicit",
+    "primary_artist_id": "c9754d01cd182b725ddf9667",
+    "track_ids": [
+      "04d61b89da9a69b63449d7d6",
+      "485c04da01cd856131f542bc",
+      "6c51ba92e22bf0ba8bfe1c06",
+      "7237f2bd84f5618d6e066575",
+      "8f564babd781e4be2d459a23",
+      "9b5ef3129e39007090fcc1f4",
+      "cc0b757063397ed7f6a619f4",
+      "e8c9be83771c12d2a93b0bf4"
+    ],
+    "source_titles": [
+      "The Pinkprint - International Deluxe Explicit"
+    ],
+    "edition_labels": [],
     "canonicalization_rule": "bracketed_album_family"
   },
   {
@@ -13903,16 +16258,38 @@
     "canonicalization_rule": "bracketed_album_family"
   },
   {
+    "id": "c068b3a09522a2114807c72c",
+    "title": "Revival",
+    "normalized_title": "revival",
+    "primary_artist_id": "632ba4f473d4be732e8ae9a7",
+    "track_ids": [
+      "00020a17969cc69857ac0689",
+      "088f0164924c43c0ab2d3a15",
+      "180f748076f562704cd2eef1",
+      "ed06ba1a003be5b3d5b4ae56"
+    ],
+    "source_titles": [
+      "Revival",
+      "Revival (Deluxe)"
+    ],
+    "edition_labels": [
+      "Revival (Deluxe)"
+    ],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
     "id": "c0b9b8ae191e65d30cfebdce",
     "title": "Mr. Smith",
     "normalized_title": "mr smith",
     "primary_artist_id": "82d4e47cc84b934a593c2dd7",
     "track_ids": [
+      "17d94796d03297263c7444e8",
       "1df09aaf61ba82b99db711e8",
       "c67f5555e23933bf7f070eb8",
       "e56a8ebbfb8f417c036cc715"
     ],
     "source_titles": [
+      "Mr. Smith",
       "Mr. Smith (Deluxe Edition)"
     ],
     "edition_labels": [
@@ -13968,16 +16345,34 @@
     "canonicalization_rule": "bracketed_album_family"
   },
   {
+    "id": "c1491e44c097d62ecebcc582",
+    "title": "ICY",
+    "normalized_title": "icy",
+    "primary_artist_id": "acb43c72840e7bef286fa7a8",
+    "track_ids": [
+      "226d27732862ea6f4631635c",
+      "468db9f5749107bed6bcbc66",
+      "bb63afe877071d11f7952faf"
+    ],
+    "source_titles": [
+      "ICY"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
     "id": "c1701f8dfd3e81aafa12858d",
-    "title": "The Very Best Of Celine Dion",
+    "title": "The Very Best of Celine Dion",
     "normalized_title": "the very best of celine dion",
     "primary_artist_id": "e3180e310b54bb07866b78f3",
     "track_ids": [
       "0fedaf602e5330c12e767ff8",
       "2cbf4eea0b666cda6c70b498",
+      "edf24b24d69d8578d180d651",
       "f16a9c83cda3d1aecfa6a1df"
     ],
     "source_titles": [
+      "The Very Best of Celine Dion",
       "The Very Best Of Celine Dion"
     ],
     "edition_labels": [],
@@ -13991,6 +16386,7 @@
     "track_ids": [
       "664da79afe151d06f5207e3c",
       "e54a75ecb3324a0541ed0d43",
+      "f00141a74051a5a1af33be20",
       "f747da90e85b879f1f96a832"
     ],
     "source_titles": [
@@ -14015,6 +16411,23 @@
     "edition_labels": [
       "As I Am (Expanded Edition)"
     ],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "c1bfc83b59af7002286f7d11",
+    "title": "Labour Of Love",
+    "normalized_title": "labour of love",
+    "primary_artist_id": "9ea84a1a4e163cdc15c716e7",
+    "track_ids": [
+      "3274c57976adc0015b4bbe70",
+      "903bb32858acb6a45c3a4644",
+      "909eb3ff5dd21d8102dd7b14",
+      "a0238a5045a02d0873c9558c"
+    ],
+    "source_titles": [
+      "Labour Of Love"
+    ],
+    "edition_labels": [],
     "canonicalization_rule": "bracketed_album_family"
   },
   {
@@ -14046,7 +16459,7 @@
   },
   {
     "id": "c29d51f6a3308de203a69802",
-    "title": "M'Du Or Die",
+    "title": "M'du Or Die",
     "normalized_title": "m du or die",
     "primary_artist_id": "55c3b140139f3ad75003b2fd",
     "track_ids": [
@@ -14056,6 +16469,7 @@
       "dd545e053bfde9560ddaf02e"
     ],
     "source_titles": [
+      "M'du Or Die",
       "M'Du Or Die"
     ],
     "edition_labels": [],
@@ -14143,6 +16557,26 @@
       "I Used To Know Her"
     ],
     "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "c50b8c58e1b8e3f6c8f175fa",
+    "title": "Rise Of An Empire",
+    "normalized_title": "rise of an empire",
+    "primary_artist_id": "d775f4903ccf26a03098e114",
+    "track_ids": [
+      "447bce680afdec8c1d4e16ce",
+      "67224d67fdb05801f23158bf",
+      "cbf09b24d2f1110252cf7f95"
+    ],
+    "source_titles": [
+      "Rise Of An Empire",
+      "Rise of an Empire (Deluxe Edition)",
+      "Rise of an Empire"
+    ],
+    "edition_labels": [
+      "Rise of an Empire (Deluxe Edition)"
+    ],
     "canonicalization_rule": "bracketed_album_family"
   },
   {
@@ -14303,9 +16737,15 @@
     "normalized_title": "off the wall",
     "primary_artist_id": "0f82792eefe3cbf090481849",
     "track_ids": [
+      "09df578356cf98a80a27882e",
+      "252838717c67a98d2b9845f7",
+      "30638a09b46cf1679e38ee6c",
+      "4780de541592b615f360f9fe",
       "91317d8b9d162d3f77441bf2",
       "99c6c9de7fb97b8ef84c6481",
+      "ab961eb202b788057ea927e8",
       "bcfa33a158529ed8f2eb91d6",
+      "c759e0aa5a7e5319bade8e59",
       "fb67af77511867683f36ba28"
     ],
     "source_titles": [
@@ -14343,6 +16783,22 @@
     ],
     "source_titles": [
       "Savage Mode II"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "c7bc04a42d164cf6f29c98b0",
+    "title": "In A Special Way",
+    "normalized_title": "in a special way",
+    "primary_artist_id": "bba5737fb1204103b6a76f8a",
+    "track_ids": [
+      "20b027a97facbb3e4f3ca769",
+      "7753504adee1eb66f7e95e93",
+      "fc70185937d657a7820e0267"
+    ],
+    "source_titles": [
+      "In A Special Way"
     ],
     "edition_labels": [],
     "canonicalization_rule": "bracketed_album_family"
@@ -14420,6 +16876,23 @@
     "canonicalization_rule": "bracketed_album_family"
   },
   {
+    "id": "c9ca93151867989be5f72745",
+    "title": "Labour Of Love II",
+    "normalized_title": "labour of love ii",
+    "primary_artist_id": "9ea84a1a4e163cdc15c716e7",
+    "track_ids": [
+      "7dfb3f2fa6137f21e46d8891",
+      "8d228a50e855c571ec71f469",
+      "ebd4f732b424025e150e3154"
+    ],
+    "source_titles": [
+      "Labour Of Love II",
+      "Labour of Love II"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
     "id": "c9f63bb39a817418f62d1f6a",
     "title": "Queen",
     "normalized_title": "queen",
@@ -14466,6 +16939,7 @@
     "primary_artist_id": "2aad910689433872264901c8",
     "track_ids": [
       "17f99998ef0b6380f0225a38",
+      "2bc060b827800a6f7adb3121",
       "66f5aedf51f68f616a4e38e6",
       "6ed1070642975d7cb1f783b7",
       "72a3d028e3dda2745c931840",
@@ -14474,6 +16948,7 @@
       "9a9b942ce2d305a73de03c7f",
       "b523061f02243cf0ed894160",
       "b8a4d08b76fefdb2ed9d76d0",
+      "d391449fe6ce89f788b3cd01",
       "df3738edb708a1dadd684cc8",
       "e505595e94e8f796e33b14aa"
     ],
@@ -14512,6 +16987,22 @@
     ],
     "source_titles": [
       "The Collection"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "cc25b951edc4a4de956d945d",
+    "title": "Fearless",
+    "normalized_title": "fearless",
+    "primary_artist_id": "a99c7a4e9ba62842eca3651a",
+    "track_ids": [
+      "0c24ad025f1281de1aa5999f",
+      "3a8e3f0f3f65e017032c02a8",
+      "918ba6de3acc30abf9c18fb5"
+    ],
+    "source_titles": [
+      "Fearless"
     ],
     "edition_labels": [],
     "canonicalization_rule": "bracketed_album_family"
@@ -14601,6 +17092,7 @@
     "normalized_title": "ready",
     "primary_artist_id": "7ada71f8c91a8098250f1602",
     "track_ids": [
+      "0bfeb01382115bb73d2422a3",
       "7befdab8332fd5990b439fc4",
       "7bfed1905afc381530ec62cd",
       "bc9acb3eba47d3aff41054b5"
@@ -14618,7 +17110,7 @@
   },
   {
     "id": "cd7519e7b634e1ac0bc9ab7c",
-    "title": "Fuck the World",
+    "title": "Fuck The World",
     "normalized_title": "fuck the world",
     "primary_artist_id": "89613799ee91fa342879986e",
     "track_ids": [
@@ -14629,6 +17121,7 @@
       "fe3663ac921f00f6925fe0a9"
     ],
     "source_titles": [
+      "Fuck The World",
       "Fuck the World"
     ],
     "edition_labels": [],
@@ -14645,22 +17138,56 @@
       "0a4a5b0a022982164a331632",
       "24ca4b359f33b1e05cc80dff",
       "2aa4b058051a002e1162e4f1",
+      "401d4299c665650c024b4db9",
       "42c1c83bf414f33db344921a",
       "4c4f8b765aa22a795c76ce49",
       "52dc590c42a3a3899b562a2f",
+      "5e1c94a0466d720dfe88d0b6",
       "6c16ad2bcd48fd1146d0830a",
+      "6cf7526ad159dd30c172034f",
+      "70b3fa1c628b125380a9702e",
+      "76414e25fb974568b04c8bec",
+      "777223e2bf52affbad4d97be",
       "864dcc0eeb96479b5c67192d",
       "9134458adeb3089352fdf0c3",
       "93a45a494b96a26116674420",
+      "9b443ef804d42132ffaedabb",
+      "9f3c097e84fc6704730d89f7",
+      "b74f728a136f5ef72e605206",
       "c4637ba4bea60fddff2afac1",
+      "cccb26ef638816f0aa811964",
+      "d410d256e76b0e265f97dfa2",
       "e589da23226ddb86dab41ffa",
       "e7c1734db6c96b118ff4c7e7",
-      "f0a5c6de70e0f8596d1c2581"
+      "f0a5c6de70e0f8596d1c2581",
+      "fe51e51df6a3e135b11bc494"
     ],
     "source_titles": [
       "The Rarities"
     ],
     "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "cdeb2fbb2b25e7b8023c29e6",
+    "title": "Year Of The Gentleman",
+    "normalized_title": "year of the gentleman",
+    "primary_artist_id": "429dcfdf0c5d99efb700b934",
+    "track_ids": [
+      "55d69d0dc8eaaa8056ff2879",
+      "c806ac67f7895480c92eebe9",
+      "cd373aa9f235fcdc70dea21a"
+    ],
+    "source_titles": [
+      "Year Of The Gentleman",
+      "Year of the Gentleman (Deluxe Edition)",
+      "Year of the Gentleman (Bonus Track Edition)",
+      "Year of the Gentleman"
+    ],
+    "edition_labels": [
+      "Year of the Gentleman (Deluxe Edition)",
+      "Year of the Gentleman (Bonus Track Edition)"
+    ],
     "canonicalization_rule": "bracketed_album_family"
   },
   {
@@ -14754,7 +17281,8 @@
       "00e5e11c58d58cdbb1f09360",
       "36cf429620c167756366936e",
       "9c967d164c891465552d5981",
-      "b3122792b3e0d67e7f45cfd0"
+      "b3122792b3e0d67e7f45cfd0",
+      "cecc56d6697f0797ba618b97"
     ],
     "source_titles": [
       "Hollywood's Bleeding"
@@ -14950,6 +17478,26 @@
     "canonicalization_rule": "bracketed_album_family"
   },
   {
+    "id": "d06360eb3ab6aedcaf47944f",
+    "title": "Father Of Asahd",
+    "normalized_title": "father of asahd",
+    "primary_artist_id": "84103aab7d8a4105d9a40936",
+    "track_ids": [
+      "032b16b9398fb6fd865d2365",
+      "9fe3b2e40be2090e5c5fdcd2",
+      "a34456f6f3fc32b55fd93c20",
+      "a62a3a1bf5087e8b1e5f7995",
+      "b73620619f6c6c92b43aef39",
+      "d2396369776ab38193e55f32"
+    ],
+    "source_titles": [
+      "Father Of Asahd",
+      "Father of Asahd"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
     "id": "d082cc5951750d8cc83a3508",
     "title": "Obsidian",
     "normalized_title": "obsidian",
@@ -14961,6 +17509,38 @@
     ],
     "source_titles": [
       "Obsidian"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "d12fc2d4bc57df448432765e",
+    "title": "The Very Best Of",
+    "normalized_title": "the very best of",
+    "primary_artist_id": "9ea84a1a4e163cdc15c716e7",
+    "track_ids": [
+      "19391403e1a92c64cf8d2576",
+      "43770d9f8cdcefc7015af41d",
+      "903bb32858acb6a45c3a4644"
+    ],
+    "source_titles": [
+      "The Very Best Of"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "d1cecd0ad69a266ae86a0ba7",
+    "title": "If You're Reading This It's Too Late",
+    "normalized_title": "if you re reading this it s too late",
+    "primary_artist_id": "92b4cfdb6782e6fec393332f",
+    "track_ids": [
+      "1d483d8697bd1e3be8a9a0f2",
+      "292f9612a74c11759c856271",
+      "d8c7acd57b854f2f6b181ce9"
+    ],
+    "source_titles": [
+      "If You're Reading This It's Too Late"
     ],
     "edition_labels": [],
     "canonicalization_rule": "bracketed_album_family"
@@ -15000,17 +17580,45 @@
     "normalized_title": "i am sasha fierce platinum edition",
     "primary_artist_id": "d4b4d6c3df118803e75af84b",
     "track_ids": [
+      "0407dbed69807a30d0089a09",
+      "19bf86a5e8351ef2078bea44",
+      "1ba99999189005a024372b55",
       "511d474f983bee7b6332dbe4",
       "575e01d0253aecadbd6d44be",
+      "5785d0111aca974881919d20",
       "6e08a3279c1313f657ce2b21",
       "7aae763111436fc6f395c4cb",
+      "98c2e91a21eaf79b7909a6da",
+      "abd37b6a605210767cb2395d",
       "b0b6df6a1419e74fb93416f5",
+      "b725cae6344f319e066532ff",
+      "c6ee911580e61a7959eeb5f2",
       "d6659ad5e79d5b8ddef8eb87",
+      "d915082bbbece41c4395515d",
+      "df69e1235f7134cd3198c147",
       "e56f33eea8a8475e65e15bf0",
-      "e91552a8d41874bddaab2715"
+      "e91552a8d41874bddaab2715",
+      "ebde1a2a363019ea03722f90"
     ],
     "source_titles": [
       "I AM...SASHA FIERCE - Platinum Edition"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "d28892145edc3e8f99e7e3c3",
+    "title": "Karyn White",
+    "normalized_title": "karyn white",
+    "primary_artist_id": "9970bdc5465f32a697e87486",
+    "track_ids": [
+      "05c7216a4f43ab6572530702",
+      "415c6b7e52d465f74a61c085",
+      "f1126e57bf766b971d4b87b6",
+      "fc081a9c44b83801ff4625f8"
+    ],
+    "source_titles": [
+      "Karyn White"
     ],
     "edition_labels": [],
     "canonicalization_rule": "bracketed_album_family"
@@ -15062,6 +17670,7 @@
     "primary_artist_id": "db0a9d1e46d6122b39c85131",
     "track_ids": [
       "195cd29dfd8356d7541d22d6",
+      "310006c2889e2796fab90f3e",
       "50f809ec47a68570e98769e1",
       "636ed6b00026ffe76ce5c551"
     ],
@@ -15086,9 +17695,16 @@
       "091f6ea087a15a1d77cedfb3",
       "0a6d29d68b8c32e39525d2bd",
       "150cbe52e08d17c943e5419e",
+      "440ef8ab27148cc4b34dc73c",
       "64357762fde4c0bde8671fb7",
+      "647a4b7186de8da85910d806",
+      "8a51d6d48c8904326f4cd5cd",
       "9d19a015dd52596150454e03",
-      "bb9d0c38316288d2ba6cca31"
+      "9f005e79bd052a0cd227a4c5",
+      "a85ccf39391caa091a1f0273",
+      "b99b37aaf5bc9f727fff0b20",
+      "bb9d0c38316288d2ba6cca31",
+      "e8ce4dda5d63f455699b64b4"
     ],
     "source_titles": [
       "A Girl Like Me"
@@ -15242,6 +17858,7 @@
       "4c12a4a028dec7a8d558b49e",
       "58fa09b2e94db52e1bf3967d",
       "59afa848942431a977b4aafc",
+      "9c0685110ec348715be0edfa",
       "cb8c9b79ae0e0daf11b59330"
     ],
     "source_titles": [
@@ -15303,7 +17920,8 @@
       "4f08d3e4831e80ea17e86f17",
       "59f16db749bb65937e9f59b9",
       "76d9f530ed0ae2d9f1a04e7f",
-      "83c6dfbc11b2551cfefb8c3c"
+      "83c6dfbc11b2551cfefb8c3c",
+      "e3540c09df6045a5b053a15d"
     ],
     "source_titles": [
       "112"
@@ -15396,6 +18014,7 @@
       "83524f9895f8694e3978f992",
       "91f7ac64a65e5c94abde8815",
       "922fe7c6ba968ded9bc193c8",
+      "9998a3b1eb92d623662d2265",
       "ad385ddac22c708b092fbee6",
       "ae426954ae83552246a7c0c9",
       "e1c9580efcfec06e536f1309",
@@ -15459,7 +18078,7 @@
   },
   {
     "id": "d891913a21d2d4b5206b487c",
-    "title": "Love. Angel. Music. Baby.",
+    "title": "Love Angel Music Baby",
     "normalized_title": "love angel music baby",
     "primary_artist_id": "2376594856b63123d6126e75",
     "track_ids": [
@@ -15468,9 +18087,9 @@
       "84995008e135b88283a016f1"
     ],
     "source_titles": [
+      "Love Angel Music Baby",
       "Love. Angel. Music. Baby.",
-      "Love Angel Music Baby (Deluxe International Version)",
-      "Love Angel Music Baby"
+      "Love Angel Music Baby (Deluxe International Version)"
     ],
     "edition_labels": [
       "Love Angel Music Baby (Deluxe International Version)"
@@ -15490,6 +18109,22 @@
     ],
     "source_titles": [
       "BUBBA"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "d8e9562225aa6c6dc49fa67b",
+    "title": "The Best Of Mint Condition 20th Century Masters The Millennium Collection",
+    "normalized_title": "the best of mint condition 20th century masters the millennium collection",
+    "primary_artist_id": "7357628549069534649247f2",
+    "track_ids": [
+      "8a4274794eb8e9d54f14e065",
+      "a4a1c0752afa5e33f681d766",
+      "d5e60c2ce7d6f53dee906915"
+    ],
+    "source_titles": [
+      "The Best Of Mint Condition 20th Century Masters The Millennium Collection"
     ],
     "edition_labels": [],
     "canonicalization_rule": "bracketed_album_family"
@@ -15529,26 +18164,31 @@
   },
   {
     "id": "d91af87cd0fb65ed8f4a4567",
-    "title": "Dangerously in Love",
+    "title": "Dangerously In Love",
     "normalized_title": "dangerously in love",
     "primary_artist_id": "d4b4d6c3df118803e75af84b",
     "track_ids": [
       "1a7c7d81cc7e12714d187026",
       "1cc6682af7aa3c824db110e6",
       "3cdf9fddc763aaffea872eb9",
+      "43382864b6eaad92ef34ef35",
       "68efae0d1815a4ec1595a463",
       "7557c16b20b9e75402fa4497",
       "79b0490f6e6a25614f6a49e2",
+      "7dae80a55619b1700aaf13e3",
       "8ae553a6302df3c7f750cf0e",
       "a1b2f573aa47094418f835d1",
       "ac8e49374d76e7ef0e5f7412",
       "ba2674a6efc3a8bd0a72b5ed",
+      "be126a0013bae75b6b1a5b1e",
       "cc2b730eb6d8e62e7527a6fc",
       "cfeb7c6f959ffd52cf7d4061",
+      "d279bfbe84c56e61875d9a5d",
       "d8b76edb288d742e69434f5e",
       "db7aa419250b6d3a7e26b628"
     ],
     "source_titles": [
+      "Dangerously In Love",
       "Dangerously in Love"
     ],
     "edition_labels": [],
@@ -15667,17 +18307,52 @@
     "primary_artist_id": "2fc8ae64f34795cde74ada7e",
     "track_ids": [
       "16a80e9991615562d31d44a2",
+      "196147caf92b141c7b7e95df",
       "3f6aea8a91dca5a828e53b7a",
       "55461d45c6b76ad3fd09655d",
       "58c52ba50b1f58b22d7cdafa",
       "70f9b5013f731254da541d9c",
       "caafdc75356ee265afa9d617",
       "d3fe8c394a852bab908b9afa",
+      "d46b339756543148ad4d3ea7",
       "d582d3b9811f9236dd450218",
       "d87c7abfb156d884d17f8b20"
     ],
     "source_titles": [
       "Mariah Carey"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "d98b6b5e2728bc91d39d6c47",
+    "title": "Spell My Name",
+    "normalized_title": "spell my name",
+    "primary_artist_id": "52a2c160a0104e1b0a9a53d1",
+    "track_ids": [
+      "3aed73092e091b054f5a9603",
+      "4291543b144255e38cf90fe6",
+      "494003a7289fd192e4d73703",
+      "b443cdd4c5645565d20ffed7"
+    ],
+    "source_titles": [
+      "Spell My Name"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "d9c0be4a53e012eedaab63c0",
+    "title": "Northern Star",
+    "normalized_title": "northern star",
+    "primary_artist_id": "2f87648ec1cf8a62aad65f26",
+    "track_ids": [
+      "7724c87df3fca217066c3e98",
+      "b3d2df72a92e9df96819eff7",
+      "f395e6e057c0e8badc03c729"
+    ],
+    "source_titles": [
+      "Northern Star"
     ],
     "edition_labels": [],
     "canonicalization_rule": "bracketed_album_family"
@@ -15794,16 +18469,37 @@
     "normalized_title": "emotional",
     "primary_artist_id": "e325dfa863f65c4da9a80a75",
     "track_ids": [
+      "1eb2d74d76ff83aac55379ec",
       "2a7242e943d9640f3c16f248",
       "3d21599a25d2ea72f45f564d",
       "4962b9915a8b5de7fd6aa069",
       "79f30c144bc00190441b602e",
-      "81aa99375c4054a8a710f30e"
+      "81aa99375c4054a8a710f30e",
+      "af898651182a50e277e2eed5"
     ],
     "source_titles": [
       "Emotional"
     ],
     "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "db11c7a9a3cfb15563da08fa",
+    "title": "Thriller 25 Super",
+    "normalized_title": "thriller 25 super",
+    "primary_artist_id": "0f82792eefe3cbf090481849",
+    "track_ids": [
+      "20df0f4ffefc03efb8569687",
+      "7779e0b684a4f84bdcd4e94c",
+      "e5855b306a163426f1106f67",
+      "f69e0c0c9bfe1a56d119deb2"
+    ],
+    "source_titles": [
+      "Thriller 25 Super Deluxe Edition"
+    ],
+    "edition_labels": [
+      "Thriller 25 Super Deluxe Edition"
+    ],
     "canonicalization_rule": "bracketed_album_family"
   },
   {
@@ -15815,6 +18511,7 @@
       "05b6fde2cbc4efc5098cabb1",
       "064553bc1bd877b5a7f175b7",
       "0be63e717ae5c8fc127b6ed2",
+      "2749f592f6906a7c2d6b7c26",
       "30c87fea94c7f14613e45b67",
       "39b0a4729547c78dc46295df",
       "445352e87abbc1c1c7270868",
@@ -15826,20 +18523,21 @@
       "7ff85e71c59839b9d49274bb",
       "985274a7f78d17902964bc1c",
       "b2fd185220129e27f3756d92",
-      "e14e5b8300f21af2042743fd"
+      "e14e5b8300f21af2042743fd",
+      "f024ff396889169c6ac2569f"
     ],
     "source_titles": [
+      "Unapologetic - Deluxe",
       "Unapologetic (Deluxe Version)",
       "Unapologetic",
       "Unapologetic (Deluxe)",
-      "Unapologetic (Edited Version)",
-      "Unapologetic - Deluxe"
+      "Unapologetic (Edited Version)"
     ],
     "edition_labels": [
+      "Unapologetic - Deluxe",
       "Unapologetic (Deluxe Version)",
       "Unapologetic (Deluxe)",
-      "Unapologetic (Edited Version)",
-      "Unapologetic - Deluxe"
+      "Unapologetic (Edited Version)"
     ],
     "canonicalization_rule": "bracketed_album_family"
   },
@@ -15875,6 +18573,22 @@
     ],
     "source_titles": [
       "19"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "dbb9127bee0a33932959e1f1",
+    "title": "Moods...Moments",
+    "normalized_title": "moods moments",
+    "primary_artist_id": "bc10373382fe6ba86075ccf0",
+    "track_ids": [
+      "0dae1ab79895b953557ae834",
+      "105c62638278fbcde535a6cc",
+      "a83aeb1ceae4524dd1b709ca"
+    ],
+    "source_titles": [
+      "Moods...Moments"
     ],
     "edition_labels": [],
     "canonicalization_rule": "bracketed_album_family"
@@ -15929,13 +18643,13 @@
       "e836b2da31b1cc2b2658db43"
     ],
     "source_titles": [
-      "Say So (Snakehips Remix)",
       "Say So (feat. Nicki Minaj)",
+      "Say So (Snakehips Remix)",
       "Say So (feat. Nicki Minaj) [Original Version]"
     ],
     "edition_labels": [
-      "Say So (Snakehips Remix)",
       "Say So (feat. Nicki Minaj)",
+      "Say So (Snakehips Remix)",
       "Say So (feat. Nicki Minaj) [Original Version]"
     ],
     "canonicalization_rule": "bracketed_album_family"
@@ -15975,15 +18689,41 @@
     "canonicalization_rule": "bracketed_album_family"
   },
   {
+    "id": "dc3293f3eeb4f95a416d36d5",
+    "title": "...Baby One More Time",
+    "normalized_title": "baby one more time",
+    "primary_artist_id": "c7eaed22c7defb6ba877b3d9",
+    "track_ids": [
+      "ccee0354c257b19773f14caf",
+      "e80903eda201bd5d9aab4691",
+      "ef3ed059217e27a2c85bcf58"
+    ],
+    "source_titles": [
+      "...Baby One More Time (Digital Deluxe Version)"
+    ],
+    "edition_labels": [
+      "...Baby One More Time (Digital Deluxe Version)"
+    ],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
     "id": "dd6f894c2419df9febd7ed37",
     "title": "Hot Shot",
     "normalized_title": "hot shot",
     "primary_artist_id": "363ae7977c5d52e573cff554",
     "track_ids": [
+      "10ca66bac2dfe4de7faad1bc",
+      "13556d16649a2e3f1013e677",
       "1a7fb55dc1fc6982bac059df",
       "42b16bd5c185d350dd8d2380",
       "5b9f3ca501b6ea1c086f3e24",
-      "e827c43b2f0998aa966586bb"
+      "6b4ea1d355b869dff3058ffc",
+      "c5050549cf138cd461b8c920",
+      "d59937f72e6f65d66ee08257",
+      "d65d783270da648689ae175a",
+      "db3fc28569d48ef9c77b84f1",
+      "e827c43b2f0998aa966586bb",
+      "f48e22a369c0f95a6c650d77"
     ],
     "source_titles": [
       "Hot Shot"
@@ -16021,8 +18761,12 @@
       "0b76a2a70cc848f3c2070956",
       "13c6ec3e1509e2be8ff028e6",
       "26727d860282083f10eff219",
+      "2dcac32d69c9643d68e46e91",
+      "314364477e916352c8781edb",
       "3415c4dae8d9ffa102e980c8",
       "44c777c637bf811479b6da60",
+      "47d8faec9b6038762bedc9a5",
+      "48838b11b88e9df89aaf565a",
       "4db14991cacb2bfacb37855f",
       "5f9f3a48425ad56a4bb0eb15",
       "60e93a492a78ac2a7a2eac42",
@@ -16030,14 +18774,15 @@
       "76dc89adb4e8e266a79a64fa",
       "80055ae94aa90d543f3314db",
       "83dbe9627038a9de40a5aef8",
+      "a613f823409ae32c1b4b5c1e",
       "b40bc16eff48f8c7e59e49b5",
       "b5a7e11c952be3b6d025a991",
       "c37ce5bf15d33c8125a6c453",
       "cb17eb817682b82c90062f79"
     ],
     "source_titles": [
-      "Bad (25th Anniversary)",
       "Bad",
+      "Bad (25th Anniversary)",
       "Bad (Remastered)",
       "Bad (25th Anniversary Edition)"
     ],
@@ -16055,8 +18800,14 @@
     "primary_artist_id": "e7f12a88a5b024b26a333b9e",
     "track_ids": [
       "02b0057a53ee1911d944b2b1",
+      "41b8eeb2599be717df4271ec",
+      "89ad57866f20922f0df833a7",
+      "af51a3ed7b54051651c13d46",
+      "c0b49f869b38c1fdd62fc17d",
+      "d5470e215cd340a1a98d4586",
       "dd9fc15077fbf3280a811ed9",
-      "f0521f3f7493a01495598c74"
+      "f0521f3f7493a01495598c74",
+      "f2703feb712332e67c611fa6"
     ],
     "source_titles": [
       "Scorpion Kings"
@@ -16212,6 +18963,24 @@
     "canonicalization_rule": "bracketed_album_family"
   },
   {
+    "id": "e1ff6e2bddfdb93036667a71",
+    "title": "#1's",
+    "normalized_title": "1 s",
+    "primary_artist_id": "e4d707f05fbda2e7adb5011a",
+    "track_ids": [
+      "28890734e2567f090f711e45",
+      "6ca01e733efb5301aef12050",
+      "75f75621b7a3eabd97e99ec7",
+      "ba89d33f668f3c8b94e25800",
+      "da78c42afd9f111b88063f1c"
+    ],
+    "source_titles": [
+      "#1's"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
     "id": "e2211db6b745e2b29ad536ea",
     "title": "Groove Therapy",
     "normalized_title": "groove therapy",
@@ -16226,6 +18995,48 @@
       "Groove Therapy"
     ],
     "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "e245b884c5092863f48de5a1",
+    "title": "Promises And Lies",
+    "normalized_title": "promises and lies",
+    "primary_artist_id": "9ea84a1a4e163cdc15c716e7",
+    "track_ids": [
+      "3e80709fea5eccac0d14e8f7",
+      "88f96a187fb05dd21c77de90",
+      "fb886e549723349bc57af8f5"
+    ],
+    "source_titles": [
+      "Promises And Lies"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "e2671a73b92e7f2469b74c31",
+    "title": "The Final Countdown",
+    "normalized_title": "the final countdown",
+    "primary_artist_id": "d0c47f2d7d28a01e67f19b93",
+    "track_ids": [
+      "0135ffb7c2445f4f5bab7e3b",
+      "1258bed87c67fa5e4fb96425",
+      "420c7be05d000febf1c134e2",
+      "6efab787b7316907a01c795e",
+      "7548343ba872ef1275bef091",
+      "9464672e50dcf3d561e9ee39",
+      "b6eba68cc9dbf570b90bcaf9",
+      "cdcb60aefe9c10eb2902cd1a",
+      "e51fec1c58b5b75b95eb692d",
+      "fad7b9eb7918b82114f8d1df"
+    ],
+    "source_titles": [
+      "The Final Countdown (Expanded Edition)",
+      "The Final Countdown"
+    ],
+    "edition_labels": [
+      "The Final Countdown (Expanded Edition)"
+    ],
     "canonicalization_rule": "bracketed_album_family"
   },
   {
@@ -16272,6 +19083,23 @@
     "canonicalization_rule": "bracketed_album_family"
   },
   {
+    "id": "e339bc03957caaa243e68ee5",
+    "title": "Love Always Wins",
+    "normalized_title": "love always wins",
+    "primary_artist_id": "54ef5a02b67b5ba1e7ee92c2",
+    "track_ids": [
+      "14088811944713f0d17d9a59",
+      "3abe984b3f9de9df7cc24ee8",
+      "9821cfafd2f1bc76d61ccb02",
+      "9fa41734feb55e95743cf0d2"
+    ],
+    "source_titles": [
+      "Love Always Wins"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
     "id": "e35a4bf6da45283ad57ce134",
     "title": "Make Him Do Right",
     "normalized_title": "make him do right",
@@ -16303,6 +19131,24 @@
     ],
     "source_titles": [
       "The Essential Luther Vandross"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "e3811c21a41d0e1d38fe987a",
+    "title": "Sign \"O\" the Times",
+    "normalized_title": "sign o the times",
+    "primary_artist_id": "aeabefe322824e0333adf2bc",
+    "track_ids": [
+      "05f9bef4d020e1dfb0355903",
+      "251d95152b3927ed8195b632",
+      "7322185fce56b5a549fff6d6",
+      "7ef19009574a768122c46579",
+      "866eee888c24c1e5780e313c"
+    ],
+    "source_titles": [
+      "Sign \"O\" the Times"
     ],
     "edition_labels": [],
     "canonicalization_rule": "bracketed_album_family"
@@ -16402,6 +19248,7 @@
     "primary_artist_id": "e0d341324a866ff61caca449",
     "track_ids": [
       "56f9f4618404b0b46fe6cae5",
+      "570506fb2a050be6d4b6abd0",
       "6b1ee7c62cfe0adc87ce165a",
       "6bab0f03f06f0a5b59acbc09"
     ],
@@ -16417,13 +19264,17 @@
     "normalized_title": "isphithiphithi",
     "primary_artist_id": "71a23f673b3e21b97e58a68b",
     "track_ids": [
+      "015b53e79ac2f91e8146fb1c",
       "0226092892c7e6cf284976d6",
       "082a1c48dcd48b6fb67f26d5",
+      "0ae91de868fab1c8a3eae74c",
       "51cc64c33a36bb00be3785e0",
       "664a93e77edf2ecf584b6ddb",
+      "6f584aa270a42686ba740951",
       "aff68c9308bd5f771cc53688",
       "b49af23dd4291ba8ea55cdb2",
-      "dcb615021dd2f534e96d933f"
+      "dcb615021dd2f534e96d933f",
+      "f41af5daea04418dd376d7d0"
     ],
     "source_titles": [
       "Isphithiphithi"
@@ -16539,6 +19390,7 @@
       "263dd3db1407160ce3879358",
       "366ee8b578c68d1863a10e11",
       "775c24c68917d96d8c4d37ba",
+      "7f3802b7d9e6e41cd6e68bcf",
       "b2feb7d543b226d8a19db217"
     ],
     "source_titles": [
@@ -16790,8 +19642,8 @@
       "ec0e62d716f867b78859b729"
     ],
     "source_titles": [
-      "Stars (Collector's Edition)",
-      "Stars"
+      "Stars",
+      "Stars (Collector's Edition)"
     ],
     "edition_labels": [
       "Stars (Collector's Edition)"
@@ -16894,6 +19746,7 @@
       "191b4dd3178ffb87091f0914",
       "69c59001dc99c131e4c4fc63",
       "9de8393b40a8a15c0ad73adc",
+      "c54b7f1ea13533c772492a68",
       "d58d81ce3f2d4ce1c729732c"
     ],
     "source_titles": [
@@ -16910,7 +19763,8 @@
     "track_ids": [
       "015a59ec64ca27a10c8af37e",
       "276cbbc7cd84c0a2bb927406",
-      "3676b345406914611d05ff56"
+      "3676b345406914611d05ff56",
+      "7d40023c8634ff9b2e12cef2"
     ],
     "source_titles": [
       "Open Letter"
@@ -16927,7 +19781,10 @@
       "0062b13777b0d4d413154a0a",
       "2961cd41b0670152171fb4d9",
       "3c7f01f55b11c2069b36689e",
-      "64b94cc0d1fa666c363a2d59"
+      "64b94cc0d1fa666c363a2d59",
+      "8b13773a7bb30b0c03053f03",
+      "a1e2423e746a6d5d65e26082",
+      "aebf4bc0319530470b64f205"
     ],
     "source_titles": [
       "Giving You the Best That I Got"
@@ -16937,7 +19794,7 @@
   },
   {
     "id": "ec40456e224e6892f03c1a02",
-    "title": "CrazySexyCool",
+    "title": "Crazysexycool",
     "normalized_title": "crazysexycool",
     "primary_artist_id": "43084b5e98c57cc318df3d30",
     "track_ids": [
@@ -16948,6 +19805,7 @@
       "b7c1dae4a75f91712b5e3d44"
     ],
     "source_titles": [
+      "Crazysexycool",
       "CrazySexyCool"
     ],
     "edition_labels": [],
@@ -16960,7 +19818,10 @@
     "primary_artist_id": "2aad910689433872264901c8",
     "track_ids": [
       "42c245086a162e2556df8b36",
+      "4973feaea22d8a70711fece3",
+      "6167e75b4adebb89b2b24a83",
       "662741df7abd24ebc602777a",
+      "680c902dc67ee777f9e3c32a",
       "70b7c5e9c1b333e07eb0aab0",
       "793c7d44a33e4407dd932053",
       "8d4b0aacacaeccf20e5b98f3",
@@ -16972,8 +19833,8 @@
       "fa6e04c9d5585e80d83b3094"
     ],
     "source_titles": [
-      "Talk That Talk (Deluxe)",
-      "Talk That Talk"
+      "Talk That Talk",
+      "Talk That Talk (Deluxe)"
     ],
     "edition_labels": [
       "Talk That Talk (Deluxe)"
@@ -16992,6 +19853,22 @@
     ],
     "source_titles": [
       "GOT"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "ed91a2cd1f199ce05a5ae640",
+    "title": "Believe",
+    "normalized_title": "believe",
+    "primary_artist_id": "337ac77528a88535ff29513a",
+    "track_ids": [
+      "306312a3ce7bb4be52e81b2f",
+      "a98c501c05063425e1b60be7",
+      "ed184e89104635ac0514ed8f"
+    ],
+    "source_titles": [
+      "Believe"
     ],
     "edition_labels": [],
     "canonicalization_rule": "bracketed_album_family"
@@ -17048,6 +19925,27 @@
     "canonicalization_rule": "bracketed_album_family"
   },
   {
+    "id": "ef80b60e38da7b440ee1588e",
+    "title": "Purple Rain",
+    "normalized_title": "purple rain",
+    "primary_artist_id": "aeabefe322824e0333adf2bc",
+    "track_ids": [
+      "1650032a6d50295aae247e54",
+      "25e981154d5a5479b603f53e",
+      "77049c6347182ed1d3844b60",
+      "78df36fd1af795b4727f81ce",
+      "fc679c025f41f826db969871"
+    ],
+    "source_titles": [
+      "Purple Rain",
+      "Purple Rain (Deluxe Expanded Edition)"
+    ],
+    "edition_labels": [
+      "Purple Rain (Deluxe Expanded Edition)"
+    ],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
     "id": "efc90ecebdd7c3f92034c103",
     "title": "Voicenotes",
     "normalized_title": "voicenotes",
@@ -17059,6 +19957,22 @@
     ],
     "source_titles": [
       "Voicenotes"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "efe78686f6d2e0fd2b1090d7",
+    "title": "Life Goes On",
+    "normalized_title": "life goes on",
+    "primary_artist_id": "9863d2548efc3c447b0cfd75",
+    "track_ids": [
+      "5540fd428ec432a4b5a3ef52",
+      "89e18e9e0828261f88ebe6c2",
+      "e59f0c1eff291f3e24bb42c1"
+    ],
+    "source_titles": [
+      "Life Goes On"
     ],
     "edition_labels": [],
     "canonicalization_rule": "bracketed_album_family"
@@ -17084,7 +19998,7 @@
   },
   {
     "id": "f074b2c2f2fe6d5820dca860",
-    "title": "Me Against the World",
+    "title": "Me Against The World",
     "normalized_title": "me against the world",
     "primary_artist_id": "fbb2851e48813e922b9330d5",
     "track_ids": [
@@ -17096,6 +20010,7 @@
       "f059a033383890479a5d059e"
     ],
     "source_titles": [
+      "Me Against The World",
       "Me Against the World"
     ],
     "edition_labels": [],
@@ -17114,6 +20029,24 @@
     ],
     "source_titles": [
       "The Boy Is Mine"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "f12b9bd12c134018a91450fa",
+    "title": "Zulu Man With Some Power",
+    "normalized_title": "zulu man with some power",
+    "primary_artist_id": "c3128b30e0be1759392de90b",
+    "track_ids": [
+      "9e7a25d79e5e510606c2be63",
+      "ae072c942a1f6af9a792aec1",
+      "b2a40e038ac19d6a503ce7a0",
+      "d85888a703b8cfde83d67ca0",
+      "fadfcc728a8f0232f9139ed4"
+    ],
+    "source_titles": [
+      "Zulu Man With Some Power"
     ],
     "edition_labels": [],
     "canonicalization_rule": "bracketed_album_family"
@@ -17146,9 +20079,11 @@
       "26ac8243c0e6040fdccef4f4",
       "343f02096f8dd4836a3dac16",
       "763921b211531a8f65ddbe63",
+      "bd903554233bdd656af765fc",
       "c87547adac26207cb44456ec"
     ],
     "source_titles": [
+      "hopeless fountain kingdom",
       "hopeless fountain kingdom (Deluxe)",
       "hopeless fountain kingdom (Deluxe Plus)",
       "Hopeless Fountain Kingdom"
@@ -17220,7 +20155,7 @@
   },
   {
     "id": "f2e5b20df4099f09605fb06f",
-    "title": "All Eyez on Me",
+    "title": "All Eyez On Me",
     "normalized_title": "all eyez on me",
     "primary_artist_id": "fbb2851e48813e922b9330d5",
     "track_ids": [
@@ -17235,11 +20170,13 @@
       "b099face0c05652b9e8d4f03",
       "b4d496ac112fb6283c462852",
       "bad17643eaf7ead36a527412",
+      "c30d99e15eda024c958ed234",
       "c83c206efba550eec5e294e9",
       "d815185ac175b12e74385676",
       "eb3ac85dd7cf93efcfce3a77"
     ],
     "source_titles": [
+      "All Eyez On Me",
       "All Eyez on Me",
       "All Eyez On Me (Remastered)",
       "All Eyez On Me (Book 1)"
@@ -17248,6 +20185,23 @@
       "All Eyez On Me (Remastered)",
       "All Eyez On Me (Book 1)"
     ],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "f2e6b70768a99337ee0fa46a",
+    "title": "Tintswalo",
+    "normalized_title": "tintswalo",
+    "primary_artist_id": "33b928f76b0fc65a662f6762",
+    "track_ids": [
+      "224a54c32aa0cd75db2c71b5",
+      "347ee39a72a3814e7a853d5f",
+      "8627d0e6ec8722ed26b28193",
+      "f313985fe65019299be14000"
+    ],
+    "source_titles": [
+      "Tintswalo"
+    ],
+    "edition_labels": [],
     "canonicalization_rule": "bracketed_album_family"
   },
   {
@@ -17476,7 +20430,7 @@
   },
   {
     "id": "f5a1fa9b06ea206df4339cc1",
-    "title": "Back Of My Mind",
+    "title": "Back of My Mind",
     "normalized_title": "back of my mind",
     "primary_artist_id": "ae07815994bac411a1a3444e",
     "track_ids": [
@@ -17487,6 +20441,7 @@
       "fdd03f53227736a1addb4ee2"
     ],
     "source_titles": [
+      "Back of My Mind",
       "Back Of My Mind",
       "Back of My Mind (Apple Music Edition)"
     ],
@@ -17497,7 +20452,7 @@
   },
   {
     "id": "f5a7087ed19388ea0e455878",
-    "title": "More Than a Woman",
+    "title": "More Than A Woman",
     "normalized_title": "more than a woman",
     "primary_artist_id": "52a2c160a0104e1b0a9a53d1",
     "track_ids": [
@@ -17510,7 +20465,24 @@
       "d0b5692a7afcc436e7480b47"
     ],
     "source_titles": [
+      "More Than A Woman",
       "More Than a Woman"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "f5da7d19c8338b6e92050af1",
+    "title": "Ritual Of Love",
+    "normalized_title": "ritual of love",
+    "primary_artist_id": "9970bdc5465f32a697e87486",
+    "track_ids": [
+      "77c2587c68627ae860abf790",
+      "9283870a34d4a0780907cdc1",
+      "f26345ecdc1919fbdd860bb4"
+    ],
+    "source_titles": [
+      "Ritual Of Love"
     ],
     "edition_labels": [],
     "canonicalization_rule": "bracketed_album_family"
@@ -17548,6 +20520,22 @@
     "edition_labels": [
       "Starboy (Deluxe)"
     ],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "f611e31a7cf83f00278d64b5",
+    "title": "Blackface",
+    "normalized_title": "blackface",
+    "primary_artist_id": "420773318cf4d8ad57adb529",
+    "track_ids": [
+      "269cfdfff79c4ff33f0731fb",
+      "c197049bae45bf8d54f0ecea",
+      "c32ffab8a74c0683e9a03e48"
+    ],
+    "source_titles": [
+      "Blackface"
+    ],
+    "edition_labels": [],
     "canonicalization_rule": "bracketed_album_family"
   },
   {
@@ -17594,7 +20582,7 @@
   },
   {
     "id": "f67407477359ba44ece72dc8",
-    "title": "Shoot for the Stars Aim for the Moon",
+    "title": "Shoot For The Stars Aim For The Moon",
     "normalized_title": "shoot for the stars aim for the moon",
     "primary_artist_id": "63972df44cb2e0105c615ce5",
     "track_ids": [
@@ -17605,6 +20593,7 @@
       "ef71cee5d04902813967230b"
     ],
     "source_titles": [
+      "Shoot For The Stars Aim For The Moon",
       "Shoot for the Stars Aim for the Moon",
       "Shoot for the Stars Aim for the Moon (Deluxe)"
     ],
@@ -17633,6 +20622,22 @@
     ],
     "source_titles": [
       "Emotions"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "f6b6b0f1c6d38e4bfcb5ddf0",
+    "title": "Halloween",
+    "normalized_title": "halloween",
+    "primary_artist_id": "b24326f4639952fb4929843a",
+    "track_ids": [
+      "8812bd0bbd6a7bdb95434fe5",
+      "cbb8f52ff9fc1026d70945a8",
+      "f81ea15b2276fd6c97122c2f"
+    ],
+    "source_titles": [
+      "Halloween"
     ],
     "edition_labels": [],
     "canonicalization_rule": "bracketed_album_family"
@@ -17683,6 +20688,7 @@
       "35f163e2267732c328d762a4",
       "5bbecfae44083c1d1a1d9ed7",
       "5f950a89fbe09cef95dedda8",
+      "77f69bc7d6085ccddc58d37d",
       "8f794b5a14f7284fee23c1e5",
       "cdb433178e90e253bd154e6f"
     ],
@@ -17704,6 +20710,22 @@
     ],
     "source_titles": [
       "Dirty Computer"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "f75ed88b516dce6cb3af3689",
+    "title": "Jerusalema",
+    "normalized_title": "jerusalema",
+    "primary_artist_id": "bab761f1d60bdc1e56016d95",
+    "track_ids": [
+      "645815c70ce3f132cc03abc2",
+      "6cc6d650fd88d36087ac601e",
+      "c4dca4ce8c39bae30f0dd963"
+    ],
+    "source_titles": [
+      "Jerusalema"
     ],
     "edition_labels": [],
     "canonicalization_rule": "bracketed_album_family"
@@ -17759,6 +20781,22 @@
     "canonicalization_rule": "bracketed_album_family"
   },
   {
+    "id": "f8737c793a43320550e6d766",
+    "title": "KIKI",
+    "normalized_title": "kiki",
+    "primary_artist_id": "9b2925059f321d63e8bee759",
+    "track_ids": [
+      "1a45ccec63e78dce9cee3852",
+      "582596746591a5178ee41217",
+      "c28b3fde9c637483a54e6d22"
+    ],
+    "source_titles": [
+      "KIKI"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
     "id": "f882387f62ea04c674f98189",
     "title": "WWP - Single",
     "normalized_title": "wwp single",
@@ -17802,6 +20840,23 @@
       "Just Like You (International Deluxe Version)",
       "Just Like You (Bonus Track Version)"
     ],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "f8a868ecd23c3e53b1862eda",
+    "title": "1999",
+    "normalized_title": "1999",
+    "primary_artist_id": "aeabefe322824e0333adf2bc",
+    "track_ids": [
+      "05277af5f894c1d63496b1d9",
+      "18ada3a6657ab193ea3b6b80",
+      "7c5f2c513be79c5d49fa5bb7",
+      "e3ba6c0b90f2204f3b12af52"
+    ],
+    "source_titles": [
+      "1999"
+    ],
+    "edition_labels": [],
     "canonicalization_rule": "bracketed_album_family"
   },
   {
@@ -17886,6 +20941,25 @@
     "canonicalization_rule": "bracketed_album_family"
   },
   {
+    "id": "fa8944b0cc1466aa74a64cfc",
+    "title": "A.M.N",
+    "normalized_title": "a m n",
+    "primary_artist_id": "51464e911c5712f7d51d6445",
+    "track_ids": [
+      "03f306c484c9c8d5400d8ef9",
+      "664249ef1e43c0c0c1aa4148",
+      "839b26d11fe9b17b5200584f",
+      "9567eb059886b9c14982f82b"
+    ],
+    "source_titles": [
+      "A.M.N (Any Minute Now)"
+    ],
+    "edition_labels": [
+      "A.M.N (Any Minute Now)"
+    ],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
     "id": "fa8d3b251f46ac408fda5622",
     "title": "The Shave Experiment",
     "normalized_title": "the shave experiment",
@@ -17914,6 +20988,23 @@
     "canonicalization_rule": "bracketed_album_family"
   },
   {
+    "id": "faa3758a3b898ae9866940df",
+    "title": "Beauty Marks",
+    "normalized_title": "beauty marks",
+    "primary_artist_id": "a04f4adaab09fe309bf2e85d",
+    "track_ids": [
+      "18e64748586088308b017880",
+      "41dad48738c22ed245d89aba",
+      "6ae527e3286bdb5401214e99",
+      "7d6aea04a6de5626de33b926"
+    ],
+    "source_titles": [
+      "Beauty Marks"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
     "id": "faa82ead49f09ec2d8517813",
     "title": "#1's",
     "normalized_title": "1 s",
@@ -17924,6 +21015,7 @@
       "78f89619b243d5bdf9de027f",
       "79b04d64d3ecabb7f018c6ec",
       "863ff9401ad26a6783a5c052",
+      "bf443abe3671e0d295820b05",
       "c44412a5fb52607e9ff403a1"
     ],
     "source_titles": [
@@ -18013,6 +21105,22 @@
     "source_titles": [
       "EVERYTHING IS LOVE",
       "Everything is Love"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "fb4b789238f754b8950a5378",
+    "title": "A Day in the Life",
+    "normalized_title": "a day in the life",
+    "primary_artist_id": "3535c2551d2259ad0319d6d5",
+    "track_ids": [
+      "16ee7eed028cc6b63fe7c55e",
+      "77027edf7e5a9df0c9d4b9f5",
+      "a690b37f5836dbdd7eb2ec0a"
+    ],
+    "source_titles": [
+      "A Day in the Life"
     ],
     "edition_labels": [],
     "canonicalization_rule": "bracketed_album_family"
@@ -18232,9 +21340,11 @@
       "6636532af242f7e31f37a201",
       "6a0c8ac9bfcee06854771ed6",
       "774735d6c792e878f896f5e1",
+      "788f9886525072ecbd33c04b",
       "79d24f3892c4e7015d8e906e",
       "7c1100c5232426ecc28cde7a",
       "7c80c7ae46c46f451b88ba9b",
+      "89e021424fc7bda41e146b64",
       "a2d257997f4c3d35fdc564a3",
       "b1bb0fa7ea20068d3ec691cf",
       "b414b748d5d6f9d4ecc4bb88",
@@ -18248,8 +21358,8 @@
       "fb2ee6b54f98b37ce6dbf033"
     ],
     "source_titles": [
-      "The Best of Keith Sweat: Make You Sweat (Remastered)",
-      "The Best of Keith Sweat: Make You Sweat"
+      "The Best of Keith Sweat: Make You Sweat",
+      "The Best of Keith Sweat: Make You Sweat (Remastered)"
     ],
     "edition_labels": [
       "The Best of Keith Sweat: Make You Sweat (Remastered)"
@@ -18257,17 +21367,35 @@
     "canonicalization_rule": "bracketed_album_family"
   },
   {
+    "id": "fd73e3681ef72535ef8c6df9",
+    "title": "18 Til I Die",
+    "normalized_title": "18 til i die",
+    "primary_artist_id": "f76f7e2e4806d23798acd6ec",
+    "track_ids": [
+      "23404eea3ba7fb4c658b97f0",
+      "7634dcade66fb984fe90a4c3",
+      "d1d1768af6da829e1493fa1d"
+    ],
+    "source_titles": [
+      "18 Til I Die"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
     "id": "fdfdbe2d9c70aa8d42d78fb1",
-    "title": "Alicia",
+    "title": "ALICIA",
     "normalized_title": "alicia",
     "primary_artist_id": "5036be87b2566e368e97013a",
     "track_ids": [
       "4a53ac0a2766943d7c04df57",
       "7de9f846fc33bb990de57d34",
       "8417289c9768e2bb43cf780c",
-      "b47741f3259d8bb4d34571e2"
+      "b47741f3259d8bb4d34571e2",
+      "f1cfd84ed328f1123f3fffbb"
     ],
     "source_titles": [
+      "ALICIA",
       "Alicia"
     ],
     "edition_labels": [],
@@ -18292,6 +21420,38 @@
     "edition_labels": [
       "Chilombo (Deluxe)"
     ],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "fe269738677884d9cb3a398f",
+    "title": "The Rebirth 2",
+    "normalized_title": "the rebirth 2",
+    "primary_artist_id": "556ad8b3afd449fc5e2ff453",
+    "track_ids": [
+      "42a27eba8cb54d1e259e91cc",
+      "5ada0ef82f048dbfa321f32b",
+      "cf411a6bd27507d24952c851"
+    ],
+    "source_titles": [
+      "The Rebirth 2"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "fe4142a1d115f59823ef00f4",
+    "title": "Red Pill Blues",
+    "normalized_title": "red pill blues",
+    "primary_artist_id": "407b2214a4d7f9b99168ab13",
+    "track_ids": [
+      "6fc9a017ad474fda51e31876",
+      "84a0a2f5dd045d30c1e956d3",
+      "edce151a1d6bb60e32105998"
+    ],
+    "source_titles": [
+      "Red Pill Blues"
+    ],
+    "edition_labels": [],
     "canonicalization_rule": "bracketed_album_family"
   },
   {
@@ -18371,6 +21531,22 @@
     "canonicalization_rule": "bracketed_album_family"
   },
   {
+    "id": "ff4450449327116205f28c33",
+    "title": "Be Right Back",
+    "normalized_title": "be right back",
+    "primary_artist_id": "4c2c8ca2ef9bd39d4fa0d295",
+    "track_ids": [
+      "0729b15f89ae6ae8c0f83022",
+      "33355a31e05a4d0582e6a516",
+      "d13c57c94649493e566442c2"
+    ],
+    "source_titles": [
+      "Be Right Back"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
     "id": "ff6ba8ac882bac27643a1ce4",
     "title": "B'Day",
     "normalized_title": "b day",
@@ -18396,17 +21572,33 @@
       "ed0bc35ed9127f9dde129a6d"
     ],
     "source_titles": [
-      "B'Day (20th Anniversary Deluxe Edition)",
       "B'Day Deluxe Edition",
       "B'Day",
+      "B'Day (20th Anniversary Deluxe Edition)",
       "B’Day",
       "B'Day (Deluxe Edition)"
     ],
     "edition_labels": [
-      "B'Day (20th Anniversary Deluxe Edition)",
       "B'Day Deluxe Edition",
+      "B'Day (20th Anniversary Deluxe Edition)",
       "B'Day (Deluxe Edition)"
     ],
+    "canonicalization_rule": "bracketed_album_family"
+  },
+  {
+    "id": "ff987f916cd2f3bcd7f55f55",
+    "title": "For All We Know",
+    "normalized_title": "for all we know",
+    "primary_artist_id": "ed448d941058eecd87102373",
+    "track_ids": [
+      "799509e78ddbc513668c8bce",
+      "9e3f38bc65c0ef5cf7b96fb3",
+      "9fab327da8fa5a92a8fa49da"
+    ],
+    "source_titles": [
+      "For All We Know"
+    ],
+    "edition_labels": [],
     "canonicalization_rule": "bracketed_album_family"
   },
   {
@@ -18416,6 +21608,7 @@
     "primary_artist_id": "1a450a4e6b6c93c52afe120b",
     "track_ids": [
       "b709c9cfc9baa1764aeed391",
+      "c24ec24099e86dd3075ca885",
       "cb1eb78519bed7d1ba192e35",
       "e3c463e9f2743b527b345032"
     ],
