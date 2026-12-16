@@ -1,0 +1,88 @@
+"""Build compact pre-aggregated inputs for the Label & Artist Financial Review."""
+from __future__ import annotations
+import json
+from collections import defaultdict
+from datetime import datetime, timezone
+from pathlib import Path
+
+VAULT = Path("vault")
+OUT = VAULT / "label-review-data.json"
+LABELS = {"columbia", "republic", "sony", "parkwood", "epic", "atlantic"}
+
+def load_map(path):
+    data = json.loads(path.read_text(encoding="utf-8"))
+    rows = data if isinstance(data, list) else list(data.values())
+    return {str(x["id"]): x for x in rows if isinstance(x, dict) and x.get("id") is not None}
+
+def timestamp(value):
+    if isinstance(value, dict):
+        value = value.get("uts") or value.get("timestamp") or value.get("played_at") or value.get("date") or value.get("datetime") or value.get("#text")
+    if value is None or value == "":
+        return None
+    try:
+        n = float(value)
+        if n > 1e12:
+            n /= 1000
+        return datetime.fromtimestamp(n, timezone.utc)
+    except (ValueError, TypeError, OSError, OverflowError):
+        try:
+            text = str(value).replace("Z", "+00:00")
+            d = datetime.fromisoformat(text)
+            return d.replace(tzinfo=timezone.utc) if d.tzinfo is None else d.astimezone(timezone.utc)
+        except ValueError:
+            return None
+
+def main():
+    tracks = load_map(VAULT / "tracks.json")
+    artists = load_map(VAULT / "artists.json")
+    meta = {}
+    for tid, track in tracks.items():
+        ids = track.get("credited_artist_ids") or track.get("artist_ids") or []
+        if not isinstance(ids, list):
+            ids = [ids]
+        primary = track.get("primary_artist_id")
+        if primary and primary not in ids:
+            ids.insert(0, primary)
+        ids = list(dict.fromkeys(str(x) for x in ids if x))
+        lead = artists.get(ids[0], {}) if ids else {}
+        label = str(lead.get("label") or lead.get("record_label") or lead.get("label_name") or lead.get("recordLabel") or "").strip()
+        label = next((name for name in ("Columbia","Republic","Sony","Parkwood","Epic","Atlantic") if name.casefold() == label.casefold()), None)
+        release = timestamp(track.get("release_date") or track.get("releaseDate") or track.get("first_release_date"))
+        meta[tid] = {"artist_ids": ids, "label": label, "release_year": release.year if release else None}
+    annual = defaultdict(int)
+    weekly = defaultdict(int)
+    history = VAULT / "listening_history.jsonl"
+    valid = 0
+    with history.open(encoding="utf-8") as handle:
+        for line in handle:
+            if not line.strip():
+                continue
+            try:
+                event = json.loads(line)
+            except json.JSONDecodeError:
+                continue
+            raw_id = event.get("track_id") or event.get("trackId") or event.get("track")
+            tid = str(raw_id.get("id") or raw_id.get("track_id")) if isinstance(raw_id, dict) else str(raw_id or "")
+            dt = timestamp(event.get("timestamp") or event.get("uts") or event.get("played_at") or event.get("date") or event.get("datetime"))
+            if not tid or tid not in meta or dt is None or not 2018 <= dt.year <= 2026:
+                continue
+            annual[(dt.year, tid)] += 1
+            # Friday-to-Thursday chart week, anchored to Friday UTC.
+            days_since_friday = (dt.weekday() - 4) % 7
+            friday = (dt.date()).toordinal() - days_since_friday
+            week_start = datetime.fromordinal(friday).date().isoformat()
+            weekly[(dt.year, week_start, tid)] += 1
+            valid += 1
+    OUT.write_text(json.dumps({
+        "schema_version": 1,
+        "generated_at": datetime.now(timezone.utc).isoformat(),
+        "source_events": valid,
+        "track_meta": meta,
+        "artist_meta": {aid: {"name": a.get("name") or "Unknown artist", "label": next((n for n in ("Columbia","Republic","Sony","Parkwood","Epic","Atlantic") if n.casefold() == str(a.get("label") or a.get("record_label") or a.get("label_name") or a.get("recordLabel") or "").strip().casefold()), None)} for aid, a in artists.items()},
+        "annual_track_plays": [{"year": y, "track_id": tid, "plays": count} for (y, tid), count in annual.items()],
+        "weekly_track_plays": [{"year": y, "week": w, "track_id": tid, "plays": count} for (y, w, tid), count in weekly.items()]
+    }, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
+    print(f"Built {OUT}: {valid:,} source events -> {len(annual):,} annual track rows and {len(weekly):,} weekly track rows")
+
+if __name__ == "__main__":
+    main()
