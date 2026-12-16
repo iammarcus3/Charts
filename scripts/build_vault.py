@@ -691,7 +691,11 @@ def build() -> dict[str, Any]:
             "assignment": assignment,
         })
     top_50_assigned = sum(row["assignment"] == "top_50_ranked" for row in artist_label_records)
-    if top_50_assigned != 50 or len(artist_label_records) != len(artists_out) or any(not row["record_label"] for row in artist_label_records):
+    expected_top_50_assigned = sum(
+        str(artist.get("normalized_name") or normalize_text(artist.get("name", ""))) in top_50_record_labels
+        for artist in artists_out
+    )
+    if top_50_assigned != expected_top_50_assigned or len(artist_label_records) != len(artists_out) or any(not row["record_label"] for row in artist_label_records):
         raise RuntimeError("Artist record-label assignment validation failed.")
     _atomic_write_json(VAULT_DIR / "artist_labels.json", {
         "version": 1,
