@@ -135,10 +135,10 @@ def ingest_zerocharts_file(filepath: str | Path):
     for index, item in enumerate(scrobbles):
         if not isinstance(item, dict):
             continue
-        raw_artist = _canonical_artist(_first_nonempty(item, ("artist", "artist_name", "album_artist"), "Unknown Artist"))
+        raw_artist = _canonical_artist(_first_nonempty(item, ("artist", "artist_name", "album_artist", "master_metadata_album_artist_name", "artistName"), "Unknown Artist"))
         album_artist_name, _ = split_featured_artist(raw_artist)
-        raw_album = _first_nonempty(item, ("album", "album_title", "release"), "Unknown Album")
-        raw_track = _first_nonempty(item, ("track", "track_name", "title", "name"), "Unknown Track")
+        raw_album = _first_nonempty(item, ("album", "album_title", "release", "master_metadata_album_album_name", "albumName"), "Unknown Album")
+        raw_track = _first_nonempty(item, ("track", "track_name", "title", "name", "master_metadata_track_name", "trackName"), "Unknown Track")
         timestamp = _event_timestamp(item)
 
         artist_id = generate_deterministic_id("artist", album_artist_name)
