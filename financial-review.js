@@ -30,8 +30,8 @@ function build(){
  annual.sort((a,b)=>a.year-b.year||a.label.localeCompare(b.label));
  const labelMap=new Map(annual.map(x=>[x.year+'|'+x.label,x]));
  artistNetWorth=new Map();artistAnnual=[];
- for(const y of YEARS){const yearly=[...artistAgg.values()].filter(a=>a.year===y);for(const a of yearly){const meta=artistMeta[a.id]||{},lab=labelKey(meta.label)||a.label,r=rules[lab],L=labelMap.get(y+'|'+lab);if(!r||!L)continue;
- const weight=(r.sale? a.units/Math.max(1,L.units):a.plays/Math.max(1,L.plays)),revenue=L.artistRevenue*weight,sharedExpense=L.artistCost*weight;
+ for(const y of YEARS){const yearly=[...artistAgg.values()].filter(a=>a.year===y),denominators=new Map();for(const a of yearly){const L=labelMap.get(y+'|'+a.label);if(!L)continue;const k=y+'|'+a.label;denominators.set(k,(denominators.get(k)||0)+(rules[a.label].sale?a.units:a.plays));}for(const a of yearly){const meta=artistMeta[a.id]||{},lab=labelKey(meta.label)||a.label,r=rules[lab],L=labelMap.get(y+'|'+lab);if(!r||!L)continue;
+ const weight=(r.sale? a.units/Math.max(1,denominators.get(y+'|'+lab)||0):a.plays/Math.max(1,denominators.get(y+'|'+lab)||0)),revenue=L.artistRevenue*weight,sharedExpense=L.artistCost*weight;
  const openingWorth=artistNetWorth.get(a.id)||0;
  let contractExpense=0,expenseDetail='';
  if(r.artistSaleCost){contractExpense=a.units*rate(r.artistSaleCost,r.artistSaleGrowth,y);expenseDetail='Per-record artist cost'}
