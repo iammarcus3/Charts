@@ -82,6 +82,31 @@ def _first_nonempty(item: dict[str, Any], keys: tuple[str, ...], fallback: str) 
     return fallback
 
 
+def _event_timestamp(item: dict[str, Any]) -> Any:
+    """Read timestamps from Spotify extended-history and common scrobble exports.
+
+    Do not let an explicitly null timestamp mask a populated ts/endTime field.
+    Preserve the source value; the chart builder normalizes seconds, milliseconds,
+    and ISO-8601 strings consistently.
+    """
+    keys = (
+        "ts", "endTime", "end_time", "timePlayed", "playedAt", "played_at",
+        "timestamp", "date", "datetime", "startTime", "start_time",
+    )
+    for key in keys:
+        value = item.get(key)
+        if value is None or value == "":
+            continue
+        if isinstance(value, dict):
+            for nested_key in ("uts", "timestamp", "played_at", "endTime", "ts", "date", "#text"):
+                nested = value.get(nested_key)
+                if nested is not None and nested != "":
+                    return nested
+            continue
+        return value
+    return None
+
+
 def ingest_zerocharts_file(filepath: str | Path):
     """Return artists, albums, tracks, events dictionaries/lists.
 
@@ -114,7 +139,7 @@ def ingest_zerocharts_file(filepath: str | Path):
         album_artist_name, _ = split_featured_artist(raw_artist)
         raw_album = _first_nonempty(item, ("album", "album_title", "release"), "Unknown Album")
         raw_track = _first_nonempty(item, ("track", "track_name", "title", "name"), "Unknown Track")
-        timestamp = item.get("timestamp", item.get("played_at", item.get("date")))
+        timestamp = _event_timestamp(item)
 
         artist_id = generate_deterministic_id("artist", album_artist_name)
         artist_key = normalize_text(album_artist_name)
