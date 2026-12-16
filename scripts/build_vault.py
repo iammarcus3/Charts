@@ -8,6 +8,7 @@ Fuzzy title similarity remains review-only.
 from __future__ import annotations
 
 import json
+import hashlib
 import os
 import re
 import tempfile
@@ -614,6 +615,97 @@ def build() -> dict[str, Any]:
 
     # Stable output ordering for reproducible builds.
     artists_out = [all_artists[key] for key in sorted(all_artists)]
+
+    # Assign labels to every artist. Top 50 assignments are fixed by rank;
+    # all other artists get a stable pseudorandom label from the same pool.
+    top_50_record_labels = {
+        normalize_text("Mariah Carey"): "Columbia",
+        normalize_text("Nicki Minaj"): "Republic",
+        normalize_text("The Weeknd"): "Sony",
+        normalize_text("Chris Brown"): "Republic",
+        normalize_text("Janet Jackson"): "Republic",
+        normalize_text("Madonna"): "Parkwood",
+        normalize_text("Beyoncé"): "Sony",
+        normalize_text("Doja Cat"): "Parkwood",
+        normalize_text("Jenevieve"): "Sony",
+        normalize_text("Omar Apollo"): "Columbia",
+        normalize_text("Ava Max"): "Parkwood",
+        normalize_text("Ella Mai"): "Republic",
+        normalize_text("Drake"): "Parkwood",
+        normalize_text("Rihanna"): "Republic",
+        normalize_text("Mariah the Scientist"): "Epic",
+        normalize_text("Khalid"): "Sony",
+        normalize_text("Michael Jackson"): "Epic",
+        normalize_text("Ariana Grande"): "Epic",
+        normalize_text("Toni Braxton"): "Parkwood",
+        normalize_text("Anita Baker"): "Columbia",
+        normalize_text("Kendrick Lamar"): "Epic",
+        normalize_text("Muni Long"): "Parkwood",
+        normalize_text("Tyla"): "Parkwood",
+        normalize_text("Tems"): "Sony",
+        normalize_text("Sam Smith"): "Epic",
+        normalize_text("Whitney Houston"): "Parkwood",
+        normalize_text("Troye Sivan"): "Sony",
+        normalize_text("SZA"): "Epic",
+        normalize_text("Cardi B"): "Epic",
+        normalize_text("Brent Faiyaz"): "Atlantic",
+        normalize_text("Bruno Mars"): "Atlantic",
+        normalize_text("Céline Dion"): "Atlantic",
+        normalize_text("Billie Eilish"): "Atlantic",
+        normalize_text("Aaliyah"): "Parkwood",
+        normalize_text("Sade"): "Atlantic",
+        normalize_text("Megan Thee Stallion"): "Parkwood",
+        normalize_text("Sybil"): "Columbia",
+        normalize_text("Victoria Monét"): "Sony",
+        normalize_text("Jacquees"): "Epic",
+        normalize_text("Don Toliver"): "Atlantic",
+        normalize_text("Brandy"): "Sony",
+        normalize_text("Sabrina Claudio"): "Atlantic",
+        normalize_text("Kabza De Small & DJ Maphorisa"): "Epic",
+        normalize_text("Kali Uchis"): "Epic",
+        normalize_text("Harry Styles"): "Sony",
+        normalize_text("Keith Sweat"): "Parkwood",
+        normalize_text("Snoh Aalegra"): "Atlantic",
+        normalize_text("TLC"): "Sony",
+        normalize_text("Frank Ocean"): "Republic",
+        normalize_text("Simply Red"): "Sony",
+    }
+    record_label_pool = ["Columbia", "Republic", "Sony", "Parkwood", "Epic", "Atlantic"]
+    artist_label_records = []
+    for artist in artists_out:
+        artist_name = str(artist.get("name", ""))
+        normalized_artist_name = str(artist.get("normalized_name") or normalize_text(artist_name))
+        ranked_label = top_50_record_labels.get(normalized_artist_name)
+        if ranked_label:
+            record_label = ranked_label
+            assignment = "top_50_ranked"
+        else:
+            artist_id = str(artist.get("id", ""))
+            digest = hashlib.sha256(artist_id.encode("utf-8")).digest()
+            record_label = record_label_pool[int.from_bytes(digest[:4], "big") % len(record_label_pool)]
+            assignment = "random_pool"
+        artist_label_records.append({
+            "id": artist.get("id"),
+            "name": artist_name,
+            "record_label": record_label,
+            "assignment": assignment,
+        })
+    top_50_assigned = sum(row["assignment"] == "top_50_ranked" for row in artist_label_records)
+    if top_50_assigned != 50 or len(artist_label_records) != len(artists_out) or any(not row["record_label"] for row in artist_label_records):
+        raise RuntimeError("Artist record-label assignment validation failed.")
+    _atomic_write_json(VAULT_DIR / "artist_labels.json", {
+        "version": 1,
+        "generated_from": "vault/artists.json",
+        "top_50_source": "Top 150 Artists sales ranking, 2018–2026; first 50 supplied labels",
+        "random_assignment": "Stable pseudorandom assignment from the six-label pool, keyed by artist ID; remains consistent across rebuilds.",
+        "record_label_pool": record_label_pool,
+        "counts": {
+            "total_artists": len(artist_label_records),
+            "top_50_ranked": top_50_assigned,
+            "randomly_assigned": len(artist_label_records) - top_50_assigned,
+        },
+        "artists": artist_label_records,
+    })
     albums_out = [eligible_albums[key] for key in sorted(eligible_albums)]
     tracks_out = [all_tracks[key] for key in sorted(all_tracks)]
     manifest = {
