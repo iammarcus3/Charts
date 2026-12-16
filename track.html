@@ -160,7 +160,7 @@
       <div class="table-wrap">
         <table class="peak-table">
           <thead id="peak-thead">
-            <tr><th></th><th>Hot 100</th></tr>
+            <tr><th>Chart</th><th>Peak</th><th>Weeks Charted</th><th>Peak Week</th></tr>
           </thead>
           <tbody id="peak-tbody"></tbody>
         </table>
@@ -342,6 +342,34 @@
       }
     }
 
+    // Load the precomputed genre charts separately; the track page never rebuilds them.
+    async function loadOtherGenrePeaks(trackId) {
+      try {
+        const response = await fetch('vault/other_chart_genres.json');
+        if (!response.ok) throw new Error('Other Chart Genres data is not available yet.');
+        const data = await response.json();
+        const peaks = new Map();
+        (data.weeks || []).forEach(week => {
+          Object.entries(week.charts || {}).forEach(([genre, entries]) => {
+            const entry = (entries || []).find(song => String(song.id) === String(trackId));
+            if (!entry) return;
+            const current = peaks.get(genre) || { peak: Infinity, weeks: 0, peakWeek: null };
+            current.weeks += 1;
+            if (entry.rank < current.peak) {
+              current.peak = entry.rank;
+              current.peakWeek = week.start;
+            }
+            peaks.set(genre, current);
+          });
+        });
+        state.genrePeaks = peaks;
+        state.genreNames = data.genreOrder || Array.from(peaks.keys());
+      } catch (error) {
+        console.warn('Could not load Other Chart Genres peaks:', error);
+        state.genrePeaks = new Map();
+      }
+    }
+
     // --- UI POPULATION LOGIC ---
     async function init() {
       const trackId = new URLSearchParams(window.location.search).get('id');
@@ -349,6 +377,7 @@
 
       try {
         await loadVault();
+        await loadOtherGenrePeaks(trackId);
         renderTrack(trackId);
         document.getElementById('loading-overlay').style.display = 'none';
         document.getElementById('app-shell').style.display = 'block';
@@ -434,7 +463,18 @@
       document.getElementById('sales-best').textContent = formatNumber(highestUnits);
       document.getElementById('sales-best-date').textContent = highestUnitsDate ? `Week of ${highestUnitsDate}` : '';
       document.getElementById('sales-avg').textContent = historyRows.length > 0 ? formatNumber(Math.round(careerUnits / historyRows.length)) : '0';
-      document.getElementById('peak-tbody').innerHTML = '<tr><td>Peak</td><td>' + (peakRank !== 101 ? '#' + peakRank : '—') + '</td></tr>';
+      const peakRows = [
+        `<tr><td>Hot 100</td><td>${peakRank !== 101 ? '#' + peakRank : '—'}</td><td>${historyRows.length}</td><td>${peakDate || '—'}</td></tr>`
+      ];
+      state.genreNames.forEach(genre => {
+        const data = state.genrePeaks.get(genre);
+        if (!data) return;
+        const peakWeek = data.peakWeek
+          ? new Date(data.peakWeek + 'T00:00:00Z').toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric', timeZone: 'UTC' })
+          : '—';
+        peakRows.push(`<tr><td>${escapeHTML(genre)}</td><td>#${data.peak}</td><td>${data.weeks}</td><td>${peakWeek}</td></tr>`);
+      });
+      document.getElementById('peak-tbody').innerHTML = peakRows.join('');
 
       // Annual Table
       let bestYear = '-', bestYUnits = 0;
