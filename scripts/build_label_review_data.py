@@ -1,4 +1,8 @@
-"""Build compact pre-aggregated inputs for the Label & Artist Financial Review."""
+"""Build compact pre-aggregated inputs for the Label & Artist Financial Review.
+
+Song-release expenses use distinct track IDs by original release date/year, never
+catalogue size or the year a song was listened to.
+"""
 from __future__ import annotations
 import json
 from collections import defaultdict
@@ -34,6 +38,7 @@ def timestamp(value):
 
 def main():
     tracks = load_map(VAULT / "tracks.json")
+    albums = load_map(VAULT / "albums.json")
     artists = load_map(VAULT / "artists.json")
     # Artist labels live in the central assignment file, not artists.json.
     # Keep that source of truth intact and apply it to every track's lead artist.
@@ -58,8 +63,15 @@ def main():
         if not label:
             raw_label = str(lead.get("label") or lead.get("record_label") or lead.get("label_name") or lead.get("recordLabel") or "").strip()
             label = next((name for name in ("Columbia","Republic","Sony","Parkwood","Epic","Atlantic") if name.casefold() == raw_label.casefold()), None)
-        release = timestamp(track.get("release_date") or track.get("releaseDate") or track.get("first_release_date"))
-        meta[tid] = {"artist_ids": ids, "label": label, "release_year": release.year if release else None}
+        year = release_year(track, albums)
+        release_date = track.get("release_date") or track.get("releaseDate") or track.get("first_release_date")
+        if not release_date:
+            for album_id in (track.get("album_ids") or [track.get("album_id")]):
+                album = albums.get(str(album_id), {})
+                release_date = album.get("release_date") or album.get("releaseDate") or album.get("first_release_date")
+                if release_date:
+                    break
+        meta[tid] = {"artist_ids": ids, "label": label, "release_year": year, "release_date": release_date}
     annual = defaultdict(int)
     weekly = defaultdict(int)
     history = VAULT / "listening_history.jsonl"
