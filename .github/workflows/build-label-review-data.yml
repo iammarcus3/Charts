@@ -7,6 +7,7 @@ on:
       - 'vault/artists.json'
       - 'vault/listening_history.jsonl'
       - 'scripts/build_label_review_data.py'
+      - 'scripts/import_data.py'
       - '.github/workflows/build-label-review-data.yml'
   workflow_dispatch:
 
