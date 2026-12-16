@@ -107,6 +107,26 @@ def _event_timestamp(item: dict[str, Any]) -> Any:
     return None
 
 
+def _release_date(item: dict[str, Any]) -> Any:
+    """Preserve an actual release date supplied by the source metadata."""
+    keys = (
+        "release_date", "releaseDate", "first_release_date", "firstReleaseDate",
+        "album_release_date", "albumReleaseDate", "master_metadata_album_release_date",
+        "date_released", "dateReleased",
+    )
+    for key in keys:
+        value = item.get(key)
+        if value is None or value == "":
+            continue
+        if isinstance(value, dict):
+            for nested in ("#text", "#TEXT", "date", "value", "release_date", "releaseDate"):
+                candidate = value.get(nested)
+                if candidate is not None and candidate != "":
+                    return candidate
+        return value
+    return None
+
+
 def ingest_zerocharts_file(filepath: str | Path):
     """Return artists, albums, tracks, events dictionaries/lists.
 
@@ -167,8 +187,12 @@ def ingest_zerocharts_file(filepath: str | Path):
                 "source_titles": [],
                 "edition_labels": [],
                 "canonicalization_rule": "bracketed_album_family",
+                "release_date": _release_date(item),
             }
         album = albums[album_id]
+        incoming_release = _release_date(item)
+        if incoming_release and not album.get("release_date"):
+            album["release_date"] = incoming_release
         if raw_album not in album["source_titles"]:
             album["source_titles"].append(raw_album)
         if raw_album != canonical_album and raw_album not in album["edition_labels"]:
@@ -220,6 +244,7 @@ def ingest_zerocharts_file(filepath: str | Path):
                 "source_titles": [raw_track],
                 "album_id": album_id,  # backward compatibility
                 "album_ids": [],
+                "release_date": _release_date(item),
             }
         else:
             track = tracks[track_id]
@@ -233,6 +258,9 @@ def ingest_zerocharts_file(filepath: str | Path):
                     existing_credits.append(credited_id)
 
         track = tracks[track_id]
+        incoming_release = _release_date(item)
+        if incoming_release and not track.get("release_date"):
+            track["release_date"] = incoming_release
         if album_id not in track["album_ids"]:
             track["album_ids"].append(album_id)
         if track_id not in albums[album_id]["track_ids"]:
