@@ -12,7 +12,6 @@ Atlantic:{song:1800,songGrowth:.04,sale:10,saleGrowth:0,artistShare:.50,artistSa
 let data=null,annual=[],artistAnnual=[],activeTab='annual',artistNetWorth=new Map(),debutCoverage={total:0,missing:0};
 const labelKey=s=>LABELS.find(x=>x.toLowerCase()===String(s||'').trim().toLowerCase())||null;
 const rate=(base,growth,y,every=1)=>base*Math.pow(1+growth,Math.floor((y-2018)/every));
-const rankPoints=r=>r===1?100:r===2?98:Math.max(1,Math.round(98-(r-2)*97/98));
 function build(){
  const tracks=data.track_meta||{},artistMeta=data.artist_meta||{},annualPlays=new Map(),weekly=new Map(),artistAgg=new Map(),labelAgg=new Map(),releaseCount=new Map();
  debutCoverage={total:Object.keys(tracks).length,missing:Object.values(tracks).filter(t=>t.hot100_debut_year==null||t.hot100_debut_year==='').length};
