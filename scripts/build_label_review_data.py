@@ -5,6 +5,7 @@ This modelled debut year is not an external release date or first-listening year
 """
 from __future__ import annotations
 import json
+import hashlib
 from collections import defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
@@ -109,6 +110,21 @@ def main():
         if tid in meta:
             meta[tid]["hot100_debut_year"] = year
 
+    # Every catalogued song with a known label must incur exactly one new-song
+    # fee. If it never enters the Hot100 Top 100, assign a stable pseudo-random
+    # billing year in 2018–2026. Hashing the track ID keeps the year unchanged
+    # across rebuilds, so fees never jump between years or duplicate.
+    fallback_billing = defaultdict(int)
+    for tid, track in meta.items():
+        if track.get("label") not in { "Columbia", "Republic", "Sony", "Parkwood", "Epic", "Atlantic" }:
+            continue
+        if "hot100_debut_year" not in track:
+            digest = hashlib.sha256(str(tid).encode("utf-8")).digest()
+            year = 2018 + (int.from_bytes(digest[:4], "big") % 9)
+            track["hot100_debut_year"] = year
+            track["debut_year_fallback"] = True
+            fallback_billing[year] += 1
+
 
     # Album units follow the main chart's official debut and ranking rules.
     def points_for_rank(rank):
@@ -198,7 +214,7 @@ def main():
         "annual_track_plays": [{"year": y, "track_id": tid, "plays": count} for (y, tid), count in annual.items()],
         "weekly_track_plays": weekly_top100
     }, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
-    print(f"Built {OUT}: {valid:,} source events -> {len(annual):,} annual track rows and {len(weekly):,} weekly track rows")
+    print(f"Built {OUT}: {valid:,} source events -> {len(annual):,} annual track rows and {len(weekly):,} weekly track rows; fallback billing years assigned to {sum(fallback_billing.values()):,} labelled tracks without a Hot100 debut")
 
 if __name__ == "__main__":
     main()
