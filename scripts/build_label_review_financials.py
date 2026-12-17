@@ -120,7 +120,7 @@ def main():
         use_unit_revenue = label=="Atlantic" and y>=2021
         revenue_basis="sales_units" if label!="Atlantic" or use_unit_revenue else "plays"
         if use_unit_revenue:
-            sale_rate=rate(r["unitSale"],r["unitSaleGrowth"],y,r.get("unitSaleEvery",1),)
+            sale_rate=r["unitSale"]*((1+r["unitSaleGrowth"])**math.floor((y-2021)/r.get("unitSaleEvery",1)))
         gross=(L["units"] if revenue_basis=="sales_units" else L["plays"])*sale_rate
         licensing=LICENSING_BASE*((1+LICENSING_GROWTH)**(y-2018))
         song_exp=L["releases"]*rate(r["song"],r["songGrowth"],y,r.get("songEvery",1))
