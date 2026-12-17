@@ -67,6 +67,8 @@ jobs:
           artists=json.loads(Path("vault/label-review-artists.json").read_text())
           rows=annual["annual"]
           source=json.loads(Path("vault/label-review-data.json").read_text())
+          expected_fallbacks=sum(1 for t in source["track_meta"].values() if t.get("debut_year_fallback"))
+          assert annual["debutCoverage"]["fallbackBilling"] == expected_fallbacks, "Fallback billing count does not match track metadata"
           assert len(rows)==54, f"Expected 54 annual label rows, got {len(rows)}"
           for w in source.get("weekly_track_plays", []):
               assert int(w["year"]) == int(w["week"][:4]), f"Chart year must match Friday week-start year: {w}"
