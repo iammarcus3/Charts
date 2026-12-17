@@ -747,7 +747,7 @@
                 if (type === 'all' || type === 'tracks') this.state.raw.tracks.forEach((track, id) => {
                     const artistId = this.canonicalArtistId(track.primary_artist_id || track.artist_id);
                     const artist = this.getArtistName(artistId);
-                    if (includes(track.title) || (track.aliases || []).some?.(includes) || includes(artist)) results.push({ kind: 'track', id, title: track.title || 'Unknown Track', artist, artistId });
+                    if (includes(track.title) || (Array.isArray(track.aliases) && track.aliases.some(includes)) || (Array.isArray(track.source_titles) && track.source_titles.some(includes)) || includes(artist)) results.push({ kind: 'track', id, title: track.title || 'Unknown Track', artist, artistId });
                 });
                 if (type === 'all' || type === 'albums') this.state.raw.albums.forEach((album, id) => {
                     const artistId = this.canonicalArtistId(album.primary_artist_id || album.artist_id);
@@ -759,7 +759,8 @@
                     if (includes(artist.name || artist.title)) results.push({ kind: 'artist', id, title: artist.name || artist.title || 'Unknown Artist', artist: 'Artist profile' });
                 });
                 const order = { track: 0, album: 1, artist: 2 };
-                results.sort((a, b) => order[a.kind] - order[b.kind] || a.title.localeCompare(b.title));
+                const relevance = item => item.title.toLowerCase() === q ? 0 : item.title.toLowerCase().startsWith(q) ? 1 : item.kind === 'artist' ? 1 : 2;
+                results.sort((a, b) => relevance(a) - relevance(b) || order[a.kind] - order[b.kind] || a.title.localeCompare(b.title));
                 const shown = results.slice(0, 40);
                 if (!shown.length) {
                     target.innerHTML = '<div class="px-5 py-8 text-center text-sm text-zinc-500">No matching tracks, albums or artists found.</div>';
