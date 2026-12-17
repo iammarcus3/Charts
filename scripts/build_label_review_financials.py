@@ -6,7 +6,8 @@ from pathlib import Path
 
 BASE = Path("vault")
 SOURCE = BASE / "label-review-data.json"
-OUT = BASE / "label-review-financials.json"
+OUT = BASE / "label-review-annual.json"
+ARTIST_OUT = BASE / "label-review-artists.json"
 LABELS = ["Columbia", "Republic", "Sony", "Parkwood", "Epic", "Atlantic"]
 YEARS = list(range(2018, 2027))
 LICENSING_BASE, LICENSING_GROWTH = 2_000_000_000, .02
@@ -169,8 +170,16 @@ def main():
             artist_balances[a["id"]]=closing
             artist_rows.append(dict(year=year,id=a["id"],name=meta.get("name") or "Unknown artist",label=label,plays=a["plays"],units=a["units"],tracks=len(a["tracks"]),chartedSongs=len(a["chartTracks"]),revenue=revenue,sharedExpense=shared,contractExpense=contract,arrearsInterest=interest,expenseDetail=" + ".join(details),expenses=shared+contract+interest,openingNetRevenue=opening,annualNetRevenue=net,net=net,closingNetRevenue=closing,closingWorth=closing))
     artist_rows.sort(key=lambda x:-x["net"])
-    payload=dict(schema_version=1,generated_at=datetime.now(timezone.utc).isoformat(),formula_version="2018-2026-v1",source_events=d.get("source_events",0),debutCoverage={"total":len(tracks),"missing":sum(1 for t in tracks.values() if t.get("hot100_debut_year") in (None,""))},annual=annual,artistAnnual=artist_rows)
-    OUT.write_text(json.dumps(payload,separators=(",",":"),ensure_ascii=False)+"\n",encoding="utf-8")
-    print(f"Built {OUT}: {len(annual)} annual label rows, {len(artist_rows)} artist-year rows")
+    top_rankings={}
+    for year_filter in ["all"] + YEARS:
+        for label_filter in ["all"] + LABELS:
+            subset=[a for a in artist_rows if (year_filter=="all" or a["year"]==year_filter) and (label_filter=="all" or a["label"]==label_filter)]
+            top_rankings[f"{year_filter}|{label_filter}"]=[{"name":a["name"],"net":a["net"]} for a in sorted(subset,key=lambda x:-x["net"])[:8]]
+    stamp=datetime.now(timezone.utc).isoformat()
+    annual_payload=dict(schema_version=1,generated_at=stamp,formula_version="2018-2026-v1",source_events=d.get("source_events",0),debutCoverage={"total":len(tracks),"missing":sum(1 for t in tracks.values() if t.get("hot100_debut_year") in (None,""))},annual=annual,topArtistRankings=top_rankings)
+    artist_payload=dict(schema_version=1,generated_at=stamp,artistAnnual=artist_rows)
+    OUT.write_text(json.dumps(annual_payload,separators=(",",":"),ensure_ascii=False)+"\\n",encoding="utf-8")
+    ARTIST_OUT.write_text(json.dumps(artist_payload,separators=(",",":"),ensure_ascii=False)+"\\n",encoding="utf-8")
+    print(f"Built {OUT}: {len(annual)} annual label rows; {ARTIST_OUT}: {len(artist_rows)} artist-year rows")
 
 if __name__=="__main__": main()
