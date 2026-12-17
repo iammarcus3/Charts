@@ -16,6 +16,10 @@ on:
       - '.github/workflows/build-label-review-data.yml'
   workflow_dispatch:
 
+concurrency:
+  group: label-review-data
+  cancel-in-progress: true
+
 permissions:
   contents: write
 
