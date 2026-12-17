@@ -100,9 +100,9 @@ jobs:
               for k,v in r.items():
                   if isinstance(v,(int,float)): assert math.isfinite(v), f"Non-finite {k} in {r['year']} {r['label']}"
               assert math.isclose(r["labelCost"]+r["artistCost"],r["totalExpense"],rel_tol=1e-9)
-              if r["label"] == "Republic":
-                  assert math.isclose(r["labelCost"], r["totalExpense"], rel_tol=1e-9), "Republic must bear 100% of shared expenses"
-                  assert r["artistCost"] == 0, "Republic artists must not pay shared label expenses"
+              if r["label"] == "Republic" or (r["label"] == "Epic" and r["year"] >= 2024):
+                  assert math.isclose(r["labelCost"], r["totalExpense"], rel_tol=1e-9), "Label must bear 100% of shared expenses under this rule"
+                  assert r["artistCost"] == 0, "Artists must not pay shared label expenses under this rule"
               elif r["year"] == 2023 and r["label"] in model["ATLANTIC_ACQUISITION_SHARES"]:
                   assert r.get("atlanticAcquisitionExpense", 0) >= 0
                   assert math.isclose(r["labelCost"], (r["totalExpense"]-r.get("atlanticAcquisitionExpense",0))*.70+r.get("atlanticAcquisitionExpense",0), rel_tol=1e-9), "Atlantic acquisition expense must be borne 100% by buyer label"
