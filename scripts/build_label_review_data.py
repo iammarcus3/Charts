@@ -175,7 +175,9 @@ def main():
     album_meta = {}
     for aid, album in albums.items():
         lead = str(album.get("primary_artist_id") or album.get("artist_id") or "")
-        album_meta[aid] = {"artist_id": lead, "label": artist_labels.get(lead),
+        original_label = artist_labels.get(lead)
+        album_meta[aid] = {"artist_id": lead, "label": original_label,
+                           "label_by_year": {str(y): artist_label_by_year(lead, original_label, y) for y in range(2018, 2027)},
                            "title": album.get("title") or "Unknown Album"}
     for key in sorted(set(song_week) | {(y, w) for y, w, _ in weekly_album}):
         hot100 = sorted(song_week.get(key, []), key=lambda x: (-x[1], x[0]))[:100]
