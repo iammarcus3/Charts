@@ -137,22 +137,25 @@ def main():
         interest=abs(opening)*LABEL_ARREARS_INTEREST if opening<0 else 0
         net_base=max(0,gross-licensing-interest-song_exp-artist_fixed-weekly_exp)
         net_fee=net_base*(r["netPct"]+(y-2018)*r.get("netStep",0)) if r.get("netPct") else 0
-        total_exp=licensing+song_exp+artist_fixed+weekly_exp+net_fee
+        acquisition_expense=acquisition_expenses.get(label,0.0) if y==2023 else 0.0
+        total_exp=licensing+song_exp+artist_fixed+weekly_exp+net_fee+acquisition_expense
+        shared_exp=licensing+song_exp+artist_fixed+weekly_exp+net_fee
         share=.35 if label=="Epic" and y>=2024 else (.45 if label=="Columbia" and y>=2022 else (.50 if label=="Republic" and y>=2022 else r["artistShare"]))
         artist_revenue=gross*share
         eligible_artist_count=sum(1 for a in artist_agg.values() if a["year"]==y and a["label"]==label and a["units"]>=ARTIST_ANNUAL_PAYMENT_MIN_UNITS)
         artist_label_payments=eligible_artist_count*r.get("artistLabelPayment",0)
         label_revenue=gross-artist_revenue+artist_label_payments
-        net=label_revenue-total_exp*.70-interest; closing=opening+net
-        annual.append(dict(year=y,label=label,plays=L["plays"],units=L["units"],trackCount=len(L["tracks"]),artistCount=len(L["artists"]),eligibleArtistCount=eligible_artist_count,releases=L["releases"],chartEntries=L["chartEntries"],grossRevenue=gross,revenueBasis=revenue_basis,licensingExpense=licensing,labelRevenue=label_revenue,artistRevenue=artist_revenue,artistLabelPayments=artist_label_payments,songExpense=song_exp,artistFixedExpense=artist_fixed,weeklyExpense=weekly_exp,netFee=net_fee,totalExpense=total_exp,labelCost=total_exp*.70,artistCost=total_exp*.30,labelProfit=label_revenue-total_exp*.70,openingNetRevenue=opening,arrearsInterest=interest,annualNetRevenue=net,closingNetRevenue=closing,saleRate=sale_rate))
+        label_cost=shared_exp*.70+acquisition_expense
+        artist_cost=shared_exp*.30
+        net=label_revenue-label_cost-interest; closing=opening+net
+        annual.append(dict(year=y,label=label,plays=L["plays"],units=L["units"],trackCount=len(L["tracks"]),artistCount=len(L["artists"]),eligibleArtistCount=eligible_artist_count,releases=L["releases"],chartEntries=L["chartEntries"],grossRevenue=gross,revenueBasis=revenue_basis,licensingExpense=licensing,labelRevenue=label_revenue,artistRevenue=artist_revenue,artistLabelPayments=artist_label_payments,songExpense=song_exp,artistFixedExpense=artist_fixed,weeklyExpense=weekly_exp,netFee=net_fee,atlanticAcquisitionExpense=acquisition_expense,totalExpense=total_exp,labelCost=label_cost,artistCost=artist_cost,labelProfit=label_revenue-label_cost,openingNetRevenue=opening,arrearsInterest=interest,annualNetRevenue=net,closingNetRevenue=closing,saleRate=sale_rate))
         label_balances[label]=closing
-        # At the end of the 2022 close, transfer 85% of Atlantic's outstanding
-        # negative balance to the acquiring labels; Atlantic retains 15%.
-        if y == 2022 and label == "Sony":
-            atlantic_debt = min(0.0, label_balances.get("Atlantic", 0.0))
-            for buyer, share in ATLANTIC_ACQUISITION_SHARES.items():
-                label_balances[buyer] = label_balances.get(buyer, 0.0) + atlantic_debt * share
-            label_balances["Atlantic"] = atlantic_debt * .15
+    # Atlantic's 2022 closing debt is allocated as a one-time 2023
+    # acquisition expense to each buyer. It is 100% label-borne, not part
+    # of the normal 70/30 label/artist expense split.
+    atlantic_2022_debt = min(0.0, label_balances.get("Atlantic", 0.0))
+    acquisition_expenses = {buyer: abs(atlantic_2022_debt) * share
+                            for buyer, share in ATLANTIC_ACQUISITION_SHARES.items()}
 
     label_lookup={(x["year"],x["label"]):x for x in annual}
     by_year=defaultdict(list)
