@@ -49,6 +49,29 @@ def main():
         for row in label_source.get("artists", [])
         if row.get("id") and row.get("record_label") in {"Columbia", "Republic", "Sony", "Parkwood", "Epic", "Atlantic"}
     }
+
+    # Atlantic restructuring effective 2023: buyers assume the stated share of
+    # Atlantic's debt and receive the same share of its artist roster.
+    acquisition_shares = [("Sony", .30), ("Republic", .20), ("Parkwood", .10),
+                          ("Columbia", .20), ("Epic", .05)]
+    atlantic_ids = sorted(aid for aid, label in artist_labels.items() if label == "Atlantic")
+    total = len(atlantic_ids)
+    boundaries = []
+    cumulative = 0
+    for label, share in acquisition_shares:
+        cumulative += share
+        boundaries.append((label, round(total * cumulative)))
+    atlantic_successors = {}
+    start = 0
+    for label, stop in boundaries:
+        for aid in atlantic_ids[start:stop]:
+            atlantic_successors[aid] = label
+        start = stop
+    # Remaining 15% stay with Atlantic.
+    def artist_label_by_year(aid, original, year):
+        return (atlantic_successors.get(str(aid), "Atlantic")
+                if original == "Atlantic" and year >= 2023 else original)
+
     meta = {}
     for tid, track in tracks.items():
         ids = track.get("credited_artist_ids") or track.get("artist_ids") or []
@@ -65,7 +88,8 @@ def main():
         if not label:
             raw_label = str(lead.get("label") or lead.get("record_label") or lead.get("label_name") or lead.get("recordLabel") or "").strip()
             label = next((name for name in ("Columbia","Republic","Sony","Parkwood","Epic","Atlantic") if name.casefold() == raw_label.casefold()), None)
-        meta[tid] = {"artist_ids": ids, "label": label}
+        meta[tid] = {"artist_ids": ids, "label": label,
+                     "label_by_year": {str(y): artist_label_by_year(ids[0], label, y) for y in range(2018, 2027)} if ids else {}}
     annual = defaultdict(int)
     weekly = defaultdict(int)
     annual_album = defaultdict(int)
@@ -212,7 +236,9 @@ def main():
         "track_meta": meta,
         "album_meta": album_meta,
         "annual_album_units": [{"year": y, "album_id": aid, "units": units} for (y, aid), units in annual_album_units.items()],
-        "artist_meta": {aid: {"name": a.get("name") or "Unknown artist", "label": artist_labels.get(aid) or next((n for n in ("Columbia","Republic","Sony","Parkwood","Epic","Atlantic") if n.casefold() == str(a.get("label") or a.get("record_label") or a.get("label_name") or a.get("recordLabel") or "").strip().casefold()), None)} for aid, a in artists.items()},
+        "artist_meta": {aid: {"name": a.get("name") or "Unknown artist",
+                              "label": artist_labels.get(aid) or next((n for n in ("Columbia","Republic","Sony","Parkwood","Epic","Atlantic") if n.casefold() == str(a.get("label") or a.get("record_label") or a.get("label_name") or a.get("recordLabel") or "").strip().casefold()), None),
+                              "label_by_year": {str(y): artist_label_by_year(aid, artist_labels.get(aid) or next((n for n in ("Columbia","Republic","Sony","Parkwood","Epic","Atlantic") if n.casefold() == str(a.get("label") or a.get("record_label") or a.get("label_name") or a.get("recordLabel") or "").strip().casefold()), None), y) for y in range(2018, 2027)}} for aid, a in artists.items()},
         "annual_track_plays": [{"year": y, "track_id": tid, "plays": count} for (y, tid), count in annual.items()],
         "weekly_track_plays": weekly_top100
     }, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
