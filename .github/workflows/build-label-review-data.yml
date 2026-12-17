@@ -122,3 +122,5 @@ jobs:
             echo "Push raced with another commit (attempt $attempt/3)."
           done
           exit 1
+
+# Atlantic restructuring: rebuild annual financial data after debt and roster transfer rules change.
