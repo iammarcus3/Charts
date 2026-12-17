@@ -7,7 +7,7 @@ Columbia:{artistAnnualFee:100000000,song:7500,songGrowth:.13,artist:5000,artistS
 Republic:{artistAnnualFee:24000000,song:6000,songGrowth:.12,artist:3500,artistGrowth:.02,weeklySong:2,sale:9,saleGrowth:.12,artistShare:.30,artistSaleCost:3,artistSaleGrowth:.06},
 Sony:{artistAnnualFee:100000000,song:10000,songGrowth:.25,netPct:.05,sale:21,saleGrowth:.20,saleEvery:2,artistShare:.50,artistChartCost:100,artistNetWorthPct:.02,artistAnnualFee:50000000},
 Parkwood:{artistAnnualFee:150000000,song:12500,songGrowth:.50,songEvery:3,weeklySong:5,weeklyGrowth:.10,sale:25,saleGrowth:.35,saleEvery:3,artistShare:.40,artistSalesPct:.05},
-Epic:{artistAnnualFee:40000000,song:4850,songGrowth:.08,netPct:.20,sale:10,saleGrowth:.04,saleEvery:.5,artistShare:.20,artistAnnual:100000,artistAnnualGrowth:.05},
+Epic:{artistAnnualFee:40000000,song:4850,songGrowth:.08,netPct:.20,sale:10,saleGrowth:.04,saleEvery:.5,artistShare:.20},
 Atlantic:{artistAnnualFee:75000000,song:1800,songGrowth:.20,sale:10,saleGrowth:.20,saleEvery:2,artistShare:.50,artistSaleCost:2,artistSaleGrowth:.10}
 };
 let data=null,annual=[],artistAnnual=[],activeTab='annual',artistNetWorth=new Map(),debutCoverage={total:0,missing:0};
