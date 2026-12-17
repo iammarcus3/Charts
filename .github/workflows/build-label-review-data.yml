@@ -92,7 +92,6 @@ jobs:
           print(f"Validated {len(rows)} annual label rows and {len(artists['artistAnnual'])} artist-year rows.")
           PY
       - name: Commit generated data
-        if: github.ref == 'refs/heads/main'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -104,7 +103,7 @@ jobs:
           git commit -m "chore: refresh Label Review data"
           for attempt in 1 2 3; do
             git pull --rebase origin main
-            if git push origin HEAD:main; then exit 0; fi
+            if git push origin "HEAD:${GITHUB_REF_NAME}"; then exit 0; fi
             echo "Push raced with another commit (attempt $attempt/3)."
           done
           exit 1
