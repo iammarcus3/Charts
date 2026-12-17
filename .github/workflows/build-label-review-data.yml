@@ -17,8 +17,8 @@ on:
   workflow_dispatch:
 
 concurrency:
-  group: label-review-data
-  cancel-in-progress: true
+  group: label-review-data-${{ github.ref }}-audit
+  cancel-in-progress: false
 
 permissions:
   contents: write
