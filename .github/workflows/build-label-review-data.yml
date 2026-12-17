@@ -54,14 +54,14 @@ jobs:
               "Columbia": (7500,.13,1), "Republic": (6000,.12,1), "Sony": (10000,.25,1),
               "Parkwood": (12500,.50,3), "Epic": (4850,.08,1), "Atlantic": (1800,.20,1)
           }
-          expected_artist_fees={"Columbia":100_000_000,"Republic":24_000_000,"Sony":100_000_000,"Parkwood":150_000_000,"Epic":40_000_000,"Atlantic":75_000_000}
+          expected_artist_fees={"Columbia":100_000_000,"Republic":24_000_000,"Parkwood":150_000_000,"Epic":40_000_000,"Atlantic":75_000_000}
           for label,(base,growth,every) in expected_revenue.items():
               assert (rules[label]["sale"],rules[label]["saleGrowth"],rules[label].get("saleEvery",1)) == (base,growth,every), f"Revenue rule mismatch: {label}"
           for label,(base,growth,every) in expected_song_expense.items():
               assert (rules[label]["song"],rules[label]["songGrowth"],rules[label].get("songEvery",1)) == (base,growth,every), f"Song expense rule mismatch: {label}"
           for label,fee in expected_artist_fees.items():
               assert rules[label]["artistAnnualFee"] == fee, f"Artist annual fee mismatch: {label}"
-          assert rules["Sony"]["artistLabelPayment"] == 10_000_000, "Sony annual artist-to-label payment must be $10m"
+          assert rules["Sony"]["artistAnnualFee"] == 0, "Sony annual artist fee must remain cancelled"\n          assert rules["Sony"]["artistLabelPayment"] == 10_000_000, "Sony annual artist-to-label payment must be $10m"
           assert model["LICENSING_BASE"] == 2_000_000_000 and model["LICENSING_GROWTH"] == .02
           assert model["LABEL_ARREARS_INTEREST"] == .10 and model["ARTIST_ARREARS_INTEREST"] == .10
           annual=json.loads(Path("vault/label-review-annual.json").read_text())
