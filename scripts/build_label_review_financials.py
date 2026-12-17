@@ -184,7 +184,7 @@ def main():
                 totals[key]["net"] += a["net"]
             top_rankings[f"{year_filter}|{label_filter}"]=sorted(totals.values(),key=lambda x:-x["net"])[:8]
     stamp=datetime.now(timezone.utc).isoformat()
-    annual_payload=dict(schema_version=1,generated_at=stamp,formula_version="2018-2026-v1",source_events=d.get("source_events",0),debutCoverage={"total":len(tracks),"missing":sum(1 for t in tracks.values() if t.get("hot100_debut_year") in (None,""))},annual=annual,topArtistRankings=top_rankings)
+    annual_payload=dict(schema_version=1,generated_at=stamp,formula_version="2018-2026-v1",source_events=d.get("source_events",0),debutCoverage={"total":len(tracks),"missing":sum(1 for t in tracks.values() if t.get("hot100_debut_year") in (None,"")),"fallbackBilling":sum(1 for t in tracks.values() if t.get("debut_year_fallback"))},annual=annual,topArtistRankings=top_rankings)
     artist_payload=dict(schema_version=1,generated_at=stamp,artistAnnual=[[a["year"],a["id"],a["name"],a["label"],a["plays"],a["units"],a["tracks"],a["chartedSongs"],a["revenue"],a["sharedExpense"],a["contractExpense"],a["arrearsInterest"],a["expenses"],a["openingNetRevenue"],a["annualNetRevenue"],a["closingNetRevenue"]] for a in artist_rows])
     OUT.write_text(json.dumps(annual_payload,separators=(",",":"),ensure_ascii=False)+"\n",encoding="utf-8")
     ARTIST_OUT.write_text(json.dumps(artist_payload,separators=(",",":"),ensure_ascii=False)+"\n",encoding="utf-8")
