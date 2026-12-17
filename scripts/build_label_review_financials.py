@@ -16,8 +16,8 @@ LABEL_ARREARS_INTEREST, ARTIST_ARREARS_INTEREST = .10, .10
 RULES = {
  "Columbia": dict(artistAnnualFee=100_000_000, song=7500, songGrowth=.13, artist=5000, artistStep=1000, artistEvery=2, netPct=.06, netStep=.02, sale=18, saleGrowth=.10, artistShare=.30, artistSaleCost=2.5, artistSaleGrowth=.05),
  "Republic": dict(artistAnnualFee=24_000_000, song=6000, songGrowth=.12, artist=3500, artistGrowth=.02, weeklySong=2, sale=9, saleGrowth=.12, artistShare=.30, artistSaleCost=3, artistSaleGrowth=.06),
- # Sony's $100m artist fee and additional $10m annual payment to the label are separate.
- "Sony": dict(artistAnnualFee=100_000_000, artistLabelPayment=10_000_000, song=10000, songGrowth=.25, netPct=.05, sale=21, saleGrowth=.20, saleEvery=2, artistShare=.50, artistChartCost=100, artistNetWorthPct=.02),
+ # Sony has no annual artist fee; each artist pays $10m annually to the label.
+ "Sony": dict(artistAnnualFee=0, artistLabelPayment=10_000_000, song=10000, songGrowth=.25, netPct=.05, sale=21, saleGrowth=.20, saleEvery=2, artistShare=.50, artistChartCost=100, artistNetWorthPct=.02),
  "Parkwood": dict(artistAnnualFee=150_000_000, song=12500, songGrowth=.50, songEvery=3, weeklySong=5, weeklyGrowth=.10, sale=25, saleGrowth=.35, saleEvery=3, artistShare=.40, artistSalesPct=.05),
  "Epic": dict(artistAnnualFee=40_000_000, song=4850, songGrowth=.08, netPct=.20, sale=10, saleGrowth=.04, saleEvery=.5, artistShare=.20),
  "Atlantic": dict(artistAnnualFee=75_000_000, song=1800, songGrowth=.20, sale=10000, saleGrowth=.20, saleEvery=2, artistShare=.50, artistSaleCost=2, artistSaleGrowth=.10),
