@@ -56,9 +56,10 @@ def main():
             ids = [ids]
         ids = [x.get("id") or x.get("artist_id") or x.get("artistId") if isinstance(x, dict) else x for x in ids]
         primary = track.get("primary_artist_id")
-        if primary and primary not in ids:
-            ids.insert(0, primary)
         ids = list(dict.fromkeys(str(x) for x in ids if x))
+        if primary:
+            primary = str(primary)
+            ids = [primary] + [x for x in ids if x != primary]
         lead = artists.get(ids[0], {}) if ids else {}
         label = artist_labels.get(ids[0]) if ids else None
         if not label:
