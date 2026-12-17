@@ -1,7 +1,7 @@
-"""Build compact pre-aggregated inputs for the Label & Artist Financial Review.
+"""Build compact inputs for the Label & Artist Financial Review.
 
-Song-release expenses use distinct track IDs by original release date/year, never
-catalogue size or the year a song was listened to.
+A song is NEW in the year it first enters the weekly Hot100 Top 100 (2018–2026).
+This modelled debut year is not an external release date or first-listening year.
 """
 from __future__ import annotations
 import json
@@ -102,7 +102,7 @@ def main():
                 release_date = album.get("release_date") or album.get("releaseDate") or album.get("first_release_date")
                 if release_date:
                     break
-        meta[tid] = {"artist_ids": ids, "label": label, "release_year": year, "release_date": release_date}
+        meta[tid] = {"artist_ids": ids, "label": label}
     annual = defaultdict(int)
     weekly = defaultdict(int)
     history = VAULT / "listening_history.jsonl"
@@ -127,6 +127,20 @@ def main():
             week_start = datetime.fromordinal(friday).date().isoformat()
             weekly[(dt.year, week_start, tid)] += 1
             valid += 1
+    # Determine each track's first NEW Hot100 appearance. Earlier listening does not
+    # create a debut; later chart weeks never create another release fee.
+    chart_weeks = defaultdict(list)
+    for (year, week, tid), plays in weekly.items():
+        chart_weeks[(week, year)].append((tid, plays))
+    debut_year = {}
+    for (week, year), rows in sorted(chart_weeks.items()):
+        ranked = sorted(rows, key=lambda item: (-item[1], item[0]))[:100]
+        for tid, _plays in ranked:
+            debut_year.setdefault(tid, year)
+    for tid, year in debut_year.items():
+        if tid in meta:
+            meta[tid]["hot100_debut_year"] = year
+
     OUT.write_text(json.dumps({
         "schema_version": 1,
         "generated_at": datetime.now(timezone.utc).isoformat(),
