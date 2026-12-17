@@ -129,6 +129,7 @@ def main():
         song_week[(year, week)].append((tid, plays))
     debuted = set()
     album_points = defaultdict(int)
+    album_base_units = defaultdict(int)
     album_meta = {}
     for aid, album in albums.items():
         lead = str(album.get("primary_artist_id") or album.get("artist_id") or "")
@@ -149,6 +150,8 @@ def main():
                 debuted.add(aid)
         rows = [(aid, plays) for (y, w, aid), plays in weekly_album.items()
                 if (y, w) == key and aid in debuted]
+        for aid, plays in rows:
+            album_base_units[(key[0], aid)] += plays * 5000
         rows.sort(key=lambda x: (-x[1], x[0]))
         for rank, (aid, _plays) in enumerate(rows[:100], 1):
             album_points[(key[0], aid)] += points_for_rank(rank) * 500
@@ -166,9 +169,8 @@ def main():
         for aid, ids in qualifying.items():
             if len(ids) >= 3:
                 first_debut.setdefault(aid, year)
-    for (year, aid), plays in annual_album.items():
-        if aid in first_debut and year >= first_debut[aid]:
-            annual_album_units[(year, aid)] = plays * 5000 + album_points[(year, aid)]
+    for key, base_units in album_base_units.items():
+        annual_album_units[key] = base_units + album_points[key]
 
     OUT.write_text(json.dumps({
         "schema_version": 1,
