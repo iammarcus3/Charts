@@ -117,8 +117,14 @@ def main():
 
     annual=[]
     label_balances={}
+    acquisition_expenses=None
     for L in sorted(label_agg.values(), key=lambda x:(x["year"],x["label"])):
         y, label=L["year"],L["label"]; r=RULES[label]
+        # All 2022 label closes are complete before the first 2023 label row.
+        if y == 2023 and acquisition_expenses is None:
+            atlantic_2022_debt = min(0.0, label_balances.get("Atlantic", 0.0))
+            acquisition_expenses = {buyer: abs(atlantic_2022_debt) * share
+                                    for buyer, share in ATLANTIC_ACQUISITION_SHARES.items()}
         sale_rate=rate(r["sale"],r["saleGrowth"],y,r.get("saleEvery",1))
         use_unit_revenue = label=="Atlantic" and y>=2023
         revenue_basis="sales_units" if label!="Atlantic" or use_unit_revenue else "plays"
@@ -150,12 +156,8 @@ def main():
         net=label_revenue-label_cost-interest; closing=opening+net
         annual.append(dict(year=y,label=label,plays=L["plays"],units=L["units"],trackCount=len(L["tracks"]),artistCount=len(L["artists"]),eligibleArtistCount=eligible_artist_count,releases=L["releases"],chartEntries=L["chartEntries"],grossRevenue=gross,revenueBasis=revenue_basis,licensingExpense=licensing,labelRevenue=label_revenue,artistRevenue=artist_revenue,artistLabelPayments=artist_label_payments,songExpense=song_exp,artistFixedExpense=artist_fixed,weeklyExpense=weekly_exp,netFee=net_fee,atlanticAcquisitionExpense=acquisition_expense,totalExpense=total_exp,labelCost=label_cost,artistCost=artist_cost,labelProfit=label_revenue-label_cost,openingNetRevenue=opening,arrearsInterest=interest,annualNetRevenue=net,closingNetRevenue=closing,saleRate=sale_rate))
         label_balances[label]=closing
-    # Atlantic's 2022 closing debt is allocated as a one-time 2023
-    # acquisition expense to each buyer. It is 100% label-borne, not part
-    # of the normal 70/30 label/artist expense split.
-    atlantic_2022_debt = min(0.0, label_balances.get("Atlantic", 0.0))
-    acquisition_expenses = {buyer: abs(atlantic_2022_debt) * share
-                            for buyer, share in ATLANTIC_ACQUISITION_SHARES.items()}
+    # Acquisition amounts are calculated once, at the start of the 2023 rows,
+    # from Atlantic's fully closed 2022 debt balance.
 
     label_lookup={(x["year"],x["label"]):x for x in annual}
     by_year=defaultdict(list)
