@@ -5,6 +5,7 @@ on:
     paths:
       - 'vault/tracks.json'
       - 'vault/artists.json'
+      - 'vault/artist_labels.json'
       - 'vault/listening_history.jsonl'
       - 'scripts/build_label_review_data.py'
       - 'scripts/import_data.py'
