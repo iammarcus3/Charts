@@ -21,6 +21,7 @@ RULES = {
  "Sony": dict(artistAnnualFee=0, artistLabelPayment=10_000_000, song=10000, songGrowth=.25, netPct=.05, sale=21, saleGrowth=.20, saleEvery=2, artistShare=.50, artistChartCost=100, artistNetWorthPct=.02),
  "Parkwood": dict(artistAnnualFee=30_000_000, song=12500, songGrowth=.50, songEvery=3, weeklySong=5, weeklyGrowth=.10, sale=25, saleGrowth=.35, saleEvery=3, artistShare=.40, artistSalesPct=.05),
  "Epic": dict(artistAnnualFee=20_000_000, song=4850, songGrowth=.08, netPct=.20, sale=10, saleGrowth=.04, saleEvery=.5, artistShare=.20),
+ # Atlantic switches from play-based revenue to $30 per sales unit in 2021; unit rate compounds 20% every two years from 2021.
  "Atlantic": dict(artistAnnualFee=10_000_000, song=1800, songGrowth=.20, sale=10000, saleGrowth=.20, saleEvery=2, unitSale=30, unitSaleGrowth=.20, unitSaleEvery=2, artistShare=.50, artistSaleCost=2, artistSaleGrowth=.10),
 }
 
