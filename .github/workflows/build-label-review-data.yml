@@ -67,6 +67,9 @@ jobs:
           assert rules["Columbia"]["artistShare"] == .30, "Columbia pre-2022 share mismatch"
           assert ".45 if label==\"Columbia\" and y>=2022" in Path("scripts/build_label_review_financials.py").read_text(), "Columbia 45% share from 2022 missing"
           assert ".35 if label==\"Epic\" and y>=2024" in Path("scripts/build_label_review_financials.py").read_text(), "Epic 35% share from 2024 missing"
+          assert rules["Epic"]["saleGrowthFrom2024"] == .15, "Epic revenue growth must switch to 15% yearly from 2024"
+          assert "label_cost=(shared_exp+acquisition_expense) if label==\"Republic\" or (label==\"Epic\" and y>=2024)" in Path("scripts/build_label_review_financials.py").read_text(), "Epic must pay 100% of shared expenses from 2024"
+          assert "artist_cost=0.0 if label==\"Republic\" or (label==\"Epic\" and y>=2024)" in Path("scripts/build_label_review_financials.py").read_text(), "Epic artists must pay 0% shared expenses from 2024"
           finance_source=Path("scripts/build_label_review_financials.py").read_text()
           assert "gross-licensing-interest-song_exp-artist_fixed-weekly_exp" in finance_source, "Net revenue fee base must deduct licensing and opening label interest"
           assert model["LICENSING_BASE"] == 2_000_000_000 and model["LICENSING_GROWTH"] == .02
