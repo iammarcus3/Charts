@@ -48,7 +48,7 @@ jobs:
           rules=model["RULES"]
           expected_revenue={
               "Columbia": (18,.10,1), "Republic": (9,.12,1), "Sony": (21,.20,2),
-              "Parkwood": (25,.35,3), "Epic": (10,.04,.5), "Atlantic": (10000,.20,2)
+              "Parkwood": (25,.35,3), "Epic": (10,.04,.5), "Atlantic": (10,.20,2)
           }
           expected_song_expense={
               "Columbia": (7500,.13,1), "Republic": (6000,.12,1), "Sony": (10000,.25,1),
