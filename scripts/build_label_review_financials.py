@@ -18,7 +18,7 @@ ARTIST_ANNUAL_PAYMENT_MIN_UNITS = 1_000_000
 
 RULES = {
  "Columbia": dict(artistAnnualFee=10_000_000, song=7500, songGrowth=.13, artist=5000, artistStep=1000, artistEvery=2, netPct=.06, netStep=.02, sale=18, saleGrowth=.10, artistShare=.30, artistSaleCost=2.5, artistSaleGrowth=.05),
- "Republic": dict(artistAnnualFee=24_000_000, song=6000, songGrowth=.12, artist=3500, artistGrowth=.02, weeklySong=2, sale=9, saleGrowth=.12, artistShare=.30, artistSaleCost=3, artistSaleGrowth=.06),
+ "Republic": dict(artistAnnualFee=24_000_000, song=6000, songGrowth=.12, artist=3500, artistGrowth=.02, weeklySong=2, sale=9, saleGrowth=.15, artistShare=.30, artistSaleCost=3, artistSaleGrowth=.06),
  # Sony has no annual artist fee; each artist pays $10m annually to the label.
  "Sony": dict(artistAnnualFee=0, artistLabelPayment=10_000_000, song=10000, songGrowth=.25, netPct=.05, sale=21, saleGrowth=.20, saleEvery=2, artistShare=.50, artistChartCost=100, artistNetWorthPct=.02),
  "Parkwood": dict(artistAnnualFee=30_000_000, song=12500, songGrowth=.50, songEvery=3, weeklySong=5, weeklyGrowth=.10, sale=25, saleGrowth=.35, saleEvery=3, artistShare=.40, artistSalesPct=.05),
@@ -151,8 +151,8 @@ def main():
         eligible_artist_count=sum(1 for a in artist_agg.values() if a["year"]==y and a["label"]==label and a["units"]>=ARTIST_ANNUAL_PAYMENT_MIN_UNITS)
         artist_label_payments=eligible_artist_count*r.get("artistLabelPayment",0)
         label_revenue=gross-artist_revenue+artist_label_payments
-        label_cost=shared_exp*.70+acquisition_expense
-        artist_cost=shared_exp*.30
+        label_cost=(shared_exp+acquisition_expense) if label=="Republic" else shared_exp*.70+acquisition_expense
+        artist_cost=0.0 if label=="Republic" else shared_exp*.30
         net=label_revenue-label_cost-interest; closing=opening+net
         annual.append(dict(year=y,label=label,plays=L["plays"],units=L["units"],trackCount=len(L["tracks"]),artistCount=len(L["artists"]),eligibleArtistCount=eligible_artist_count,releases=L["releases"],chartEntries=L["chartEntries"],grossRevenue=gross,revenueBasis=revenue_basis,licensingExpense=licensing,labelRevenue=label_revenue,artistRevenue=artist_revenue,artistLabelPayments=artist_label_payments,songExpense=song_exp,artistFixedExpense=artist_fixed,weeklyExpense=weekly_exp,netFee=net_fee,atlanticAcquisitionExpense=acquisition_expense,totalExpense=total_exp,labelCost=label_cost,artistCost=artist_cost,labelProfit=label_revenue-label_cost,openingNetRevenue=opening,arrearsInterest=interest,annualNetRevenue=net,closingNetRevenue=closing,saleRate=sale_rate))
         label_balances[label]=closing
