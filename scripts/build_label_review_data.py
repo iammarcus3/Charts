@@ -36,37 +36,6 @@ def timestamp(value):
         except ValueError:
             return None
 
-def release_year(track, albums):
-    """Resolve original release year from track metadata or linked album metadata."""
-    candidates = [
-        track.get("release_date"), track.get("releaseDate"),
-        track.get("first_release_date"), track.get("firstReleaseDate"),
-        track.get("release_year"),
-    ]
-    album_ids = track.get("album_ids") or ([track.get("album_id")] if track.get("album_id") else [])
-    for album_id in album_ids:
-        album = albums.get(str(album_id), {})
-        candidates.extend([
-            album.get("release_date"), album.get("releaseDate"),
-            album.get("first_release_date"), album.get("firstReleaseDate"),
-            album.get("release_year"),
-        ])
-    for value in candidates:
-        if isinstance(value, dict):
-            value = value.get("#text") or value.get("#TEXT") or value.get("date") or value.get("value") or value.get("timestamp")
-        if value is None or value == "":
-            continue
-        text = str(value).strip()
-        if len(text) == 4 and text.isdigit():
-            year = int(text)
-            if 1800 <= year <= 2200:
-                return year
-        parsed = timestamp(value)
-        if parsed:
-            return parsed.year
-    return None
-
-
 def main():
     tracks = load_map(VAULT / "tracks.json")
     albums = load_map(VAULT / "albums.json")
@@ -94,14 +63,6 @@ def main():
         if not label:
             raw_label = str(lead.get("label") or lead.get("record_label") or lead.get("label_name") or lead.get("recordLabel") or "").strip()
             label = next((name for name in ("Columbia","Republic","Sony","Parkwood","Epic","Atlantic") if name.casefold() == raw_label.casefold()), None)
-        year = release_year(track, albums)
-        release_date = track.get("release_date") or track.get("releaseDate") or track.get("first_release_date")
-        if not release_date:
-            for album_id in (track.get("album_ids") or [track.get("album_id")]):
-                album = albums.get(str(album_id), {})
-                release_date = album.get("release_date") or album.get("releaseDate") or album.get("first_release_date")
-                if release_date:
-                    break
         meta[tid] = {"artist_ids": ids, "label": label}
     annual = defaultdict(int)
     weekly = defaultdict(int)
