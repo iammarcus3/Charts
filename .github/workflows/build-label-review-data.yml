@@ -57,6 +57,12 @@ jobs:
               assert math.isclose(r["labelCost"]+r["artistCost"],r["totalExpense"],rel_tol=1e-9)
               assert math.isclose(r["annualNetRevenue"],r["labelProfit"]-r["arrearsInterest"],rel_tol=1e-9)
               assert math.isclose(r["closingNetRevenue"],r["openingNetRevenue"]+r["annualNetRevenue"],rel_tol=1e-9)
+              expected_basis = "plays" if r["label"] == "Atlantic" else "sales_units"
+              assert r["revenueBasis"] == expected_basis, f"Wrong revenue basis for {r['label']} {r['year']}"
+              expected_gross = (r["plays"] if expected_basis == "plays" else r["units"]) * r["saleRate"]
+              assert math.isclose(r["grossRevenue"], expected_gross, rel_tol=1e-9), f"Wrong gross revenue for {r['label']} {r['year']}"
+              expected_label_revenue = r["grossRevenue"] - r["artistRevenue"] + r.get("artistLabelPayments", 0)
+              assert math.isclose(r["labelRevenue"], expected_label_revenue, rel_tol=1e-9), f"Wrong label revenue for {r['label']} {r['year']}"
           for a in artists["artistAnnual"]:
               assert len(a)==16, f"Unexpected compact artist row width: {len(a)}"
               assert a[0] in range(2018,2027)
