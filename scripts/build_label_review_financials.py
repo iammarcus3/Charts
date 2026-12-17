@@ -127,8 +127,8 @@ def main():
         net_fee=net_base*(r["netPct"]+(y-2018)*r.get("netStep",0)) if r.get("netPct") else 0
         total_exp=licensing+song_exp+artist_fixed+weekly_exp+net_fee
         share=.50 if label=="Republic" and y>=2022 else r["artistShare"]
-        artist_revenue=gross*share; label_revenue=gross-artist_revenue
-        annual.append(dict(year=y,label=label,plays=L["plays"],units=L["units"],trackCount=len(L["tracks"]),artistCount=len(L["artists"]),releases=L["releases"],chartEntries=L["chartEntries"],grossRevenue=gross,licensingExpense=licensing,labelRevenue=label_revenue,artistRevenue=artist_revenue,songExpense=song_exp,artistFixedExpense=artist_fixed,weeklyExpense=weekly_exp,netFee=net_fee,totalExpense=total_exp,labelCost=total_exp*.70,artistCost=total_exp*.30,labelProfit=label_revenue-total_exp*.70,saleRate=sale_rate))
+        artist_revenue=gross*share; artist_label_payments=len(L['artists'])*r.get('artistLabelPayment',0); label_revenue=gross-artist_revenue+artist_label_payments
+        annual.append(dict(year=y,label=label,plays=L["plays"],units=L["units"],trackCount=len(L["tracks"]),artistCount=len(L["artists"]),releases=L["releases"],chartEntries=L["chartEntries"],grossRevenue=gross,licensingExpense=licensing,labelRevenue=label_revenue,artistRevenue=artist_revenue,artistLabelPayments=artist_label_payments,songExpense=song_exp,artistFixedExpense=artist_fixed,weeklyExpense=weekly_exp,netFee=net_fee,totalExpense=total_exp,labelCost=total_exp*.70,artistCost=total_exp*.30,labelProfit=label_revenue-total_exp*.70,saleRate=sale_rate))
     annual.sort(key=lambda x:(x["year"],x["label"]))
     label_balances={}
     for L in annual:
