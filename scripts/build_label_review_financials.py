@@ -62,9 +62,9 @@ def main():
         for label in LABELS:
             label_agg[(year, label)] = dict(year=year, label=label, plays=0, units=0, tracks=set(), artists=set(), releases=releases[(year,label)], chartEntries=0, chartTracks=set())
     for aid, meta in artist_meta.items():
-        label = meta.get("label_by_year", {}).get(str(year), meta.get("label"))
-        if label not in LABELS: continue
         for year in YEARS:
+            label = meta.get("label_by_year", {}).get(str(year), meta.get("label"))
+            if label not in LABELS: continue
             label_agg[(year,label)]["artists"].add(str(aid))
             artist_agg[(year,str(aid))] = dict(year=year,id=str(aid),label=label,plays=0,units=0,tracks=set(),chartTracks=set())
 
@@ -89,7 +89,7 @@ def main():
         year, aid, units = int(row["year"]), str(row["album_id"]), int(row.get("units",0))
         if year not in YEARS or units <= 0: continue
         meta = album_meta.get(aid, {})
-        label = meta.get("label")
+        label = meta.get("label_by_year", {}).get(str(year), meta.get("label"))
         if label not in LABELS: continue
         L = label_agg[(year,label)]; L["units"] += units
         artist_id = str(meta.get("artist_id") or "")
@@ -106,7 +106,7 @@ def main():
         for row in rows[:100]:
             tid=str(row["track_id"]); track=tracks.get(tid)
             if not track: continue
-            label=track.get("label")
+            label=track.get("label_by_year", {}).get(str(year), track.get("label"))
             if label not in LABELS: continue
             L=label_agg[(year,label)]; L["chartEntries"] += 1; L["chartTracks"].add(tid)
             for aid in set(map(str,track.get("artist_ids") or [])):
@@ -162,7 +162,7 @@ def main():
         rows=by_year[year]; denominators=defaultdict(float)
         for a in rows: denominators[(year,a["label"])] += a["units"]
         for a in rows:
-            meta=artist_meta.get(a["id"],{}); label=meta.get("label") or a["label"]
+            meta=artist_meta.get(a["id"],{}); label=meta.get("label_by_year", {}).get(str(year), meta.get("label")) or a["label"]
             if label not in RULES: continue
             r=RULES[label]; L=label_lookup[(year,label)]
             weight=a["units"]/max(1,denominators[(year,label)])
