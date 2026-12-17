@@ -11,6 +11,8 @@ ARTIST_OUT = BASE / "label-review-artists.json"
 LABELS = ["Columbia", "Republic", "Sony", "Parkwood", "Epic", "Atlantic"]
 YEARS = list(range(2018, 2027))
 LICENSING_BASE, LICENSING_GROWTH = 2_000_000_000, .02
+ATLANTIC_LICENSING_FROM_2023 = 1_000_000_000
+ATLANTIC_ACQUISITION_SHARES = {"Sony": .30, "Republic": .20, "Parkwood": .10, "Columbia": .20, "Epic": .05}
 LABEL_ARREARS_INTEREST, ARTIST_ARREARS_INTEREST = .10, .10
 ARTIST_ANNUAL_PAYMENT_MIN_UNITS = 1_000_000
 
@@ -51,7 +53,7 @@ def main():
     for tid, track in tracks.items():
         try: year = int(track.get("hot100_debut_year"))
         except (TypeError, ValueError): continue
-        label = track.get("label")
+        label = track.get("label_by_year", {}).get(str(year), track.get("label"))
         if label in LABELS and year in YEARS: releases[(year, label)] += 1
 
     label_agg = {}
@@ -60,7 +62,7 @@ def main():
         for label in LABELS:
             label_agg[(year, label)] = dict(year=year, label=label, plays=0, units=0, tracks=set(), artists=set(), releases=releases[(year,label)], chartEntries=0, chartTracks=set())
     for aid, meta in artist_meta.items():
-        label = meta.get("label")
+        label = meta.get("label_by_year", {}).get(str(year), meta.get("label"))
         if label not in LABELS: continue
         for year in YEARS:
             label_agg[(year,label)]["artists"].add(str(aid))
@@ -70,7 +72,7 @@ def main():
         if year not in YEARS: continue
         track = tracks.get(tid)
         if not track: continue
-        label = track.get("label")
+        label = track.get("label_by_year", {}).get(str(year), track.get("label"))
         if label not in LABELS: continue
         L = label_agg[(year,label)]
         units = song_units.get((year,tid), plays * 50000)
@@ -118,12 +120,12 @@ def main():
     for L in sorted(label_agg.values(), key=lambda x:(x["year"],x["label"])):
         y, label=L["year"],L["label"]; r=RULES[label]
         sale_rate=rate(r["sale"],r["saleGrowth"],y,r.get("saleEvery",1))
-        use_unit_revenue = label=="Atlantic" and y>=2021
+        use_unit_revenue = label=="Atlantic" and y>=2023
         revenue_basis="sales_units" if label!="Atlantic" or use_unit_revenue else "plays"
         if use_unit_revenue:
-            sale_rate=r["unitSale"]*((1+r["unitSaleGrowth"])**math.floor((y-2021)/r.get("unitSaleEvery",1)))
+            sale_rate=30.0
         gross=(L["units"] if revenue_basis=="sales_units" else L["plays"])*sale_rate
-        licensing=LICENSING_BASE*((1+LICENSING_GROWTH)**(y-2018))
+        licensing=(ATLANTIC_LICENSING_FROM_2023 if label=="Atlantic" and y>=2023 else LICENSING_BASE*((1+LICENSING_GROWTH)**(y-2018)))
         song_exp=L["releases"]*rate(r["song"],r["songGrowth"],y,r.get("songEvery",1))
         if "artistStep" in r:
             artist_fixed=len(L["artists"])*(r["artist"]+math.floor((y-2018)/r["artistEvery"])*r["artistStep"])
@@ -144,6 +146,13 @@ def main():
         net=label_revenue-total_exp*.70-interest; closing=opening+net
         annual.append(dict(year=y,label=label,plays=L["plays"],units=L["units"],trackCount=len(L["tracks"]),artistCount=len(L["artists"]),eligibleArtistCount=eligible_artist_count,releases=L["releases"],chartEntries=L["chartEntries"],grossRevenue=gross,revenueBasis=revenue_basis,licensingExpense=licensing,labelRevenue=label_revenue,artistRevenue=artist_revenue,artistLabelPayments=artist_label_payments,songExpense=song_exp,artistFixedExpense=artist_fixed,weeklyExpense=weekly_exp,netFee=net_fee,totalExpense=total_exp,labelCost=total_exp*.70,artistCost=total_exp*.30,labelProfit=label_revenue-total_exp*.70,openingNetRevenue=opening,arrearsInterest=interest,annualNetRevenue=net,closingNetRevenue=closing,saleRate=sale_rate))
         label_balances[label]=closing
+        # At the end of the 2022 close, transfer 85% of Atlantic's outstanding
+        # negative balance to the acquiring labels; Atlantic retains 15%.
+        if y == 2022 and label == "Sony":
+            atlantic_debt = min(0.0, label_balances.get("Atlantic", 0.0))
+            for buyer, share in ATLANTIC_ACQUISITION_SHARES.items():
+                label_balances[buyer] = label_balances.get(buyer, 0.0) + atlantic_debt * share
+            label_balances["Atlantic"] = atlantic_debt * .15
 
     label_lookup={(x["year"],x["label"]):x for x in annual}
     by_year=defaultdict(list)
