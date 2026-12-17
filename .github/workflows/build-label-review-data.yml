@@ -35,6 +35,30 @@ jobs:
         run: python scripts/build_label_review_data.py
       - name: Precompute annual label and artist financials
         run: python scripts/build_label_review_financials.py
+      - name: Validate precomputed financial calculations
+        run: |
+          python - <<'PY'
+          import json, math
+          from pathlib import Path
+          annual=json.loads(Path("vault/label-review-annual.json").read_text())
+          artists=json.loads(Path("vault/label-review-artists.json").read_text())
+          rows=annual["annual"]
+          assert len(rows)==54, f"Expected 54 annual label rows, got {len(rows)}"
+          assert len(artists["artistAnnual"])>0, "Artist financial rows are empty"
+          for r in rows:
+              assert r["year"] in range(2018,2027)
+              assert r["label"] in {"Columbia","Republic","Sony","Parkwood","Epic","Atlantic"}
+              for k,v in r.items():
+                  if isinstance(v,(int,float)): assert math.isfinite(v), f"Non-finite {k} in {r['year']} {r['label']}"
+              assert math.isclose(r["labelCost"]+r["artistCost"],r["totalExpense"],rel_tol=1e-9)
+              assert math.isclose(r["annualNetRevenue"],r["labelProfit"]-r["arrearsInterest"],rel_tol=1e-9)
+              assert math.isclose(r["closingNetRevenue"],r["openingNetRevenue"]+r["annualNetRevenue"],rel_tol=1e-9)
+          for a in artists["artistAnnual"]:
+              assert len(a)==16, f"Unexpected compact artist row width: {len(a)}"
+              assert a[0] in range(2018,2027)
+              assert math.isclose(a[14],a[15]-a[13],rel_tol=1e-9,abs_tol=1e-6)
+          print(f"Validated {len(rows)} annual label rows and {len(artists['artistAnnual'])} artist-year rows.")
+          PY
       - name: Commit generated data
         run: |
           git config user.name "github-actions[bot]"
