@@ -70,6 +70,7 @@ jobs:
           print(f"Validated {len(rows)} annual label rows and {len(artists['artistAnnual'])} artist-year rows.")
           PY
       - name: Commit generated data
+        if: github.ref == 'refs/heads/main'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
