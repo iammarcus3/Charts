@@ -36,7 +36,8 @@ function build(){
  const labelBalances=new Map();for(const L of annual){L.openingNetRevenue=labelBalances.get(L.label)||0;L.arrearsInterest=L.openingNetRevenue<0?Math.abs(L.openingNetRevenue)*.50:0;L.annualNetRevenue=L.labelProfit-L.arrearsInterest;L.closingNetRevenue=L.openingNetRevenue+L.annualNetRevenue;labelBalances.set(L.label,L.closingNetRevenue);}
  const labelMap=new Map(annual.map(x=>[x.year+'|'+x.label,x]));
  artistNetWorth=new Map();artistAnnual=[];
- for(const y of YEARS){const yearly=[...artistAgg.values()].filter(a=>a.year===y),denominators=new Map();for(const a of yearly){const L=labelMap.get(y+'|'+a.label);if(!L)continue;const k=y+'|'+a.label;denominators.set(k,(denominators.get(k)||0)+a.units);}for(const a of yearly){const meta=artistMeta[a.id]||{},lab=labelKey(meta.label)||a.label,r=rules[lab],L=labelMap.get(y+'|'+lab);if(!r||!L)continue;
+ const artistsByYear=new Map(YEARS.map(y=>[y,[]]));for(const a of artistAgg.values())artistsByYear.get(a.year)?.push(a);
+ for(const y of YEARS){const yearly=artistsByYear.get(y)||[],denominators=new Map();for(const a of yearly){const L=labelMap.get(y+'|'+a.label);if(!L)continue;const k=y+'|'+a.label;denominators.set(k,(denominators.get(k)||0)+a.units);}for(const a of yearly){const meta=artistMeta[a.id]||{},lab=labelKey(meta.label)||a.label,r=rules[lab],L=labelMap.get(y+'|'+lab);if(!r||!L)continue;
  const weight=a.units/Math.max(1,denominators.get(y+'|'+lab)||0),revenue=L.artistRevenue*weight,sharedExpense=L.artistCost*weight;
  const openingWorth=artistNetWorth.get(a.id)||0;const arrearsInterest=openingWorth<0?Math.abs(openingWorth)*.10:0;
  let contractExpense=0,expenseDetail='';
