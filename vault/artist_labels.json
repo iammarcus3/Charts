@@ -12,9 +12,9 @@
     "Atlantic"
   ],
   "counts": {
-    "total_artists": 6118,
+    "total_artists": 6123,
     "top_50_ranked": 50,
-    "randomly_assigned": 6068
+    "randomly_assigned": 6073
   },
   "artists": [
     {
@@ -639,6 +639,12 @@
       "id": "045b2913db7b80279014a473",
       "name": "Raekwon",
       "record_label": "Parkwood",
+      "assignment": "random_pool"
+    },
+    {
+      "id": "045f18b25d43b1fad9f730f0",
+      "name": "Stevie J.",
+      "record_label": "Epic",
       "assignment": "random_pool"
     },
     {
@@ -7389,6 +7395,12 @@
       "id": "32c7304c9df55ba7500c4d68",
       "name": "Conor Ross",
       "record_label": "Sony",
+      "assignment": "random_pool"
+    },
+    {
+      "id": "32d3c07c2e059e9938589901",
+      "name": "Global Hits",
+      "record_label": "Parkwood",
       "assignment": "random_pool"
     },
     {
@@ -16296,6 +16308,12 @@
       "assignment": "random_pool"
     },
     {
+      "id": "70c0886e89598e199d2daf6b",
+      "name": "CA7RIEL & Paco Amoroso, PinkPantheress, Fred again.. & Etienne de Crécy",
+      "record_label": "Epic",
+      "assignment": "random_pool"
+    },
+    {
       "id": "70c665e3ef286843b5d79b4b",
       "name": "Ayra Starr & Wizkid",
       "record_label": "Republic",
@@ -18482,6 +18500,12 @@
     {
       "id": "801456dd5967128280237273",
       "name": "Butiza",
+      "record_label": "Republic",
+      "assignment": "random_pool"
+    },
+    {
+      "id": "8014fdb6e6428c93303f7394",
+      "name": "Grand Theft Auto VI",
       "record_label": "Republic",
       "assignment": "random_pool"
     },
@@ -32097,6 +32121,12 @@
       "id": "df72ff13075e6d01b4b64c1e",
       "name": "Keharo",
       "record_label": "Atlantic",
+      "assignment": "random_pool"
+    },
+    {
+      "id": "df7d91f4e1bda84bc0017e92",
+      "name": "asianboriqua",
+      "record_label": "Sony",
       "assignment": "random_pool"
     },
     {
