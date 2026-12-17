@@ -90,7 +90,8 @@ def main():
             days_since_friday = (dt.weekday() - 4) % 7
             friday = (dt.date()).toordinal() - days_since_friday
             week_start = datetime.fromordinal(friday).date().isoformat()
-            weekly[(dt.year, week_start, tid)] += 1
+            chart_year = datetime.fromordinal(friday).year
+            weekly[(chart_year, week_start, tid)] += 1
             raw_album = event.get("album_id")
             aid = str(raw_album.get("id") or raw_album.get("album_id")) if isinstance(raw_album, dict) else str(raw_album or "")
             if aid and aid in albums:
