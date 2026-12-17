@@ -132,7 +132,7 @@ def main():
         net_base=max(0,gross-licensing-interest-song_exp-artist_fixed-weekly_exp)
         net_fee=net_base*(r["netPct"]+(y-2018)*r.get("netStep",0)) if r.get("netPct") else 0
         total_exp=licensing+song_exp+artist_fixed+weekly_exp+net_fee
-        share=.45 if label=="Columbia" and y>=2022 else (.50 if label=="Republic" and y>=2022 else r["artistShare"])
+        share=.35 if label=="Epic" and y>=2024 else (.45 if label=="Columbia" and y>=2022 else (.50 if label=="Republic" and y>=2022 else r["artistShare"]))
         artist_revenue=gross*share
         eligible_artist_count=sum(1 for a in artist_agg.values() if a["year"]==y and a["label"]==label and a["units"]>=ARTIST_ANNUAL_PAYMENT_MIN_UNITS)
         artist_label_payments=eligible_artist_count*r.get("artistLabelPayment",0)
