@@ -70,6 +70,10 @@ jobs:
           finance_source=Path("scripts/build_label_review_financials.py").read_text()
           assert "gross-licensing-interest-song_exp-artist_fixed-weekly_exp" in finance_source, "Net revenue fee base must deduct licensing and opening label interest"
           assert model["LICENSING_BASE"] == 2_000_000_000 and model["LICENSING_GROWTH"] == .02
+          assert model["ATLANTIC_LICENSING_FROM_2023"] == 1_000_000_000
+          assert model["ATLANTIC_ACQUISITION_SHARES"] == {"Sony":.30,"Republic":.20,"Parkwood":.10,"Columbia":.20,"Epic":.05}
+          assert "use_unit_revenue = label==\"Atlantic\" and y>=2023" in finance_source
+          assert "sale_rate=30.0" in finance_source
           assert model["LABEL_ARREARS_INTEREST"] == .10 and model["ARTIST_ARREARS_INTEREST"] == .10
           annual=json.loads(Path("vault/label-review-annual.json").read_text())
           artists=json.loads(Path("vault/label-review-artists.json").read_text())
@@ -89,7 +93,7 @@ jobs:
               assert math.isclose(r["labelCost"]+r["artistCost"],r["totalExpense"],rel_tol=1e-9)
               assert math.isclose(r["annualNetRevenue"],r["labelProfit"]-r["arrearsInterest"],rel_tol=1e-9)
               assert math.isclose(r["closingNetRevenue"],r["openingNetRevenue"]+r["annualNetRevenue"],rel_tol=1e-9)
-              expected_basis = "plays" if r["label"] == "Atlantic" else "sales_units"
+              expected_basis = "plays" if r["label"] == "Atlantic" and r["year"] < 2023 else "sales_units"
               assert r["revenueBasis"] == expected_basis, f"Wrong revenue basis for {r['label']} {r['year']}"
               expected_gross = (r["plays"] if expected_basis == "plays" else r["units"]) * r["saleRate"]
               assert math.isclose(r["grossRevenue"], expected_gross, rel_tol=1e-9), f"Wrong gross revenue for {r['label']} {r['year']}"
