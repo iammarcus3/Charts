@@ -66,6 +66,8 @@ jobs:
           assert model["ARTIST_ANNUAL_PAYMENT_MIN_UNITS"] == 1_000_000, "Annual artist payment eligibility threshold mismatch"
           assert rules["Columbia"]["artistShare"] == .30, "Columbia pre-2022 share mismatch"
           assert ".45 if label==\"Columbia\" and y>=2022" in Path("scripts/build_label_review_financials.py").read_text(), "Columbia 45% share from 2022 missing"
+          finance_source=Path("scripts/build_label_review_financials.py").read_text()
+          assert "gross-licensing-interest-song_exp-artist_fixed-weekly_exp" in finance_source, "Net revenue fee base must deduct licensing and opening label interest"
           assert model["LICENSING_BASE"] == 2_000_000_000 and model["LICENSING_GROWTH"] == .02
           assert model["LABEL_ARREARS_INTEREST"] == .10 and model["ARTIST_ARREARS_INTEREST"] == .10
           annual=json.loads(Path("vault/label-review-annual.json").read_text())
