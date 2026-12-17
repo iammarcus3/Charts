@@ -21,7 +21,7 @@ RULES = {
  "Republic": dict(artistAnnualFee=24_000_000, song=6000, songGrowth=.12, artist=3500, artistGrowth=.02, weeklySong=2, sale=9, saleGrowth=.15, artistShare=.30, artistSaleCost=3, artistSaleGrowth=.06),
  # Sony has no annual artist fee; each artist pays $10m annually to the label.
  "Sony": dict(artistAnnualFee=0, artistLabelPayment=10_000_000, song=10000, songGrowth=.25, netPct=.05, sale=21, saleGrowth=.20, saleEvery=2, artistShare=.50, artistChartCost=100, artistNetWorthPct=.02),
- "Parkwood": dict(artistAnnualFee=30_000_000, song=12500, songGrowth=.50, songEvery=3, weeklySong=5, weeklyGrowth=.10, sale=25, saleGrowth=.35, saleEvery=3, artistShare=.40, artistSalesPct=.05),
+ "Parkwood": dict(artistAnnualFee=30_000_000, song=12500, songGrowth=.50, songEvery=3, weeklySong=5, weeklyGrowth=.10, sale=25, saleGrowth=.35, saleEvery=3, artistShare=.40, artistSalesPct=.05, artistSalesGrowth=.015),
  "Epic": dict(artistAnnualFee=20_000_000, song=4850, songGrowth=.08, netPct=.20, sale=10, saleGrowth=.04, saleEvery=.5, artistShare=.20),
  # Atlantic switches from play-based revenue to $30 per sales unit in 2021; unit rate compounds 20% every two years from 2021.
  "Atlantic": dict(artistAnnualFee=10_000_000, song=1800, songGrowth=.20, sale=10000, saleGrowth=.20, saleEvery=2, unitSale=30, unitSaleGrowth=.20, unitSaleEvery=2, artistShare=.50, artistSaleCost=2, artistSaleGrowth=.10),
@@ -182,7 +182,8 @@ def main():
                 contract += max(0,opening)*r["artistNetWorthPct"]
                 details.append("Charted-song fees + 2% opening net worth")
             if r.get("artistSalesPct"):
-                contract += revenue*r["artistSalesPct"]; details.append("5% of individual artist annual revenue")
+                sales_pct=rate(r["artistSalesPct"],r.get("artistSalesGrowth",0),year)
+                contract += revenue*sales_pct; details.append(f"{sales_pct:.2%} of individual artist annual revenue")
             if a["units"] >= ARTIST_ANNUAL_PAYMENT_MIN_UNITS and r.get("artistAnnualFee"):
                 contract += r["artistAnnualFee"]; details.append(f'${r["artistAnnualFee"]:,.0f} annual artist fee')
             if a["units"] >= ARTIST_ANNUAL_PAYMENT_MIN_UNITS and r.get("artistLabelPayment"):
