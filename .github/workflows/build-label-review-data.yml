@@ -75,6 +75,8 @@ jobs:
           assert model["LICENSING_BASE"] == 2_000_000_000 and model["LICENSING_GROWTH"] == .02
           assert model["ATLANTIC_LICENSING_FROM_2023"] == 1_000_000_000
           assert model["ATLANTIC_ACQUISITION_SHARES"] == {"Sony":.30,"Republic":.20,"Parkwood":.10,"Columbia":.20,"Epic":.05}
+          assert "opening_before_restructuring+atlantic_debt_relief" in finance_source, "Atlantic's assumed debt must be removed from its own balance"
+          assert "atlanticDebtRelief=atlantic_debt_relief" in finance_source, "Atlantic debt relief must be reported"
           assert "use_unit_revenue = label==\"Atlantic\" and y>=2023" in finance_source
           assert "sale_rate=30.0" in finance_source
           assert "label_cost=(shared_exp+acquisition_expense) if label==\"Republic\" else shared_exp*.70+acquisition_expense" in finance_source
@@ -94,6 +96,11 @@ jobs:
           for w in source.get("weekly_track_plays", []):
               assert int(w["year"]) == int(w["week"][:4]), f"Chart year must match Friday week-start year: {w}"
           assert len(artists["artistAnnual"])>0, "Artist financial rows are empty"
+          atlantic_2022=next(r for r in rows if r["year"]==2022 and r["label"]=="Atlantic")
+          atlantic_2023=next(r for r in rows if r["year"]==2023 and r["label"]=="Atlantic")
+          expected_relief=max(0,-atlantic_2022["closingNetRevenue"])*.85
+          assert math.isclose(atlantic_2023.get("atlanticDebtRelief",0),expected_relief,rel_tol=1e-9), "Atlantic must retain only 15% of its closing-2022 debt"
+          assert math.isclose(atlantic_2023["openingNetRevenue"],atlantic_2022["closingNetRevenue"]+expected_relief,rel_tol=1e-9), "Atlantic 2023 opening debt must reflect the 85% debt assumption"
           for r in rows:
               assert r["year"] in range(2018,2027)
               assert r["label"] in {"Columbia","Republic","Sony","Parkwood","Epic","Atlantic"}
