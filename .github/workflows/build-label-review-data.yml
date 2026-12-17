@@ -48,7 +48,7 @@ jobs:
           rules=model["RULES"]
           expected_revenue={
               "Columbia": (18,.10,1), "Republic": (9,.12,1), "Sony": (21,.20,2),
-              "Parkwood": (25,.35,3), "Epic": (10,.04,.5), "Atlantic": (10,.20,2)
+              "Parkwood": (25,.35,3), "Epic": (10,.04,.5), "Atlantic": (10000,.20,2)
           }
           expected_song_expense={
               "Columbia": (7500,.13,1), "Republic": (6000,.12,1), "Sony": (10000,.25,1),
@@ -79,9 +79,9 @@ jobs:
               assert math.isclose(r["labelCost"]+r["artistCost"],r["totalExpense"],rel_tol=1e-9)
               assert math.isclose(r["annualNetRevenue"],r["labelProfit"]-r["arrearsInterest"],rel_tol=1e-9)
               assert math.isclose(r["closingNetRevenue"],r["openingNetRevenue"]+r["annualNetRevenue"],rel_tol=1e-9)
-              expected_basis = "sales_units"
+              expected_basis = "plays" if r["label"] == "Atlantic" else "sales_units"
               assert r["revenueBasis"] == expected_basis, f"Wrong revenue basis for {r['label']} {r['year']}"
-              expected_gross = r["units"] * r["saleRate"]
+              expected_gross = (r["plays"] if expected_basis == "plays" else r["units"]) * r["saleRate"]
               assert math.isclose(r["grossRevenue"], expected_gross, rel_tol=1e-9), f"Wrong gross revenue for {r['label']} {r['year']}"
               expected_label_revenue = r["grossRevenue"] - r["artistRevenue"] + r.get("artistLabelPayments", 0)
               assert math.isclose(r["labelRevenue"], expected_label_revenue, rel_tol=1e-9), f"Wrong label revenue for {r['label']} {r['year']}"
