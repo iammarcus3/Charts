@@ -66,6 +66,8 @@ def main():
         meta[tid] = {"artist_ids": ids, "label": label}
     annual = defaultdict(int)
     weekly = defaultdict(int)
+    annual_album = defaultdict(int)
+    weekly_album = defaultdict(int)
     history = VAULT / "listening_history.jsonl"
     valid = 0
     with history.open(encoding="utf-8") as handle:
@@ -87,6 +89,11 @@ def main():
             friday = (dt.date()).toordinal() - days_since_friday
             week_start = datetime.fromordinal(friday).date().isoformat()
             weekly[(dt.year, week_start, tid)] += 1
+            raw_album = event.get("album_id")
+            aid = str(raw_album.get("id") or raw_album.get("album_id")) if isinstance(raw_album, dict) else str(raw_album or "")
+            if aid and aid in albums:
+                annual_album[(dt.year, aid)] += 1
+                weekly_album[(dt.year, week_start, aid)] += 1
             valid += 1
     # Determine each track's first NEW Hot100 appearance. Earlier listening does not
     # create a debut; later chart weeks never create another release fee.
@@ -102,11 +109,74 @@ def main():
         if tid in meta:
             meta[tid]["hot100_debut_year"] = year
 
+
+    # Album units follow the main chart's official debut and ranking rules.
+    def points_for_rank(rank):
+        if rank == 1: return 100
+        if rank == 2: return 98
+        return max(1, round(98 - ((rank - 2) * 97 / 98)))
+
+    album_track_sets = {aid: set(str(x) for x in album.get("track_ids", []) if str(x) in tracks)
+                        for aid, album in albums.items()}
+    for tid, track in tracks.items():
+        rels = track.get("album_ids") or ([track.get("album_id")] if track.get("album_id") else [])
+        for aid in rels:
+            if str(aid) in album_track_sets:
+                album_track_sets[str(aid)].add(tid)
+    eligible = {aid for aid, ids in album_track_sets.items() if len(ids) >= 3}
+    song_week = defaultdict(list)
+    for (year, week, tid), plays in weekly.items():
+        song_week[(year, week)].append((tid, plays))
+    debuted = set()
+    album_points = defaultdict(int)
+    album_meta = {}
+    for aid, album in albums.items():
+        lead = str(album.get("primary_artist_id") or album.get("artist_id") or "")
+        album_meta[aid] = {"artist_id": lead, "label": artist_labels.get(lead),
+                           "title": album.get("title") or "Unknown Album"}
+    for key in sorted(set(song_week) | {(y, w) for y, w, _ in weekly_album}):
+        hot100 = sorted(song_week.get(key, []), key=lambda x: (-x[1], x[0]))[:100]
+        qualifying = defaultdict(set)
+        for tid, _ in hot100:
+            track = tracks.get(tid, {})
+            rels = track.get("album_ids") or ([track.get("album_id")] if track.get("album_id") else [])
+            for aid in rels:
+                aid = str(aid)
+                if aid in eligible:
+                    qualifying[aid].add(tid)
+        for aid, ids in qualifying.items():
+            if len(ids) >= 3:
+                debuted.add(aid)
+        rows = [(aid, plays) for (y, w, aid), plays in weekly_album.items()
+                if (y, w) == key and aid in debuted]
+        rows.sort(key=lambda x: (-x[1], x[0]))
+        for rank, (aid, _plays) in enumerate(rows[:100], 1):
+            album_points[(key[0], aid)] += points_for_rank(rank) * 500
+    annual_album_units = {}
+    first_debut = {}
+    for (year, week), rows in song_week.items():
+        hot100 = sorted(rows, key=lambda x: (-x[1], x[0]))[:100]
+        qualifying = defaultdict(set)
+        for tid, _ in hot100:
+            track = tracks.get(tid, {})
+            rels = track.get("album_ids") or ([track.get("album_id")] if track.get("album_id") else [])
+            for aid in rels:
+                if str(aid) in eligible:
+                    qualifying[str(aid)].add(tid)
+        for aid, ids in qualifying.items():
+            if len(ids) >= 3:
+                first_debut.setdefault(aid, year)
+    for (year, aid), plays in annual_album.items():
+        if aid in first_debut and year >= first_debut[aid]:
+            annual_album_units[(year, aid)] = plays * 5000 + album_points[(year, aid)]
+
     OUT.write_text(json.dumps({
         "schema_version": 1,
         "generated_at": datetime.now(timezone.utc).isoformat(),
         "source_events": valid,
         "track_meta": meta,
+        "album_meta": album_meta,
+        "annual_album_units": [{"year": y, "album_id": aid, "units": units} for (y, aid), units in annual_album_units.items()],
         "artist_meta": {aid: {"name": a.get("name") or "Unknown artist", "label": artist_labels.get(aid) or next((n for n in ("Columbia","Republic","Sony","Parkwood","Epic","Atlantic") if n.casefold() == str(a.get("label") or a.get("record_label") or a.get("label_name") or a.get("recordLabel") or "").strip().casefold()), None)} for aid, a in artists.items()},
         "annual_track_plays": [{"year": y, "track_id": tid, "plays": count} for (y, tid), count in annual.items()],
         "weekly_track_plays": [{"year": y, "week": w, "track_id": tid, "plays": count} for (y, w, tid), count in weekly.items()]
