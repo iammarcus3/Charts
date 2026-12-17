@@ -47,7 +47,7 @@ jobs:
           model=runpy.run_path("scripts/build_label_review_financials.py")
           rules=model["RULES"]
           expected_revenue={
-              "Columbia": (18,.10,1), "Republic": (9,.12,1), "Sony": (21,.20,2),
+              "Columbia": (18,.10,1), "Republic": (9,.15,1), "Sony": (21,.20,2),
               "Parkwood": (25,.35,3), "Epic": (10,.04,.5), "Atlantic": (10000,.20,2)
           }
           expected_song_expense={
@@ -77,6 +77,9 @@ jobs:
           assert "label_cost=shared_exp*.70+acquisition_expense" in finance_source
           assert "artist_cost=shared_exp*.30" in finance_source
           assert model["LABEL_ARREARS_INTEREST"] == .10 and model["ARTIST_ARREARS_INTEREST"] == .10
+          assert rules["Republic"]["saleGrowth"] == .15, "Republic annual revenue increase must be 15%"
+          assert "label_cost=(shared_exp+acquisition_expense) if label==\"Republic\" else shared_exp*.70+acquisition_expense" in finance_source, "Republic must pay 100% of shared label expenses"
+          assert "artist_cost=0.0 if label==\"Republic\" else shared_exp*.30" in finance_source, "Republic artists must not pay the shared 30% expense allocation"
           annual=json.loads(Path("vault/label-review-annual.json").read_text())
           artists=json.loads(Path("vault/label-review-artists.json").read_text())
           rows=annual["annual"]
