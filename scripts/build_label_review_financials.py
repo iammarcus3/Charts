@@ -21,7 +21,7 @@ RULES = {
  "Sony": dict(artistAnnualFee=0, artistLabelPayment=10_000_000, song=10000, songGrowth=.25, netPct=.05, sale=21, saleGrowth=.20, saleEvery=2, artistShare=.50, artistChartCost=100, artistNetWorthPct=.02),
  "Parkwood": dict(artistAnnualFee=30_000_000, song=12500, songGrowth=.50, songEvery=3, weeklySong=5, weeklyGrowth=.10, sale=25, saleGrowth=.35, saleEvery=3, artistShare=.40, artistSalesPct=.05),
  "Epic": dict(artistAnnualFee=20_000_000, song=4850, songGrowth=.08, netPct=.20, sale=10, saleGrowth=.04, saleEvery=.5, artistShare=.20),
- "Atlantic": dict(artistAnnualFee=10_000_000, song=1800, songGrowth=.20, sale=10000, saleGrowth=.20, saleEvery=2, artistShare=.50, artistSaleCost=2, artistSaleGrowth=.10),
+ "Atlantic": dict(artistAnnualFee=10_000_000, song=1800, songGrowth=.20, sale=10000, saleGrowth=.20, saleEvery=2, unitSale=30, unitSaleGrowth=.20, unitSaleEvery=2, artistShare=.50, artistSaleCost=2, artistSaleGrowth=.10),
 }
 
 def rate(base, growth, year, every=1):
@@ -117,8 +117,11 @@ def main():
     for L in sorted(label_agg.values(), key=lambda x:(x["year"],x["label"])):
         y, label=L["year"],L["label"]; r=RULES[label]
         sale_rate=rate(r["sale"],r["saleGrowth"],y,r.get("saleEvery",1))
-        revenue_basis="plays" if label=="Atlantic" else "sales_units"
-        gross=(L["plays"] if label=="Atlantic" else L["units"])*sale_rate
+        use_unit_revenue = label=="Atlantic" and y>=2021
+        revenue_basis="sales_units" if label!="Atlantic" or use_unit_revenue else "plays"
+        if use_unit_revenue:
+            sale_rate=rate(r["unitSale"],r["unitSaleGrowth"],y,r.get("unitSaleEvery",1),)
+        gross=(L["units"] if revenue_basis=="sales_units" else L["plays"])*sale_rate
         licensing=LICENSING_BASE*((1+LICENSING_GROWTH)**(y-2018))
         song_exp=L["releases"]*rate(r["song"],r["songGrowth"],y,r.get("songEvery",1))
         if "artistStep" in r:
