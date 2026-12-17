@@ -8,6 +8,9 @@ on:
       - 'vault/artist_labels.json'
       - 'vault/listening_history.jsonl'
       - 'scripts/build_label_review_data.py'
+      - 'scripts/build_label_review_financials.py'
+      - 'financial-review.js'
+      - 'financial-review.html'
       - 'scripts/import_data.py'
       - 'label-review.html'
       - '.github/workflows/build-label-review-data.yml'
@@ -30,11 +33,13 @@ jobs:
           python-version: '3.11'
       - name: Generate compact annual and weekly aggregates
         run: python scripts/build_label_review_data.py
+      - name: Precompute annual label and artist financials
+        run: python scripts/build_label_review_financials.py
       - name: Commit generated data
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add vault/label-review-data.json
+          git add vault/label-review-data.json vault/label-review-annual.json vault/label-review-artists.json
           if git diff --cached --quiet; then
             echo "Label Review data is already current."
             exit 0
