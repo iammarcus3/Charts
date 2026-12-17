@@ -172,8 +172,23 @@ def main():
     for key, base_units in album_base_units.items():
         annual_album_units[key] = base_units + album_points[key]
 
+    # The browser only needs each week's ranked Hot100 Top 100 for song
+    # rank points, chart-entry fees, and NEW-debut checks. Keep full weekly
+    # aggregates above for accurate album/debut calculations, but publish
+    # only Top 100 rows to avoid shipping a huge redundant payload to phones.
+    weekly_top100 = []
+    weekly_groups = defaultdict(list)
+    for (year, week, tid), plays in weekly.items():
+        weekly_groups[(year, week)].append((tid, plays))
+    for (year, week), rows in sorted(weekly_groups.items()):
+        rows.sort(key=lambda item: (-item[1], item[0]))
+        weekly_top100.extend(
+            {"year": year, "week": week, "track_id": tid, "plays": plays}
+            for tid, plays in rows[:100]
+        )
+
     OUT.write_text(json.dumps({
-        "schema_version": 1,
+        "schema_version": 2,
         "generated_at": datetime.now(timezone.utc).isoformat(),
         "source_events": valid,
         "track_meta": meta,
@@ -181,7 +196,7 @@ def main():
         "annual_album_units": [{"year": y, "album_id": aid, "units": units} for (y, aid), units in annual_album_units.items()],
         "artist_meta": {aid: {"name": a.get("name") or "Unknown artist", "label": artist_labels.get(aid) or next((n for n in ("Columbia","Republic","Sony","Parkwood","Epic","Atlantic") if n.casefold() == str(a.get("label") or a.get("record_label") or a.get("label_name") or a.get("recordLabel") or "").strip().casefold()), None)} for aid, a in artists.items()},
         "annual_track_plays": [{"year": y, "track_id": tid, "plays": count} for (y, tid), count in annual.items()],
-        "weekly_track_plays": [{"year": y, "week": w, "track_id": tid, "plays": count} for (y, w, tid), count in weekly.items()]
+        "weekly_track_plays": weekly_top100
     }, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
     print(f"Built {OUT}: {valid:,} source events -> {len(annual):,} annual track rows and {len(weekly):,} weekly track rows")
 
