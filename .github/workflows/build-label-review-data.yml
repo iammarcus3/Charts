@@ -17,7 +17,7 @@ on:
   workflow_dispatch:
 
 concurrency:
-  group: label-review-data-${{ github.ref }}-audit
+  group: vault-data-build-${{ github.ref }}
   cancel-in-progress: false
 
 permissions:
