@@ -56,9 +56,10 @@ def main():
             ids = [ids]
         ids = [x.get("id") or x.get("artist_id") or x.get("artistId") if isinstance(x, dict) else x for x in ids]
         primary = track.get("primary_artist_id")
-        if primary and primary not in ids:
-            ids.insert(0, primary)
         ids = list(dict.fromkeys(str(x) for x in ids if x))
+        if primary:
+            primary = str(primary)
+            ids = [primary] + [x for x in ids if x != primary]
         lead = artists.get(ids[0], {}) if ids else {}
         label = artist_labels.get(ids[0]) if ids else None
         if not label:
@@ -89,7 +90,8 @@ def main():
             days_since_friday = (dt.weekday() - 4) % 7
             friday = (dt.date()).toordinal() - days_since_friday
             week_start = datetime.fromordinal(friday).date().isoformat()
-            weekly[(dt.year, week_start, tid)] += 1
+            chart_year = datetime.fromordinal(friday).year
+            weekly[(chart_year, week_start, tid)] += 1
             raw_album = event.get("album_id")
             aid = str(raw_album.get("id") or raw_album.get("album_id")) if isinstance(raw_album, dict) else str(raw_album or "")
             if aid and aid in albums:

@@ -11,6 +11,7 @@ ARTIST_OUT = BASE / "label-review-artists.json"
 LABELS = ["Columbia", "Republic", "Sony", "Parkwood", "Epic", "Atlantic"]
 YEARS = list(range(2018, 2027))
 LICENSING_BASE, LICENSING_GROWTH = 2_000_000_000, .02
+LABEL_ARREARS_INTEREST, ARTIST_ARREARS_INTEREST = .50, .10
 
 RULES = {
  "Columbia": dict(artistAnnualFee=100_000_000, song=7500, songGrowth=.13, artist=5000, artistStep=1000, artistEvery=2, netPct=.06, netStep=.02, sale=18, saleGrowth=.10, artistShare=.30, artistSaleCost=2.5, artistSaleGrowth=.05),
@@ -19,7 +20,7 @@ RULES = {
  "Sony": dict(artistAnnualFee=100_000_000, artistLabelPayment=50_000_000, song=10000, songGrowth=.25, netPct=.05, sale=21, saleGrowth=.20, saleEvery=2, artistShare=.50, artistChartCost=100, artistNetWorthPct=.02),
  "Parkwood": dict(artistAnnualFee=150_000_000, song=12500, songGrowth=.50, songEvery=3, weeklySong=5, weeklyGrowth=.10, sale=25, saleGrowth=.35, saleEvery=3, artistShare=.40, artistSalesPct=.05),
  "Epic": dict(artistAnnualFee=40_000_000, song=4850, songGrowth=.08, netPct=.20, sale=10, saleGrowth=.04, saleEvery=.5, artistShare=.20),
- "Atlantic": dict(artistAnnualFee=75_000_000, song=1800, songGrowth=.20, sale=10, saleGrowth=.20, saleEvery=2, artistShare=.50, artistSaleCost=2, artistSaleGrowth=.10),
+ "Atlantic": dict(artistAnnualFee=75_000_000, song=1800, songGrowth=.20, sale=10000, saleGrowth=.20, saleEvery=2, artistShare=.50, artistSaleCost=2, artistSaleGrowth=.10),
 }
 
 def rate(base, growth, year, every=1):
@@ -114,7 +115,8 @@ def main():
     for L in label_agg.values():
         y, label=L["year"],L["label"]; r=RULES[label]
         sale_rate=rate(r["sale"],r["saleGrowth"],y,r.get("saleEvery",1))
-        gross=L["units"]*sale_rate
+        revenue_basis="plays" if label=="Atlantic" else "sales_units"
+        gross=(L["plays"] if label=="Atlantic" else L["units"])*sale_rate
         licensing=LICENSING_BASE*((1+LICENSING_GROWTH)**(y-2018))
         song_exp=L["releases"]*rate(r["song"],r["songGrowth"],y,r.get("songEvery",1))
         if "artistStep" in r:
@@ -128,12 +130,12 @@ def main():
         total_exp=licensing+song_exp+artist_fixed+weekly_exp+net_fee
         share=.50 if label=="Republic" and y>=2022 else r["artistShare"]
         artist_revenue=gross*share; artist_label_payments=len(L['artists'])*r.get('artistLabelPayment',0); label_revenue=gross-artist_revenue+artist_label_payments
-        annual.append(dict(year=y,label=label,plays=L["plays"],units=L["units"],trackCount=len(L["tracks"]),artistCount=len(L["artists"]),releases=L["releases"],chartEntries=L["chartEntries"],grossRevenue=gross,licensingExpense=licensing,labelRevenue=label_revenue,artistRevenue=artist_revenue,artistLabelPayments=artist_label_payments,songExpense=song_exp,artistFixedExpense=artist_fixed,weeklyExpense=weekly_exp,netFee=net_fee,totalExpense=total_exp,labelCost=total_exp*.70,artistCost=total_exp*.30,labelProfit=label_revenue-total_exp*.70,saleRate=sale_rate))
+        annual.append(dict(year=y,label=label,plays=L["plays"],units=L["units"],trackCount=len(L["tracks"]),artistCount=len(L["artists"]),releases=L["releases"],chartEntries=L["chartEntries"],grossRevenue=gross,revenueBasis=revenue_basis,licensingExpense=licensing,labelRevenue=label_revenue,artistRevenue=artist_revenue,artistLabelPayments=artist_label_payments,songExpense=song_exp,artistFixedExpense=artist_fixed,weeklyExpense=weekly_exp,netFee=net_fee,totalExpense=total_exp,labelCost=total_exp*.70,artistCost=total_exp*.30,labelProfit=label_revenue-total_exp*.70,saleRate=sale_rate))
     annual.sort(key=lambda x:(x["year"],x["label"]))
     label_balances={}
     for L in annual:
         opening=label_balances.get(L["label"],0)
-        interest=abs(opening)*.50 if opening<0 else 0
+        interest=abs(opening)*LABEL_ARREARS_INTEREST if opening<0 else 0
         net=L["labelProfit"]-interest; closing=opening+net
         L.update(openingNetRevenue=opening,arrearsInterest=interest,annualNetRevenue=net,closingNetRevenue=closing)
         label_balances[L["label"]]=closing
@@ -151,7 +153,7 @@ def main():
             r=RULES[label]; L=label_lookup[(year,label)]
             weight=a["units"]/max(1,denominators[(year,label)])
             revenue=L["artistRevenue"]*weight; shared=L["artistCost"]*weight
-            opening=artist_balances.get(a["id"],0); interest=abs(opening)*.10 if opening<0 else 0
+            opening=artist_balances.get(a["id"],0); interest=abs(opening)*ARTIST_ARREARS_INTEREST if opening<0 else 0
             contract=0; details=[]
             if r.get("artistSaleCost"):
                 contract += a["units"]*rate(r["artistSaleCost"],r["artistSaleGrowth"],year)
@@ -174,9 +176,15 @@ def main():
     for year_filter in ["all"] + YEARS:
         for label_filter in ["all"] + LABELS:
             subset=[a for a in artist_rows if (year_filter=="all" or a["year"]==year_filter) and (label_filter=="all" or a["label"]==label_filter)]
-            top_rankings[f"{year_filter}|{label_filter}"]=[{"name":a["name"],"net":a["net"]} for a in sorted(subset,key=lambda x:-x["net"])[:8]]
+            totals={}
+            for a in subset:
+                key=(a["id"],a["label"])
+                if key not in totals:
+                    totals[key]={"name":a["name"],"net":0}
+                totals[key]["net"] += a["net"]
+            top_rankings[f"{year_filter}|{label_filter}"]=sorted(totals.values(),key=lambda x:-x["net"])[:8]
     stamp=datetime.now(timezone.utc).isoformat()
-    annual_payload=dict(schema_version=1,generated_at=stamp,formula_version="2018-2026-v1",source_events=d.get("source_events",0),debutCoverage={"total":len(tracks),"missing":sum(1 for t in tracks.values() if t.get("hot100_debut_year") in (None,""))},annual=annual,topArtistRankings=top_rankings)
+    annual_payload=dict(schema_version=1,generated_at=stamp,formula_version="2018-2026-v1",source_events=d.get("source_events",0),debutCoverage={"total":len(tracks),"missing":sum(1 for t in tracks.values() if t.get("hot100_debut_year") in (None,"")),"fallbackBilling":sum(1 for t in tracks.values() if t.get("debut_year_fallback"))},annual=annual,topArtistRankings=top_rankings)
     artist_payload=dict(schema_version=1,generated_at=stamp,artistAnnual=[[a["year"],a["id"],a["name"],a["label"],a["plays"],a["units"],a["tracks"],a["chartedSongs"],a["revenue"],a["sharedExpense"],a["contractExpense"],a["arrearsInterest"],a["expenses"],a["openingNetRevenue"],a["annualNetRevenue"],a["closingNetRevenue"]] for a in artist_rows])
     OUT.write_text(json.dumps(annual_payload,separators=(",",":"),ensure_ascii=False)+"\n",encoding="utf-8")
     ARTIST_OUT.write_text(json.dumps(artist_payload,separators=(",",":"),ensure_ascii=False)+"\n",encoding="utf-8")

@@ -17,8 +17,8 @@ on:
   workflow_dispatch:
 
 concurrency:
-  group: label-review-data
-  cancel-in-progress: true
+  group: label-review-data-${{ github.ref }}-audit
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -42,12 +42,36 @@ jobs:
       - name: Validate precomputed financial calculations
         run: |
           python - <<'PY'
-          import json, math
+          import json, math, runpy
           from pathlib import Path
+          model=runpy.run_path("scripts/build_label_review_financials.py")
+          rules=model["RULES"]
+          expected_revenue={
+              "Columbia": (18,.10,1), "Republic": (9,.12,1), "Sony": (21,.20,2),
+              "Parkwood": (25,.35,3), "Epic": (10,.04,.5), "Atlantic": (10000,.20,2)
+          }
+          expected_song_expense={
+              "Columbia": (7500,.13,1), "Republic": (6000,.12,1), "Sony": (10000,.25,1),
+              "Parkwood": (12500,.50,3), "Epic": (4850,.08,1), "Atlantic": (1800,.20,1)
+          }
+          expected_artist_fees={"Columbia":100_000_000,"Republic":24_000_000,"Sony":100_000_000,"Parkwood":150_000_000,"Epic":40_000_000,"Atlantic":75_000_000}
+          for label,(base,growth,every) in expected_revenue.items():
+              assert (rules[label]["sale"],rules[label]["saleGrowth"],rules[label].get("saleEvery",1)) == (base,growth,every), f"Revenue rule mismatch: {label}"
+          for label,(base,growth,every) in expected_song_expense.items():
+              assert (rules[label]["song"],rules[label]["songGrowth"],rules[label].get("songEvery",1)) == (base,growth,every), f"Song expense rule mismatch: {label}"
+          for label,fee in expected_artist_fees.items():
+              assert rules[label]["artistAnnualFee"] == fee, f"Artist annual fee mismatch: {label}"
+          assert model["LICENSING_BASE"] == 2_000_000_000 and model["LICENSING_GROWTH"] == .02
+          assert model["LABEL_ARREARS_INTEREST"] == .50 and model["ARTIST_ARREARS_INTEREST"] == .10
           annual=json.loads(Path("vault/label-review-annual.json").read_text())
           artists=json.loads(Path("vault/label-review-artists.json").read_text())
           rows=annual["annual"]
+          source=json.loads(Path("vault/label-review-data.json").read_text())
+          expected_fallbacks=sum(1 for t in source["track_meta"].values() if t.get("debut_year_fallback"))
+          assert annual["debutCoverage"]["fallbackBilling"] == expected_fallbacks, "Fallback billing count does not match track metadata"
           assert len(rows)==54, f"Expected 54 annual label rows, got {len(rows)}"
+          for w in source.get("weekly_track_plays", []):
+              assert int(w["year"]) == int(w["week"][:4]), f"Chart year must match Friday week-start year: {w}"
           assert len(artists["artistAnnual"])>0, "Artist financial rows are empty"
           for r in rows:
               assert r["year"] in range(2018,2027)
@@ -57,6 +81,12 @@ jobs:
               assert math.isclose(r["labelCost"]+r["artistCost"],r["totalExpense"],rel_tol=1e-9)
               assert math.isclose(r["annualNetRevenue"],r["labelProfit"]-r["arrearsInterest"],rel_tol=1e-9)
               assert math.isclose(r["closingNetRevenue"],r["openingNetRevenue"]+r["annualNetRevenue"],rel_tol=1e-9)
+              expected_basis = "plays" if r["label"] == "Atlantic" else "sales_units"
+              assert r["revenueBasis"] == expected_basis, f"Wrong revenue basis for {r['label']} {r['year']}"
+              expected_gross = (r["plays"] if expected_basis == "plays" else r["units"]) * r["saleRate"]
+              assert math.isclose(r["grossRevenue"], expected_gross, rel_tol=1e-9), f"Wrong gross revenue for {r['label']} {r['year']}"
+              expected_label_revenue = r["grossRevenue"] - r["artistRevenue"] + r.get("artistLabelPayments", 0)
+              assert math.isclose(r["labelRevenue"], expected_label_revenue, rel_tol=1e-9), f"Wrong label revenue for {r['label']} {r['year']}"
           for a in artists["artistAnnual"]:
               assert len(a)==16, f"Unexpected compact artist row width: {len(a)}"
               assert a[0] in range(2018,2027)
@@ -64,6 +94,7 @@ jobs:
           print(f"Validated {len(rows)} annual label rows and {len(artists['artistAnnual'])} artist-year rows.")
           PY
       - name: Commit generated data
+        if: github.ref == 'refs/heads/main'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -74,7 +105,7 @@ jobs:
           fi
           git commit -m "chore: refresh Label Review data"
           for attempt in 1 2 3; do
-            git pull --rebase origin main
+            git pull --rebase origin "$GITHUB_REF_NAME"
             if git push origin HEAD:main; then exit 0; fi
             echo "Push raced with another commit (attempt $attempt/3)."
           done
