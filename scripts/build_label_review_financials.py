@@ -11,7 +11,7 @@ ARTIST_OUT = BASE / "label-review-artists.json"
 LABELS = ["Columbia", "Republic", "Sony", "Parkwood", "Epic", "Atlantic"]
 YEARS = list(range(2018, 2027))
 LICENSING_BASE, LICENSING_GROWTH = 2_000_000_000, .02
-LABEL_ARREARS_INTEREST, ARTIST_ARREARS_INTEREST = .50, .10
+LABEL_ARREARS_INTEREST, ARTIST_ARREARS_INTEREST = .10, .10
 
 RULES = {
  "Columbia": dict(artistAnnualFee=100_000_000, song=7500, songGrowth=.13, artist=5000, artistStep=1000, artistEvery=2, netPct=.06, netStep=.02, sale=18, saleGrowth=.10, artistShare=.30, artistSaleCost=2.5, artistSaleGrowth=.05),
