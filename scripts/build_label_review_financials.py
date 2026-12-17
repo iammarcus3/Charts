@@ -139,7 +139,13 @@ def main():
             artist_fixed=len(L["artists"])*rate(r["artist"],r.get("artistGrowth",0),y)
         else: artist_fixed=0
         weekly_exp=L["chartEntries"]*r.get("weeklySong",0)*(rate(1,r["weeklyGrowth"],y) if label=="Parkwood" else 1)
-        opening=label_balances.get(label,0)
+        opening_before_restructuring=label_balances.get(label,0)
+        # In 2023, buyers assume 85% of Atlantic's closing-2022 debt.
+        # Record the same amount as debt relief against Atlantic itself;
+        # only the retained 15% continues accruing Atlantic's interest.
+        atlantic_debt_relief=(abs(opening_before_restructuring)*sum(ATLANTIC_ACQUISITION_SHARES.values())
+                              if label=="Atlantic" and y==2023 and opening_before_restructuring<0 else 0.0)
+        opening=opening_before_restructuring+atlantic_debt_relief
         interest=abs(opening)*LABEL_ARREARS_INTEREST if opening<0 else 0
         net_base=max(0,gross-licensing-interest-song_exp-artist_fixed-weekly_exp)
         net_fee=net_base*(r["netPct"]+(y-2018)*r.get("netStep",0)) if r.get("netPct") else 0
@@ -154,7 +160,7 @@ def main():
         label_cost=(shared_exp+acquisition_expense) if label=="Republic" or (label=="Epic" and y>=2024) else shared_exp*.70+acquisition_expense
         artist_cost=0.0 if label=="Republic" or (label=="Epic" and y>=2024) else shared_exp*.30
         net=label_revenue-label_cost-interest; closing=opening+net
-        annual.append(dict(year=y,label=label,plays=L["plays"],units=L["units"],trackCount=len(L["tracks"]),artistCount=len(L["artists"]),eligibleArtistCount=eligible_artist_count,releases=L["releases"],chartEntries=L["chartEntries"],grossRevenue=gross,revenueBasis=revenue_basis,licensingExpense=licensing,labelRevenue=label_revenue,artistRevenue=artist_revenue,artistLabelPayments=artist_label_payments,songExpense=song_exp,artistFixedExpense=artist_fixed,weeklyExpense=weekly_exp,netFee=net_fee,atlanticAcquisitionExpense=acquisition_expense,totalExpense=total_exp,labelCost=label_cost,artistCost=artist_cost,labelProfit=label_revenue-label_cost,openingNetRevenue=opening,arrearsInterest=interest,annualNetRevenue=net,closingNetRevenue=closing,saleRate=sale_rate))
+        annual.append(dict(year=y,label=label,plays=L["plays"],units=L["units"],trackCount=len(L["tracks"]),artistCount=len(L["artists"]),eligibleArtistCount=eligible_artist_count,releases=L["releases"],chartEntries=L["chartEntries"],grossRevenue=gross,revenueBasis=revenue_basis,licensingExpense=licensing,labelRevenue=label_revenue,artistRevenue=artist_revenue,artistLabelPayments=artist_label_payments,songExpense=song_exp,artistFixedExpense=artist_fixed,weeklyExpense=weekly_exp,netFee=net_fee,atlanticAcquisitionExpense=acquisition_expense,atlanticDebtRelief=atlantic_debt_relief,totalExpense=total_exp,labelCost=label_cost,artistCost=artist_cost,labelProfit=label_revenue-label_cost,openingNetRevenue=opening,arrearsInterest=interest,annualNetRevenue=net,closingNetRevenue=closing,saleRate=sale_rate))
         label_balances[label]=closing
     # Acquisition amounts are calculated once, at the start of the 2023 rows,
     # from Atlantic's fully closed 2022 debt balance.
