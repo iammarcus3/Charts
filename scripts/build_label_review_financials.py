@@ -178,8 +178,8 @@ def main():
     stamp=datetime.now(timezone.utc).isoformat()
     annual_payload=dict(schema_version=1,generated_at=stamp,formula_version="2018-2026-v1",source_events=d.get("source_events",0),debutCoverage={"total":len(tracks),"missing":sum(1 for t in tracks.values() if t.get("hot100_debut_year") in (None,""))},annual=annual,topArtistRankings=top_rankings)
     artist_payload=dict(schema_version=1,generated_at=stamp,artistAnnual=artist_rows)
-    OUT.write_text(json.dumps(annual_payload,separators=(",",":"),ensure_ascii=False)+"\\n",encoding="utf-8")
-    ARTIST_OUT.write_text(json.dumps(artist_payload,separators=(",",":"),ensure_ascii=False)+"\\n",encoding="utf-8")
+    OUT.write_text(json.dumps(annual_payload,separators=(",",":"),ensure_ascii=False)+"\n",encoding="utf-8")
+    ARTIST_OUT.write_text(json.dumps(artist_payload,separators=(",",":"),ensure_ascii=False)+"\n",encoding="utf-8")
     print(f"Built {OUT}: {len(annual)} annual label rows; {ARTIST_OUT}: {len(artist_rows)} artist-year rows")
 
 if __name__=="__main__": main()
