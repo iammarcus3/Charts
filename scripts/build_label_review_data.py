@@ -114,7 +114,7 @@ def main():
     def points_for_rank(rank):
         if rank == 1: return 100
         if rank == 2: return 98
-        return max(1, round(98 - ((rank - 2) * 97 / 98)))
+        return max(1, int(98 - ((rank - 2) * 97 / 98) + 0.5))
 
     album_track_sets = {aid: set(str(x) for x in album.get("track_ids", []) if str(x) in tracks)
                         for aid, album in albums.items()}
