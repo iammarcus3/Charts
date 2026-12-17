@@ -171,7 +171,7 @@ def main():
             net=revenue-shared-contract-interest; closing=opening+net
             artist_balances[a["id"]]=closing
             artist_rows.append(dict(year=year,id=a["id"],name=meta.get("name") or "Unknown artist",label=label,plays=a["plays"],units=a["units"],tracks=len(a["tracks"]),chartedSongs=len(a["chartTracks"]),revenue=revenue,sharedExpense=shared,contractExpense=contract,arrearsInterest=interest,expenseDetail=" + ".join(details),expenses=shared+contract+interest,openingNetRevenue=opening,annualNetRevenue=net,net=net,closingNetRevenue=closing,closingWorth=closing))
-    artist_rows.sort(key=lambda x:-x["net"])
+    artist_rows.sort(key=lambda x:(-x["revenue"], -x["units"], -x["net"], x["year"], x["name"].casefold()))
     top_rankings={}
     for year_filter in ["all"] + YEARS:
         for label_filter in ["all"] + LABELS:
