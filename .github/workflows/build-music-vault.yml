@@ -9,7 +9,7 @@ on:
   workflow_dispatch: # Allows manual rebuilds
 
 concurrency:
-  group: build-music-vault
+  group: vault-data-build-${{ github.ref }}
   cancel-in-progress: false
 
 permissions:
