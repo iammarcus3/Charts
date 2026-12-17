@@ -153,7 +153,9 @@
                 data: { songs: [], albums: [] },
                 raw: { tracks: null, albums: null, artists: null, history: null },
                 snapshots: { songs: {}, albums: {}, dates: {} },
-                officialAlbumDebutsByOffset: {}
+                officialAlbumDebutsByOffset: {},
+                searchStats: { songs: new Map(), albums: new Map() },
+                genreSearchStats: new Map()
             },
 
             escapeHTML(value) {
@@ -250,6 +252,8 @@
                     }
 
                     this.buildAllSnapshots();
+                    await this.loadGenreSearchData();
+                    this.renderCurrentView();
                 } catch (error) {
                     console.error(error);
                     const container = document.getElementById('content-container');
@@ -479,6 +483,7 @@
                     this.state.snapshots.albums[offset] = this.applyHistory(currentAlbums, albumHistory, offset);
                 }
 
+                this.buildSearchIndexes();
                 this.loadSnapshot(0);
             },
 
@@ -664,6 +669,124 @@
                 void container.offsetWidth;
                 container.classList.add('fade-in');
                 this.loadVisibleArtworks();
+                this.bindHomeSearch();
+            },
+
+            buildSearchIndexes() {
+                const songStats = new Map();
+                const albumStats = new Map();
+                const offsets = Object.keys(this.state.snapshots.dates).map(Number).sort((a, b) => a - b);
+                offsets.forEach(offset => {
+                    const date = this.state.snapshots.dates[offset]?.start;
+                    (this.state.snapshots.songs[offset] || []).forEach(entry => {
+                        const stat = songStats.get(String(entry.id)) || { weeks: 0, top10: 0, no1: 0, peak: 101, debut: date };
+                        stat.weeks++;
+                        if (entry.rank <= 10) stat.top10++;
+                        if (entry.rank === 1) stat.no1++;
+                        stat.peak = Math.min(stat.peak, Number(entry.rank) || 101);
+                        if (stat.debut == null) stat.debut = date;
+                        songStats.set(String(entry.id), stat);
+                    });
+                    (this.state.snapshots.albums[offset] || []).forEach(entry => {
+                        const stat = albumStats.get(String(entry.id)) || { weeks: 0, peak: 101, debut: date };
+                        stat.weeks++;
+                        stat.peak = Math.min(stat.peak, Number(entry.rank) || 101);
+                        if (stat.debut == null) stat.debut = date;
+                        albumStats.set(String(entry.id), stat);
+                    });
+                });
+                this.state.searchStats = { songs: songStats, albums: albumStats };
+            },
+
+            async loadGenreSearchData() {
+                try {
+                    const response = await fetch('vault/other_chart_genres.json', { cache: 'no-cache' });
+                    if (!response.ok) return;
+                    const data = await response.json();
+                    const stats = new Map();
+                    (data.weeks || []).forEach(week => {
+                        Object.entries(week.charts || {}).forEach(([genre, rows]) => {
+                            (rows || []).forEach(row => {
+                                const id = String(row.id || '');
+                                if (!id) return;
+                                if (!stats.has(id)) stats.set(id, {});
+                                const item = stats.get(id)[genre] || { peak: 999, weeks: 0 };
+                                item.weeks++;
+                                item.peak = Math.min(item.peak, Number(row.rank) || 999);
+                                stats.get(id)[genre] = item;
+                            });
+                        });
+                    });
+                    this.state.genreSearchStats = stats;
+                } catch (error) {
+                    console.warn('Genre chart search data unavailable:', error);
+                }
+            },
+
+            bindHomeSearch() {
+                if (this.state.currentView !== 'dashboard') return;
+                const input = document.getElementById('home-catalog-search');
+                const filter = document.getElementById('home-catalog-filter');
+                if (!input || !filter || input.dataset.bound === '1') return;
+                input.dataset.bound = '1';
+                const run = () => this.renderHomeSearchResults(input.value, filter.value);
+                input.addEventListener('input', run);
+                filter.addEventListener('change', run);
+            },
+
+            renderHomeSearchResults(query, type) {
+                const target = document.getElementById('home-search-results');
+                if (!target) return;
+                const q = String(query || '').trim().toLowerCase();
+                if (!q) {
+                    target.innerHTML = '<div class="px-5 py-8 text-center text-sm text-zinc-500">Search your music archive by song, album or artist.</div>';
+                    return;
+                }
+                const includes = value => String(value || '').toLowerCase().includes(q);
+                const results = [];
+                if (type === 'all' || type === 'tracks') this.state.raw.tracks.forEach((track, id) => {
+                    const artistId = this.canonicalArtistId(track.primary_artist_id || track.artist_id);
+                    const artist = this.getArtistName(artistId);
+                    if (includes(track.title) || (track.aliases || []).some?.(includes) || includes(artist)) results.push({ kind: 'track', id, title: track.title || 'Unknown Track', artist, artistId });
+                });
+                if (type === 'all' || type === 'albums') this.state.raw.albums.forEach((album, id) => {
+                    const artistId = this.canonicalArtistId(album.primary_artist_id || album.artist_id);
+                    const artist = this.getArtistName(artistId);
+                    if (includes(album.title) || includes(artist)) results.push({ kind: 'album', id, title: album.title || 'Unknown Album', artist, artistId });
+                });
+                if (type === 'all' || type === 'artists') this.state.raw.artists.forEach((artist, id) => {
+                    if (String(artist.canonical_artist_id || id) !== String(id)) return;
+                    if (includes(artist.name || artist.title)) results.push({ kind: 'artist', id, title: artist.name || artist.title || 'Unknown Artist', artist: 'Artist profile' });
+                });
+                const order = { track: 0, album: 1, artist: 2 };
+                results.sort((a, b) => order[a.kind] - order[b.kind] || a.title.localeCompare(b.title));
+                const shown = results.slice(0, 40);
+                if (!shown.length) {
+                    target.innerHTML = '<div class="px-5 py-8 text-center text-sm text-zinc-500">No matching tracks, albums or artists found.</div>';
+                    return;
+                }
+                const date = value => value == null ? '—' : new Date(value).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+                const genreSummary = id => {
+                    const charts = this.state.genreSearchStats.get(String(id)) || {};
+                    const peaks = Object.entries(charts).sort((a, b) => a[1].peak - b[1].peak || a[0].localeCompare(b[0]));
+                    return { best: peaks[0] || null, all: peaks };
+                };
+                target.innerHTML = shown.map(item => {
+                    const link = this.pageLink(item.kind, item.id, item.title);
+                    const artistLink = item.artistId ? this.pageLink('artist', item.artistId, item.artist) : this.escapeHTML(item.artist);
+                    if (item.kind === 'track') {
+                        const stat = this.state.searchStats.songs.get(String(item.id)) || { weeks: 0, top10: 0, no1: 0, peak: 101, debut: null };
+                        const genre = genreSummary(item.id);
+                        const best = genre.best ? this.escapeHTML(genre.best[0]) + ' · #' + genre.best[1].peak : 'No genre-chart entry';
+                        const peaks = genre.all.length ? genre.all.map(([name, value]) => '<span class="rounded-full border border-zinc-700 px-2 py-1 text-xs text-zinc-300">' + this.escapeHTML(name) + ' #' + value.peak + '</span>').join(' ') : '<span class="text-xs text-zinc-500">No genre-chart peaks recorded</span>';
+                        return '<article class="border-b border-zinc-800 px-5 py-4"><div class="flex flex-wrap items-start justify-between gap-2"><div class="min-w-0"><div class="font-bold text-white">' + link + '</div><div class="mt-1 text-sm text-zinc-400">' + artistLink + ' · Track</div></div><span class="text-xs font-bold uppercase tracking-wider text-zinc-500">Hot100 profile</span></div><div class="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6"><div><div class="text-[10px] uppercase text-zinc-500">Weeks on chart</div><div class="text-lg font-black">' + stat.weeks + '</div></div><div><div class="text-[10px] uppercase text-zinc-500">Debut date</div><div class="text-sm font-bold">' + date(stat.debut) + '</div></div><div><div class="text-[10px] uppercase text-zinc-500">Weeks Top 10</div><div class="text-lg font-black">' + stat.top10 + '</div></div><div><div class="text-[10px] uppercase text-zinc-500">Weeks No. 1</div><div class="text-lg font-black">' + stat.no1 + '</div></div><div><div class="text-[10px] uppercase text-zinc-500">Hot100 peak</div><div class="text-lg font-black">' + (stat.peak <= 100 ? '#' + stat.peak : '—') + '</div></div><div><div class="text-[10px] uppercase text-zinc-500">Best genre chart</div><div class="text-sm font-bold">' + best + '</div></div></div><div class="mt-3"><div class="mb-2 text-[10px] font-bold uppercase tracking-widest text-zinc-500">All genre-chart peaks</div><div class="flex flex-wrap gap-2">' + peaks + '</div></div></article>';
+                    }
+                    if (item.kind === 'album') {
+                        const stat = this.state.searchStats.albums.get(String(item.id)) || { weeks: 0, peak: 101, debut: null };
+                        return '<article class="flex flex-wrap items-center justify-between gap-3 border-b border-zinc-800 px-5 py-4"><div><div class="font-bold text-white">' + link + '</div><div class="mt-1 text-sm text-zinc-400">' + artistLink + ' · Album</div></div><div class="flex gap-5 text-sm"><span><b>' + stat.weeks + '</b> <span class="text-zinc-500">weeks</span></span><span><b>' + (stat.peak <= 100 ? '#' + stat.peak : '—') + '</b> <span class="text-zinc-500">peak</span></span><span><b>' + date(stat.debut) + '</b> <span class="text-zinc-500">debut</span></span></div></article>';
+                    }
+                    return '<article class="flex items-center justify-between gap-3 border-b border-zinc-800 px-5 py-4"><div><div class="font-bold text-white">' + link + '</div><div class="mt-1 text-sm text-zinc-400">Artist</div></div><span class="text-xs text-zinc-500">Open artist profile →</span></article>';
+                }).join('') + (results.length > shown.length ? '<div class="px-5 py-3 text-center text-xs text-zinc-500">Showing first 40 of ' + results.length + ' matches. Refine your search.</div>' : '');
             },
 
             formatNumber: num => Number(num || 0).toLocaleString('en-US'),
@@ -794,6 +917,7 @@
                     const top10New = top10.filter(s => s.is_new).length;
                     
                     return `
+                        <section class="mb-10 overflow-hidden rounded-xl border border-zinc-800 bg-zinc-950 shadow-xl"><div class="border-b border-zinc-800 p-5"><p class="mb-2 text-xs font-black uppercase tracking-[.2em] text-zinc-500">Explore the archive</p><h2 class="mb-1 text-2xl font-black text-white">Search tracks, albums & artists</h2><p class="mb-4 text-sm text-zinc-400">Find a release and explore its verified chart history.</p><div class="flex flex-col gap-3 sm:flex-row"><input id="home-catalog-search" type="search" autocomplete="off" placeholder="Search a song, album or artist…" class="min-w-0 flex-1 rounded-lg border border-zinc-700 bg-black px-4 py-3 text-sm text-white outline-none focus:border-zinc-400"><select id="home-catalog-filter" class="rounded-lg border border-zinc-700 bg-zinc-900 px-4 py-3 text-sm font-semibold text-white"><option value="all">All results</option><option value="tracks">Tracks</option><option value="albums">Albums</option><option value="artists">Artists</option></select></div></div><div id="home-search-results"><div class="px-5 py-8 text-center text-sm text-zinc-500">Search your music archive by song, album or artist.</div></div></section>
                         <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-12">
                             <div class="bg-zinc-900 border border-zinc-800 p-6 flex flex-col sm:flex-row gap-6 rounded-lg shadow-2xl">
                                 <img src="https://placehold.co/400x400/18181b/ffffff?text=1" data-artist="${app.escapeHTML(topSong.artist || '')}" data-track="${app.escapeHTML(topSong.title || '')}" data-album="null" class="dynamic-artwork loading-pulse w-40 h-40 object-cover bg-black rounded" alt="Cover">
