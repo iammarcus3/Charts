@@ -1,0 +1,42 @@
+/* YourHot100 unified visual system — presentation layer only. */
+:root{
+ --yh-bg:#09090f;--yh-panel:#11111b;--yh-panel-raised:#171725;
+ --yh-border:#29293b;--yh-text:#f5f5fb;--yh-muted:#a1a1b5;
+ --yh-accent:#b9a5ff;--yh-accent-2:#e8a6dc;--yh-radius:16px;
+ --yh-shadow:0 12px 35px rgb(0 0 0 / 22%);
+ color-scheme:dark;
+}
+html,body{background-color:var(--yh-bg);color:var(--yh-text)}
+body{font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+a{transition:color .16s ease}
+:where(.shell,.wrap,main){color:var(--yh-text)}
+:where(.hero,.track-hero,.artist-hero,.panel,.stat,.stat-card,.stat-card,.stat-box,.record,.cert,.category,.entry,.card,.section-card,.chart-card,.table-card){
+ border-color:var(--yh-border)!important;
+}
+:where(.panel,.stat,.stat-card,.record,.cert,.category,.entry,.card,.section-card,.chart-card,.table-card){
+ background-color:var(--yh-panel)!important;
+ border-radius:var(--yh-radius)!important;
+}
+:where(.hero,.track-hero,.artist-hero){
+ border-color:var(--yh-border)!important;border-radius:22px!important;
+ background:linear-gradient(120deg,rgb(114 85 184 / 16%),transparent 58%),var(--yh-panel)!important;
+ box-shadow:var(--yh-shadow);
+}
+:where(.eyebrow,.section-title,.section-heading,.section-head h2){letter-spacing:.02em}
+:where(.muted,.sub,.desc,.stat-label,.label,.stat small){color:var(--yh-muted)}
+:where(.btn,.select,.search,input,select,textarea){
+ border-color:var(--yh-border);
+ border-radius:10px;
+}
+:where(.btn,button){transition:background-color .16s ease,border-color .16s ease,color .16s ease}
+:where(.btn:hover,button:hover){border-color:var(--yh-accent)}
+:where(input,select,textarea){background-color:var(--yh-panel-raised);color:var(--yh-text)}
+:where(input,select,textarea)::placeholder{color:#77778d}
+:where(th){background-color:var(--yh-panel-raised);color:var(--yh-muted)}
+:where(td,th){border-color:var(--yh-border)}
+:where(.navlink,.nav-btn){border-radius:10px}
+:where(.navlink:hover,.navlink.active,.nav-btn:hover){background-color:var(--yh-panel-raised);color:#fff}
+:where(.pill,.chip){border-color:var(--yh-border)}
+:where(.status){color:var(--yh-muted)}
+:focus-visible{outline:2px solid var(--yh-accent);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation-duration:.01ms!important;scroll-behavior:auto!important}}
