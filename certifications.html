@@ -173,4 +173,5 @@ loadVisibleReleaseDates();
 document.querySelectorAll('[data-kind]').forEach(b=>b.addEventListener('click',()=>{kind=b.dataset.kind;document.querySelectorAll('[data-kind]').forEach(x=>x.classList.toggle('active',x===b));render()}));
 ['search','tier','sort'].forEach(id=>$(id).addEventListener(id==='search'?'input':'change',render));
 load();
-</script></body></html>
+</script><script defer src="site-preferences.js?v=20261221"></script>
+</body></html>

@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en" class="bg-black text-zinc-100 antialiased">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#09090f"><title>Settings — YourHot100</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script><script>tailwind.config={theme:{extend:{fontFamily:{sans:['Inter','sans-serif']},colors:{zinc:{900:'#18181b',950:'#09090b'}}}}}</script>
+<link rel="stylesheet" href="mobile.css?v=20261218"><link rel="stylesheet" href="brand-ui.css?v=20261218">
+<style>
+body{font-family:Inter,sans-serif}.setting-card{background:var(--yh-panel,#11111b);border:1px solid var(--yh-border,#29293b);border-radius:16px;padding:20px}
+.setting-label{font-size:13px;font-weight:750;color:var(--yh-text,#f5f5fb)}.setting-help{font-size:12px;color:var(--yh-muted,#a1a1b5);margin-top:4px}
+.setting-control{background:var(--yh-panel-raised,#171725);color:var(--yh-text,#f5f5fb);border:1px solid var(--yh-border,#29293b);border-radius:10px;padding:10px 12px;width:100%}
+.choice{border:1px solid var(--yh-border,#29293b);border-radius:10px;padding:10px 13px;font-size:13px;font-weight:700}
+.choice[aria-pressed="true"]{border-color:var(--yh-accent);box-shadow:inset 0 0 0 1px var(--yh-accent);color:var(--yh-accent)}
+.switch{width:44px;height:25px;border-radius:99px;background:#454552;position:relative;flex-shrink:0}.switch:after{content:"";position:absolute;width:19px;height:19px;top:3px;left:3px;background:white;border-radius:50%;transition:transform .15s}.switch[aria-checked="true"]{background:var(--yh-accent)}.switch[aria-checked="true"]:after{transform:translateX(19px)}
+.swatch{width:28px;height:28px;border-radius:50%;border:2px solid transparent}.swatch[aria-pressed="true"]{outline:2px solid var(--yh-text);outline-offset:3px}
+</style>
+<script src="site-preferences.js?v=20261221"></script>
+</head>
+<body class="min-h-screen">
+<main class="max-w-5xl mx-auto px-4 md:px-8 py-7 md:py-12">
+<header class="flex items-center justify-between gap-4 mb-8">
+<a href="index.html" class="text-sm font-bold text-zinc-400 hover:text-white">← Back to YourHot100</a>
+<span class="text-xs uppercase tracking-widest text-zinc-500 font-bold">Personal control centre</span>
+</header>
+<section class="mb-8"><p class="text-xs uppercase tracking-[.22em] font-black mb-3" style="color:var(--yh-accent)">YOURHOT100 · PREFERENCES</p>
+<h1 class="text-4xl md:text-5xl font-black tracking-tight">Settings</h1>
+<p class="mt-3 text-sm" style="color:var(--yh-muted)">Make the charts feel like yours. Changes are saved automatically and applied immediately on this device.</p>
+<div class="mt-5 flex items-center gap-2 text-xs font-semibold" style="color:var(--yh-accent)"><span class="w-2 h-2 rounded-full bg-current"></span><span id="save-status" aria-live="polite">All changes save automatically</span></div></section>
+<div class="grid gap-5">
+<section class="setting-card"><div class="mb-5"><h2 class="text-lg font-extrabold">Appearance</h2><p class="setting-help">Choose the overall look of your chart archive.</p></div>
+<div class="mb-5"><div class="setting-label mb-2">Theme</div><div class="flex flex-wrap gap-2" id="theme-options"><button class="choice" data-setting="theme" data-value="dark">Dark</button><button class="choice" data-setting="theme" data-value="light">Light</button><button class="choice" data-setting="theme" data-value="system">System</button></div></div>
+<div><div class="setting-label mb-3">Accent colour</div><div class="flex flex-wrap gap-4" id="accent-options">
+<button class="swatch" style="background:#b9a5ff" data-setting="accent" data-value="purple" aria-label="Purple"></button><button class="swatch" style="background:#7db8ff" data-setting="accent" data-value="blue" aria-label="Blue"></button><button class="swatch" style="background:#ff91c8" data-setting="accent" data-value="pink" aria-label="Pink"></button><button class="swatch" style="background:#83d6a4" data-setting="accent" data-value="green" aria-label="Green"></button><button class="swatch" style="background:#e9c878" data-setting="accent" data-value="gold" aria-label="Gold"></button></div></div></section>
+<section class="setting-card"><h2 class="text-lg font-extrabold mb-1">Layout & readability</h2><p class="setting-help mb-5">Adjust spacing and text size across supported pages.</p>
+<div class="grid sm:grid-cols-2 gap-5"><div><div class="setting-label mb-2">Layout density</div><div class="flex gap-2"><button class="choice flex-1" data-setting="density" data-value="comfortable">Comfortable</button><button class="choice flex-1" data-setting="density" data-value="compact">Compact</button></div></div>
+<div><label class="setting-label block mb-2" for="font-size">Text size</label><select id="font-size" class="setting-control"><option value="small">Small</option><option value="default">Default</option><option value="large">Large</option></select></div></div>
+<div class="mt-5 space-y-4"><div class="flex items-center justify-between gap-4"><div><div class="setting-label">Reduce motion</div><p class="setting-help">Disable animations and transitions.</p></div><button class="switch" role="switch" id="motion-toggle" aria-label="Reduce motion"></button></div>
+<div class="flex items-center justify-between gap-4"><div><div class="setting-label">Show album artwork</div><p class="setting-help">Hide artwork thumbnails where supported.</p></div><button class="switch" role="switch" id="artwork-toggle" aria-label="Show album artwork"></button></div></div></section>
+
+<section class="setting-card"><h2 class="text-lg font-extrabold mb-1">Your preferences</h2><p class="setting-help mb-5">Preferences are stored locally in this browser. They do not modify your listening history, chart calculations or vault files.</p>
+<div class="flex flex-wrap gap-3"><button id="export-settings" class="choice">Export settings</button><button id="import-settings" class="choice">Import settings</button><button id="reset-settings" class="choice" style="color:#fb7185">Reset all settings</button><input id="import-file" type="file" accept="application/json" hidden></div></section>
+</div>
+<footer class="mt-8 pt-5 border-t text-xs" style="border-color:var(--yh-border);color:var(--yh-muted)">YourHot100 · Settings are device-specific. Your charts and historical records remain unchanged.</footer>
+</main>
+<script>
+(() => {
+ const api=window.YourHot100Preferences, status=document.getElementById('save-status');
+ const controls=['theme','accent','density'];
+ function refresh(){
+  const p=api.read();
+  document.querySelectorAll('[data-setting]').forEach(el=>el.setAttribute('aria-pressed',String(p[el.dataset.setting]===el.dataset.value)));
+  document.getElementById('font-size').value=p.fontSize;
+  document.getElementById('number-format').value=p.numberFormat;
+  setSwitch('motion-toggle',p.motion);setSwitch('artwork-toggle',p.artwork);
+ }
+ function setSwitch(id,on){const el=document.getElementById(id);el.setAttribute('aria-checked',String(!!on));}
+ function save(patch){api.save(patch);refresh();status.textContent='Saved just now';}
+ document.querySelectorAll('[data-setting]').forEach(el=>el.addEventListener('click',()=>save({[el.dataset.setting]:el.dataset.value})));
+ document.getElementById('font-size').addEventListener('change',e=>save({fontSize:e.target.value}));
+ document.getElementById('number-format').addEventListener('change',e=>save({numberFormat:e.target.value}));
+ document.getElementById('motion-toggle').addEventListener('click',()=>save({motion:!api.read().motion}));
+ document.getElementById('artwork-toggle').addEventListener('click',()=>save({artwork:!api.read().artwork}));
+ document.getElementById('reset-settings').addEventListener('click',()=>{if(confirm('Reset all YourHot100 preferences on this device?')){api.reset();refresh();status.textContent='Preferences reset';}});
+ document.getElementById('export-settings').addEventListener('click',()=>{const blob=new Blob([JSON.stringify(api.read(),null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='yourhot100-settings.json';a.click();URL.revokeObjectURL(a.href);});
+ document.getElementById('import-settings').addEventListener('click',()=>document.getElementById('import-file').click());
+ document.getElementById('import-file').addEventListener('change',async e=>{const file=e.target.files[0];if(!file)return;try{const data=JSON.parse(await file.text());const allowed=['theme','accent','density','fontSize','motion','artwork','numberFormat'];const clean={};allowed.forEach(k=>{if(k in data)clean[k]=data[k]});api.save(clean);refresh();status.textContent='Settings imported';}catch(_){alert('That settings file is not valid JSON.');}e.target.value='';});
+ window.addEventListener('yourhot100:preferences-changed',refresh);refresh();
+})();
+</script>
+</body></html>
