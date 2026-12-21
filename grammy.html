@@ -43,4 +43,5 @@ function renderArtist(id){$('intro').hidden=true;$('year-view').hidden=true;$('a
 async function init(){try{var paths=['vault/tracks.json','vault/albums.json','vault/artists.json','vault/listening_history.jsonl'];var res=await Promise.all(paths.map(function(p){return fetch(p).then(function(r){if(!r.ok)throw Error('Could not load '+p);return r})}));tracks=map(await res[0].json());albums=map(await res[1].json());artists=map(await res[2].json());var raw=await res[3].text(),events=raw.split(/\r?\n/).filter(Boolean).map(function(line){try{return JSON.parse(line)}catch(e){return null}}).filter(Boolean);var valid=prepare(events);if(!valid){$('status').textContent='No timestamped listening events found. Restore event timestamps to enable annual awards.';return}$('status').textContent='Loading saved genre classifications…';var genreResponse=await fetch('vault/genre_tags.json');var genreData=genreResponse.ok?await genreResponse.json():{tracks:{}};loadGenreData(genreData);$('status').textContent='Ready · '+fmt(valid)+' timestamped listening events across '+years.size+' years'+(genreResponse.ok?'':' · genre data is being prepared');build()}catch(e){$('status').textContent='Could not load Music Vault: '+e.message}}
 init();
 })();
-</script></body></html>
+</script><script defer src="site-preferences.js?v=20261221"></script>
+</body></html>
