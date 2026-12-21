@@ -16,7 +16,7 @@
   }
   function apply() {
     const p = read(), root = document.documentElement, colors = palettes[p.accent] || palettes.purple;
-    root.dataset.yhTheme = p.theme;
+    const resolvedTheme = p.theme === 'system' ? ((window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) ? 'light' : 'dark') : p.theme;\n    root.dataset.yhTheme = resolvedTheme;
     root.dataset.yhDensity = p.density;
     root.dataset.yhFontSize = p.fontSize;
     root.style.setProperty('--yh-accent', colors[0]);
@@ -58,7 +58,7 @@
     reset() { localStorage.removeItem(KEY); apply(); window.dispatchEvent(new CustomEvent('yourhot100:preferences-changed', { detail: read() })); }
   };
   apply();
-  window.addEventListener('storage', e => { if (e.key === KEY) apply(); });
+  window.addEventListener('storage', e => { if (e.key === KEY) apply(); });\n  if (window.matchMedia) window.matchMedia('(prefers-color-scheme: light)').addEventListener?.('change', () => { if (read().theme === 'system') apply(); });
   window.addEventListener('DOMContentLoaded', () => {
     if (location.pathname.endsWith('/settings.html') || location.pathname.endsWith('settings.html')) return;
     const link = document.createElement('a');
