@@ -21,7 +21,7 @@ MIN_GENRE_SIZE = 30
 
 GENRE_ORDER = [
     "Pop", "R&B", "Hip-hop / Rap", "Dance / Electronic", "Rock",
-    "Alternative", "Indie Pop", "Soul", "Country", "Latin",
+    "Alternative", "Indie Pop", "Soul", "Country", "Latin", "African",
 ]
 GENRE_ALIASES = {
     "Pop": ["pop", "dance pop", "synthpop", "synth pop", "k pop", "j pop", "electropop", "art pop", "baroque pop", "power pop", "pop rock"],
@@ -34,6 +34,7 @@ GENRE_ALIASES = {
     "Soul": ["soul", "neo soul", "northern soul", "motown", "funk"],
     "Country": ["country", "country pop", "alt country", "americana", "bluegrass", "outlaw country"],
     "Latin": ["latin", "latin pop", "reggaeton", "salsa", "bachata", "cumbia", "merengue", "regional mexican"],
+    "African": ["african", "afrobeats", "afrobeat", "afropop", "amapiano", "afro house", "afro soul", "afro fusion", "highlife", "mbalax", "kuduro", "south african house", "south african"],
 }
 
 
