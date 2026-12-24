@@ -257,7 +257,7 @@ def _merge_approved_dont_remind_me_family(
             raw = str(artists.get(str(artist_id), {}).get("name", "")).strip()
             if not raw:
                 continue
-            for part in re.split(r"\\s*(?:,|&|\\band\\b)\\s*", raw, flags=re.IGNORECASE):
+            for part in re.split(r"\s*(?:,|&|\band\b)\s*", raw, flags=re.IGNORECASE):
                 key = normalize_text(part)
                 if key:
                     names.add(key)
