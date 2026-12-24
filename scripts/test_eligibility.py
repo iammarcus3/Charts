@@ -413,5 +413,34 @@ class TestAlbumEligibility(unittest.TestCase):
         self.assertEqual(len(tracks[0]["album_ids"]), 2)
         self.assertEqual(manifest["deduplication"]["fuzzy_metadata_matches_auto_merged"], 0)
 
+
+    def test_approved_dont_remind_me_artist_credit_variants_merge_safely(self):
+        manifest, _, _, tracks = self.build_from_scrobbles([
+            self.play("Amber Mark & Anderson .Paak", "Release A", "Don't Remind Me", "2026-07-10T10:00:00"),
+            self.play("Amber Mark, Anderson .Paak", "Release B", "Don't Remind Me", "2026-10-02T10:00:00"),
+            self.play("Amber Mark", "Release C", "Don't Remind Me", "2026-08-07T10:00:00"),
+        ])
+
+        self.assertEqual(len(tracks), 1)
+        canonical = tracks[0]
+        self.assertEqual(canonical["title"], "Don't Remind Me")
+        self.assertEqual(canonical["primary_artist_id"], next(
+            artist["id"] for artist in json.loads(
+                (self.vault_dir / "artists.json").read_text(encoding="utf-8")
+            ) if artist["name"] == "Amber Mark & Anderson .Paak"
+        ))
+        self.assertEqual(len(canonical["credited_artist_ids"]), 2)
+        self.assertEqual(len(canonical["album_ids"]), 3)
+
+        history = [
+            json.loads(line)
+            for line in (self.vault_dir / "listening_history.jsonl").read_text(encoding="utf-8").splitlines()
+            if line.strip()
+        ]
+        self.assertEqual(len(history), 3)
+        self.assertEqual({event["track_id"] for event in history}, {canonical["id"]})
+        self.assertEqual(manifest["record_counts"]["tracks"], 1)
+
+
 if __name__ == "__main__":
     unittest.main()
