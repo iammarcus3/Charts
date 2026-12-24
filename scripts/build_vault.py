@@ -408,7 +408,7 @@ def _cross_artist_exact_title_candidates(
             name = str(artists.get(artist_id, {}).get("name", "")).strip()
             if not name:
                 continue
-            for part in re.split(r"\\s*(?:,|&|\\band\\b)\\s*", name):
+            for part in re.split(r"\s*(?:,|&|\band\b)\s*", name):
                 normalized = normalize_text(part)
                 if normalized:
                     names.add(normalized)
@@ -538,7 +538,10 @@ def build() -> dict[str, Any]:
     # Fail closed if an approved MUTT source family is present but does not
     # consolidate to exactly one canonical track. Small isolated unit-test
     # fixtures and future datasets without this song must still build normally.
-    if approved_track_merges:
+    if any(
+        merge.get("action") == "explicitly_approved_leon_thomas_chris_brown_mutt_family"
+        for merge in approved_track_merges
+    ):
         mutt_artist_id = generate_deterministic_id("artist", "Leon Thomas & Chris Brown")
         mutt_tracks = [
             track for track in all_tracks.values()
