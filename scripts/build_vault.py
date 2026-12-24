@@ -231,6 +231,133 @@ def _merge_approved_mutt_family(
     }]
 
 
+
+def _merge_approved_dont_remind_me_family(
+    artists: dict[str, dict[str, Any]],
+    albums: dict[str, dict[str, Any]],
+    tracks: dict[str, dict[str, Any]],
+    events: list[dict[str, Any]],
+) -> list[dict[str, Any]]:
+    """Merge confirmed Amber Mark / Anderson .Paak metadata variants.
+
+    This is a narrowly approved recording-family rule for the exact title
+    'Don't Remind Me'. It covers solo-lead and jointly billed source credits,
+    but never touches same-title tracks by unrelated artists.
+    """
+    import re
+
+    canonical_title = "Don't Remind Me"
+    target_names = {"amber mark", "anderson paak"}
+    def names_for(track: dict[str, Any]) -> set[str]:
+        ids = set(track.get("credited_artist_ids", []))
+        if track.get("primary_artist_id"):
+            ids.add(track["primary_artist_id"])
+        names: set[str] = set()
+        for artist_id in ids:
+            raw = str(artists.get(str(artist_id), {}).get("name", "")).strip()
+            if not raw:
+                continue
+            for part in re.split(r"\\s*(?:,|&|\\band\\b)\\s*", raw, flags=re.IGNORECASE):
+                key = normalize_text(part)
+                if key:
+                    names.add(key)
+        return names
+
+    source_ids = sorted(
+        track_id for track_id, track in tracks.items()
+        if normalize_text(track.get("title", "")) == normalize_text(canonical_title)
+        and names_for(track)
+        and names_for(track).issubset(target_names)
+        and "amber mark" in names_for(track)
+    )
+    if len(source_ids) < 2:
+        return []
+
+    canonical_artist_name = "Amber Mark & Anderson .Paak"
+    canonical_artist_id = generate_deterministic_id("artist", canonical_artist_name)
+    amber_artist_id = generate_deterministic_id("artist", "Amber Mark")
+    paak_artist_id = generate_deterministic_id("artist", "Anderson .Paak")
+    for artist_id, name in (
+        (amber_artist_id, "Amber Mark"),
+        (paak_artist_id, "Anderson .Paak"),
+        (canonical_artist_id, canonical_artist_name),
+    ):
+        artists.setdefault(artist_id, {
+            "id": artist_id,
+            "name": name,
+            "normalized_name": normalize_text(name),
+            "aliases": [],
+        })
+
+    canonical_track_id = generate_deterministic_id("track", canonical_artist_name, canonical_title)
+    album_ids: set[str] = set()
+    aliases: set[str] = set()
+    source_titles: set[str] = {canonical_title}
+    for track_id in source_ids:
+        track = tracks[track_id]
+        album_ids.update(str(x) for x in track.get("album_ids", []) if x)
+        if track.get("album_id"):
+            album_ids.add(str(track["album_id"]))
+        for value in [track.get("title"), *track.get("aliases", []), *track.get("source_titles", [])]:
+            if value:
+                source_titles.add(str(value))
+                if str(value) != canonical_title:
+                    aliases.add(str(value))
+
+    existing = tracks.get(canonical_track_id)
+    if existing:
+        album_ids.update(str(x) for x in existing.get("album_ids", []) if x)
+        if existing.get("album_id"):
+            album_ids.add(str(existing["album_id"]))
+        aliases.update(str(x) for x in existing.get("aliases", []) if x and x != canonical_title)
+        source_titles.update(str(x) for x in existing.get("source_titles", []) if x)
+
+    for track_id in source_ids:
+        if track_id != canonical_track_id:
+            tracks.pop(track_id, None)
+
+    canonical = {
+        "id": canonical_track_id,
+        "title": canonical_title,
+        "normalized_title": normalize_text(canonical_title),
+        "primary_artist_id": canonical_artist_id,
+        "credited_artist_ids": [amber_artist_id, paak_artist_id],
+        "album_ids": sorted(album_ids),
+        "aliases": sorted(aliases, key=str.casefold),
+        "source_titles": sorted(source_titles, key=str.casefold),
+        "canonicalization_rule": "approved_amber_mark_anderson_paak_dont_remind_me_family",
+    }
+    if canonical["album_ids"]:
+        canonical["album_id"] = canonical["album_ids"][0]
+    tracks[canonical_track_id] = canonical
+
+    remap = {track_id: canonical_track_id for track_id in source_ids}
+    for album in albums.values():
+        raw_ids = album.get("track_ids", [])
+        if not isinstance(raw_ids, list):
+            raw_ids = [raw_ids]
+        album["track_ids"] = sorted({
+            remap.get(str(item.get("id", item.get("track_id", "")) if isinstance(item, dict) else item),
+                      str(item.get("id", item.get("track_id", "")) if isinstance(item, dict) else item))
+            for item in raw_ids
+        })
+    for event in events:
+        old_id = str(event.get("track_id", ""))
+        if old_id in remap:
+            event["track_id"] = canonical_track_id
+            timestamp = event.get("timestamp")
+            if timestamp is not None and str(timestamp).strip():
+                event["event_id"] = generate_event_id(canonical_track_id, timestamp)
+
+    return [{
+        "canonical_track_id": canonical_track_id,
+        "canonical_title": canonical_title,
+        "artist_id": canonical_artist_id,
+        "source_track_ids_merged": source_ids,
+        "source_titles_merged": sorted(source_titles, key=str.casefold),
+        "action": "explicitly_approved_amber_mark_anderson_paak_dont_remind_me_family",
+    }]
+
 def _fuzzy_track_candidates(tracks: dict[str, dict[str, Any]]) -> list[dict[str, Any]]:
     """Report same-artist near-matches from the review floor up to 80%."""
     by_artist: dict[str, list[dict[str, Any]]] = defaultdict(list)
@@ -403,6 +530,10 @@ def build() -> dict[str, Any]:
     approved_track_merges = _merge_approved_mutt_family(
         all_artists, all_albums, all_tracks, all_events
     )
+
+    approved_track_merges.extend(_merge_approved_dont_remind_me_family(
+        all_artists, all_albums, all_tracks, all_events
+    ))
 
     # Fail closed if an approved MUTT source family is present but does not
     # consolidate to exactly one canonical track. Small isolated unit-test
