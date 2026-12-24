@@ -6,10 +6,10 @@
   "invalid_event_count": 0,
   "duplicate_events_removed": 5088,
   "fuzzy_candidates_for_review": 571,
-  "cross_artist_exact_title_candidates_for_review": 5054,
+  "cross_artist_exact_title_candidates_for_review": 5051,
   "bracketed_track_titles_flagged": 4807,
   "bracketed_track_titles_requiring_manual_review": 780,
-  "song_families_merged": 1,
+  "song_families_merged": 2,
   "album_families_consolidated": 1966,
   "notes": [
     "All parenthesized (...) and bracketed [...] album-title annotations are removed for album-family matching; source titles are preserved.",

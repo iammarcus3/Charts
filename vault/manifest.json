@@ -8,12 +8,12 @@
     "eligible_albums": 1001,
     "ineligible_releases": 8051,
     "all_albums": 9052,
-    "tracks": 15681,
+    "tracks": 15679,
     "listening_events": 268634,
     "fuzzy_candidates_for_review": 571,
     "bracketed_track_titles_flagged": 4807,
     "bracketed_track_titles_requiring_manual_review": 780,
-    "song_families_merged": 1
+    "song_families_merged": 2
   },
   "deduplication": {
     "duplicate_events_removed": 5088,

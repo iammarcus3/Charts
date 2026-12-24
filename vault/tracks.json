@@ -166124,24 +166124,6 @@
     "release_date": null
   },
   {
-    "id": "902dbfe8d31bd8bb2713150d",
-    "title": "Don't Remind Me",
-    "normalized_title": "don t remind me",
-    "primary_artist_id": "82f657f0d3e5554f1c74f14d",
-    "credited_artist_ids": [
-      "82f657f0d3e5554f1c74f14d"
-    ],
-    "aliases": [],
-    "source_titles": [
-      "Don't Remind Me"
-    ],
-    "album_id": "654e917093890ccfa19cfed3",
-    "album_ids": [
-      "654e917093890ccfa19cfed3"
-    ],
-    "release_date": null
-  },
-  {
     "id": "9031ec40d75be584942a014d",
     "title": "Risk It All",
     "normalized_title": "risk it all",
@@ -192299,25 +192281,6 @@
     "album_id": "8ec89feb08d76442d211d5a3",
     "album_ids": [
       "8ec89feb08d76442d211d5a3"
-    ],
-    "release_date": null
-  },
-  {
-    "id": "a6d2a5e7a0fa2232abf81ffa",
-    "title": "Don't Remind Me",
-    "normalized_title": "don t remind me",
-    "primary_artist_id": "aaea9d888b2f0eb741bd8f1d",
-    "credited_artist_ids": [
-      "aaea9d888b2f0eb741bd8f1d"
-    ],
-    "aliases": [],
-    "source_titles": [
-      "Don't Remind Me"
-    ],
-    "album_id": "6f66c833dd57c582abf9895d",
-    "album_ids": [
-      "6f66c833dd57c582abf9895d",
-      "9fe2906f3f9a5d4d8c29ef32"
     ],
     "release_date": null
   },
@@ -227297,18 +227260,22 @@
     "normalized_title": "don t remind me",
     "primary_artist_id": "b042b4e40c663e6fa1a13747",
     "credited_artist_ids": [
-      "b042b4e40c663e6fa1a13747"
+      "aaea9d888b2f0eb741bd8f1d",
+      "69035eee909a637f8da975fd"
+    ],
+    "album_ids": [
+      "2829b49400dcacfb5131ebc7",
+      "654e917093890ccfa19cfed3",
+      "6f66c833dd57c582abf9895d",
+      "9fe2906f3f9a5d4d8c29ef32",
+      "e97e5932e1729d38ab938270"
     ],
     "aliases": [],
     "source_titles": [
       "Don't Remind Me"
     ],
-    "album_id": "2829b49400dcacfb5131ebc7",
-    "album_ids": [
-      "2829b49400dcacfb5131ebc7",
-      "e97e5932e1729d38ab938270"
-    ],
-    "release_date": null
+    "canonicalization_rule": "approved_amber_mark_anderson_paak_dont_remind_me_family",
+    "album_id": "2829b49400dcacfb5131ebc7"
   },
   {
     "id": "c5c9f5c0e798cae9d0de3aaa",
