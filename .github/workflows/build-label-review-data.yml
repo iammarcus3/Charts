@@ -82,8 +82,8 @@ jobs:
           assert model["LABEL_ARREARS_INTEREST"] == .10 and model["ARTIST_ARREARS_INTEREST"] == .10
           assert rules["Republic"]["saleGrowth"] == .15, "Republic annual revenue increase must be 15%"
           assert rules["Parkwood"]["artistSalesPct"] == .05 and rules["Parkwood"]["artistSalesGrowth"] == .015, "Parkwood artist revenue deduction must start at 5% and increase 1.5% yearly"
-          assert "label_cost=(shared_exp+acquisition_expense) if label==\"Republic\" else shared_exp*.70+acquisition_expense" in finance_source, "Republic must pay 100% of shared label expenses"
-          assert "artist_cost=0.0 if label==\"Republic\" else shared_exp*.30" in finance_source, "Republic artists must not pay the shared 30% expense allocation"
+          assert "label_cost=(shared_exp+acquisition_expense) if label==\"Republic\" or (label==\"Epic\" and y>=2024) else shared_exp*.70+acquisition_expense" in finance_source, "Republic and Epic (from 2024) must pay 100% of shared label expenses"
+          assert "artist_cost=0.0 if label==\"Republic\" or (label==\"Epic\" and y>=2024) else shared_exp*.30" in finance_source, "Republic and Epic (from 2024) artists must not pay shared label expenses"
           annual=json.loads(Path("vault/label-review-annual.json").read_text())
           artists=json.loads(Path("vault/label-review-artists.json").read_text())
           rows=annual["annual"]
