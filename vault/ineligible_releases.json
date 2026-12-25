@@ -1764,8 +1764,9 @@
     "id": "6a7e6a78f74af10797466c52",
     "title": "31 Minutes to Takeoff",
     "primary_artist_id": "72b78b5f72c3ba1a0bba5521",
-    "track_count": 1,
+    "track_count": 2,
     "track_ids": [
+      "5207c81a3dce72a959a1d336",
       "727cef2e282b6946bfb9d168"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
@@ -2300,6 +2301,16 @@
     "track_count": 1,
     "track_ids": [
       "72bbd7b200c78cf987473f46"
+    ],
+    "exclusion_reason": "Fewer than 3 distinct canonical tracks"
+  },
+  {
+    "id": "b5978e9e416702c5a8af59d2",
+    "title": "70S Disco Hits",
+    "primary_artist_id": "8f465db6d7aaae932d4edee6",
+    "track_count": 1,
+    "track_ids": [
+      "31ceac632526d38866d726cd"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -5491,9 +5502,10 @@
     "id": "ee1e4970ce4a4a7588688268",
     "title": "Amplified Heart",
     "primary_artist_id": "9c505eb8455ad5c81e6f0a15",
-    "track_count": 1,
+    "track_count": 2,
     "track_ids": [
-      "a09021e7969d2393377b58bc"
+      "a09021e7969d2393377b58bc",
+      "d30ff690bfbf6232f4865cb8"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -6490,6 +6502,16 @@
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
   {
+    "id": "d383abc45ed169c0fb4e3af9",
+    "title": "Aretha",
+    "primary_artist_id": "bc71e6b08a09d57d6809190e",
+    "track_count": 1,
+    "track_ids": [
+      "3e9d6e25fb3bfe91b9391e84"
+    ],
+    "exclusion_reason": "Fewer than 3 distinct canonical tracks"
+  },
+  {
     "id": "aea80b50c6ffaca7167cb075",
     "title": "Aretha Now",
     "primary_artist_id": "e869d7cdcc903a167b3ff93e",
@@ -6517,6 +6539,16 @@
     "track_ids": [
       "48a9ebc72d8cff4d5c6258b6",
       "d9f141fea00fd138f6fd0253"
+    ],
+    "exclusion_reason": "Fewer than 3 distinct canonical tracks"
+  },
+  {
+    "id": "5d0e52942eeb583e1ef4c460",
+    "title": "Arrival",
+    "primary_artist_id": "6aef373c15b8077d12e59de5",
+    "track_count": 1,
+    "track_ids": [
+      "a03fac04588dcbd108b24f94"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -8152,6 +8184,16 @@
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
   {
+    "id": "64eedd25bfdbc91cc397b1ec",
+    "title": "Bananarama",
+    "primary_artist_id": "5124f423f7011978d26ba0cf",
+    "track_count": 1,
+    "track_ids": [
+      "a2c3bd52aef4ac6122b6cebb"
+    ],
+    "exclusion_reason": "Fewer than 3 distinct canonical tracks"
+  },
+  {
     "id": "2c7224b67a762d5725e19aa7",
     "title": "BAND4BAND",
     "primary_artist_id": "d5cb76993e42c00f5e590dfa",
@@ -9503,6 +9545,16 @@
     "track_count": 1,
     "track_ids": [
       "6b39f19acb97d58641a322a9"
+    ],
+    "exclusion_reason": "Fewer than 3 distinct canonical tracks"
+  },
+  {
+    "id": "ea1f22877b52ccb45021c30c",
+    "title": "Best Of Pop Vol. 6",
+    "primary_artist_id": "88cb54dc3bceacd3942a0343",
+    "track_count": 1,
+    "track_ids": [
+      "072945290dee3fa6978ec336"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -12319,6 +12371,16 @@
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
   {
+    "id": "c7f7713cf643993568ea0881",
+    "title": "Broadcast",
+    "primary_artist_id": "4e9e3497046444a2d4e2173b",
+    "track_count": 1,
+    "track_ids": [
+      "a46d537515b5444416c13125"
+    ],
+    "exclusion_reason": "Fewer than 3 distinct canonical tracks"
+  },
+  {
     "id": "ad5c8a11b6725bb351f25c64",
     "title": "Broke with Expensive Taste",
     "primary_artist_id": "5cb1393fcea2d0e0b2942def",
@@ -12646,6 +12708,16 @@
     "track_ids": [
       "07e84eea6634d141eda136f1",
       "f49e1061cab9e64e55ad625e"
+    ],
+    "exclusion_reason": "Fewer than 3 distinct canonical tracks"
+  },
+  {
+    "id": "93ba0ce7488ce1878b73d14a",
+    "title": "Business as Usual",
+    "primary_artist_id": "f7b99711130815d21d756777",
+    "track_count": 1,
+    "track_ids": [
+      "4ab6f2a27fa8b0422146e6ec"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -18748,8 +18820,9 @@
     "id": "8905ec2d6b4ca6ec1fc4d5c1",
     "title": "Discography - Complete Singles Collection",
     "primary_artist_id": "0c9e846d0caec08c24486eb6",
-    "track_count": 1,
+    "track_count": 2,
     "track_ids": [
+      "0530afeb5cc0373354c99593",
       "85e6359b984ecab3132b1e53"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
@@ -20144,6 +20217,16 @@
     "track_count": 1,
     "track_ids": [
       "4b823b8d58f45571fb3ff302"
+    ],
+    "exclusion_reason": "Fewer than 3 distinct canonical tracks"
+  },
+  {
+    "id": "e1860078df65f9bbec62e449",
+    "title": "Duran Duran",
+    "primary_artist_id": "2ca72d7ea4a1f95f3bc590aa",
+    "track_count": 1,
+    "track_ids": [
+      "ce312a588c05cc8be0f3e669"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -22233,17 +22316,6 @@
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
   {
-    "id": "140009dc59d5f7d463228a06",
-    "title": "Faith",
-    "primary_artist_id": "39a692e5ae8b3d6a8341e20d",
-    "track_count": 2,
-    "track_ids": [
-      "3a20fd1c4b2118e1eec4332a",
-      "41ecc5e1b4c01790dbf7472b"
-    ],
-    "exclusion_reason": "Fewer than 3 distinct canonical tracks"
-  },
-  {
     "id": "bd16c216f9ce663c807c3d6d",
     "title": "Faith",
     "primary_artist_id": "63972df44cb2e0105c615ce5",
@@ -22554,6 +22626,16 @@
     "track_count": 1,
     "track_ids": [
       "33f1753604f461718d19d551"
+    ],
+    "exclusion_reason": "Fewer than 3 distinct canonical tracks"
+  },
+  {
+    "id": "a7478e1bdb3a0a32a38ea9c3",
+    "title": "Fast Fast",
+    "primary_artist_id": "b41b9c72345e1e40e33c6b31",
+    "track_count": 1,
+    "track_ids": [
+      "4caab0fe68441611c425de3d"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -23569,6 +23651,16 @@
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
   {
+    "id": "241d8ff4a9317206bba642c0",
+    "title": "Flashdance",
+    "primary_artist_id": "b39b8a47eafdcf22d094bfb4",
+    "track_count": 1,
+    "track_ids": [
+      "d91ba43f9af5a6c44f6b1c4c"
+    ],
+    "exclusion_reason": "Fewer than 3 distinct canonical tracks"
+  },
+  {
     "id": "aa04952a774ab479f3f2ae39",
     "title": "Flashlight",
     "primary_artist_id": "7694dc349ae2564ce9536d34",
@@ -23704,9 +23796,10 @@
     "id": "63ef1761431589e689f34415",
     "title": "Flower In A Hurricane",
     "primary_artist_id": "42a3482a4531ce45de6ec7da",
-    "track_count": 1,
+    "track_count": 2,
     "track_ids": [
-      "1de2b62e343931024de40c86"
+      "1de2b62e343931024de40c86",
+      "fa7a1547f4f446b2a6adb041"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -24354,6 +24447,16 @@
     "track_count": 1,
     "track_ids": [
       "b8e50821fc785920904ed1af"
+    ],
+    "exclusion_reason": "Fewer than 3 distinct canonical tracks"
+  },
+  {
+    "id": "e8a614f7cfd57cd2fc114056",
+    "title": "Francois",
+    "primary_artist_id": "93b1855d8d2790c0a172a1ed",
+    "track_count": 1,
+    "track_ids": [
+      "3c90381b39c01838c3de4f14"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -25882,6 +25985,16 @@
     "track_count": 1,
     "track_ids": [
       "59c90c01e29dda4a4e16b8cc"
+    ],
+    "exclusion_reason": "Fewer than 3 distinct canonical tracks"
+  },
+  {
+    "id": "dea1e7d2776aab862a4708c5",
+    "title": "Gimme! Gimme! Gimme!",
+    "primary_artist_id": "aa4e3aff48b039eb9d7fdce7",
+    "track_count": 1,
+    "track_ids": [
+      "86baf467c2c3b4c2b234f15f"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -27615,8 +27728,9 @@
     "id": "74b60008fc9ae1eb453aabc1",
     "title": "Greatest Hits",
     "primary_artist_id": "29106168142688cb02a56590",
-    "track_count": 1,
+    "track_count": 2,
     "track_ids": [
+      "1d27a3d5883573bdced25468",
       "ef9ce6bd35abd1883c55e2c1"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
@@ -29185,6 +29299,16 @@
     "track_count": 1,
     "track_ids": [
       "a2ba94a01c4e7addbd24b483"
+    ],
+    "exclusion_reason": "Fewer than 3 distinct canonical tracks"
+  },
+  {
+    "id": "cc671cba2be7d45aac138fb2",
+    "title": "Heartbeat City",
+    "primary_artist_id": "f34bb6430896c3bb27f2346e",
+    "track_count": 1,
+    "track_ids": [
+      "a3ff2eda5e8103b6d96e9605"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -31583,6 +31707,16 @@
     "track_count": 1,
     "track_ids": [
       "ba36123948a33fa77be71679"
+    ],
+    "exclusion_reason": "Fewer than 3 distinct canonical tracks"
+  },
+  {
+    "id": "6bc13e2785b6d16678e80f15",
+    "title": "Hurry Up, We're Dreaming",
+    "primary_artist_id": "a435c459720105532fc79330",
+    "track_count": 1,
+    "track_ids": [
+      "ca5b53f34b3f6cf77df49db6"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -34684,6 +34818,16 @@
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
   {
+    "id": "3fcc846e651a6f7d4c08c153",
+    "title": "Introspective",
+    "primary_artist_id": "0c9e846d0caec08c24486eb6",
+    "track_count": 1,
+    "track_ids": [
+      "85e6359b984ecab3132b1e53"
+    ],
+    "exclusion_reason": "Fewer than 3 distinct canonical tracks"
+  },
+  {
     "id": "e180b723d66b1cd6f045226c",
     "title": "Intuition",
     "primary_artist_id": "1e355b2234a646a94f608ca9",
@@ -35494,6 +35638,16 @@
     "track_count": 1,
     "track_ids": [
       "3e1dfd5527c606764fa6e897"
+    ],
+    "exclusion_reason": "Fewer than 3 distinct canonical tracks"
+  },
+  {
+    "id": "023a8dc94437682f1293df56",
+    "title": "Izinja Zam: Vol. I",
+    "primary_artist_id": "bb46ebf4b478b52a04f34eb6",
+    "track_count": 1,
+    "track_ids": [
+      "5273e85a8d86f8ffec1af975"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -37534,6 +37688,16 @@
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
   {
+    "id": "ae7ca1304d06ce0391f9692f",
+    "title": "Kick 25",
+    "primary_artist_id": "a81562a8db583a735297b478",
+    "track_count": 1,
+    "track_ids": [
+      "081574bf4eccb3750a9dfb2b"
+    ],
+    "exclusion_reason": "Fewer than 3 distinct canonical tracks"
+  },
+  {
     "id": "bcc3aa3234d7a1a303252a80",
     "title": "Kid Krow",
     "primary_artist_id": "56e72fb9d0780ce783de976a",
@@ -39444,6 +39608,16 @@
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
   {
+    "id": "6169b05ed2aa2b35fbad8fb7",
+    "title": "Let's Talk About Love",
+    "primary_artist_id": "97e184f59dbedd985b7af2a0",
+    "track_count": 1,
+    "track_ids": [
+      "5c8619b1c490382fa76077c9"
+    ],
+    "exclusion_reason": "Fewer than 3 distinct canonical tracks"
+  },
+  {
     "id": "a78d3beb4d0882f755162e6e",
     "title": "Let's Talk About Love",
     "primary_artist_id": "ab0014373e1e7137a3a72615",
@@ -39666,6 +39840,16 @@
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
   {
+    "id": "97ecc955d68da3627605f454",
+    "title": "Lies in the eyes of love",
+    "primary_artist_id": "0badf8064f8ee7af1a2f218d",
+    "track_count": 1,
+    "track_ids": [
+      "81bd5e46ec16b102cf481b6b"
+    ],
+    "exclusion_reason": "Fewer than 3 distinct canonical tracks"
+  },
+  {
     "id": "9772bba5916a45d29407c736",
     "title": "Life",
     "primary_artist_id": "127ab85f55f07faad9b9b138",
@@ -39722,6 +39906,26 @@
     "track_count": 1,
     "track_ids": [
       "2f120c43399453d78ea00a44"
+    ],
+    "exclusion_reason": "Fewer than 3 distinct canonical tracks"
+  },
+  {
+    "id": "190244c0484b7e2380e07e0a",
+    "title": "Life Is Real",
+    "primary_artist_id": "8b7ef7e3c96d8ca4d0eb0a16",
+    "track_count": 1,
+    "track_ids": [
+      "e85d3401dd52d7d9bd18cbd2"
+    ],
+    "exclusion_reason": "Fewer than 3 distinct canonical tracks"
+  },
+  {
+    "id": "67f5bdd84d6f158107987827",
+    "title": "Life Is Real - Single",
+    "primary_artist_id": "8b7ef7e3c96d8ca4d0eb0a16",
+    "track_count": 1,
+    "track_ids": [
+      "e85d3401dd52d7d9bd18cbd2"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -40033,6 +40237,16 @@
     "track_count": 1,
     "track_ids": [
       "d77f0839237e5b6169a82775"
+    ],
+    "exclusion_reason": "Fewer than 3 distinct canonical tracks"
+  },
+  {
+    "id": "272d381b4c14416cc43bcaee",
+    "title": "Listen Without Prejudice Vol. 1",
+    "primary_artist_id": "39a692e5ae8b3d6a8341e20d",
+    "track_count": 1,
+    "track_ids": [
+      "ced6d98d3eb51ba4de6a7536"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -44627,6 +44841,16 @@
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
   {
+    "id": "c6669cb2545db4c23ce7880f",
+    "title": "Mistaken Identity",
+    "primary_artist_id": "907c4e87362a11d357ec8150",
+    "track_count": 1,
+    "track_ids": [
+      "3202e3f22744d7b4ab44b5b3"
+    ],
+    "exclusion_reason": "Fewer than 3 distinct canonical tracks"
+  },
+  {
     "id": "a66b31fa21d83ce65d93f13d",
     "title": "Mister Magic",
     "primary_artist_id": "99f8adf3198d4d9e1d3c4743",
@@ -45807,6 +46031,16 @@
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
   {
+    "id": "ff02aee300d766f166ccd6cb",
+    "title": "Murder on the Dancefloor",
+    "primary_artist_id": "e50618a670e3cdd0fcb2d395",
+    "track_count": 1,
+    "track_ids": [
+      "8eac292314ec25cae3a8bedd"
+    ],
+    "exclusion_reason": "Fewer than 3 distinct canonical tracks"
+  },
+  {
     "id": "f047223090f0af29d597d800",
     "title": "Murphy's Law",
     "primary_artist_id": "5523da98128f3806bb906749",
@@ -45913,6 +46147,16 @@
     "track_count": 1,
     "track_ids": [
       "19a9b6cdc34eba24e95ea26f"
+    ],
+    "exclusion_reason": "Fewer than 3 distinct canonical tracks"
+  },
+  {
+    "id": "a8efe4dd138b72722c145fac",
+    "title": "Music From The Edge Of Heaven",
+    "primary_artist_id": "39a692e5ae8b3d6a8341e20d",
+    "track_count": 1,
+    "track_ids": [
+      "0494bbb518855bc01005f60b"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -46721,6 +46965,16 @@
     "track_count": 1,
     "track_ids": [
       "fcc7e52492f1e5fc9d40e9bd"
+    ],
+    "exclusion_reason": "Fewer than 3 distinct canonical tracks"
+  },
+  {
+    "id": "b0d9dd99dc0942f2c0dc7286",
+    "title": "Nayvee's Prayer",
+    "primary_artist_id": "c39ecca82666fe288d3391f5",
+    "track_count": 1,
+    "track_ids": [
+      "24a2226f284e45cbd303d31b"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -48600,6 +48854,16 @@
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
   {
+    "id": "c5f4ac8b64a96597d997c2ad",
+    "title": "Non Stop Erotic Cabaret (",
+    "primary_artist_id": "c9a78abaa3cbe25e119f9a35",
+    "track_count": 1,
+    "track_ids": [
+      "1ac4a175463af48e45e074e2"
+    ],
+    "exclusion_reason": "Fewer than 3 distinct canonical tracks"
+  },
+  {
     "id": "bea9d2006eee11c626aa91ba",
     "title": "Non-Fiction",
     "primary_artist_id": "429dcfdf0c5d99efb700b934",
@@ -49051,6 +49315,16 @@
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
   {
+    "id": "d07ab6c2f4adbea1bb48245b",
+    "title": "Ntoni",
+    "primary_artist_id": "f9b9fc5800b0e2c08ed38548",
+    "track_count": 1,
+    "track_ids": [
+      "99b7e1546d0f911428379653"
+    ],
+    "exclusion_reason": "Fewer than 3 distinct canonical tracks"
+  },
+  {
     "id": "cfdce360b950dc3b007b38ed",
     "title": "Ntoni - Single",
     "primary_artist_id": "f9b9fc5800b0e2c08ed38548",
@@ -49118,17 +49392,6 @@
     "track_count": 1,
     "track_ids": [
       "b2b18c568f751576d1bf81f6"
-    ],
-    "exclusion_reason": "Fewer than 3 distinct canonical tracks"
-  },
-  {
-    "id": "6b797a14984678f53fa0d958",
-    "title": "Number Ones",
-    "primary_artist_id": "0f82792eefe3cbf090481849",
-    "track_count": 2,
-    "track_ids": [
-      "6f5296720f023ca95c3b803d",
-      "da773a84b24057c4ba37b6f1"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -50106,6 +50369,16 @@
     "track_count": 1,
     "track_ids": [
       "ac77b0fd30ebbfb9dfec79e2"
+    ],
+    "exclusion_reason": "Fewer than 3 distinct canonical tracks"
+  },
+  {
+    "id": "7dfb8675fabe567f2499d57a",
+    "title": "One More Time",
+    "primary_artist_id": "3570febbc3a281dfe68ded5d",
+    "track_count": 1,
+    "track_ids": [
+      "b0f35dfaa783879ba253ca64"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -52247,17 +52520,6 @@
     "track_count": 1,
     "track_ids": [
       "d150b78140d56a8cb77f62af"
-    ],
-    "exclusion_reason": "Fewer than 3 distinct canonical tracks"
-  },
-  {
-    "id": "4efa270eece07382b2fb8230",
-    "title": "Picture Book",
-    "primary_artist_id": "127ab85f55f07faad9b9b138",
-    "track_count": 2,
-    "track_ids": [
-      "94fe63e812e817ea3ba16961",
-      "d2d6f7626ca35a04d2b30e75"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -55241,6 +55503,16 @@
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
   {
+    "id": "5dad86bac4fb8b5f5b5d37c3",
+    "title": "Rebel Yell",
+    "primary_artist_id": "ae1edd0388db194974bd1fcf",
+    "track_count": 1,
+    "track_ids": [
+      "d9d294b98bda3b4c619d1b21"
+    ],
+    "exclusion_reason": "Fewer than 3 distinct canonical tracks"
+  },
+  {
     "id": "5f86d39290ee2491f9a52aa7",
     "title": "Rebellious Soul",
     "primary_artist_id": "08d516ad33b3710ea5194019",
@@ -56310,6 +56582,16 @@
     "track_count": 1,
     "track_ids": [
       "a32b0f8cad1f3c53b0001c0b"
+    ],
+    "exclusion_reason": "Fewer than 3 distinct canonical tracks"
+  },
+  {
+    "id": "f1fcf534c4474feeda20b5ed",
+    "title": "Rio",
+    "primary_artist_id": "2ca72d7ea4a1f95f3bc590aa",
+    "track_count": 1,
+    "track_ids": [
+      "fa4889a513e0bd9ad34f73d5"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -58212,6 +58494,16 @@
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
   {
+    "id": "c2db307e39795a96e5f50789",
+    "title": "Self Control",
+    "primary_artist_id": "6d6d5b005457182e3662f970",
+    "track_count": 1,
+    "track_ids": [
+      "0547a3dba6cad28f6f62f5e9"
+    ],
+    "exclusion_reason": "Fewer than 3 distinct canonical tracks"
+  },
+  {
     "id": "76fb4ebb3df70420385fdc7d",
     "title": "Self Portrait",
     "primary_artist_id": "830809f0cbe4e4cc6e4eed62",
@@ -58359,6 +58651,16 @@
     "track_count": 1,
     "track_ids": [
       "63795d54c041e9591ac19708"
+    ],
+    "exclusion_reason": "Fewer than 3 distinct canonical tracks"
+  },
+  {
+    "id": "40ee44d8d156c8344dcb4a9c",
+    "title": "Set Adrift on Memory Bliss",
+    "primary_artist_id": "86e4c484f195e653f420f82d",
+    "track_count": 1,
+    "track_ids": [
+      "c7e7e30db9cbc66cf5749fc8"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -60402,6 +60704,16 @@
     "track_count": 1,
     "track_ids": [
       "a2c6c00735b39704c471d7d2"
+    ],
+    "exclusion_reason": "Fewer than 3 distinct canonical tracks"
+  },
+  {
+    "id": "d38f890fa0404f79e594e434",
+    "title": "Smalltown Boy",
+    "primary_artist_id": "7749c78f731e05403c6269c5",
+    "track_count": 1,
+    "track_ids": [
+      "8ba032eadf46234545988a5e"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -65059,6 +65371,16 @@
     "track_count": 1,
     "track_ids": [
       "b97b48ae4084d23c8a8ff3c3"
+    ],
+    "exclusion_reason": "Fewer than 3 distinct canonical tracks"
+  },
+  {
+    "id": "abbed24d8e4ca3624733c45b",
+    "title": "Tango in the Night",
+    "primary_artist_id": "313b15d0842811dc67e595d0",
+    "track_count": 1,
+    "track_ids": [
+      "89c1d6fa70c214379ae6f212"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -69759,6 +70081,16 @@
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
   {
+    "id": "5a32751a80d420316bf6a7e4",
+    "title": "The Raw & The Cooked",
+    "primary_artist_id": "b0f38a55321f457bfeef9b73",
+    "track_count": 1,
+    "track_ids": [
+      "4f600f3b917cb73f576c7599"
+    ],
+    "exclusion_reason": "Fewer than 3 distinct canonical tracks"
+  },
+  {
     "id": "0130366142ca153b03c2ec09",
     "title": "The Real Chuckeeboo",
     "primary_artist_id": "5c00b4876b8868fd73b5eaa6",
@@ -72590,6 +72922,16 @@
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
   {
+    "id": "6fdd9c9bfaf7de32e09c91c6",
+    "title": "Top Gun/Soundtrack",
+    "primary_artist_id": "32193b016362c59cd5c8bf90",
+    "track_count": 1,
+    "track_ids": [
+      "c301503f53202467bc50a1f0"
+    ],
+    "exclusion_reason": "Fewer than 3 distinct canonical tracks"
+  },
+  {
     "id": "bbf39df599a36b5b8f5b13ea",
     "title": "Top Off - Single",
     "primary_artist_id": "84103aab7d8a4105d9a40936",
@@ -74133,6 +74475,16 @@
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
   {
+    "id": "f1af7c3e85c63bb670288da1",
+    "title": "uGesi",
+    "primary_artist_id": "bc4aa0c1d91d51574b43e788",
+    "track_count": 1,
+    "track_ids": [
+      "83412abe6ebd717e1f9ff7ba"
+    ],
+    "exclusion_reason": "Fewer than 3 distinct canonical tracks"
+  },
+  {
     "id": "96b9199c97f2a9cfc2dea014",
     "title": "Ugly Duck",
     "primary_artist_id": "6a8ae9de992c5f5cbcf9fa73",
@@ -74578,6 +74930,16 @@
     "track_count": 1,
     "track_ids": [
       "8ca06b9d2b7d9a6552cdc082"
+    ],
+    "exclusion_reason": "Fewer than 3 distinct canonical tracks"
+  },
+  {
+    "id": "6d4fe51518c9573d69082122",
+    "title": "Undercover Lover - Single",
+    "primary_artist_id": "a99fc356f7a8e48a43ad2aaf",
+    "track_count": 1,
+    "track_ids": [
+      "0688a24a7f43fcb46e183215"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
@@ -76521,6 +76883,16 @@
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
   {
+    "id": "679bcbe11652cce7b11dbb01",
+    "title": "Walking On A Dream",
+    "primary_artist_id": "c053d4603790d95932372e95",
+    "track_count": 1,
+    "track_ids": [
+      "6c401e952856faa125598619"
+    ],
+    "exclusion_reason": "Fewer than 3 distinct canonical tracks"
+  },
+  {
     "id": "bc81b853f9cd07f6c6ed6798",
     "title": "Walking on Sunshine",
     "primary_artist_id": "51a44f9eafeaad8b817444a0",
@@ -78080,6 +78452,16 @@
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },
   {
+    "id": "328c1044f5a5f7b5b5022bfb",
+    "title": "When In Rome",
+    "primary_artist_id": "96e0e63bc4d980cf523a3e8c",
+    "track_count": 1,
+    "track_ids": [
+      "50500ff0412ebbb2b5ff59e4"
+    ],
+    "exclusion_reason": "Fewer than 3 distinct canonical tracks"
+  },
+  {
     "id": "ce0ee2fa4e00c11ef0f0abf0",
     "title": "When The Sun Goes Down",
     "primary_artist_id": "2128b01be2b2c748cb18f98e",
@@ -79587,6 +79969,16 @@
     "track_count": 1,
     "track_ids": [
       "d7a2f1be2f7f5a9d5827dd2e"
+    ],
+    "exclusion_reason": "Fewer than 3 distinct canonical tracks"
+  },
+  {
+    "id": "bf902af1e508d5c3a0cdd671",
+    "title": "World Machine",
+    "primary_artist_id": "f595bcd397965668b15aa459",
+    "track_count": 1,
+    "track_ids": [
+      "210f5d3418ae94c43410d0ac"
     ],
     "exclusion_reason": "Fewer than 3 distinct canonical tracks"
   },

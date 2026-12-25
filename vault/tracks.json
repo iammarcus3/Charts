@@ -5175,6 +5175,24 @@
     "release_date": null
   },
   {
+    "id": "0494bbb518855bc01005f60b",
+    "title": "A Different Corner",
+    "normalized_title": "a different corner",
+    "primary_artist_id": "39a692e5ae8b3d6a8341e20d",
+    "credited_artist_ids": [
+      "39a692e5ae8b3d6a8341e20d"
+    ],
+    "aliases": [],
+    "source_titles": [
+      "A Different Corner"
+    ],
+    "album_id": "a8efe4dd138b72722c145fac",
+    "album_ids": [
+      "a8efe4dd138b72722c145fac"
+    ],
+    "release_date": null
+  },
+  {
     "id": "049e5c6c641a3a6f4aafba5b",
     "title": "Romeo + Rachel Chinouriri",
     "normalized_title": "romeo rachel chinouriri",
@@ -5916,8 +5934,9 @@
     "source_titles": [
       "West End Girls"
     ],
-    "album_id": "e92333032ed55f5a11ea3c38",
+    "album_id": "8905ec2d6b4ca6ec1fc4d5c1",
     "album_ids": [
+      "8905ec2d6b4ca6ec1fc4d5c1",
       "e92333032ed55f5a11ea3c38"
     ],
     "release_date": null
@@ -6033,6 +6052,24 @@
     "album_id": "1a1c18278c802c92aa6e6215",
     "album_ids": [
       "1a1c18278c802c92aa6e6215"
+    ],
+    "release_date": null
+  },
+  {
+    "id": "0547a3dba6cad28f6f62f5e9",
+    "title": "Self Control",
+    "normalized_title": "self control",
+    "primary_artist_id": "6d6d5b005457182e3662f970",
+    "credited_artist_ids": [
+      "6d6d5b005457182e3662f970"
+    ],
+    "aliases": [],
+    "source_titles": [
+      "Self Control"
+    ],
+    "album_id": "c2db307e39795a96e5f50789",
+    "album_ids": [
+      "c2db307e39795a96e5f50789"
     ],
     "release_date": null
   },
@@ -7487,6 +7524,24 @@
     "release_date": null
   },
   {
+    "id": "0688a24a7f43fcb46e183215",
+    "title": "Undercover Lover",
+    "normalized_title": "undercover lover",
+    "primary_artist_id": "a99fc356f7a8e48a43ad2aaf",
+    "credited_artist_ids": [
+      "a99fc356f7a8e48a43ad2aaf"
+    ],
+    "aliases": [],
+    "source_titles": [
+      "Undercover Lover"
+    ],
+    "album_id": "6d4fe51518c9573d69082122",
+    "album_ids": [
+      "6d4fe51518c9573d69082122"
+    ],
+    "release_date": null
+  },
+  {
     "id": "069e6cd139a58eddc31317f6",
     "title": "Woman Like Me",
     "normalized_title": "woman like me",
@@ -7994,6 +8049,24 @@
     "album_id": "1602fc2cda2151512e70d76b",
     "album_ids": [
       "1602fc2cda2151512e70d76b"
+    ],
+    "release_date": null
+  },
+  {
+    "id": "072945290dee3fa6978ec336",
+    "title": "Stayin' Alive",
+    "normalized_title": "stayin alive",
+    "primary_artist_id": "88cb54dc3bceacd3942a0343",
+    "credited_artist_ids": [
+      "88cb54dc3bceacd3942a0343"
+    ],
+    "aliases": [],
+    "source_titles": [
+      "Stayin' Alive"
+    ],
+    "album_id": "ea1f22877b52ccb45021c30c",
+    "album_ids": [
+      "ea1f22877b52ccb45021c30c"
     ],
     "release_date": null
   },
@@ -9041,6 +9114,24 @@
     "album_id": "b00a324c2ebc90f86ab66cb5",
     "album_ids": [
       "b00a324c2ebc90f86ab66cb5"
+    ],
+    "release_date": null
+  },
+  {
+    "id": "081574bf4eccb3750a9dfb2b",
+    "title": "Need You Tonight",
+    "normalized_title": "need you tonight",
+    "primary_artist_id": "a81562a8db583a735297b478",
+    "credited_artist_ids": [
+      "a81562a8db583a735297b478"
+    ],
+    "aliases": [],
+    "source_titles": [
+      "Need You Tonight"
+    ],
+    "album_id": "ae7ca1304d06ce0391f9692f",
+    "album_ids": [
+      "ae7ca1304d06ce0391f9692f"
     ],
     "release_date": null
   },
@@ -12641,6 +12732,7 @@
     "album_id": "2d8126d237c40e0177efddfa",
     "album_ids": [
       "2d8126d237c40e0177efddfa",
+      "6b797a14984678f53fa0d958",
       "de24d4a9ee07b2411f2a15a0"
     ],
     "release_date": null
@@ -13177,6 +13269,27 @@
     "album_id": "238b268a9a5f5460528aa69f",
     "album_ids": [
       "238b268a9a5f5460528aa69f"
+    ],
+    "release_date": null
+  },
+  {
+    "id": "0bd70ce3ceceeaf47bf1b3e1",
+    "title": "Money's Too Tight (To Mention)",
+    "normalized_title": "money s too tight to mention",
+    "primary_artist_id": "127ab85f55f07faad9b9b138",
+    "credited_artist_ids": [
+      "127ab85f55f07faad9b9b138"
+    ],
+    "aliases": [
+      "Money's Too Tight (To Mention) [2008 Remaster]"
+    ],
+    "source_titles": [
+      "Money's Too Tight (To Mention)",
+      "Money's Too Tight (To Mention) [2008 Remaster]"
+    ],
+    "album_id": "4efa270eece07382b2fb8230",
+    "album_ids": [
+      "4efa270eece07382b2fb8230"
     ],
     "release_date": null
   },
@@ -22259,7 +22372,8 @@
       "Every Breath You Take (Remastered 2003)"
     ],
     "source_titles": [
-      "Every Breath You Take (Remastered 2003)"
+      "Every Breath You Take (Remastered 2003)",
+      "Every Breath You Take"
     ],
     "album_id": "11e8543b4e543bbe4b938e03",
     "album_ids": [
@@ -30959,6 +31073,27 @@
     "release_date": null
   },
   {
+    "id": "1ac4a175463af48e45e074e2",
+    "title": "Tainted Love",
+    "normalized_title": "tainted love",
+    "primary_artist_id": "c9a78abaa3cbe25e119f9a35",
+    "credited_artist_ids": [
+      "c9a78abaa3cbe25e119f9a35"
+    ],
+    "aliases": [
+      "Tainted Love (Remastered 2008)"
+    ],
+    "source_titles": [
+      "Tainted Love",
+      "Tainted Love (Remastered 2008)"
+    ],
+    "album_id": "c5f4ac8b64a96597d997c2ad",
+    "album_ids": [
+      "c5f4ac8b64a96597d997c2ad"
+    ],
+    "release_date": null
+  },
+  {
     "id": "1ac6513089637e2096dba15a",
     "title": "moving on and on",
     "normalized_title": "moving on and on",
@@ -33613,7 +33748,8 @@
     ],
     "album_id": "58353423dac6a2650c664d19",
     "album_ids": [
-      "58353423dac6a2650c664d19"
+      "58353423dac6a2650c664d19",
+      "74b60008fc9ae1eb453aabc1"
     ],
     "release_date": null
   },
@@ -34363,6 +34499,24 @@
     "release_date": null
   },
   {
+    "id": "1dce68a5da6a82595f0cc6a6",
+    "title": "Hard Day",
+    "normalized_title": "hard day",
+    "primary_artist_id": "39a692e5ae8b3d6a8341e20d",
+    "credited_artist_ids": [
+      "39a692e5ae8b3d6a8341e20d"
+    ],
+    "aliases": [],
+    "source_titles": [
+      "Hard Day"
+    ],
+    "album_id": "140009dc59d5f7d463228a06",
+    "album_ids": [
+      "140009dc59d5f7d463228a06"
+    ],
+    "release_date": null
+  },
+  {
     "id": "1dd26bb7a554b688cd1b249a",
     "title": "The Raiders - Raiders Special | Best of South African Music",
     "normalized_title": "the raiders raiders special best of south african music",
@@ -34769,6 +34923,24 @@
     "album_id": "264ce0b626da7d7a03efa209",
     "album_ids": [
       "264ce0b626da7d7a03efa209"
+    ],
+    "release_date": null
+  },
+  {
+    "id": "1e2e2f501445a1e7fc5ccd4f",
+    "title": "It's a Sin",
+    "normalized_title": "it s a sin",
+    "primary_artist_id": "0c9e846d0caec08c24486eb6",
+    "credited_artist_ids": [
+      "0c9e846d0caec08c24486eb6"
+    ],
+    "aliases": [],
+    "source_titles": [
+      "It's a Sin"
+    ],
+    "album_id": "3e718392aa308fad31d77b72",
+    "album_ids": [
+      "3e718392aa308fad31d77b72"
     ],
     "release_date": null
   },
@@ -37680,6 +37852,24 @@
     "album_id": "76ec078beb71bff8cbcc14cc",
     "album_ids": [
       "76ec078beb71bff8cbcc14cc"
+    ],
+    "release_date": null
+  },
+  {
+    "id": "210f5d3418ae94c43410d0ac",
+    "title": "Something About You",
+    "normalized_title": "something about you",
+    "primary_artist_id": "f595bcd397965668b15aa459",
+    "credited_artist_ids": [
+      "f595bcd397965668b15aa459"
+    ],
+    "aliases": [],
+    "source_titles": [
+      "Something About You"
+    ],
+    "album_id": "bf902af1e508d5c3a0cdd671",
+    "album_ids": [
+      "bf902af1e508d5c3a0cdd671"
     ],
     "release_date": null
   },
@@ -41715,7 +41905,8 @@
     ],
     "album_id": "1b1baf43aadc17489255bf2e",
     "album_ids": [
-      "1b1baf43aadc17489255bf2e"
+      "1b1baf43aadc17489255bf2e",
+      "b0d9dd99dc0942f2c0dc7286"
     ],
     "release_date": null
   },
@@ -56542,6 +56733,24 @@
     "release_date": null
   },
   {
+    "id": "31ceac632526d38866d726cd",
+    "title": "Daddy Cool",
+    "normalized_title": "daddy cool",
+    "primary_artist_id": "8f465db6d7aaae932d4edee6",
+    "credited_artist_ids": [
+      "8f465db6d7aaae932d4edee6"
+    ],
+    "aliases": [],
+    "source_titles": [
+      "Daddy Cool"
+    ],
+    "album_id": "b5978e9e416702c5a8af59d2",
+    "album_ids": [
+      "b5978e9e416702c5a8af59d2"
+    ],
+    "release_date": null
+  },
+  {
     "id": "31d438a0804379728703c15f",
     "title": "She’s Gonna Break My Heart",
     "normalized_title": "she s gonna break my heart",
@@ -56791,6 +57000,24 @@
     "album_id": "ad7a08b7829996b87944266c",
     "album_ids": [
       "ad7a08b7829996b87944266c"
+    ],
+    "release_date": null
+  },
+  {
+    "id": "3202e3f22744d7b4ab44b5b3",
+    "title": "Bette Davis Eyes",
+    "normalized_title": "bette davis eyes",
+    "primary_artist_id": "907c4e87362a11d357ec8150",
+    "credited_artist_ids": [
+      "907c4e87362a11d357ec8150"
+    ],
+    "aliases": [],
+    "source_titles": [
+      "Bette Davis Eyes"
+    ],
+    "album_id": "c6669cb2545db4c23ce7880f",
+    "album_ids": [
+      "c6669cb2545db4c23ce7880f"
     ],
     "release_date": null
   },
@@ -69359,6 +69586,24 @@
     "release_date": null
   },
   {
+    "id": "3c90381b39c01838c3de4f14",
+    "title": "Voyage voyage",
+    "normalized_title": "voyage voyage",
+    "primary_artist_id": "93b1855d8d2790c0a172a1ed",
+    "credited_artist_ids": [
+      "93b1855d8d2790c0a172a1ed"
+    ],
+    "aliases": [],
+    "source_titles": [
+      "Voyage voyage"
+    ],
+    "album_id": "e8a614f7cfd57cd2fc114056",
+    "album_ids": [
+      "e8a614f7cfd57cd2fc114056"
+    ],
+    "release_date": null
+  },
+  {
     "id": "3c916d0abb8c5b22493d8464",
     "title": "Side N***a",
     "normalized_title": "side n a",
@@ -71674,6 +71919,24 @@
     "release_date": null
   },
   {
+    "id": "3e9d6e25fb3bfe91b9391e84",
+    "title": "I Knew You Were Waiting (For Me)",
+    "normalized_title": "i knew you were waiting for me",
+    "primary_artist_id": "bc71e6b08a09d57d6809190e",
+    "credited_artist_ids": [
+      "bc71e6b08a09d57d6809190e"
+    ],
+    "aliases": [],
+    "source_titles": [
+      "I Knew You Were Waiting (For Me)"
+    ],
+    "album_id": "d383abc45ed169c0fb4e3af9",
+    "album_ids": [
+      "d383abc45ed169c0fb4e3af9"
+    ],
+    "release_date": null
+  },
+  {
     "id": "3e9fd79c8144b9c18c9a4dfe",
     "title": "Bbm",
     "normalized_title": "bbm",
@@ -72788,6 +73051,24 @@
     "album_id": "ab09d30368d75a7d222373f5",
     "album_ids": [
       "ab09d30368d75a7d222373f5"
+    ],
+    "release_date": null
+  },
+  {
+    "id": "3f6ab0c41eba381a6e182b56",
+    "title": "A Last Request (I Want Your Sex)",
+    "normalized_title": "a last request i want your sex",
+    "primary_artist_id": "39a692e5ae8b3d6a8341e20d",
+    "credited_artist_ids": [
+      "39a692e5ae8b3d6a8341e20d"
+    ],
+    "aliases": [],
+    "source_titles": [
+      "A Last Request (I Want Your Sex)"
+    ],
+    "album_id": "140009dc59d5f7d463228a06",
+    "album_ids": [
+      "140009dc59d5f7d463228a06"
     ],
     "release_date": null
   },
@@ -86469,6 +86750,24 @@
     "release_date": null
   },
   {
+    "id": "4ab6f2a27fa8b0422146e6ec",
+    "title": "Down Under",
+    "normalized_title": "down under",
+    "primary_artist_id": "f7b99711130815d21d756777",
+    "credited_artist_ids": [
+      "f7b99711130815d21d756777"
+    ],
+    "aliases": [],
+    "source_titles": [
+      "Down Under"
+    ],
+    "album_id": "93ba0ce7488ce1878b73d14a",
+    "album_ids": [
+      "93ba0ce7488ce1878b73d14a"
+    ],
+    "release_date": null
+  },
+  {
     "id": "4abad6d38fbbefe2b0560714",
     "title": "Forbidden Love",
     "normalized_title": "forbidden love",
@@ -87212,6 +87511,24 @@
     "album_id": "d1622cc3e815de9736a28a3c",
     "album_ids": [
       "d1622cc3e815de9736a28a3c"
+    ],
+    "release_date": null
+  },
+  {
+    "id": "4b3df1d9c46fa5e8de1370a3",
+    "title": "Hand to Mouth",
+    "normalized_title": "hand to mouth",
+    "primary_artist_id": "39a692e5ae8b3d6a8341e20d",
+    "credited_artist_ids": [
+      "39a692e5ae8b3d6a8341e20d"
+    ],
+    "aliases": [],
+    "source_titles": [
+      "Hand to Mouth"
+    ],
+    "album_id": "140009dc59d5f7d463228a06",
+    "album_ids": [
+      "140009dc59d5f7d463228a06"
     ],
     "release_date": null
   },
@@ -88816,7 +89133,8 @@
     ],
     "album_id": "300735d0d97ee6af07eae6ff",
     "album_ids": [
-      "300735d0d97ee6af07eae6ff"
+      "300735d0d97ee6af07eae6ff",
+      "a7478e1bdb3a0a32a38ea9c3"
     ],
     "release_date": null
   },
@@ -89295,8 +89613,9 @@
       "Father Figure (2010 Remastered Version)",
       "Father Figure"
     ],
-    "album_id": "d03f9010314b896c2be95487",
+    "album_id": "140009dc59d5f7d463228a06",
     "album_ids": [
+      "140009dc59d5f7d463228a06",
       "d03f9010314b896c2be95487"
     ],
     "release_date": null
@@ -91896,6 +92215,24 @@
     "release_date": null
   },
   {
+    "id": "4f600f3b917cb73f576c7599",
+    "title": "She Drives Me Crazy",
+    "normalized_title": "she drives me crazy",
+    "primary_artist_id": "b0f38a55321f457bfeef9b73",
+    "credited_artist_ids": [
+      "b0f38a55321f457bfeef9b73"
+    ],
+    "aliases": [],
+    "source_titles": [
+      "She Drives Me Crazy"
+    ],
+    "album_id": "5a32751a80d420316bf6a7e4",
+    "album_ids": [
+      "5a32751a80d420316bf6a7e4"
+    ],
+    "release_date": null
+  },
+  {
     "id": "4f6517899c95807307386ebf",
     "title": "Down Stairs DJ",
     "normalized_title": "down stairs dj",
@@ -93235,6 +93572,24 @@
     "album_id": "3f0f36171394f3cbc2a91eb6",
     "album_ids": [
       "3f0f36171394f3cbc2a91eb6"
+    ],
+    "release_date": null
+  },
+  {
+    "id": "50500ff0412ebbb2b5ff59e4",
+    "title": "The Promise",
+    "normalized_title": "the promise",
+    "primary_artist_id": "96e0e63bc4d980cf523a3e8c",
+    "credited_artist_ids": [
+      "96e0e63bc4d980cf523a3e8c"
+    ],
+    "aliases": [],
+    "source_titles": [
+      "The Promise"
+    ],
+    "album_id": "328c1044f5a5f7b5b5022bfb",
+    "album_ids": [
+      "328c1044f5a5f7b5b5022bfb"
     ],
     "release_date": null
   },
@@ -94924,7 +95279,10 @@
     "source_titles": [
       "Cooler Than Me (Single Mix)"
     ],
-    "album_ids": [],
+    "album_id": "6a7e6a78f74af10797466c52",
+    "album_ids": [
+      "6a7e6a78f74af10797466c52"
+    ],
     "release_date": null
   },
   {
@@ -95435,8 +95793,9 @@
     "source_titles": [
       "Ngithathiwe (feat. Dlala Thukzin)"
     ],
-    "album_id": "3ad6b3b178fa2406a4df6215",
+    "album_id": "023a8dc94437682f1293df56",
     "album_ids": [
+      "023a8dc94437682f1293df56",
       "3ad6b3b178fa2406a4df6215"
     ],
     "release_date": null
@@ -107699,6 +108058,24 @@
     "release_date": null
   },
   {
+    "id": "5c8619b1c490382fa76077c9",
+    "title": "Cheri Cheri Lady",
+    "normalized_title": "cheri cheri lady",
+    "primary_artist_id": "97e184f59dbedd985b7af2a0",
+    "credited_artist_ids": [
+      "97e184f59dbedd985b7af2a0"
+    ],
+    "aliases": [],
+    "source_titles": [
+      "Cheri Cheri Lady"
+    ],
+    "album_id": "6169b05ed2aa2b35fbad8fb7",
+    "album_ids": [
+      "6169b05ed2aa2b35fbad8fb7"
+    ],
+    "release_date": null
+  },
+  {
     "id": "5c88954ceeff6bfc44ca5436",
     "title": "Keep Your Worries",
     "normalized_title": "keep your worries",
@@ -118571,6 +118948,24 @@
     "release_date": null
   },
   {
+    "id": "66781921a505c1158bb7d113",
+    "title": "Rent",
+    "normalized_title": "rent",
+    "primary_artist_id": "0c9e846d0caec08c24486eb6",
+    "credited_artist_ids": [
+      "0c9e846d0caec08c24486eb6"
+    ],
+    "aliases": [],
+    "source_titles": [
+      "Rent"
+    ],
+    "album_id": "3e718392aa308fad31d77b72",
+    "album_ids": [
+      "3e718392aa308fad31d77b72"
+    ],
+    "release_date": null
+  },
+  {
     "id": "6678b0ecf622d7239b95e87c",
     "title": "Umsebenzi Wethu",
     "normalized_title": "umsebenzi wethu",
@@ -125208,6 +125603,24 @@
     "album_id": "c34c2673e86087daa4b9877a",
     "album_ids": [
       "c34c2673e86087daa4b9877a"
+    ],
+    "release_date": null
+  },
+  {
+    "id": "6c401e952856faa125598619",
+    "title": "Walking on a Dream",
+    "normalized_title": "walking on a dream",
+    "primary_artist_id": "c053d4603790d95932372e95",
+    "credited_artist_ids": [
+      "c053d4603790d95932372e95"
+    ],
+    "aliases": [],
+    "source_titles": [
+      "Walking on a Dream"
+    ],
+    "album_id": "679bcbe11652cce7b11dbb01",
+    "album_ids": [
+      "679bcbe11652cce7b11dbb01"
     ],
     "release_date": null
   },
@@ -149446,6 +149859,24 @@
     "release_date": null
   },
   {
+    "id": "81bd5e46ec16b102cf481b6b",
+    "title": "Lies in the eyes of love",
+    "normalized_title": "lies in the eyes of love",
+    "primary_artist_id": "0badf8064f8ee7af1a2f218d",
+    "credited_artist_ids": [
+      "0badf8064f8ee7af1a2f218d"
+    ],
+    "aliases": [],
+    "source_titles": [
+      "Lies in the eyes of love"
+    ],
+    "album_id": "97ecc955d68da3627605f454",
+    "album_ids": [
+      "97ecc955d68da3627605f454"
+    ],
+    "release_date": null
+  },
+  {
     "id": "81befaab6aeef9ad07ed4a9e",
     "title": "Blesser",
     "normalized_title": "blesser",
@@ -151049,6 +151480,24 @@
     "album_id": "e2ef1dc085e41325bea59161",
     "album_ids": [
       "e2ef1dc085e41325bea59161"
+    ],
+    "release_date": null
+  },
+  {
+    "id": "83412abe6ebd717e1f9ff7ba",
+    "title": "Ugesi",
+    "normalized_title": "ugesi",
+    "primary_artist_id": "bc4aa0c1d91d51574b43e788",
+    "credited_artist_ids": [
+      "bc4aa0c1d91d51574b43e788"
+    ],
+    "aliases": [],
+    "source_titles": [
+      "Ugesi"
+    ],
+    "album_id": "f1af7c3e85c63bb670288da1",
+    "album_ids": [
+      "f1af7c3e85c63bb670288da1"
     ],
     "release_date": null
   },
@@ -154372,8 +154821,9 @@
     "source_titles": [
       "Domino Dancing"
     ],
-    "album_id": "8905ec2d6b4ca6ec1fc4d5c1",
+    "album_id": "3fcc846e651a6f7d4c08c153",
     "album_ids": [
+      "3fcc846e651a6f7d4c08c153",
       "8905ec2d6b4ca6ec1fc4d5c1"
     ],
     "release_date": null
@@ -155189,6 +155639,24 @@
     "album_ids": [
       "9c2ce2d297af409510a77c00",
       "f101619bf41c9e08bfc40be0"
+    ],
+    "release_date": null
+  },
+  {
+    "id": "86baf467c2c3b4c2b234f15f",
+    "title": "Gimme! Gimme! Gimme! (Sgt Slick's Melbourne Recut)",
+    "normalized_title": "gimme gimme gimme sgt slick s melbourne recut",
+    "primary_artist_id": "aa4e3aff48b039eb9d7fdce7",
+    "credited_artist_ids": [
+      "aa4e3aff48b039eb9d7fdce7"
+    ],
+    "aliases": [],
+    "source_titles": [
+      "Gimme! Gimme! Gimme! (Sgt Slick's Melbourne Recut)"
+    ],
+    "album_id": "dea1e7d2776aab862a4708c5",
+    "album_ids": [
+      "dea1e7d2776aab862a4708c5"
     ],
     "release_date": null
   },
@@ -158497,6 +158965,24 @@
     "release_date": null
   },
   {
+    "id": "89c1d6fa70c214379ae6f212",
+    "title": "Everywhere",
+    "normalized_title": "everywhere",
+    "primary_artist_id": "313b15d0842811dc67e595d0",
+    "credited_artist_ids": [
+      "313b15d0842811dc67e595d0"
+    ],
+    "aliases": [],
+    "source_titles": [
+      "Everywhere"
+    ],
+    "album_id": "abbed24d8e4ca3624733c45b",
+    "album_ids": [
+      "abbed24d8e4ca3624733c45b"
+    ],
+    "release_date": null
+  },
+  {
     "id": "89c719cd5ee751523785c8d5",
     "title": "Special Lady",
     "normalized_title": "special lady",
@@ -160894,6 +161380,24 @@
     "release_date": null
   },
   {
+    "id": "8ba032eadf46234545988a5e",
+    "title": "Smalltown Boy",
+    "normalized_title": "smalltown boy",
+    "primary_artist_id": "7749c78f731e05403c6269c5",
+    "credited_artist_ids": [
+      "7749c78f731e05403c6269c5"
+    ],
+    "aliases": [],
+    "source_titles": [
+      "Smalltown Boy"
+    ],
+    "album_id": "d38f890fa0404f79e594e434",
+    "album_ids": [
+      "d38f890fa0404f79e594e434"
+    ],
+    "release_date": null
+  },
+  {
     "id": "8ba0645365f614c750f5a24e",
     "title": "On The Hotline",
     "normalized_title": "on the hotline",
@@ -162674,6 +163178,24 @@
     "release_date": null
   },
   {
+    "id": "8d4b4d87e920050633719bdd",
+    "title": "Look at Your Hands",
+    "normalized_title": "look at your hands",
+    "primary_artist_id": "39a692e5ae8b3d6a8341e20d",
+    "credited_artist_ids": [
+      "39a692e5ae8b3d6a8341e20d"
+    ],
+    "aliases": [],
+    "source_titles": [
+      "Look at Your Hands"
+    ],
+    "album_id": "140009dc59d5f7d463228a06",
+    "album_ids": [
+      "140009dc59d5f7d463228a06"
+    ],
+    "release_date": null
+  },
+  {
     "id": "8d4f0f7d0ee9ebd2899004e8",
     "title": "KEHLANI",
     "normalized_title": "kehlani",
@@ -164207,6 +164729,24 @@
     "release_date": null
   },
   {
+    "id": "8eac292314ec25cae3a8bedd",
+    "title": "Murder on the Dancefloor",
+    "normalized_title": "murder on the dancefloor",
+    "primary_artist_id": "e50618a670e3cdd0fcb2d395",
+    "credited_artist_ids": [
+      "e50618a670e3cdd0fcb2d395"
+    ],
+    "aliases": [],
+    "source_titles": [
+      "Murder on the Dancefloor"
+    ],
+    "album_id": "ff02aee300d766f166ccd6cb",
+    "album_ids": [
+      "ff02aee300d766f166ccd6cb"
+    ],
+    "release_date": null
+  },
+  {
     "id": "8eaffb060bb285ba612ee50c",
     "title": "To Zion",
     "normalized_title": "to zion",
@@ -164844,6 +165384,27 @@
     "album_ids": [
       "3b0c575cbde119e4e669e78b",
       "cc6f446b6ce1c2c7876f9627"
+    ],
+    "release_date": null
+  },
+  {
+    "id": "8f265ba4c7498e44a715cfd2",
+    "title": "What Have I Done to Deserve This?",
+    "normalized_title": "what have i done to deserve this",
+    "primary_artist_id": "0c9e846d0caec08c24486eb6",
+    "credited_artist_ids": [
+      "0c9e846d0caec08c24486eb6",
+      "2c5b89864abc1dada1ffc5bd"
+    ],
+    "aliases": [
+      "What Have I Done to Deserve This? (with Dusty Springfield) (feat. Dusty Springfield)"
+    ],
+    "source_titles": [
+      "What Have I Done to Deserve This? (with Dusty Springfield) (feat. Dusty Springfield)"
+    ],
+    "album_id": "3e718392aa308fad31d77b72",
+    "album_ids": [
+      "3e718392aa308fad31d77b72"
     ],
     "release_date": null
   },
@@ -177661,7 +178222,8 @@
     ],
     "album_id": "cfdce360b950dc3b007b38ed",
     "album_ids": [
-      "cfdce360b950dc3b007b38ed"
+      "cfdce360b950dc3b007b38ed",
+      "d07ab6c2f4adbea1bb48245b"
     ],
     "release_date": null
   },
@@ -185211,6 +185773,24 @@
     "release_date": null
   },
   {
+    "id": "a03fac04588dcbd108b24f94",
+    "title": "Dancing Queen",
+    "normalized_title": "dancing queen",
+    "primary_artist_id": "6aef373c15b8077d12e59de5",
+    "credited_artist_ids": [
+      "6aef373c15b8077d12e59de5"
+    ],
+    "aliases": [],
+    "source_titles": [
+      "Dancing Queen"
+    ],
+    "album_id": "5d0e52942eeb583e1ef4c460",
+    "album_ids": [
+      "5d0e52942eeb583e1ef4c460"
+    ],
+    "release_date": null
+  },
+  {
     "id": "a04268385ef057ddd2d153d8",
     "title": "I'm a Mess",
     "normalized_title": "i m a mess",
@@ -188253,6 +188833,24 @@
     "release_date": null
   },
   {
+    "id": "a2c3bd52aef4ac6122b6cebb",
+    "title": "Cruel Summer",
+    "normalized_title": "cruel summer",
+    "primary_artist_id": "5124f423f7011978d26ba0cf",
+    "credited_artist_ids": [
+      "5124f423f7011978d26ba0cf"
+    ],
+    "aliases": [],
+    "source_titles": [
+      "Cruel Summer"
+    ],
+    "album_id": "64eedd25bfdbc91cc397b1ec",
+    "album_ids": [
+      "64eedd25bfdbc91cc397b1ec"
+    ],
+    "release_date": null
+  },
+  {
     "id": "a2c5a509a33958ad49fc1a33",
     "title": "Got Skin?",
     "normalized_title": "got skin",
@@ -189456,6 +190054,24 @@
     "release_date": null
   },
   {
+    "id": "a3ff2eda5e8103b6d96e9605",
+    "title": "Drive",
+    "normalized_title": "drive",
+    "primary_artist_id": "f34bb6430896c3bb27f2346e",
+    "credited_artist_ids": [
+      "f34bb6430896c3bb27f2346e"
+    ],
+    "aliases": [],
+    "source_titles": [
+      "Drive"
+    ],
+    "album_id": "cc671cba2be7d45aac138fb2",
+    "album_ids": [
+      "cc671cba2be7d45aac138fb2"
+    ],
+    "release_date": null
+  },
+  {
     "id": "a4035a034bd3ef260748e10d",
     "title": "Fountains",
     "normalized_title": "fountains",
@@ -189946,6 +190562,24 @@
     "album_ids": [
       "a91d53e76ccbcff961058047",
       "bc6d48907d4155856656dea1"
+    ],
+    "release_date": null
+  },
+  {
+    "id": "a46d537515b5444416c13125",
+    "title": "(I Just) Died in Your Arms",
+    "normalized_title": "i just died in your arms",
+    "primary_artist_id": "4e9e3497046444a2d4e2173b",
+    "credited_artist_ids": [
+      "4e9e3497046444a2d4e2173b"
+    ],
+    "aliases": [],
+    "source_titles": [
+      "(I Just) Died in Your Arms"
+    ],
+    "album_id": "c7f7713cf643993568ea0881",
+    "album_ids": [
+      "c7f7713cf643993568ea0881"
     ],
     "release_date": null
   },
@@ -203675,12 +204309,16 @@
     "credited_artist_ids": [
       "3570febbc3a281dfe68ded5d"
     ],
-    "aliases": [],
-    "source_titles": [
-      "One More Time"
+    "aliases": [
+      "One More Time (Radio Edit)"
     ],
-    "album_id": "af8a73dd956cb0fbc56ab082",
+    "source_titles": [
+      "One More Time",
+      "One More Time (Radio Edit)"
+    ],
+    "album_id": "7dfb8675fabe567f2499d57a",
     "album_ids": [
+      "7dfb8675fabe567f2499d57a",
       "af8a73dd956cb0fbc56ab082"
     ],
     "release_date": null
@@ -224202,6 +224840,24 @@
     "release_date": null
   },
   {
+    "id": "c301503f53202467bc50a1f0",
+    "title": "Take My Breath Away (Love Theme from \"Top Gun\")",
+    "normalized_title": "take my breath away love theme from top gun",
+    "primary_artist_id": "32193b016362c59cd5c8bf90",
+    "credited_artist_ids": [
+      "32193b016362c59cd5c8bf90"
+    ],
+    "aliases": [],
+    "source_titles": [
+      "Take My Breath Away (Love Theme from \"Top Gun\")"
+    ],
+    "album_id": "6fdd9c9bfaf7de32e09c91c6",
+    "album_ids": [
+      "6fdd9c9bfaf7de32e09c91c6"
+    ],
+    "release_date": null
+  },
+  {
     "id": "c30582575629cc85a34599e6",
     "title": "To The Limit",
     "normalized_title": "to the limit",
@@ -229973,8 +230629,9 @@
       "Set Adrift on Memory Bliss",
       "Set Adrift on Memory Bliss (Re-Recorded)"
     ],
-    "album_id": "4fc240dd97ba41c147506474",
+    "album_id": "40ee44d8d156c8344dcb4a9c",
     "album_ids": [
+      "40ee44d8d156c8344dcb4a9c",
       "4fc240dd97ba41c147506474"
     ],
     "release_date": null
@@ -232812,6 +233469,24 @@
     "album_id": "2b70ab8300803601b977460b",
     "album_ids": [
       "2b70ab8300803601b977460b"
+    ],
+    "release_date": null
+  },
+  {
+    "id": "ca5b53f34b3f6cf77df49db6",
+    "title": "Midnight City",
+    "normalized_title": "midnight city",
+    "primary_artist_id": "a435c459720105532fc79330",
+    "credited_artist_ids": [
+      "a435c459720105532fc79330"
+    ],
+    "aliases": [],
+    "source_titles": [
+      "Midnight City"
+    ],
+    "album_id": "6bc13e2785b6d16678e80f15",
+    "album_ids": [
+      "6bc13e2785b6d16678e80f15"
     ],
     "release_date": null
   },
@@ -237682,6 +238357,24 @@
     "release_date": null
   },
   {
+    "id": "ce312a588c05cc8be0f3e669",
+    "title": "Come Undone",
+    "normalized_title": "come undone",
+    "primary_artist_id": "2ca72d7ea4a1f95f3bc590aa",
+    "credited_artist_ids": [
+      "2ca72d7ea4a1f95f3bc590aa"
+    ],
+    "aliases": [],
+    "source_titles": [
+      "Come Undone"
+    ],
+    "album_id": "e1860078df65f9bbec62e449",
+    "album_ids": [
+      "e1860078df65f9bbec62e449"
+    ],
+    "release_date": null
+  },
+  {
     "id": "ce32f8cdac7e9e492c866a3c",
     "title": "Holiday",
     "normalized_title": "holiday",
@@ -238446,6 +239139,24 @@
     "album_id": "557df47a93010f55dbd5b3ea",
     "album_ids": [
       "557df47a93010f55dbd5b3ea"
+    ],
+    "release_date": null
+  },
+  {
+    "id": "ced6d98d3eb51ba4de6a7536",
+    "title": "Cowboys and Angels",
+    "normalized_title": "cowboys and angels",
+    "primary_artist_id": "39a692e5ae8b3d6a8341e20d",
+    "credited_artist_ids": [
+      "39a692e5ae8b3d6a8341e20d"
+    ],
+    "aliases": [],
+    "source_titles": [
+      "Cowboys and Angels"
+    ],
+    "album_id": "272d381b4c14416cc43bcaee",
+    "album_ids": [
+      "272d381b4c14416cc43bcaee"
     ],
     "release_date": null
   },
@@ -239428,6 +240139,24 @@
     "album_id": "681e76a7335a95681ba13f83",
     "album_ids": [
       "681e76a7335a95681ba13f83"
+    ],
+    "release_date": null
+  },
+  {
+    "id": "cfc251b9c604cfd6b3e1f51b",
+    "title": "I Want Your Sex, Pts. 1 & 2",
+    "normalized_title": "i want your sex pts 1 and 2",
+    "primary_artist_id": "39a692e5ae8b3d6a8341e20d",
+    "credited_artist_ids": [
+      "39a692e5ae8b3d6a8341e20d"
+    ],
+    "aliases": [],
+    "source_titles": [
+      "I Want Your Sex, Pts. 1 & 2"
+    ],
+    "album_id": "140009dc59d5f7d463228a06",
+    "album_ids": [
+      "140009dc59d5f7d463228a06"
     ],
     "release_date": null
   },
@@ -243346,6 +244075,24 @@
     "album_id": "f35d6777665712469abe933f",
     "album_ids": [
       "f35d6777665712469abe933f"
+    ],
+    "release_date": null
+  },
+  {
+    "id": "d30ff690bfbf6232f4865cb8",
+    "title": "Missing",
+    "normalized_title": "missing",
+    "primary_artist_id": "9c505eb8455ad5c81e6f0a15",
+    "credited_artist_ids": [
+      "9c505eb8455ad5c81e6f0a15"
+    ],
+    "aliases": [],
+    "source_titles": [
+      "Missing"
+    ],
+    "album_id": "ee1e4970ce4a4a7588688268",
+    "album_ids": [
+      "ee1e4970ce4a4a7588688268"
     ],
     "release_date": null
   },
@@ -250597,6 +251344,24 @@
     "release_date": null
   },
   {
+    "id": "d91ba43f9af5a6c44f6b1c4c",
+    "title": "Maniac",
+    "normalized_title": "maniac",
+    "primary_artist_id": "b39b8a47eafdcf22d094bfb4",
+    "credited_artist_ids": [
+      "b39b8a47eafdcf22d094bfb4"
+    ],
+    "aliases": [],
+    "source_titles": [
+      "Maniac"
+    ],
+    "album_id": "241d8ff4a9317206bba642c0",
+    "album_ids": [
+      "241d8ff4a9317206bba642c0"
+    ],
+    "release_date": null
+  },
+  {
     "id": "d91baa714ca5fa07f984411a",
     "title": "Malume",
     "normalized_title": "malume",
@@ -251215,6 +251980,24 @@
     "album_id": "0676e96b10f032532b469ac4",
     "album_ids": [
       "0676e96b10f032532b469ac4"
+    ],
+    "release_date": null
+  },
+  {
+    "id": "d9d294b98bda3b4c619d1b21",
+    "title": "Eyes Without a Face",
+    "normalized_title": "eyes without a face",
+    "primary_artist_id": "ae1edd0388db194974bd1fcf",
+    "credited_artist_ids": [
+      "ae1edd0388db194974bd1fcf"
+    ],
+    "aliases": [],
+    "source_titles": [
+      "Eyes Without a Face"
+    ],
+    "album_id": "5dad86bac4fb8b5f5b5d37c3",
+    "album_ids": [
+      "5dad86bac4fb8b5f5b5d37c3"
     ],
     "release_date": null
   },
@@ -262723,6 +263506,24 @@
     "release_date": null
   },
   {
+    "id": "e4d7c419d154a3ead8420162",
+    "title": "Heart",
+    "normalized_title": "heart",
+    "primary_artist_id": "0c9e846d0caec08c24486eb6",
+    "credited_artist_ids": [
+      "0c9e846d0caec08c24486eb6"
+    ],
+    "aliases": [],
+    "source_titles": [
+      "Heart"
+    ],
+    "album_id": "3e718392aa308fad31d77b72",
+    "album_ids": [
+      "3e718392aa308fad31d77b72"
+    ],
+    "release_date": null
+  },
+  {
     "id": "e4db11b4b44fba722e38b130",
     "title": "Deserve",
     "normalized_title": "deserve",
@@ -267148,6 +267949,25 @@
     "release_date": null
   },
   {
+    "id": "e85d3401dd52d7d9bd18cbd2",
+    "title": "Life Is Real",
+    "normalized_title": "life is real",
+    "primary_artist_id": "8b7ef7e3c96d8ca4d0eb0a16",
+    "credited_artist_ids": [
+      "8b7ef7e3c96d8ca4d0eb0a16"
+    ],
+    "aliases": [],
+    "source_titles": [
+      "Life Is Real"
+    ],
+    "album_id": "190244c0484b7e2380e07e0a",
+    "album_ids": [
+      "190244c0484b7e2380e07e0a",
+      "67f5bdd84d6f158107987827"
+    ],
+    "release_date": null
+  },
+  {
     "id": "e85d50bf68411374a054517f",
     "title": "Where the Party At",
     "normalized_title": "where the party at",
@@ -271413,12 +272233,14 @@
     "aliases": [
       "Running up That Hill (A Deal with God)",
       "Running up That Hill (A Deal with God) [2018 Remaster]",
-      "Running Up That Hill (A Deal With God) (2018 Remaster)"
+      "Running Up That Hill (A Deal With God) (2018 Remaster)",
+      "Running Up That Hill (A Deal with God)"
     ],
     "source_titles": [
       "Running Up That Hill (A Deal With God)",
       "Running up That Hill (A Deal with God) [2018 Remaster]",
-      "Running Up That Hill (A Deal With God) (2018 Remaster)"
+      "Running Up That Hill (A Deal With God) (2018 Remaster)",
+      "Running Up That Hill (A Deal with God)"
     ],
     "album_id": "3d12b997da2510ece880f989",
     "album_ids": [
@@ -288985,6 +289807,27 @@
     "release_date": null
   },
   {
+    "id": "fa4889a513e0bd9ad34f73d5",
+    "title": "Save a Prayer",
+    "normalized_title": "save a prayer",
+    "primary_artist_id": "2ca72d7ea4a1f95f3bc590aa",
+    "credited_artist_ids": [
+      "2ca72d7ea4a1f95f3bc590aa"
+    ],
+    "aliases": [
+      "Save A Prayer (2009 Remaster)"
+    ],
+    "source_titles": [
+      "Save a Prayer",
+      "Save A Prayer (2009 Remaster)"
+    ],
+    "album_id": "f1fcf534c4474feeda20b5ed",
+    "album_ids": [
+      "f1fcf534c4474feeda20b5ed"
+    ],
+    "release_date": null
+  },
+  {
     "id": "fa578b66ba4761e034613b9e",
     "title": "You Have Been Loved",
     "normalized_title": "you have been loved",
@@ -289116,6 +289959,28 @@
     "album_id": "bd7b3a8f6d8b32ce75ba6c50",
     "album_ids": [
       "bd7b3a8f6d8b32ce75ba6c50"
+    ],
+    "release_date": null
+  },
+  {
+    "id": "fa7a1547f4f446b2a6adb041",
+    "title": "Flower In A Hurricane [From GTAVI: Original Score]",
+    "normalized_title": "flower in a hurricane from gtavi original score",
+    "primary_artist_id": "42a3482a4531ce45de6ec7da",
+    "credited_artist_ids": [
+      "42a3482a4531ce45de6ec7da",
+      "04fffbb092a058b2e7d87f7b",
+      "c4e8e7caf8b979ec4448aa16"
+    ],
+    "aliases": [
+      "Flower In A Hurricane [From GTAVI: Original Score] (feat. King Gizzard & the Lizard Wizard)"
+    ],
+    "source_titles": [
+      "Flower In A Hurricane [From GTAVI: Original Score] (feat. King Gizzard & the Lizard Wizard)"
+    ],
+    "album_id": "63ef1761431589e689f34415",
+    "album_ids": [
+      "63ef1761431589e689f34415"
     ],
     "release_date": null
   },

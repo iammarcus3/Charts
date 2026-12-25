@@ -1782,6 +1782,35 @@
     "release_date": null
   },
   {
+    "id": "140009dc59d5f7d463228a06",
+    "title": "Faith",
+    "normalized_title": "faith",
+    "primary_artist_id": "39a692e5ae8b3d6a8341e20d",
+    "track_ids": [
+      "1dce68a5da6a82595f0cc6a6",
+      "3a20fd1c4b2118e1eec4332a",
+      "3f6ab0c41eba381a6e182b56",
+      "41ecc5e1b4c01790dbf7472b",
+      "4b3df1d9c46fa5e8de1370a3",
+      "4d08f615eabf8394423d86e7",
+      "8d4b4d87e920050633719bdd",
+      "cfc251b9c604cfd6b3e1f51b"
+    ],
+    "source_titles": [
+      "Faith",
+      "Faith (2010 Remastered)",
+      "Faith (Remastered)",
+      "Faith (Remastered Bonus Track Version)"
+    ],
+    "edition_labels": [
+      "Faith (2010 Remastered)",
+      "Faith (Remastered)",
+      "Faith (Remastered Bonus Track Version)"
+    ],
+    "canonicalization_rule": "bracketed_album_family",
+    "release_date": null
+  },
+  {
     "id": "1407f92d7b08847143ff1461",
     "title": "In My Own Words",
     "normalized_title": "in my own words",
@@ -5931,6 +5960,24 @@
     "release_date": null
   },
   {
+    "id": "3e718392aa308fad31d77b72",
+    "title": "Actually: Further Listening 1987 - 1988",
+    "normalized_title": "actually further listening 1987 1988",
+    "primary_artist_id": "0c9e846d0caec08c24486eb6",
+    "track_ids": [
+      "1e2e2f501445a1e7fc5ccd4f",
+      "66781921a505c1158bb7d113",
+      "8f265ba4c7498e44a715cfd2",
+      "e4d7c419d154a3ead8420162"
+    ],
+    "source_titles": [
+      "Actually: Further Listening 1987 - 1988"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family",
+    "release_date": null
+  },
+  {
     "id": "3eb58e6787d93ae89d4d2564",
     "title": "Might Delete Later",
     "normalized_title": "might delete later",
@@ -7489,6 +7536,26 @@
     "release_date": null
   },
   {
+    "id": "4efa270eece07382b2fb8230",
+    "title": "Picture Book",
+    "normalized_title": "picture book",
+    "primary_artist_id": "127ab85f55f07faad9b9b138",
+    "track_ids": [
+      "0bd70ce3ceceeaf47bf1b3e1",
+      "94fe63e812e817ea3ba16961",
+      "d2d6f7626ca35a04d2b30e75"
+    ],
+    "source_titles": [
+      "Picture Book",
+      "Picture Book (Expanded Version)"
+    ],
+    "edition_labels": [
+      "Picture Book (Expanded Version)"
+    ],
+    "canonicalization_rule": "bracketed_album_family",
+    "release_date": null
+  },
+  {
     "id": "4f0fcdbabbfaa3a7026c82f2",
     "title": "031 Studio Camp 2.0",
     "normalized_title": "031 studio camp 2 0",
@@ -9027,7 +9094,8 @@
       "The E.N.D. (The Energy Never Dies) [Deluxe]",
       "The E.N.D. (The Energy Never Dies) [Deluxe Version]",
       "THE E.N.D. (THE ENERGY NEVER DIES) [International Version]",
-      "The E.N.D. (The Energy Never Dies)"
+      "The E.N.D. (The Energy Never Dies)",
+      "THE E.N.D. (THE ENERGY NEVER DIES) (International Version)"
     ],
     "edition_labels": [
       "THE E.N.D. (THE ENERGY NEVER DIES)",
@@ -9035,7 +9103,8 @@
       "The E.N.D. (The Energy Never Dies) [Deluxe]",
       "The E.N.D. (The Energy Never Dies) [Deluxe Version]",
       "THE E.N.D. (THE ENERGY NEVER DIES) [International Version]",
-      "The E.N.D. (The Energy Never Dies)"
+      "The E.N.D. (The Energy Never Dies)",
+      "THE E.N.D. (THE ENERGY NEVER DIES) (International Version)"
     ],
     "canonicalization_rule": "bracketed_album_family",
     "release_date": null
@@ -9986,6 +10055,23 @@
     ],
     "source_titles": [
       "Speak Now"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family",
+    "release_date": null
+  },
+  {
+    "id": "6b797a14984678f53fa0d958",
+    "title": "Number Ones",
+    "normalized_title": "number ones",
+    "primary_artist_id": "0f82792eefe3cbf090481849",
+    "track_ids": [
+      "0b76a2a70cc848f3c2070956",
+      "6f5296720f023ca95c3b803d",
+      "da773a84b24057c4ba37b6f1"
+    ],
+    "source_titles": [
+      "Number Ones"
     ],
     "edition_labels": [],
     "canonicalization_rule": "bracketed_album_family",

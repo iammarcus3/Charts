@@ -143,6 +143,17 @@
     "resolution": "meaningful_parenthetical_title_retained_for_review"
   },
   {
+    "track_id": "a46d537515b5444416c13125",
+    "artist_id": "4e9e3497046444a2d4e2173b",
+    "source_title": "(I Just) Died in Your Arms",
+    "bracketed_annotations": [
+      "(I Just)"
+    ],
+    "canonical_title": "(I Just) Died in Your Arms",
+    "flagged": true,
+    "resolution": "meaningful_parenthetical_title_retained_for_review"
+  },
+  {
     "track_id": "83ba35a1665942b95b1bcf6c",
     "artist_id": "ab68b9a4b5bb7d96854ee05a",
     "source_title": "(I Wanna Take) Forever Tonight",
@@ -1324,6 +1335,17 @@
     "canonical_title": "A Girl Like You",
     "flagged": true,
     "resolution": "version_or_credit_annotation_normalized_to_canonical_song"
+  },
+  {
+    "track_id": "3f6ab0c41eba381a6e182b56",
+    "artist_id": "39a692e5ae8b3d6a8341e20d",
+    "source_title": "A Last Request (I Want Your Sex)",
+    "bracketed_annotations": [
+      "(I Want Your Sex)"
+    ],
+    "canonical_title": "A Last Request (I Want Your Sex)",
+    "flagged": true,
+    "resolution": "meaningful_parenthetical_title_retained_for_review"
   },
   {
     "track_id": "4e9e3c2fa3d6f6bc4f2ef19c",
@@ -14999,6 +15021,18 @@
     "resolution": "version_or_credit_annotation_normalized_to_canonical_song"
   },
   {
+    "track_id": "fa7a1547f4f446b2a6adb041",
+    "artist_id": "42a3482a4531ce45de6ec7da",
+    "source_title": "Flower In A Hurricane [From GTAVI: Original Score] (feat. King Gizzard & the Lizard Wizard)",
+    "bracketed_annotations": [
+      "[From GTAVI: Original Score]",
+      "(feat. King Gizzard & the Lizard Wizard)"
+    ],
+    "canonical_title": "Flower In A Hurricane [From GTAVI: Original Score]",
+    "flagged": true,
+    "resolution": "version_or_credit_annotation_normalized_to_canonical_song"
+  },
+  {
     "track_id": "1de2b62e343931024de40c86",
     "artist_id": "42a3482a4531ce45de6ec7da",
     "source_title": "Flower In A Hurricane [from GTAVI] (feat. King Gizzard & the Lizard Wizard)",
@@ -16728,6 +16762,17 @@
     "canonical_title": "Gimme That Remix",
     "flagged": true,
     "resolution": "version_or_credit_annotation_normalized_to_canonical_song"
+  },
+  {
+    "track_id": "86baf467c2c3b4c2b234f15f",
+    "artist_id": "aa4e3aff48b039eb9d7fdce7",
+    "source_title": "Gimme! Gimme! Gimme! (Sgt Slick's Melbourne Recut)",
+    "bracketed_annotations": [
+      "(Sgt Slick's Melbourne Recut)"
+    ],
+    "canonical_title": "Gimme! Gimme! Gimme! (Sgt Slick's Melbourne Recut)",
+    "flagged": true,
+    "resolution": "meaningful_parenthetical_title_retained_for_review"
   },
   {
     "track_id": "6b366cb09edad4c5348c53cc",
@@ -20738,6 +20783,17 @@
   {
     "track_id": "14decbddf8f2fad9181bdb48",
     "artist_id": "39a692e5ae8b3d6a8341e20d",
+    "source_title": "I Knew You Were Waiting (For Me)",
+    "bracketed_annotations": [
+      "(For Me)"
+    ],
+    "canonical_title": "I Knew You Were Waiting (For Me)",
+    "flagged": true,
+    "resolution": "meaningful_parenthetical_title_retained_for_review"
+  },
+  {
+    "track_id": "3e9d6e25fb3bfe91b9391e84",
+    "artist_id": "bc71e6b08a09d57d6809190e",
     "source_title": "I Knew You Were Waiting (For Me)",
     "bracketed_annotations": [
       "(For Me)"
@@ -30714,6 +30770,29 @@
     "resolution": "version_or_credit_annotation_normalized_to_canonical_song"
   },
   {
+    "track_id": "0bd70ce3ceceeaf47bf1b3e1",
+    "artist_id": "127ab85f55f07faad9b9b138",
+    "source_title": "Money's Too Tight (To Mention)",
+    "bracketed_annotations": [
+      "(To Mention)"
+    ],
+    "canonical_title": "Money's Too Tight (To Mention)",
+    "flagged": true,
+    "resolution": "meaningful_parenthetical_title_retained_for_review"
+  },
+  {
+    "track_id": "0bd70ce3ceceeaf47bf1b3e1",
+    "artist_id": "127ab85f55f07faad9b9b138",
+    "source_title": "Money's Too Tight (To Mention) [2008 Remaster]",
+    "bracketed_annotations": [
+      "(To Mention)",
+      "[2008 Remaster]"
+    ],
+    "canonical_title": "Money's Too Tight (To Mention)",
+    "flagged": true,
+    "resolution": "version_or_credit_annotation_normalized_to_canonical_song"
+  },
+  {
     "track_id": "3b76d4b746d48ca70094acc2",
     "artist_id": "36c90c7dd7224f7113ad24ea",
     "source_title": "Money, Power & Respect (Feat. DMX & Lil' Kim)",
@@ -34602,6 +34681,17 @@
       "(Remix; 2007 Remaster)"
     ],
     "canonical_title": "One More Chance / Stay with Me",
+    "flagged": true,
+    "resolution": "version_or_credit_annotation_normalized_to_canonical_song"
+  },
+  {
+    "track_id": "b0f35dfaa783879ba253ca64",
+    "artist_id": "3570febbc3a281dfe68ded5d",
+    "source_title": "One More Time (Radio Edit)",
+    "bracketed_annotations": [
+      "(Radio Edit)"
+    ],
+    "canonical_title": "One More Time",
     "flagged": true,
     "resolution": "version_or_credit_annotation_normalized_to_canonical_song"
   },
@@ -39178,6 +39268,17 @@
   {
     "track_id": "ebcdc29442b27e06b9b7b35e",
     "artist_id": "57189504bea1ac84f63fa75b",
+    "source_title": "Running Up That Hill (A Deal with God)",
+    "bracketed_annotations": [
+      "(A Deal with God)"
+    ],
+    "canonical_title": "Running Up That Hill (A Deal With God)",
+    "flagged": true,
+    "resolution": "meaningful_parenthetical_title_retained_for_review"
+  },
+  {
+    "track_id": "ebcdc29442b27e06b9b7b35e",
+    "artist_id": "57189504bea1ac84f63fa75b",
     "source_title": "Running Up That Hill (A Deal With God) (2018 Remaster)",
     "bracketed_annotations": [
       "(A Deal With God)",
@@ -39638,6 +39739,17 @@
       "(feat. Beyoncé)"
     ],
     "canonical_title": "Savage Remix",
+    "flagged": true,
+    "resolution": "version_or_credit_annotation_normalized_to_canonical_song"
+  },
+  {
+    "track_id": "fa4889a513e0bd9ad34f73d5",
+    "artist_id": "2ca72d7ea4a1f95f3bc590aa",
+    "source_title": "Save A Prayer (2009 Remaster)",
+    "bracketed_annotations": [
+      "(2009 Remaster)"
+    ],
+    "canonical_title": "Save a Prayer",
     "flagged": true,
     "resolution": "version_or_credit_annotation_normalized_to_canonical_song"
   },
@@ -44155,6 +44267,17 @@
     "resolution": "version_or_credit_annotation_normalized_to_canonical_song"
   },
   {
+    "track_id": "1ac4a175463af48e45e074e2",
+    "artist_id": "c9a78abaa3cbe25e119f9a35",
+    "source_title": "Tainted Love (Remastered 2008)",
+    "bracketed_annotations": [
+      "(Remastered 2008)"
+    ],
+    "canonical_title": "Tainted Love",
+    "flagged": true,
+    "resolution": "version_or_credit_annotation_normalized_to_canonical_song"
+  },
+  {
     "track_id": "afb708ac007fdef9feee5f4b",
     "artist_id": "2aad910689433872264901c8",
     "source_title": "Take A Bow (Main)",
@@ -44352,6 +44475,17 @@
     "canonical_title": "Take My Breath",
     "flagged": true,
     "resolution": "version_or_credit_annotation_normalized_to_canonical_song"
+  },
+  {
+    "track_id": "c301503f53202467bc50a1f0",
+    "artist_id": "32193b016362c59cd5c8bf90",
+    "source_title": "Take My Breath Away (Love Theme from \"Top Gun\")",
+    "bracketed_annotations": [
+      "(Love Theme from \"Top Gun\")"
+    ],
+    "canonical_title": "Take My Breath Away (Love Theme from \"Top Gun\")",
+    "flagged": true,
+    "resolution": "meaningful_parenthetical_title_retained_for_review"
   },
   {
     "track_id": "3d57b3377c85c2e72ff4e72f",
@@ -50483,6 +50617,18 @@
       "(Radio Edit)"
     ],
     "canonical_title": "What Goes Around...Comes Around",
+    "flagged": true,
+    "resolution": "version_or_credit_annotation_normalized_to_canonical_song"
+  },
+  {
+    "track_id": "8f265ba4c7498e44a715cfd2",
+    "artist_id": "0c9e846d0caec08c24486eb6",
+    "source_title": "What Have I Done to Deserve This? (with Dusty Springfield) (feat. Dusty Springfield)",
+    "bracketed_annotations": [
+      "(with Dusty Springfield)",
+      "(feat. Dusty Springfield)"
+    ],
+    "canonical_title": "What Have I Done to Deserve This?",
     "flagged": true,
     "resolution": "version_or_credit_annotation_normalized_to_canonical_song"
   },
