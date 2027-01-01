@@ -6,6 +6,7 @@ on:
   push:
     paths:
       - '.github/workflows/fetch-scrobbles.yml'
+      - 'scripts/update_scrobbles.js'
   schedule:
     # Single weekly run: 01:05 Friday in South Africa (SAST, UTC+2).
     # Five minutes past the hour helps avoid GitHub's busiest schedule minute.
@@ -46,6 +47,19 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_REPO: ${{ github.repository }}
           GITHUB_BRANCH: main
+          LASTFM_API_KEY: ${{ secrets.LASTFM_API_KEY }}
+
+      - name: Commit updated listening history
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- "raw/listening_history/zerocharts-scrobbles-iammarcus3 (1) (2).json"
+          if git diff --cached --quiet; then
+            echo "No listening-history changes to commit."
+          else
+            git commit -m "chore: update Last.fm listening history"
+            git push origin HEAD:main
+          fi
 
       - name: Trigger Music Vault Build
         # Commits made with GITHUB_TOKEN do not trigger push-based workflows.
