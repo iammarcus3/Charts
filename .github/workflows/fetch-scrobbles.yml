@@ -50,15 +50,27 @@ jobs:
 
       - name: Commit updated listening history
         run: |
+          HISTORY_FILE="raw/listening_history/zerocharts-scrobbles-iammarcus3 (1) (2).json"
+          UPDATED_FILE="$(mktemp)"
+          cp "$HISTORY_FILE" "$UPDATED_FILE"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- "raw/listening_history/zerocharts-scrobbles-iammarcus3 (1) (2).json"
-          if git diff --cached --quiet; then
-            echo "No listening-history changes to commit."
-          else
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git reset --hard origin/main
+            cp "$UPDATED_FILE" "$HISTORY_FILE"
+            git add -- "$HISTORY_FILE"
+            if git diff --cached --quiet; then
+              echo "Listening history is already up to date."
+              exit 0
+            fi
             git commit -m "chore: update Last.fm listening history"
-            git push origin HEAD:main
-          fi
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            echo "Push raced with another main commit; retrying against latest main (attempt $attempt/3)."
+          done
+          exit 1
 
       - name: Trigger Music Vault Build
         # Commits made with GITHUB_TOKEN do not trigger push-based workflows.
