@@ -265,7 +265,7 @@ async function main() {
   // Fetch one second before the newest scrobble to catch overlapping records.
   // This also works for multiple plays recorded at the same second.
   const latestTimestamp =
-    timestamps.length > 0 ? Math.max(...timestamps) : null;
+    timestamps.length > 0 ? timestamps.reduce((max, value) => Math.max(max, value), -Infinity) : null;
 
   const fetchFrom =
     latestTimestamp === null
@@ -304,11 +304,11 @@ async function main() {
       ...(existing.range || {}),
       from:
         validTimestamps.length > 0
-          ? new Date(Math.min(...validTimestamps) * 1000).toISOString()
+          ? new Date(validTimestamps.reduce((min, value) => Math.min(min, value), Infinity) * 1000).toISOString()
           : null,
       to:
         validTimestamps.length > 0
-          ? new Date(Math.max(...validTimestamps) * 1000).toISOString()
+          ? new Date(validTimestamps.reduce((max, value) => Math.max(max, value), -Infinity) * 1000).toISOString()
           : null,
     },
     exported_at: new Date().toISOString(),
