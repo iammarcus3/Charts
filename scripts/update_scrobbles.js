@@ -28,7 +28,7 @@ function normalize(value) {
 }
 
 function getTimestamp(scrobble) {
-  const raw = scrobble?.date?.uts;
+  const raw = scrobble?.timestamp ?? scrobble?.date?.uts;
   if (raw === undefined || raw === null || raw === "") return null;
 
   const timestamp = Number(raw);
