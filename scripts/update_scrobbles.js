@@ -1,6 +1,8 @@
 const fetch = require("node-fetch");
+const fs = require("fs");
+const path = require("path");
 
-const API_KEY = "ed9c6dcac73ea1adcd3750efeea9b822";
+const API_KEY = process.env.LASTFM_API_KEY;
 const LASTFM_USER = process.env.LASTFM_USER || "IAMMARCUS3";
 
 const GITHUB_TOKEN = process.env.GITHUB_TOKEN;
@@ -246,82 +248,8 @@ async function fetchNewScrobbles(from) {
   return results;
 }
 
-async function saveToGitHub(payload, sha) {
-  const makeBody = (data, currentSha) => {
-    const body = {
-      message: "chore: update Last.fm listening history",
-      content: Buffer.from(
-        JSON.stringify(data, null, 2),
-        "utf8"
-      ).toString("base64"),
-      branch: BRANCH,
-    };
-    if (currentSha) body.sha = currentSha;
-    return body;
-  };
-
-  const put = (body) => githubRequest(GITHUB_API, {
-    method: "PUT",
-    headers: {
-      "Content-Type": "application/json",
-    },
-    body: JSON.stringify(body),
-  });
-
-  try {
-    return await put(makeBody(payload, sha));
-  } catch (error) {
-    // A 5xx response can be returned after GitHub has already accepted a PUT.
-    // Re-read the file before retrying so an ambiguous response cannot create
-    // a duplicate write or overwrite a newer concurrent update.
-    const recoverable = error.status === 409 || RETRYABLE_GITHUB_STATUSES.has(error.status);
-    if (!recoverable) throw error;
-
-    const latest = await readExistingFile();
-    if (!Array.isArray(latest.data.scrobbles)) throw error;
-
-    const latestKeys = new Set(latest.data.scrobbles.map(scrobbleKey));
-    const payloadKeys = payload.scrobbles.map(scrobbleKey);
-
-    if (payloadKeys.every((key) => latestKeys.has(key))) {
-      console.log("GitHub already contains the complete Last.fm history payload.");
-      return latest;
-    }
-
-    // Merge any records written by another run before retrying with the fresh SHA.
-    const mergedScrobbles = [...latest.data.scrobbles];
-    for (const scrobble of payload.scrobbles) {
-      const key = scrobbleKey(scrobble);
-      if (!latestKeys.has(key)) {
-        latestKeys.add(key);
-        mergedScrobbles.push(scrobble);
-      }
-    }
-    mergedScrobbles.sort((a, b) => (getTimestamp(a) ?? 0) - (getTimestamp(b) ?? 0));
-
-    const timestamps = mergedScrobbles
-      .map(getTimestamp)
-      .filter((timestamp) => timestamp !== null);
-    const recoveredPayload = {
-      ...latest.data,
-      ...payload,
-      scrobbles: mergedScrobbles,
-      total: mergedScrobbles.length,
-      range: {
-        ...(latest.data.range || {}),
-        from: timestamps.length ? new Date(Math.min(...timestamps) * 1000).toISOString() : null,
-        to: timestamps.length ? new Date(Math.max(...timestamps) * 1000).toISOString() : null,
-      },
-      exported_at: payload.exported_at,
-    };
-
-    console.warn("Retrying Last.fm history save using the latest GitHub file SHA.");
-    return put(makeBody(recoveredPayload, latest.sha));
-  }
-}
-
 async function main() {
-  const { sha, data: existing } = await readExistingFile();
+  const { data: existing } = await readExistingFile();
 
   if (!Array.isArray(existing.scrobbles)) {
     throw new Error(
@@ -392,7 +320,8 @@ async function main() {
     return;
   }
 
-  await saveToGitHub(payload, sha);
+  fs.mkdirSync(path.dirname(FILE_PATH), { recursive: true });
+  fs.writeFileSync(FILE_PATH, `${JSON.stringify(payload, null, 2)}\n`, "utf8");
 
   console.log("Last.fm history successfully updated!");
   console.log(`Previously stored: ${existingScrobbles.length}`);
