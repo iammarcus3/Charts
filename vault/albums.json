@@ -1332,6 +1332,23 @@
     "release_date": null
   },
   {
+    "id": "0e63e0e8bdf009df65717845",
+    "title": "24K Magic - Musicfire.in",
+    "normalized_title": "24k magic musicfire in",
+    "primary_artist_id": "6c2e3093771abe9d6d159674",
+    "track_ids": [
+      "347d0232669b0988296570c9",
+      "b962102ed61b2a11ef6afc2c",
+      "d252436d5c024a4729b08025"
+    ],
+    "source_titles": [
+      "24K Magic - Musicfire.in"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family",
+    "release_date": null
+  },
+  {
     "id": "0e6d365379bb98ae0ae0aee3",
     "title": "10 Songs",
     "normalized_title": "10 songs",
@@ -1798,14 +1815,14 @@
     ],
     "source_titles": [
       "Faith",
-      "Faith (2010 Remastered)",
+      "Faith (Remastered Bonus Track Version)",
       "Faith (Remastered)",
-      "Faith (Remastered Bonus Track Version)"
+      "Faith (2010 Remastered)"
     ],
     "edition_labels": [
-      "Faith (2010 Remastered)",
+      "Faith (Remastered Bonus Track Version)",
       "Faith (Remastered)",
-      "Faith (Remastered Bonus Track Version)"
+      "Faith (2010 Remastered)"
     ],
     "canonicalization_rule": "bracketed_album_family",
     "release_date": null
@@ -2083,19 +2100,19 @@
       "f383fc92b7c53261b9064881"
     ],
     "source_titles": [
-      "Ivory",
+      "Ivory (Apple Music Up Next Film Edition)",
       "Ivory (Marfil) [Apple Music Up Next Film Edition]",
-      "Ivory (Marfil)",
+      "Ivory",
       "Ivory (Apple Music Edition)",
-      "Ivory (Marfil) [Apple Music Edition]",
-      "Ivory (Apple Music Up Next Film Edition)"
+      "Ivory (Marfil)",
+      "Ivory (Marfil) [Apple Music Edition]"
     ],
     "edition_labels": [
+      "Ivory (Apple Music Up Next Film Edition)",
       "Ivory (Marfil) [Apple Music Up Next Film Edition]",
-      "Ivory (Marfil)",
       "Ivory (Apple Music Edition)",
-      "Ivory (Marfil) [Apple Music Edition]",
-      "Ivory (Apple Music Up Next Film Edition)"
+      "Ivory (Marfil)",
+      "Ivory (Marfil) [Apple Music Edition]"
     ],
     "canonicalization_rule": "bracketed_album_family",
     "release_date": null
@@ -3014,12 +3031,12 @@
     ],
     "source_titles": [
       "Dangerous Woman",
-      "Dangerous Woman (Tenth Anniversary Edition)",
-      "Dangerous Woman (Deluxe)"
+      "Dangerous Woman (Deluxe)",
+      "Dangerous Woman (Tenth Anniversary Edition)"
     ],
     "edition_labels": [
-      "Dangerous Woman (Tenth Anniversary Edition)",
-      "Dangerous Woman (Deluxe)"
+      "Dangerous Woman (Deluxe)",
+      "Dangerous Woman (Tenth Anniversary Edition)"
     ],
     "canonicalization_rule": "bracketed_album_family",
     "release_date": null
@@ -3661,8 +3678,8 @@
       "f81f6de03234764036fcdadc"
     ],
     "source_titles": [
-      "eternal sunshine (slightly deluxe)",
-      "eternal sunshine"
+      "eternal sunshine",
+      "eternal sunshine (slightly deluxe)"
     ],
     "edition_labels": [
       "eternal sunshine (slightly deluxe)"
@@ -3687,12 +3704,12 @@
     ],
     "source_titles": [
       "Ready to Die",
-      "Ready to Die (The Remaster; 2015 Remaster)",
-      "Ready To Die (The Remaster)"
+      "Ready To Die (The Remaster)",
+      "Ready to Die (The Remaster; 2015 Remaster)"
     ],
     "edition_labels": [
-      "Ready to Die (The Remaster; 2015 Remaster)",
-      "Ready To Die (The Remaster)"
+      "Ready To Die (The Remaster)",
+      "Ready to Die (The Remaster; 2015 Remaster)"
     ],
     "canonicalization_rule": "bracketed_album_family",
     "release_date": null
@@ -5122,8 +5139,8 @@
     ],
     "source_titles": [
       "F.A.M.E. (Expanded Edition)",
-      "F.A.M.E. (Deluxe Version)",
-      "F.A.M.E."
+      "F.A.M.E.",
+      "F.A.M.E. (Deluxe Version)"
     ],
     "edition_labels": [
       "F.A.M.E. (Expanded Edition)",
@@ -5505,18 +5522,18 @@
     "source_titles": [
       "In The Lonely Hour",
       "In the Lonely Hour",
-      "In The Lonely Hour (10th Anniversary Edition / Deluxe)",
+      "In the Lonely Hour (Deluxe)",
       "In the Lonely Hour (Drowning Shadows Edition)",
       "In the Lonely Hour (Deluxe Edition)",
       "In the Lonely Hour (Japanese Edition)",
-      "In the Lonely Hour (Deluxe)"
+      "In The Lonely Hour (10th Anniversary Edition / Deluxe)"
     ],
     "edition_labels": [
-      "In The Lonely Hour (10th Anniversary Edition / Deluxe)",
+      "In the Lonely Hour (Deluxe)",
       "In the Lonely Hour (Drowning Shadows Edition)",
       "In the Lonely Hour (Deluxe Edition)",
       "In the Lonely Hour (Japanese Edition)",
-      "In the Lonely Hour (Deluxe)"
+      "In The Lonely Hour (10th Anniversary Edition / Deluxe)"
     ],
     "canonicalization_rule": "bracketed_album_family",
     "release_date": null
@@ -5717,6 +5734,7 @@
     "normalized_title": "goodies",
     "primary_artist_id": "a04f4adaab09fe309bf2e85d",
     "track_ids": [
+      "2d120d02a550c32df8ffca3f",
       "a9a9c363f6da4ad00c40e681",
       "c15706a901c40ec34d835153",
       "d4a4022df4ab6ce2ea6e8b53"
@@ -5779,9 +5797,9 @@
     "source_titles": [
       "Who Is Jill Scott?: Words and Sounds, Vol. 1 (2020 Remastered)",
       "Who Is Jill Scott? Words and Sounds, Vol. 1",
-      "Who Is Jill Scott: Words and Sounds, Vol. 1",
+      "Who Is Jill Scott?: Words and Sounds, Vol. 1",
       "Who Is Jill Scott? - Words and Sounds, Vol. 1",
-      "Who Is Jill Scott?: Words and Sounds, Vol. 1"
+      "Who Is Jill Scott: Words and Sounds, Vol. 1"
     ],
     "edition_labels": [
       "Who Is Jill Scott?: Words and Sounds, Vol. 1 (2020 Remastered)"
@@ -5853,12 +5871,12 @@
     ],
     "source_titles": [
       "The Fame Monster",
-      "The Fame Monster (International Deluxe)",
-      "The Fame Monster (Deluxe Edition)"
+      "The Fame Monster (Deluxe Edition)",
+      "The Fame Monster (International Deluxe)"
     ],
     "edition_labels": [
-      "The Fame Monster (International Deluxe)",
-      "The Fame Monster (Deluxe Edition)"
+      "The Fame Monster (Deluxe Edition)",
+      "The Fame Monster (International Deluxe)"
     ],
     "canonicalization_rule": "bracketed_album_family",
     "release_date": null
@@ -6116,8 +6134,8 @@
       "b4db373594cf29d1b9f81ca5"
     ],
     "source_titles": [
-      "Gold-Diggers Sound",
-      "Gold-Diggers Sound (Apple Music Edition)"
+      "Gold-Diggers Sound (Apple Music Edition)",
+      "Gold-Diggers Sound"
     ],
     "edition_labels": [
       "Gold-Diggers Sound (Apple Music Edition)"
@@ -7104,12 +7122,12 @@
     ],
     "source_titles": [
       "Take Care",
-      "Take Care (Deluxe)",
-      "Take Care (Deluxe Version)"
+      "Take Care (Deluxe Version)",
+      "Take Care (Deluxe)"
     ],
     "edition_labels": [
-      "Take Care (Deluxe)",
-      "Take Care (Deluxe Version)"
+      "Take Care (Deluxe Version)",
+      "Take Care (Deluxe)"
     ],
     "canonicalization_rule": "bracketed_album_family",
     "release_date": null
@@ -7366,16 +7384,16 @@
     ],
     "source_titles": [
       "Red",
-      "Red (Taylor’s Version) [+ A Message From Taylor]",
-      "Red (Taylor's Version)",
       "Red (Big Machine Radio Release Special)",
-      "Red (Deluxe Version)"
+      "Red (Deluxe Version)",
+      "Red (Taylor's Version)",
+      "Red (Taylor’s Version) [+ A Message From Taylor]"
     ],
     "edition_labels": [
-      "Red (Taylor’s Version) [+ A Message From Taylor]",
-      "Red (Taylor's Version)",
       "Red (Big Machine Radio Release Special)",
-      "Red (Deluxe Version)"
+      "Red (Deluxe Version)",
+      "Red (Taylor's Version)",
+      "Red (Taylor’s Version) [+ A Message From Taylor]"
     ],
     "canonicalization_rule": "bracketed_album_family",
     "release_date": null
@@ -7719,8 +7737,8 @@
       "b604c54a7ea56cf48ae322e0"
     ],
     "source_titles": [
-      "Waiting to Exhale (Original Soundtrack Album)",
-      "Waiting to Exhale"
+      "Waiting to Exhale",
+      "Waiting to Exhale (Original Soundtrack Album)"
     ],
     "edition_labels": [
       "Waiting to Exhale (Original Soundtrack Album)"
@@ -7997,8 +8015,8 @@
     ],
     "source_titles": [
       "Get Rich Or Die Tryin'",
-      "Get Rich Or Die Tryin",
-      "Get Rich or Die Tryin'"
+      "Get Rich or Die Tryin'",
+      "Get Rich Or Die Tryin"
     ],
     "edition_labels": [],
     "canonicalization_rule": "bracketed_album_family",
@@ -8257,14 +8275,14 @@
     ],
     "source_titles": [
       "True Blue",
-      "True Blue (35th Anniversary Edition)",
       "True Blue (Bonus Tracks)",
-      "True Blue (Reissue)"
+      "True Blue (Reissue)",
+      "True Blue (35th Anniversary Edition)"
     ],
     "edition_labels": [
-      "True Blue (35th Anniversary Edition)",
       "True Blue (Bonus Tracks)",
-      "True Blue (Reissue)"
+      "True Blue (Reissue)",
+      "True Blue (35th Anniversary Edition)"
     ],
     "canonicalization_rule": "bracketed_album_family",
     "release_date": null
@@ -8685,13 +8703,15 @@
     "source_titles": [
       "Nothing Was The Same - Deluxe",
       "Nothing Was the Same (Deluxe)",
+      "Nothing Was the Same",
       "Nothing Was the Same - Deluxe",
-      "Nothing Was the Same"
+      "Nothing Was The Same (Deluxe)"
     ],
     "edition_labels": [
       "Nothing Was The Same - Deluxe",
       "Nothing Was the Same (Deluxe)",
-      "Nothing Was the Same - Deluxe"
+      "Nothing Was the Same - Deluxe",
+      "Nothing Was The Same (Deluxe)"
     ],
     "canonicalization_rule": "bracketed_album_family",
     "release_date": null
@@ -8789,8 +8809,8 @@
       "fae2d5d6f544bd6fcd0aeed8"
     ],
     "source_titles": [
-      "Music (Bonus Track Version)",
-      "Music"
+      "Music",
+      "Music (Bonus Track Version)"
     ],
     "edition_labels": [
       "Music (Bonus Track Version)"
@@ -8853,8 +8873,8 @@
     ],
     "source_titles": [
       "HIStory - PAST, PRESENT AND FUTURE - BOOK I",
-      "HIStory - Past, Present and Future - Book I",
-      "HIStory: Past, Present and Future, Book I"
+      "HIStory: Past, Present and Future, Book I",
+      "HIStory - Past, Present and Future - Book I"
     ],
     "edition_labels": [],
     "canonicalization_rule": "bracketed_album_family",
@@ -9478,8 +9498,8 @@
       "cc752e840680d6d07b9d2d88"
     ],
     "source_titles": [
-      "Exodus",
-      "Exodus (Deluxe Edition)"
+      "Exodus (Deluxe Edition)",
+      "Exodus"
     ],
     "edition_labels": [
       "Exodus (Deluxe Edition)"
@@ -9662,13 +9682,13 @@
     ],
     "source_titles": [
       "Songs In A Minor (Expanded Edition)",
-      "Songs In A Minor (Deluxe Edition)",
-      "Songs In A Minor (20th Anniversary Edition)"
+      "Songs In A Minor (20th Anniversary Edition)",
+      "Songs In A Minor (Deluxe Edition)"
     ],
     "edition_labels": [
       "Songs In A Minor (Expanded Edition)",
-      "Songs In A Minor (Deluxe Edition)",
-      "Songs In A Minor (20th Anniversary Edition)"
+      "Songs In A Minor (20th Anniversary Edition)",
+      "Songs In A Minor (Deluxe Edition)"
     ],
     "canonicalization_rule": "bracketed_album_family",
     "release_date": null
@@ -9817,8 +9837,8 @@
     ],
     "source_titles": [
       "Age Ain't Nothing But A Number",
-      "Age Ain't Nothing But A Number (Deluxe)",
-      "Age Ain't Nothing but a Number"
+      "Age Ain't Nothing but a Number",
+      "Age Ain't Nothing But A Number (Deluxe)"
     ],
     "edition_labels": [
       "Age Ain't Nothing But A Number (Deluxe)"
@@ -10471,13 +10491,13 @@
     ],
     "source_titles": [
       "My Life II...The Journey Continues (Act 1)",
-      "My Life II...The Journey Continues (Act 1) (Deluxe)",
-      "My Life II...The Journey Continues (Act 1) [Deluxe]"
+      "My Life II...The Journey Continues (Act 1) [Deluxe]",
+      "My Life II...The Journey Continues (Act 1) (Deluxe)"
     ],
     "edition_labels": [
       "My Life II...The Journey Continues (Act 1)",
-      "My Life II...The Journey Continues (Act 1) (Deluxe)",
-      "My Life II...The Journey Continues (Act 1) [Deluxe]"
+      "My Life II...The Journey Continues (Act 1) [Deluxe]",
+      "My Life II...The Journey Continues (Act 1) (Deluxe)"
     ],
     "canonicalization_rule": "bracketed_album_family",
     "release_date": null
@@ -10525,9 +10545,9 @@
     ],
     "source_titles": [
       "Legacy - The Greatest Hits Collection",
+      "Legacy: The Greatest Hits Collection",
       "Legacy: The Greatest Hits Collection (Deluxe Edition)",
-      "Legacy-The Greatest Hits Collection",
-      "Legacy: The Greatest Hits Collection"
+      "Legacy-The Greatest Hits Collection"
     ],
     "edition_labels": [
       "Legacy: The Greatest Hits Collection (Deluxe Edition)"
@@ -11064,8 +11084,8 @@
       "e0dc678cdc61ae73845621e6"
     ],
     "source_titles": [
-      "NEVER ENOUGH",
-      "NEVER ENOUGH (Bonus Version)"
+      "NEVER ENOUGH (Bonus Version)",
+      "NEVER ENOUGH"
     ],
     "edition_labels": [
       "NEVER ENOUGH (Bonus Version)"
@@ -11117,12 +11137,12 @@
     ],
     "source_titles": [
       "Blue",
-      "Blue (Expanded Version)",
-      "Blue (Expanded Edition)"
+      "Blue (Expanded Edition)",
+      "Blue (Expanded Version)"
     ],
     "edition_labels": [
-      "Blue (Expanded Version)",
-      "Blue (Expanded Edition)"
+      "Blue (Expanded Edition)",
+      "Blue (Expanded Version)"
     ],
     "canonicalization_rule": "bracketed_album_family",
     "release_date": null
@@ -12313,12 +12333,12 @@
     ],
     "source_titles": [
       "MUTT",
-      "Mutt (Remix)",
-      "MUTT (CB REMIX)"
+      "MUTT (CB REMIX)",
+      "Mutt (Remix)"
     ],
     "edition_labels": [
-      "Mutt (Remix)",
-      "MUTT (CB REMIX)"
+      "MUTT (CB REMIX)",
+      "Mutt (Remix)"
     ],
     "canonicalization_rule": "bracketed_album_family",
     "release_date": null
@@ -12473,12 +12493,12 @@
     ],
     "source_titles": [
       "Loose",
-      "Loose (Deluxe Version)",
-      "Loose (International Version)"
+      "Loose (International Version)",
+      "Loose (Deluxe Version)"
     ],
     "edition_labels": [
-      "Loose (Deluxe Version)",
-      "Loose (International Version)"
+      "Loose (International Version)",
+      "Loose (Deluxe Version)"
     ],
     "canonicalization_rule": "bracketed_album_family",
     "release_date": null
@@ -13504,16 +13524,16 @@
     ],
     "source_titles": [
       "Pink Friday",
-      "Pink Friday (Deluxe Edition)",
       "Pink Friday (Complete Edition)",
-      "Pink Friday (Roman Reloaded) [Deluxe Edition]",
-      "Pink Friday (Deluxe)"
+      "Pink Friday (Deluxe Edition)",
+      "Pink Friday (Deluxe)",
+      "Pink Friday (Roman Reloaded) [Deluxe Edition]"
     ],
     "edition_labels": [
-      "Pink Friday (Deluxe Edition)",
       "Pink Friday (Complete Edition)",
-      "Pink Friday (Roman Reloaded) [Deluxe Edition]",
-      "Pink Friday (Deluxe)"
+      "Pink Friday (Deluxe Edition)",
+      "Pink Friday (Deluxe)",
+      "Pink Friday (Roman Reloaded) [Deluxe Edition]"
     ],
     "canonicalization_rule": "bracketed_album_family",
     "release_date": null
@@ -13618,17 +13638,17 @@
     ],
     "source_titles": [
       "I AM...SASHA FIERCE",
-      "I Am...Sasha Fierce (Platinum Edition)",
-      "I Am... Sasha Fierce (Platinum Edition)",
       "I Am...Sasha Fierce (Deluxe Version)",
+      "I Am...Sasha Fierce (Platinum Edition)",
       "I Am... Sasha Fierce",
-      "I Am... Sasha Fierce (Deluxe Version)"
+      "I Am... Sasha Fierce (Deluxe Version)",
+      "I Am... Sasha Fierce (Platinum Edition)"
     ],
     "edition_labels": [
-      "I Am...Sasha Fierce (Platinum Edition)",
-      "I Am... Sasha Fierce (Platinum Edition)",
       "I Am...Sasha Fierce (Deluxe Version)",
-      "I Am... Sasha Fierce (Deluxe Version)"
+      "I Am...Sasha Fierce (Platinum Edition)",
+      "I Am... Sasha Fierce (Deluxe Version)",
+      "I Am... Sasha Fierce (Platinum Edition)"
     ],
     "canonicalization_rule": "bracketed_album_family",
     "release_date": null
@@ -13684,8 +13704,8 @@
       "fcf7afe798168080950d5071"
     ],
     "source_titles": [
-      "Trigga (Deluxe Version)",
-      "Trigga"
+      "Trigga",
+      "Trigga (Deluxe Version)"
     ],
     "edition_labels": [
       "Trigga (Deluxe Version)"
@@ -13730,19 +13750,19 @@
     "source_titles": [
       "The Pinkprint",
       "The Pinkprint - Deluxe Edition",
-      "The Pinkprint (Tenth Anniversary Edition)",
       "The Pinkprint (Deluxe Edition)",
+      "The Pinkprint (Deluxe)",
       "The Pinkprint (International Deluxe Explicit)",
       "The Pinkprint (Bonus Video)",
-      "The Pinkprint (Deluxe)"
+      "The Pinkprint (Tenth Anniversary Edition)"
     ],
     "edition_labels": [
       "The Pinkprint - Deluxe Edition",
-      "The Pinkprint (Tenth Anniversary Edition)",
       "The Pinkprint (Deluxe Edition)",
+      "The Pinkprint (Deluxe)",
       "The Pinkprint (International Deluxe Explicit)",
       "The Pinkprint (Bonus Video)",
-      "The Pinkprint (Deluxe)"
+      "The Pinkprint (Tenth Anniversary Edition)"
     ],
     "canonicalization_rule": "bracketed_album_family",
     "release_date": null
@@ -14155,13 +14175,13 @@
     "source_titles": [
       "Trouble",
       "Trouble Deluxe Edition",
-      "Trouble (Deluxe Edition)",
-      "Trouble (Deluxe Edition) [International Version]"
+      "Trouble (Deluxe Edition) [International Version]",
+      "Trouble (Deluxe Edition)"
     ],
     "edition_labels": [
       "Trouble Deluxe Edition",
-      "Trouble (Deluxe Edition)",
-      "Trouble (Deluxe Edition) [International Version]"
+      "Trouble (Deluxe Edition) [International Version]",
+      "Trouble (Deluxe Edition)"
     ],
     "canonicalization_rule": "bracketed_album_family",
     "release_date": null
@@ -14609,6 +14629,7 @@
     "normalized_title": "foundation",
     "primary_artist_id": "a2f25fe6e99bb2228b2f241f",
     "track_ids": [
+      "12b107e70560ba3cec699061",
       "79efc27de2feb8ab082fc2f9",
       "a88b2f8ebf8058f860d6b8c1",
       "d7c5b3e626b20d81c6f1e7da",
@@ -14903,15 +14924,15 @@
     ],
     "source_titles": [
       "Memoirs of an imperfect Angel",
-      "Memoirs of an imperfect Angel (iTunes Version)",
-      "Memoirs of an Imperfect Angel",
       "Memoirs of an Imperfect Angel (International Version)",
-      "Memoirs of an Imperfect Angel (Special Edition)"
+      "Memoirs of an Imperfect Angel",
+      "Memoirs of an Imperfect Angel (Special Edition)",
+      "Memoirs of an imperfect Angel (iTunes Version)"
     ],
     "edition_labels": [
-      "Memoirs of an imperfect Angel (iTunes Version)",
       "Memoirs of an Imperfect Angel (International Version)",
-      "Memoirs of an Imperfect Angel (Special Edition)"
+      "Memoirs of an Imperfect Angel (Special Edition)",
+      "Memoirs of an imperfect Angel (iTunes Version)"
     ],
     "canonicalization_rule": "bracketed_album_family",
     "release_date": null
@@ -14968,12 +14989,12 @@
     "source_titles": [
       "The Emancipation of Mimi",
       "The Emancipation Of Mimi",
-      "The Emancipation of Mimi (Ultra Platinum Edition)",
-      "The Emancipation of Mimi (International Jewel)"
+      "The Emancipation of Mimi (International Jewel)",
+      "The Emancipation of Mimi (Ultra Platinum Edition)"
     ],
     "edition_labels": [
-      "The Emancipation of Mimi (Ultra Platinum Edition)",
-      "The Emancipation of Mimi (International Jewel)"
+      "The Emancipation of Mimi (International Jewel)",
+      "The Emancipation of Mimi (Ultra Platinum Edition)"
     ],
     "canonicalization_rule": "bracketed_album_family",
     "release_date": null
@@ -15072,13 +15093,13 @@
     "source_titles": [
       "Cooleyhighharmony",
       "Cooleyhighharmony - Expanded Edition",
-      "Cooleyhighharmony (Expanded Edition)",
-      "Cooleyhighharmony (Bonus Tracks Version)"
+      "Cooleyhighharmony (Bonus Tracks Version)",
+      "Cooleyhighharmony (Expanded Edition)"
     ],
     "edition_labels": [
       "Cooleyhighharmony - Expanded Edition",
-      "Cooleyhighharmony (Expanded Edition)",
-      "Cooleyhighharmony (Bonus Tracks Version)"
+      "Cooleyhighharmony (Bonus Tracks Version)",
+      "Cooleyhighharmony (Expanded Edition)"
     ],
     "canonicalization_rule": "bracketed_album_family",
     "release_date": null
@@ -15168,8 +15189,8 @@
       "f8092352bef536306be7223e"
     ],
     "source_titles": [
-      "3 (EP)",
-      "3"
+      "3",
+      "3 (EP)"
     ],
     "edition_labels": [
       "3 (EP)"
@@ -15424,8 +15445,8 @@
     ],
     "source_titles": [
       "NOT ALL HEROES WEAR CAPES",
-      "NOT ALL HEROES WEAR CAPES (Deluxe)",
-      "Not All Heroes Wear Capes"
+      "Not All Heroes Wear Capes",
+      "NOT ALL HEROES WEAR CAPES (Deluxe)"
     ],
     "edition_labels": [
       "NOT ALL HEROES WEAR CAPES (Deluxe)"
@@ -15578,9 +15599,9 @@
     "source_titles": [
       "FutureSex/LoveSounds Deluxe Edition",
       "FutureSex/LoveSounds",
-      "FutureSex / LoveSounds",
       "FutureSex/LoveSounds (Deluxe Edition)",
-      "FutureSex / LoveSounds (Deluxe Version)"
+      "FutureSex / LoveSounds (Deluxe Version)",
+      "FutureSex / LoveSounds"
     ],
     "edition_labels": [
       "FutureSex/LoveSounds Deluxe Edition",
@@ -16246,7 +16267,7 @@
   },
   {
     "id": "b61972ebd865b2f23baf2372",
-    "title": "CRYSALIS",
+    "title": "Crysalis",
     "normalized_title": "crysalis",
     "primary_artist_id": "150bd356fdd48f75b9fa93e9",
     "track_ids": [
@@ -16271,13 +16292,13 @@
       "f44d4cdbbc52ea2b704d654c"
     ],
     "source_titles": [
-      "CRYSALIS (CODA)",
       "Crysalis",
-      "CRYSALIS [Clean]"
+      "CRYSALIS [Clean]",
+      "CRYSALIS (CODA)"
     ],
     "edition_labels": [
-      "CRYSALIS (CODA)",
-      "CRYSALIS [Clean]"
+      "CRYSALIS [Clean]",
+      "CRYSALIS (CODA)"
     ],
     "canonicalization_rule": "bracketed_album_family",
     "release_date": null
@@ -17088,8 +17109,8 @@
       "ddee565ff99789f84e440319"
     ],
     "source_titles": [
-      "Greatest Hits [Imbizo]",
-      "Greatest Hits"
+      "Greatest Hits",
+      "Greatest Hits [Imbizo]"
     ],
     "edition_labels": [
       "Greatest Hits [Imbizo]"
@@ -17182,7 +17203,8 @@
       "c43bbed17e03a0915b015b8e"
     ],
     "source_titles": [
-      "The Show, The After Party, The Hotel"
+      "The Show, The After Party, The Hotel",
+      "The Show, the After-Party, the Hotel"
     ],
     "edition_labels": [],
     "canonicalization_rule": "bracketed_album_family",
@@ -17426,8 +17448,8 @@
     ],
     "source_titles": [
       "Rise Of An Empire",
-      "Rise of an Empire (Deluxe Edition)",
-      "Rise of an Empire"
+      "Rise of an Empire",
+      "Rise of an Empire (Deluxe Edition)"
     ],
     "edition_labels": [
       "Rise of an Empire (Deluxe Edition)"
@@ -17711,12 +17733,12 @@
     ],
     "source_titles": [
       "Why Not More?",
-      "Why Not More? (MORE!)",
-      "Why Not More? (Extended)"
+      "Why Not More? (Extended)",
+      "Why Not More? (MORE!)"
     ],
     "edition_labels": [
-      "Why Not More? (MORE!)",
-      "Why Not More? (Extended)"
+      "Why Not More? (Extended)",
+      "Why Not More? (MORE!)"
     ],
     "canonicalization_rule": "bracketed_album_family",
     "release_date": null
@@ -17935,14 +17957,14 @@
       "b9627d51504ae8be7b77de34"
     ],
     "source_titles": [
-      "My Own Way (Deluxe)",
-      "My Own Way (Deluxe Edition)",
       "My Own Way",
+      "My Own Way (Deluxe Edition)",
+      "My Own Way (Deluxe)",
       "My Own Way (Acapella Version)"
     ],
     "edition_labels": [
-      "My Own Way (Deluxe)",
       "My Own Way (Deluxe Edition)",
+      "My Own Way (Deluxe)",
       "My Own Way (Acapella Version)"
     ],
     "canonicalization_rule": "bracketed_album_family",
@@ -17961,6 +17983,23 @@
     ],
     "source_titles": [
       "Mama's Gun"
+    ],
+    "edition_labels": [],
+    "canonicalization_rule": "bracketed_album_family",
+    "release_date": null
+  },
+  {
+    "id": "cca43b9a96f0da2a571d07ad",
+    "title": "The Slow Rush",
+    "normalized_title": "the slow rush",
+    "primary_artist_id": "6a04fe32c5591d975c66e38a",
+    "track_ids": [
+      "6ebd063e90ad357da10928b3",
+      "7d65fb0e07d0db3457ee1132",
+      "e9c43a62e81681d738be1be9"
+    ],
+    "source_titles": [
+      "The Slow Rush"
     ],
     "edition_labels": [],
     "canonicalization_rule": "bracketed_album_family",
@@ -18063,13 +18102,13 @@
     ],
     "source_titles": [
       "Year Of The Gentleman",
-      "Year of the Gentleman (Deluxe Edition)",
+      "Year of the Gentleman",
       "Year of the Gentleman (Bonus Track Edition)",
-      "Year of the Gentleman"
+      "Year of the Gentleman (Deluxe Edition)"
     ],
     "edition_labels": [
-      "Year of the Gentleman (Deluxe Edition)",
-      "Year of the Gentleman (Bonus Track Edition)"
+      "Year of the Gentleman (Bonus Track Edition)",
+      "Year of the Gentleman (Deluxe Edition)"
     ],
     "canonicalization_rule": "bracketed_album_family",
     "release_date": null
@@ -18582,12 +18621,12 @@
     ],
     "source_titles": [
       "Title",
-      "Title (Deluxe Edition)",
-      "Title (Deluxe)"
+      "Title (Deluxe)",
+      "Title (Deluxe Edition)"
     ],
     "edition_labels": [
-      "Title (Deluxe Edition)",
-      "Title (Deluxe)"
+      "Title (Deluxe)",
+      "Title (Deluxe Edition)"
     ],
     "canonicalization_rule": "bracketed_album_family",
     "release_date": null
@@ -18650,12 +18689,12 @@
     ],
     "source_titles": [
       "Souled Out",
-      "Souled Out (Deluxe Edition)",
-      "Souled Out (Deluxe)"
+      "Souled Out (Deluxe)",
+      "Souled Out (Deluxe Edition)"
     ],
     "edition_labels": [
-      "Souled Out (Deluxe Edition)",
-      "Souled Out (Deluxe)"
+      "Souled Out (Deluxe)",
+      "Souled Out (Deluxe Edition)"
     ],
     "canonicalization_rule": "bracketed_album_family",
     "release_date": null
@@ -19013,8 +19052,8 @@
     ],
     "source_titles": [
       "Love Angel Music Baby",
-      "Love. Angel. Music. Baby.",
-      "Love Angel Music Baby (Deluxe International Version)"
+      "Love Angel Music Baby (Deluxe International Version)",
+      "Love. Angel. Music. Baby."
     ],
     "edition_labels": [
       "Love Angel Music Baby (Deluxe International Version)"
@@ -19160,13 +19199,13 @@
       "fbee2f6bcce53a78ce5e3b9a"
     ],
     "source_titles": [
+      "AM I THE DRAMA? (Ultimate Edition)",
       "AM I THE DRAMA?",
-      "AM I THE DRAMA? (Beat Edition)",
-      "AM I THE DRAMA? (Ultimate Edition)"
+      "AM I THE DRAMA? (Beat Edition)"
     ],
     "edition_labels": [
-      "AM I THE DRAMA? (Beat Edition)",
-      "AM I THE DRAMA? (Ultimate Edition)"
+      "AM I THE DRAMA? (Ultimate Edition)",
+      "AM I THE DRAMA? (Beat Edition)"
     ],
     "canonicalization_rule": "bracketed_album_family",
     "release_date": null
@@ -19595,13 +19634,13 @@
     ],
     "source_titles": [
       "Say So (feat. Nicki Minaj)",
-      "Say So (Snakehips Remix)",
-      "Say So (feat. Nicki Minaj) [Original Version]"
+      "Say So (feat. Nicki Minaj) [Original Version]",
+      "Say So (Snakehips Remix)"
     ],
     "edition_labels": [
       "Say So (feat. Nicki Minaj)",
-      "Say So (Snakehips Remix)",
-      "Say So (feat. Nicki Minaj) [Original Version]"
+      "Say So (feat. Nicki Minaj) [Original Version]",
+      "Say So (Snakehips Remix)"
     ],
     "canonicalization_rule": "bracketed_album_family",
     "release_date": null
@@ -19956,7 +19995,8 @@
       "204bf29adbbdea07d9fa2164",
       "31d438a0804379728703c15f",
       "4da201037207b7fb385706b0",
-      "540bcce60515d8c2a257b9e2"
+      "540bcce60515d8c2a257b9e2",
+      "fcd8c043807741ed17f69fdd"
     ],
     "source_titles": [
       "Groove Therapy"
@@ -20210,12 +20250,12 @@
       "c2b709a1b5d19813b5ee784b"
     ],
     "source_titles": [
-      "No Pressure (Pt. 2)",
-      "No Pressure (Pt. 1)"
+      "No Pressure (Pt. 1)",
+      "No Pressure (Pt. 2)"
     ],
     "edition_labels": [
-      "No Pressure (Pt. 2)",
-      "No Pressure (Pt. 1)"
+      "No Pressure (Pt. 1)",
+      "No Pressure (Pt. 2)"
     ],
     "canonicalization_rule": "bracketed_album_family",
     "release_date": null
@@ -20489,8 +20529,8 @@
       "f83c3e80340a66a32a81cbab"
     ],
     "source_titles": [
-      "Heart On My Sleeve (Deluxe Edition)",
-      "Heart On My Sleeve"
+      "Heart On My Sleeve",
+      "Heart On My Sleeve (Deluxe Edition)"
     ],
     "edition_labels": [
       "Heart On My Sleeve (Deluxe Edition)"
@@ -21104,8 +21144,8 @@
     "source_titles": [
       "hopeless fountain kingdom",
       "hopeless fountain kingdom (Deluxe)",
-      "hopeless fountain kingdom (Deluxe Plus)",
-      "Hopeless Fountain Kingdom"
+      "Hopeless Fountain Kingdom",
+      "hopeless fountain kingdom (Deluxe Plus)"
     ],
     "edition_labels": [
       "hopeless fountain kingdom (Deluxe)",
@@ -21200,9 +21240,9 @@
     ],
     "source_titles": [
       "All Eyez On Me",
-      "All Eyez on Me",
       "All Eyez On Me (Remastered)",
-      "All Eyez On Me (Book 1)"
+      "All Eyez On Me (Book 1)",
+      "All Eyez on Me"
     ],
     "edition_labels": [
       "All Eyez On Me (Remastered)",
@@ -22130,8 +22170,8 @@
       "68d627d6e49305074cd6805b"
     ],
     "source_titles": [
-      "WUNNA",
-      "WUNNA (Deluxe)"
+      "WUNNA (Deluxe)",
+      "WUNNA"
     ],
     "edition_labels": [
       "WUNNA (Deluxe)"
@@ -22339,8 +22379,8 @@
       "fdaee4243694ea2a7a9820e2"
     ],
     "source_titles": [
-      "11:11 (Deluxe)",
-      "11:11"
+      "11:11",
+      "11:11 (Deluxe)"
     ],
     "edition_labels": [
       "11:11 (Deluxe)"
@@ -22392,12 +22432,12 @@
     ],
     "source_titles": [
       "Certified Hitmaker",
-      "Certified Hitmaker (AVA Leak Video Version)",
-      "Certified Hitmaker (AVA Leak)"
+      "Certified Hitmaker (AVA Leak)",
+      "Certified Hitmaker (AVA Leak Video Version)"
     ],
     "edition_labels": [
-      "Certified Hitmaker (AVA Leak Video Version)",
-      "Certified Hitmaker (AVA Leak)"
+      "Certified Hitmaker (AVA Leak)",
+      "Certified Hitmaker (AVA Leak Video Version)"
     ],
     "canonicalization_rule": "bracketed_album_family",
     "release_date": null
@@ -22661,14 +22701,14 @@
     "source_titles": [
       "B'Day Deluxe Edition",
       "B'Day",
-      "B'Day (20th Anniversary Deluxe Edition)",
+      "B'Day (Deluxe Edition)",
       "B’Day",
-      "B'Day (Deluxe Edition)"
+      "B'Day (20th Anniversary Deluxe Edition)"
     ],
     "edition_labels": [
       "B'Day Deluxe Edition",
-      "B'Day (20th Anniversary Deluxe Edition)",
-      "B'Day (Deluxe Edition)"
+      "B'Day (Deluxe Edition)",
+      "B'Day (20th Anniversary Deluxe Edition)"
     ],
     "canonicalization_rule": "bracketed_album_family",
     "release_date": null

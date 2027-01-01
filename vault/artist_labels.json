@@ -12,9 +12,9 @@
     "Atlantic"
   ],
   "counts": {
-    "total_artists": 6149,
+    "total_artists": 6194,
     "top_50_ranked": 50,
-    "randomly_assigned": 6099
+    "randomly_assigned": 6144
   },
   "artists": [
     {
@@ -775,7 +775,7 @@
     },
     {
       "id": "056980a99acaa6a28d9ebb97",
-      "name": "HouseXcape",
+      "name": "Housexcape",
       "record_label": "Columbia",
       "assignment": "random_pool"
     },
@@ -1743,6 +1743,12 @@
       "id": "0c357794706abcfd13ab7b32",
       "name": "keyshia cole, monica",
       "record_label": "Epic",
+      "assignment": "random_pool"
+    },
+    {
+      "id": "0c396ebe1ece259dfe381f74",
+      "name": "DJ Joey G",
+      "record_label": "Sony",
       "assignment": "random_pool"
     },
     {
@@ -2863,7 +2869,7 @@
     },
     {
       "id": "1426c0f5f82d4f08c4332664",
-      "name": "Campmasters",
+      "name": "CampMasters",
       "record_label": "Columbia",
       "assignment": "random_pool"
     },
@@ -2961,6 +2967,12 @@
       "id": "14cfd60dc2b2adb94c9211be",
       "name": "Major Lazer & DJ Maphorisa",
       "record_label": "Republic",
+      "assignment": "random_pool"
+    },
+    {
+      "id": "14e382dd868ad70fb9890206",
+      "name": "Ojay",
+      "record_label": "Atlantic",
       "assignment": "random_pool"
     },
     {
@@ -3403,7 +3415,7 @@
     },
     {
       "id": "17bf45e4e0fe05e047999af1",
-      "name": "Isaiah Falls",
+      "name": "Isaiah falls",
       "record_label": "Epic",
       "assignment": "random_pool"
     },
@@ -3596,6 +3608,12 @@
     {
       "id": "18e4edd7e4c918504f01aa98",
       "name": "Nastee Nev",
+      "record_label": "Epic",
+      "assignment": "random_pool"
+    },
+    {
+      "id": "18f1599cf4433e601fd5cc1e",
+      "name": "Lewis OfMan",
       "record_label": "Epic",
       "assignment": "random_pool"
     },
@@ -3882,6 +3900,12 @@
       "assignment": "random_pool"
     },
     {
+      "id": "1aeb187552ef8ed3d8045e0b",
+      "name": "Justice & Tame Impala",
+      "record_label": "Parkwood",
+      "assignment": "random_pool"
+    },
+    {
       "id": "1aed80a8540e7a8db4a93596",
       "name": "Asia Cruise",
       "record_label": "Atlantic",
@@ -3943,7 +3967,7 @@
     },
     {
       "id": "1b3ad731a9e3204776736430",
-      "name": "Q-Tip",
+      "name": "Q-tip",
       "record_label": "Atlantic",
       "assignment": "random_pool"
     },
@@ -4317,6 +4341,12 @@
       "id": "1e355b2234a646a94f608ca9",
       "name": "Jamie Foxx",
       "record_label": "Republic",
+      "assignment": "random_pool"
+    },
+    {
+      "id": "1e4f989795e9e7157e975ea0",
+      "name": "Dlala Thukzin & Funky Qla",
+      "record_label": "Parkwood",
       "assignment": "random_pool"
     },
     {
@@ -5172,6 +5202,12 @@
       "assignment": "random_pool"
     },
     {
+      "id": "23f8e2e62dc5619df4f896ab",
+      "name": "ATL",
+      "record_label": "Epic",
+      "assignment": "random_pool"
+    },
+    {
       "id": "24020eed9e6b4428de787fb9",
       "name": "Underrated Musiq",
       "record_label": "Columbia",
@@ -5349,6 +5385,12 @@
       "id": "24fe898fe15a805107d55252",
       "name": "fthmlss",
       "record_label": "Columbia",
+      "assignment": "random_pool"
+    },
+    {
+      "id": "250d7597a2eceb9b94078912",
+      "name": "Luna Li",
+      "record_label": "Republic",
       "assignment": "random_pool"
     },
     {
@@ -6115,8 +6157,14 @@
     },
     {
       "id": "2a04c805af4a0f95528c8574",
-      "name": "Cam'Ron",
+      "name": "Cam'ron",
       "record_label": "Epic",
+      "assignment": "random_pool"
+    },
+    {
+      "id": "2a0ba20124d31deb2b56046d",
+      "name": "Viratempo",
+      "record_label": "Republic",
       "assignment": "random_pool"
     },
     {
@@ -6186,6 +6234,12 @@
       "assignment": "random_pool"
     },
     {
+      "id": "2a6a955041a624aa606fccfe",
+      "name": "Chlé",
+      "record_label": "Atlantic",
+      "assignment": "random_pool"
+    },
+    {
       "id": "2a7911b5ce0ab7695aa43f77",
       "name": "B-Legit",
       "record_label": "Epic",
@@ -6193,7 +6247,7 @@
     },
     {
       "id": "2aa16ec3e52d0c9c1fbc908a",
-      "name": "BlAQ DIAMOND",
+      "name": "Blaq Diamond",
       "record_label": "Parkwood",
       "assignment": "random_pool"
     },
@@ -6673,7 +6727,7 @@
     },
     {
       "id": "2d8cb7db1b7e54bb11e0fc02",
-      "name": "Alma",
+      "name": "ALMA",
       "record_label": "Republic",
       "assignment": "random_pool"
     },
@@ -7213,7 +7267,7 @@
     },
     {
       "id": "318d09f975be5ca2eaf430fd",
-      "name": "The Last Artful， Dodgr",
+      "name": "The Last Artful, Dodgr",
       "record_label": "Atlantic",
       "assignment": "random_pool"
     },
@@ -7386,6 +7440,12 @@
       "assignment": "random_pool"
     },
     {
+      "id": "3298863e2cc7eb689d94d1f4",
+      "name": "Nhlalo studios",
+      "record_label": "Sony",
+      "assignment": "random_pool"
+    },
+    {
       "id": "329bc7dbf3ffa3b2ca542fc8",
       "name": "Witties",
       "record_label": "Columbia",
@@ -7471,7 +7531,7 @@
     },
     {
       "id": "33444abbccd3a7e0c4e7ee89",
-      "name": "Nouri",
+      "name": "NOURI",
       "record_label": "Columbia",
       "assignment": "random_pool"
     },
@@ -7914,6 +7974,12 @@
       "assignment": "random_pool"
     },
     {
+      "id": "35e7b0e922744e757aa168ac",
+      "name": "Jahson Paynter",
+      "record_label": "Sony",
+      "assignment": "random_pool"
+    },
+    {
       "id": "35e8f204cd4b8f7acef63f34",
       "name": "Justin Bieber, Daniel Caesar, Giveon",
       "record_label": "Epic",
@@ -7983,6 +8049,12 @@
       "id": "3661be96e5d6e909d5cc1519",
       "name": "Earful Soul",
       "record_label": "Republic",
+      "assignment": "random_pool"
+    },
+    {
+      "id": "36a5ea4de883059e3b1f9cc4",
+      "name": "Mid9t",
+      "record_label": "Columbia",
       "assignment": "random_pool"
     },
     {
@@ -8995,7 +9067,7 @@
     },
     {
       "id": "3de0e0f29363336e2044e79f",
-      "name": "Mick Man",
+      "name": "Mick man",
       "record_label": "Atlantic",
       "assignment": "random_pool"
     },
@@ -9279,6 +9351,12 @@
       "id": "3ff539b2179e773f16825005",
       "name": "Silk",
       "record_label": "Atlantic",
+      "assignment": "random_pool"
+    },
+    {
+      "id": "40035d58fa67943eecf24a43",
+      "name": "Musical Jazz, Royal Musiq & DJ Smallz",
+      "record_label": "Epic",
       "assignment": "random_pool"
     },
     {
@@ -9877,7 +9955,7 @@
     },
     {
       "id": "43d9372552832a2c6bca5ea9",
-      "name": "Artists Stand Up To Cancer",
+      "name": "Artists Stand Up to Cancer",
       "record_label": "Epic",
       "assignment": "random_pool"
     },
@@ -10489,7 +10567,7 @@
     },
     {
       "id": "486dc550c31874cf10f6815a",
-      "name": "The Weeknd, JENNIE, Lily Rose Depp",
+      "name": "The Weeknd, JENNIE, Lily-Rose Depp",
       "record_label": "Columbia",
       "assignment": "random_pool"
     },
@@ -10533,6 +10611,12 @@
       "id": "48c4f541f2864bc01e2c3e98",
       "name": "Beyoncé Knowles",
       "record_label": "Atlantic",
+      "assignment": "random_pool"
+    },
+    {
+      "id": "48cf3df8ebb499f12d1522d8",
+      "name": "ZinedinexSguche",
+      "record_label": "Republic",
       "assignment": "random_pool"
     },
     {
@@ -11089,7 +11173,7 @@
     },
     {
       "id": "4c978a209607e29606b42379",
-      "name": "fun.",
+      "name": "Fun.",
       "record_label": "Atlantic",
       "assignment": "random_pool"
     },
@@ -11262,6 +11346,12 @@
       "assignment": "random_pool"
     },
     {
+      "id": "4dc6199b625cf8a1b8ae9460",
+      "name": "Two Another",
+      "record_label": "Columbia",
+      "assignment": "random_pool"
+    },
+    {
       "id": "4dd57fb7458b23572b4c14c1",
       "name": "Lady Amar",
       "record_label": "Republic",
@@ -11373,6 +11463,12 @@
       "id": "4ea5a76f09ac137cd2c3dfff",
       "name": "Playboi Carti & The Weeknd",
       "record_label": "Parkwood",
+      "assignment": "random_pool"
+    },
+    {
+      "id": "4eb0e5525e999e5a018a7fa6",
+      "name": "ztvz",
+      "record_label": "Sony",
       "assignment": "random_pool"
     },
     {
@@ -11886,6 +11982,12 @@
       "assignment": "random_pool"
     },
     {
+      "id": "51a14f0421e54ccbde6f27bd",
+      "name": "Lenny Williams",
+      "record_label": "Republic",
+      "assignment": "random_pool"
+    },
+    {
       "id": "51a44f9eafeaad8b817444a0",
       "name": "Katrina & The Waves",
       "record_label": "Republic",
@@ -11901,6 +12003,12 @@
       "id": "51c5b23259e5f82ad2e7f70b",
       "name": "Rachel Platten",
       "record_label": "Columbia",
+      "assignment": "random_pool"
+    },
+    {
+      "id": "51d23d8ce1e755d476333982",
+      "name": "Shekhinah & Kyle Deutsch",
+      "record_label": "Atlantic",
       "assignment": "random_pool"
     },
     {
@@ -12187,7 +12295,7 @@
     },
     {
       "id": "53a334f97123dbd9cd337acc",
-      "name": "Kwn",
+      "name": "kwn",
       "record_label": "Atlantic",
       "assignment": "random_pool"
     },
@@ -12231,6 +12339,12 @@
       "id": "53da65c6af1367f65ceca777",
       "name": "The Everly Brothers",
       "record_label": "Columbia",
+      "assignment": "random_pool"
+    },
+    {
+      "id": "53e222586db8acab6a913034",
+      "name": "Mshoza/ Mzambiya",
+      "record_label": "Parkwood",
       "assignment": "random_pool"
     },
     {
@@ -13063,7 +13177,7 @@
     },
     {
       "id": "599cf80dc165ba6bf7f0b092",
-      "name": "Notorious B.I.G",
+      "name": "Notorious B.I.G.",
       "record_label": "Epic",
       "assignment": "random_pool"
     },
@@ -13596,6 +13710,12 @@
       "assignment": "random_pool"
     },
     {
+      "id": "5d1d0ae2122252b0966a0b96",
+      "name": "damydamx",
+      "record_label": "Columbia",
+      "assignment": "random_pool"
+    },
+    {
       "id": "5d1dff9fa3f21f5844c8a25a",
       "name": "Lady Amar, JL SA, Cici & Murumba Pitch",
       "record_label": "Columbia",
@@ -13735,7 +13855,7 @@
     },
     {
       "id": "5e1cfda74ea6533bb40411a5",
-      "name": "Drake, Future & Molly Santana",
+      "name": "Drake, Future, & Molly Santana",
       "record_label": "Sony",
       "assignment": "random_pool"
     },
@@ -13784,6 +13904,12 @@
     {
       "id": "5e58775120f36461d5ed83f2",
       "name": "Jesse Johnson",
+      "record_label": "Epic",
+      "assignment": "random_pool"
+    },
+    {
+      "id": "5e58c680fe7d40af5021223a",
+      "name": "the famousdjx",
       "record_label": "Epic",
       "assignment": "random_pool"
     },
@@ -13915,7 +14041,7 @@
     },
     {
       "id": "5f1b456cd55b85ed0a666ad6",
-      "name": "Takeoff)",
+      "name": "Takeoff",
       "record_label": "Sony",
       "assignment": "random_pool"
     },
@@ -14418,6 +14544,12 @@
       "assignment": "random_pool"
     },
     {
+      "id": "6270a5711785c158e0b0b36d",
+      "name": "Snazzy",
+      "record_label": "Sony",
+      "assignment": "random_pool"
+    },
+    {
       "id": "629eb6de762373e659fd90ea",
       "name": "Taura Lamb",
       "record_label": "Sony",
@@ -14697,6 +14829,12 @@
       "id": "64b6026090485abed6d851dc",
       "name": "A Nightmare on Elm Street",
       "record_label": "Republic",
+      "assignment": "random_pool"
+    },
+    {
+      "id": "64c386cfad44d682d14cb090",
+      "name": "Alfie Templeman",
+      "record_label": "Parkwood",
       "assignment": "random_pool"
     },
     {
@@ -14995,7 +15133,7 @@
     },
     {
       "id": "66dd7a352554ff7a93ed549c",
-      "name": "Dear SilaS",
+      "name": "Dear Silas",
       "record_label": "Atlantic",
       "assignment": "random_pool"
     },
@@ -15625,7 +15763,7 @@
     },
     {
       "id": "6bb726d7b1e228570a0dd22f",
-      "name": "Jennie",
+      "name": "JENNIE",
       "record_label": "Parkwood",
       "assignment": "random_pool"
     },
@@ -16518,6 +16656,12 @@
       "assignment": "random_pool"
     },
     {
+      "id": "71d4d363ed6777b99cabc47b",
+      "name": "DJ Vetkuk & Mahoota",
+      "record_label": "Parkwood",
+      "assignment": "random_pool"
+    },
+    {
       "id": "71d554026607d5bcb044c7a9",
       "name": "Drake, Rihanna",
       "record_label": "Sony",
@@ -17109,6 +17253,12 @@
       "id": "7637b9c6f824db123e4bc0be",
       "name": "Happy",
       "record_label": "Parkwood",
+      "assignment": "random_pool"
+    },
+    {
+      "id": "7637eb8c4ac3f8b301fe7154",
+      "name": "The Game, Snoop Dogg, Sela V & Cool & Dre",
+      "record_label": "Republic",
       "assignment": "random_pool"
     },
     {
@@ -18306,6 +18456,12 @@
       "assignment": "random_pool"
     },
     {
+      "id": "7ee08b600c61f23ae767325d",
+      "name": "Amapiano Mix 2021",
+      "record_label": "Parkwood",
+      "assignment": "random_pool"
+    },
+    {
       "id": "7ee131b186135166777bf391",
       "name": "Sun Echo",
       "record_label": "Atlantic",
@@ -18757,7 +18913,7 @@
     },
     {
       "id": "81b71dbdaed6febffb905c6e",
-      "name": "Pcee",
+      "name": "PCEE",
       "record_label": "Sony",
       "assignment": "random_pool"
     },
@@ -19105,7 +19261,7 @@
     },
     {
       "id": "83edebf215d7ad7fd68ec256",
-      "name": "LAYA",
+      "name": "Laya",
       "record_label": "Epic",
       "assignment": "random_pool"
     },
@@ -20028,6 +20184,12 @@
       "assignment": "random_pool"
     },
     {
+      "id": "8aa9df22879b111a01eb08ef",
+      "name": "Michael Jackson, Rihanna",
+      "record_label": "Epic",
+      "assignment": "random_pool"
+    },
+    {
       "id": "8ab0f629aee39a3e8845b8e2",
       "name": "Zulu Mkhathini",
       "record_label": "Atlantic",
@@ -20557,7 +20719,7 @@
     },
     {
       "id": "8e88214391781d98d26f7777",
-      "name": "Six60",
+      "name": "SIX60",
       "record_label": "Republic",
       "assignment": "random_pool"
     },
@@ -20995,7 +21157,7 @@
     },
     {
       "id": "9191fe4528ef2c238e0e1f8a",
-      "name": "Mc Lyte",
+      "name": "MC Lyte",
       "record_label": "Columbia",
       "assignment": "random_pool"
     },
@@ -21483,6 +21645,12 @@
       "id": "944acc0b638a970d0f35b1c7",
       "name": "Da L.E.S.",
       "record_label": "Atlantic",
+      "assignment": "random_pool"
+    },
+    {
+      "id": "946eea998d96a59741d241b1",
+      "name": "Dj Ma-Eli, Dj Tea-Kay & Bojo Mujo",
+      "record_label": "Republic",
       "assignment": "random_pool"
     },
     {
@@ -22134,6 +22302,12 @@
       "assignment": "random_pool"
     },
     {
+      "id": "98b782bdb5716c7305ed292c",
+      "name": "Southern Mtshusic",
+      "record_label": "Sony",
+      "assignment": "random_pool"
+    },
+    {
       "id": "98c4434cf0fa266827999396",
       "name": "Mapara A Jazz",
       "record_label": "Columbia",
@@ -22621,7 +22795,7 @@
     },
     {
       "id": "9b9a242fa2fed842a8f4fb75",
-      "name": "LeeMcKrazy",
+      "name": "Leemckrazy",
       "record_label": "Republic",
       "assignment": "random_pool"
     },
@@ -23018,6 +23192,12 @@
     {
       "id": "9ee406185393fca428852037",
       "name": "Tiësto & Dzeko",
+      "record_label": "Epic",
+      "assignment": "random_pool"
+    },
+    {
+      "id": "9eeecf201baaa4aeb3433b07",
+      "name": "GRIFFIT VIGO",
       "record_label": "Epic",
       "assignment": "random_pool"
     },
@@ -23460,6 +23640,12 @@
       "assignment": "random_pool"
     },
     {
+      "id": "a23397639924beccecc45e2d",
+      "name": "Soul Tracks RnB December 2K26",
+      "record_label": "Sony",
+      "assignment": "random_pool"
+    },
+    {
       "id": "a234a5e82d51e44770dd2f13",
       "name": "Unclekamo",
       "record_label": "Columbia",
@@ -23695,7 +23881,7 @@
     },
     {
       "id": "a3d887ed9a44846e3d554e1c",
-      "name": "Goldmax",
+      "name": "GoldMax",
       "record_label": "Epic",
       "assignment": "random_pool"
     },
@@ -23827,7 +24013,7 @@
     },
     {
       "id": "a46fe939ef707df41b870586",
-      "name": "Safe",
+      "name": "SAFE",
       "record_label": "Republic",
       "assignment": "random_pool"
     },
@@ -24330,6 +24516,12 @@
       "assignment": "random_pool"
     },
     {
+      "id": "a7fc609bd54329635afc31fe",
+      "name": "Dankie Boi, GoldMax & Blacks Jnr",
+      "record_label": "Columbia",
+      "assignment": "random_pool"
+    },
+    {
       "id": "a80551117340878e85541cda",
       "name": "Bantwanas",
       "record_label": "Columbia",
@@ -24732,6 +24924,12 @@
       "assignment": "random_pool"
     },
     {
+      "id": "aa59171f05f355f60cb99ce4",
+      "name": "Djy Mash SA",
+      "record_label": "Epic",
+      "assignment": "random_pool"
+    },
+    {
       "id": "aa6ad5f5ec7442cb9a3f624f",
       "name": "Jamie Drake",
       "record_label": "Columbia",
@@ -25014,6 +25212,12 @@
       "assignment": "random_pool"
     },
     {
+      "id": "ac6ce623a9925a7b8209c08c",
+      "name": "Mihlali The Guy, Dankie Boi, Mr Thela & Cairo CPT",
+      "record_label": "Columbia",
+      "assignment": "random_pool"
+    },
+    {
       "id": "ac6e8ce82572fbf3cd20bc26",
       "name": "Deante' Hitchcock",
       "record_label": "Parkwood",
@@ -25027,7 +25231,7 @@
     },
     {
       "id": "ac8b9f871be214bdcc78bcb8",
-      "name": "Rosé",
+      "name": "Rose",
       "record_label": "Columbia",
       "assignment": "random_pool"
     },
@@ -25070,6 +25274,12 @@
     {
       "id": "acb43c72840e7bef286fa7a8",
       "name": "Saweetie",
+      "record_label": "Atlantic",
+      "assignment": "random_pool"
+    },
+    {
+      "id": "acc25738b65fcf071ef19609",
+      "name": "John Splithoff",
       "record_label": "Atlantic",
       "assignment": "random_pool"
     },
@@ -25831,7 +26041,7 @@
     },
     {
       "id": "b2975c6ffff302aee1cd311c",
-      "name": "ebubé",
+      "name": "Ebube",
       "record_label": "Parkwood",
       "assignment": "random_pool"
     },
@@ -25935,6 +26145,12 @@
       "id": "b34a5c7640108ff9dc8564fd",
       "name": "Nipsey Hussle",
       "record_label": "Columbia",
+      "assignment": "random_pool"
+    },
+    {
+      "id": "b35cafb7428d3dbb194509de",
+      "name": "Dladla Mshunqisi, Beast Rsa & Blacks Jnr",
+      "record_label": "Atlantic",
       "assignment": "random_pool"
     },
     {
@@ -26065,7 +26281,7 @@
     },
     {
       "id": "b44620a917d35f5e228b3ea3",
-      "name": "Ray, Goodman & Brown",
+      "name": "Ray, Goodman and Brown",
       "record_label": "Republic",
       "assignment": "random_pool"
     },
@@ -26115,6 +26331,12 @@
       "id": "b4a30a98c9e7fd903946e47d",
       "name": "LooLoo Kids - Nursery Rhymes and Children's Songs",
       "record_label": "Columbia",
+      "assignment": "random_pool"
+    },
+    {
+      "id": "b4a660a5d4701d6f55f6759d",
+      "name": "Fake'well, Officixl RSA & DJ Tshegu",
+      "record_label": "Republic",
       "assignment": "random_pool"
     },
     {
@@ -26778,8 +27000,20 @@
       "assignment": "random_pool"
     },
     {
+      "id": "b8fab66885800508bec58e8a",
+      "name": "The Bold",
+      "record_label": "Atlantic",
+      "assignment": "random_pool"
+    },
+    {
       "id": "b8ff14ab302af33a5aa6a22a",
-      "name": "Jay-Z & Alicia Keys",
+      "name": "JAY-Z & Alicia Keys",
+      "record_label": "Parkwood",
+      "assignment": "random_pool"
+    },
+    {
+      "id": "b9098e1fa3cc6f6cbf4bf158",
+      "name": "Jackson Homer, Bijoo & Triple H Horns",
       "record_label": "Parkwood",
       "assignment": "random_pool"
     },
@@ -28477,7 +28711,7 @@
     },
     {
       "id": "c50b39c353308e85e376e741",
-      "name": "Styles P",
+      "name": "Styles P.",
       "record_label": "Epic",
       "assignment": "random_pool"
     },
@@ -28831,7 +29065,7 @@
     },
     {
       "id": "c75b27a158b699e1af153636",
-      "name": "Soa mattrix & Soulful G",
+      "name": "Soa Mattrix & Soulful G",
       "record_label": "Epic",
       "assignment": "random_pool"
     },
@@ -28989,6 +29223,12 @@
       "id": "c83b8021b1ce77f96dde3152",
       "name": "pat junior",
       "record_label": "Columbia",
+      "assignment": "random_pool"
+    },
+    {
+      "id": "c84a1c0ed963109f13171e1f",
+      "name": "Mampintsha - Jiva Phez'kombhede",
+      "record_label": "Epic",
       "assignment": "random_pool"
     },
     {
@@ -29676,6 +29916,12 @@
       "assignment": "random_pool"
     },
     {
+      "id": "ccdbd9450ad2f8129c747a8c",
+      "name": "DJ Bongz Sobabili 2",
+      "record_label": "Parkwood",
+      "assignment": "random_pool"
+    },
+    {
       "id": "cce70fc3a70ef5a77551d928",
       "name": "Mandrill",
       "record_label": "Parkwood",
@@ -29749,7 +29995,7 @@
     },
     {
       "id": "cd3fa64d1365710247231ce0",
-      "name": "Jungle, Joshua Lloyd-Watson, Lydia Kitto",
+      "name": "Jungle, Joshua Lloyd Watson, Lydia Kitto",
       "record_label": "Epic",
       "assignment": "random_pool"
     },
@@ -29923,7 +30169,7 @@
     },
     {
       "id": "ce500ed03562c5720175bd45",
-      "name": "Vanessa-Mae",
+      "name": "Vanessa Mae",
       "record_label": "Republic",
       "assignment": "random_pool"
     },
@@ -29931,6 +30177,12 @@
       "id": "ce680ea5ed10e6dbb919354a",
       "name": "Keyshia Cole",
       "record_label": "Atlantic",
+      "assignment": "random_pool"
+    },
+    {
+      "id": "ce68864010b15b1609e11a41",
+      "name": "Konke",
+      "record_label": "Epic",
       "assignment": "random_pool"
     },
     {
@@ -30109,7 +30361,7 @@
     },
     {
       "id": "cfdad3e83c6b3f93174b304c",
-      "name": "GloRilla",
+      "name": "Glorilla",
       "record_label": "Sony",
       "assignment": "random_pool"
     },
@@ -30117,6 +30369,12 @@
       "id": "cfdb910e2fca8856e390fceb",
       "name": "Lowsheen",
       "record_label": "Epic",
+      "assignment": "random_pool"
+    },
+    {
+      "id": "cfe67dc6316e60260f1d98bf",
+      "name": "Alex Wisecup Music",
+      "record_label": "Parkwood",
       "assignment": "random_pool"
     },
     {
@@ -30613,7 +30871,7 @@
     },
     {
       "id": "d357ce332f5712daf5a7a0fd",
-      "name": "Bebe Winans",
+      "name": "BeBe Winans",
       "record_label": "Sony",
       "assignment": "random_pool"
     },
@@ -31159,7 +31417,7 @@
     },
     {
       "id": "d74b85f242f2f9024c49609a",
-      "name": "Kaygee DaKing & Bizizi",
+      "name": "KayGee DaKing & Bizizi",
       "record_label": "Sony",
       "assignment": "random_pool"
     },
@@ -31621,7 +31879,7 @@
     },
     {
       "id": "da7299f488e67f9dc3b2bdde",
-      "name": "Caroline Polachek",
+      "name": "caroline polachek",
       "record_label": "Parkwood",
       "assignment": "random_pool"
     },
@@ -32515,7 +32773,7 @@
     },
     {
       "id": "e15ff57473d7a958f5e86a4f",
-      "name": "Jay-Z & Beyoncé Knowles",
+      "name": "JAY-Z & Beyoncé Knowles",
       "record_label": "Sony",
       "assignment": "random_pool"
     },
@@ -32583,6 +32841,12 @@
       "id": "e1b144993bf1e47897de1f98",
       "name": "Keenan O & T-Style",
       "record_label": "Parkwood",
+      "assignment": "random_pool"
+    },
+    {
+      "id": "e1b85b298aea097ff932c012",
+      "name": "Steph",
+      "record_label": "Columbia",
       "assignment": "random_pool"
     },
     {
@@ -33193,7 +33457,7 @@
     },
     {
       "id": "e5c428778a543be340220f2c",
-      "name": "Nicki Minaj & Mike Will Made-It",
+      "name": "Nicki Minaj & Mike WiLL Made-It",
       "record_label": "Columbia",
       "assignment": "random_pool"
     },
@@ -34117,7 +34381,7 @@
     },
     {
       "id": "ecc79a8addc7cb3f7e5a5a8b",
-      "name": "Karol G & Nicki Minaj",
+      "name": "KAROL G & Nicki Minaj",
       "record_label": "Atlantic",
       "assignment": "random_pool"
     },
@@ -34135,7 +34399,7 @@
     },
     {
       "id": "ecd31de1b75ca7e62340f3fc",
-      "name": "Joony",
+      "name": "joony",
       "record_label": "Columbia",
       "assignment": "random_pool"
     },
@@ -34351,7 +34615,7 @@
     },
     {
       "id": "eec028386ed24e726a01f4cf",
-      "name": "Cash Cobain",
+      "name": "CASH COBAIN",
       "record_label": "Atlantic",
       "assignment": "random_pool"
     },
@@ -35485,7 +35749,7 @@
     },
     {
       "id": "f6ed4064839c00edb5943e21",
-      "name": "[unknown]",
+      "name": "Unknown",
       "record_label": "Sony",
       "assignment": "random_pool"
     },
@@ -36003,6 +36267,12 @@
       "id": "f9f74a430ea64db5e6060185",
       "name": "Ray Dalton",
       "record_label": "Sony",
+      "assignment": "random_pool"
+    },
+    {
+      "id": "f9fca6f87ba00dc33e0e55d7",
+      "name": "Black Catz",
+      "record_label": "Republic",
       "assignment": "random_pool"
     },
     {
@@ -36823,7 +37093,7 @@
     },
     {
       "id": "ff7cad31ba7d1d23aaaaa90e",
-      "name": "Future, Metro Boomin, & Kendrick Lamar",
+      "name": "Future, Metro Boomin & Kendrick Lamar",
       "record_label": "Epic",
       "assignment": "random_pool"
     },
@@ -36865,7 +37135,7 @@
     },
     {
       "id": "ffb3e31c0e0a592c7c5cfea9",
-      "name": "Richard Dimples Fields",
+      "name": "Richard \"Dimples\" Fields",
       "record_label": "Epic",
       "assignment": "random_pool"
     },

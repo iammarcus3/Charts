@@ -4,15 +4,15 @@
     "FUZZY_REVIEW_THRESHOLD": 0.7
   },
   "record_counts": {
-    "artists": 6149,
-    "eligible_albums": 1005,
-    "ineligible_releases": 8090,
-    "all_albums": 9095,
-    "tracks": 15725,
-    "listening_events": 268972,
-    "fuzzy_candidates_for_review": 572,
-    "bracketed_track_titles_flagged": 4820,
-    "bracketed_track_titles_requiring_manual_review": 787,
+    "artists": 6194,
+    "eligible_albums": 1007,
+    "ineligible_releases": 8134,
+    "all_albums": 9141,
+    "tracks": 15777,
+    "listening_events": 269488,
+    "fuzzy_candidates_for_review": 574,
+    "bracketed_track_titles_flagged": 4844,
+    "bracketed_track_titles_requiring_manual_review": 795,
     "song_families_merged": 2
   },
   "deduplication": {
@@ -21,7 +21,7 @@
     "fuzzy_metadata_matches_auto_merged": 0,
     "track_similarity_auto_merge_threshold": null,
     "album_family_consolidation": "all bracketed and parenthesized album-title annotations stripped for family matching; canonical track IDs unioned across family",
-    "album_families_consolidated": 1976
+    "album_families_consolidated": 1984
   },
   "build_status": "success"
 }
