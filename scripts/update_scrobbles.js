@@ -2,7 +2,7 @@ const fetch = require("node-fetch");
 const fs = require("fs");
 const path = require("path");
 
-const API_KEY = process.env.LASTFM_API_KEY;
+const API_KEY = "ed9c6dcac73ea1adcd3750efeea9b822";
 const LASTFM_USER = process.env.LASTFM_USER || "IAMMARCUS3";
 
 const GITHUB_TOKEN = process.env.GITHUB_TOKEN;
